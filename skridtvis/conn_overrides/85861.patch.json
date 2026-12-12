@@ -1,0 +1,63 @@
+{
+ "_note": "the round plate 1 x 1 with open stud takes a stud from below; the shadow data lists only its bar hole and a peg. and a bar from above, standing in its open stud (a music stand): the mesh is open through, a 4 LDU bore down the stud into the 6 LDU cavity under it, so the bore is read from its top too, 7 LDU deep and closed there: the stud the plate stands on fills the cavity under it, so a bar from above stops at the bore's foot.",
+ "add": [
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    0,
+    8,
+    0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "secs": [
+    [
+     "R",
+     4,
+     7
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

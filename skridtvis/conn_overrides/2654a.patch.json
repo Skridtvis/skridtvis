@@ -1,0 +1,34 @@
+{
+ "_note": "A reading, not a measurement: the dish 2 x 2 has a rounded boat-stud bottom, not antistuds; it gets one stud-sized male nub pointing down at its centre, so it can be joined into an antistud or an open stud.",
+ "add": [
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "M",
+   "pos": [
+    0,
+    8,
+    0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "_note": "1762 (Slope Brick 31 2 x 2 Double, Curved) has no snap data in the LDCad shadow library and no stud4 tube for the derived fallback, so it could not be joined. Four plate-style antistuds at its 2 x 2 underside cell centres (y 0 is its bottom), in the shadow library's own convention (3003's antistud rows, depth 4 as on a plate).",
+ "conns": [
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    -10,
+    0,
+    -10
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    -10,
+    0,
+    10
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    10,
+    0,
+    -10
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    10,
+    0,
+    10
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

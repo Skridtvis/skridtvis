@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "connection release manifest (manifest.json)",
+  "description": "The manifest of a connection release cut by `conn release`. Every count it states is recomputed from the part files by `conn release --check`; SHA256SUMS, whose sha256 is `sha256sums`, covers every other file.",
+  "type": "object",
+  "required": ["version", "created", "licence", "index", "counts", "sha256sums", "verified_rule", "verified_counts",
+               "verified_kinds", "skridtvis_commit", "skridtvis_version", "skridtvis_source", "shadow_library", "ldraw_release"],
+  "properties": {
+    "version": {"type": "string", "minLength": 1},
+    "created": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"},
+    "licence": {"const": "CC-BY-SA-4.0"},
+    "sha256sums": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "skridtvis_commit": {"type": ["string", "null"], "pattern": "^[0-9a-f]{40}$"},
+    "skridtvis_tree_dirty": {"type": "boolean"},
+    "skridtvis_version": {"type": "string"},
+    "skridtvis_source": {"type": ["string", "null"], "pattern": "^[0-9a-f]{16}$"},
+    "shadow_library": {
+      "type": "object",
+      "required": ["content_sha256", "files", "git_commit"],
+      "properties": {
+        "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "files": {"type": "integer", "minimum": 0},
+        "git_commit": {"type": ["string", "null"], "pattern": "^[0-9a-f]{40}$"},
+        "git_dirty": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "ldraw_release": {"type": "string"},
+    "verified_rule": {"type": "string", "pattern": "rules\\.md 1\\.7"},
+    "verified_note": {"type": "string"},
+    "verified_kinds": {"type": "array", "items": {"enum": ["cyl", "clip", "finger", "gen", "sph"]}},
+    "verified_words": {"type": "array", "items": {"type": "string"}},
+    "verified_counts": {
+      "type": "object", "required": ["M", "F"],
+      "properties": {"M": {"type": "integer", "minimum": 0}, "F": {"type": "integer", "minimum": 0}},
+      "additionalProperties": false
+    },
+    "counts": {
+      "type": "object", "required": ["parts", "with_snaps", "by_kind"],
+      "properties": {
+        "parts": {"type": "integer", "minimum": 0},
+        "with_snaps": {"type": "integer", "minimum": 0},
+        "by_kind": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}
+      },
+      "additionalProperties": false
+    },
+    "index": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entry"}},
+    "known_limitations": {"type": "object"},
+    "counts_by_word": {"type": "object"}
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["file", "coverage", "snaps"],
+      "properties": {
+        "file": {"type": ["string", "null"], "pattern": "^parts/[^/]+\\.json$"},
+        "coverage": {"type": "string"},
+        "snaps": {"type": "integer", "minimum": 0},
+        "moved_to": {"type": "string"},
+        "alias_of": {"type": "string"},
+        "reason": {"type": "string"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

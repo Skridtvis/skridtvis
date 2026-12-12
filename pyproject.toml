@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skridtvis"
+dynamic = ["version"]
+description = "Connection data for LDraw parts, a release builder for it, and a headless model check (experimental)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0 AND CC-BY-SA-4.0"
+license-files = ["LICENSE", "LICENSE-DATA", "NOTICE"]
+authors = [{ name = "WLWYB Global Kft." }]
+maintainers = [{ name = "The Skridtvis authors" }]
+keywords = ["ldraw", "connectivity", "connectors", "cad", "model check"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.scripts]
+skridtvis = "skridtvis.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/Skridtvis/skridtvis"
+Source = "https://github.com/Skridtvis/skridtvis"
+Issues = "https://github.com/Skridtvis/skridtvis/issues"
+Changelog = "https://github.com/Skridtvis/skridtvis/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["skridtvis", "skridtvis.conn_overrides", "skridtvis.schemas"]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "skridtvis.__version__"}
+
+[tool.setuptools.package-data]
+skridtvis = ["conn_rules.md"]
+"skridtvis.conn_overrides" = ["*.json", "README.md"]
+"skridtvis.schemas" = ["*.schema.json"]

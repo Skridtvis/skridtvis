@@ -1,0 +1,63 @@
+{
+ "_note": "the plate 1 x 2 with round ends takes studs from below at both cells; the shadow data lists only the open studs' bar holes.",
+ "add": [
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    -10,
+    8,
+    0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    10,
+    8,
+    0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

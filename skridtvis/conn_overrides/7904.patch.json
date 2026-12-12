@@ -1,0 +1,92 @@
+{
+ "_note": "Derived by tools/conn_gap_scan.py: plate-style antistuds under the top studs, at the bottom plane (the part has none in its connection data).",
+ "add": [
+  {
+   "from": "scan",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    -10.0,
+    8.0,
+    -10.0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "scan",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    -10.0,
+    8.0,
+    10.0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "scan",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    10.0,
+    8.0,
+    10.0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

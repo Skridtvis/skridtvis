@@ -1,0 +1,121 @@
+{
+ "_note": "the windscreen's 2 x 2 block has a 2 x 2 brick's bottom, and the LDCad shadow gives it only a derived centre tube, so a 2 x 2 plate's four studs had nothing to meet (18729 on 3022, 24.5 LDU to the nearest pair). The block is drawn with exactly the four primitive lines of 3003's own body (stud4 tube at y 4 scaled -5, box5 walls 16 x 20 x 16 at y 24, stug-2x2), so its bottom takes studs as 3003's does, whose four bottom antistuds are copied here (4 LDU deep, the plate-style row, so they read as antistuds though the screen reaches lower than the block).",
+ "add": [
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    -10,
+    24,
+    -10
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    -10,
+    24,
+    10
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    10,
+    24,
+    -10
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  },
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    10,
+    24,
+    10
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

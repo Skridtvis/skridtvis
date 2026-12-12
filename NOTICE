@@ -1,0 +1,63 @@
+skridtvis
+Copyright 2026 WLWYB Global Kft.
+
+What is under which licence
+---------------------------
+
+Code: Apache License 2.0 (file LICENSE). This covers the Python package in skridtvis/ (its .py files), the tests in
+tests/ (their .py files) and the tools in tools/. Exception: a few short strings in those files quote, as evidence,
+snap meta lines of the LDCad Shadow Library or sentences of the LDCad meta documentation
+(https://www.melkert.net/LDCad/tech/meta); those quoted strings stay under their authors' terms (the shadow library's
+rows: CC-BY-SA-4.0) and are not relicensed by this file.
+
+Data: Creative Commons Attribution-ShareAlike 4.0 International, CC-BY-SA-4.0 (file LICENSE-DATA, the full legal
+code; https://creativecommons.org/licenses/by-sa/4.0/legalcode). This covers:
+  - skridtvis/conn_overrides/ (connector corrections; each row names how it was made in its `from` field),
+  - skridtvis/conn_rules.md (the release rule text),
+  - tests/fixtures/verdict/release/ (a small test release whose connector rows are derived from the LDCad Shadow
+    Library; its own ATTRIBUTION.md says so; tests/fixtures/verdict/release-only/ holds two model files read
+    against it, and no release data), and
+  - every connection release cut with this package (python3 -m skridtvis conn release), which names this licence and
+    its address in its own ATTRIBUTION.md.
+The connection data is derived from the LDCad Shadow Library, which is CC-BY-SA-4.0, so ShareAlike applies to it.
+The package metadata states both licences: Apache-2.0 AND CC-BY-SA-4.0.
+
+Credits
+-------
+
+LDCad Shadow Library. Copyright (c) Roland Melkert and contributors. CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/). https://github.com/RolandMelkert/LDCadShadowLibrary
+The connector data this package reads and re-expresses comes from its snap metadata; the connector model (kinds,
+gender, sections, caps, slide, group) is LDCad's. Use the copy at that address: the licence above is the one its
+files carry there. You download it yourself; apart from the small test releases named above, no copy of it is
+included here. The package corrects some of its rows (skridtvis/conn_overrides/); each release says which rows are
+corrections (`source` per shape) and identifies the shadow library it was cut from by a hash of its files.
+It is provided as is, without warranties of any kind: see section 5 (Disclaimer of Warranties) of the licence.
+
+The LDraw Parts Library. LDraw.org and the authors named in each part file; every file is licensed CC BY 2.0
+(https://creativecommons.org/licenses/by/2.0/) or CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), as its
+own !LICENSE line and the library's CAreadme.txt say. https://library.ldraw.org/  Part geometry is read at run time
+from your own copy; no part file is included here. Modification: rows of the `derived` source are measured from the
+parts' geometry (tubes, hollow-stud bores) and are an adaptation of it; each release's ATTRIBUTION.md says so.
+
+Built models. The mining tools in tools/ read model files you download yourself (for example from the LDraw
+Official Model Repository, https://library.ldraw.org/omr) and write tables of part-pair poses. None of those tables
+and no model file is included here. The miner reads every block's licence line and keeps out, and reports, any block
+not licensed CC BY 2.0 or CC BY 4.0; crediting the models you mine is your task (tools/omr_credits.py writes the list).
+
+Rebrickable. https://rebrickable.com  One mining tool (tools/omr_mine.py) can read release years from a Rebrickable
+sets.csv you download yourself; Rebrickable's own terms govern that file and your use of it
+(https://rebrickable.com/terms/), so read them before you use it. This package acknowledges Rebrickable as the
+source of those years. No Rebrickable file and no data from one is included here.
+
+Trademarks
+----------
+
+LDraw(TM) is a trademark owned and licensed by the Estate of James Jessiman.
+
+LEGO(R) is a trademark of the LEGO Group of companies, which does not sponsor, authorize or endorse this project.
+DUPLO, TECHNIC, QUATRO, SCALA and the other LEGO Group names used to describe parts are trademarks of the LEGO Group.
+Hubelino is a trademark of its owner.
+
+This project is not affiliated with, sponsored or endorsed by the LEGO Group, LDraw.org, or the author of LDCad and
+the LDCad Shadow Library.

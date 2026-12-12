@@ -1,0 +1,10 @@
+0 FILE main.ldr
+0 Fixture: an MPD, the same two-brick tower placed twice by a submodel on a 2 x 6 plate, one turned
+1 7 0 0 0 1 0 0 0 1 0 0 0 1 3795.dat
+1 16 -20 -24 0 1 0 0 0 1 0 0 0 1 tower.ldr
+1 16 40 -24 0 0 0 1 0 1 0 -1 0 0 tower.ldr
+
+0 FILE tower.ldr
+0 tower
+1 4 0 0 0 1 0 0 0 1 0 0 0 1 3003.dat
+1 16 0 -24 0 1 0 0 0 1 0 0 0 1 3003.dat

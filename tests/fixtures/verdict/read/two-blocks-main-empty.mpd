@@ -1,0 +1,9 @@
+0 FILE empty.ldr
+0 Name: empty.ldr
+0 an empty first block
+0 NOFILE
+0 FILE main.ldr
+0 Name: main.ldr
+1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat
+1 1 0 -12 0 1 0 0 0 1 0 0 0 1 3001.dat
+0 NOFILE

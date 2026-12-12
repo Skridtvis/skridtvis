@@ -1,0 +1,34 @@
+{
+ "_note": "the 1 x 1 cone's open bottom takes a stud; the shadow data has only its axle hole and a peg. One plate-style antistud at its bottom (y 24).",
+ "add": [
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    0,
+    24,
+    0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

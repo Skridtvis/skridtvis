@@ -1,0 +1,45 @@
+{
+ "_note": "the hinge plate base's pivot hole was on its underside facing down, so a 2430 seated on it landed inside whatever was below. Moved to the top of the pivot disc, mouth up (the 2430 shares the 2429's origin in LDraw).",
+ "drop": [
+  {
+   "from": "hand",
+   "gender": "F",
+   "pos": [
+    0,
+    8,
+    0
+   ]
+  }
+ ],
+ "add": [
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "secs": [
+    [
+     "R",
+     4,
+     4
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

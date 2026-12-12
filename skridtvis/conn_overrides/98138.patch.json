@@ -1,0 +1,45 @@
+{
+ "_note": "the round tile's antistud was read mid-height facing up; it is at the bottom facing down.",
+ "drop": [
+  {
+   "from": "hand",
+   "gender": "F",
+   "pos": [
+    0,
+    4,
+    0
+   ]
+  }
+ ],
+ "add": [
+  {
+   "from": "hand",
+   "kind": "cyl",
+   "gender": "F",
+   "pos": [
+    0,
+    8,
+    0
+   ],
+   "R": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "secs": [
+    [
+     "R",
+     6,
+     4
+    ]
+   ],
+   "caps": "one"
+  }
+ ]
+}

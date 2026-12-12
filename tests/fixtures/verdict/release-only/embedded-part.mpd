@@ -1,0 +1,14 @@
+0 FILE main.ldr
+0 Fixture: a 2 x 4 brick, and on it a part the model file carries itself (an embedded part block)
+0 Name: main.ldr
+0 Author: tests
+1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat
+1 1 0 -24 0 1 0 0 0 1 0 0 0 1 own-block.dat
+0 NOFILE
+0 FILE own-block.dat
+0 An embedded block
+0 Name: own-block.dat
+0 Author: tests
+0 !LDRAW_ORG Unofficial_Part
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 3003.dat
+0 NOFILE

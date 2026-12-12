@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "connection release part file (parts/<name>.json)",
+  "description": "One part of a connection release: its shapes, each stored once, and its snaps, each [shape index, x, y, z] with an optional fifth item, the instance's own orientation (9 numbers, row-major). rules.md section 4 describes the fields.",
+  "type": "object",
+  "required": ["ref", "coverage", "shapes", "snaps"],
+  "properties": {
+    "ref": {"type": "string", "minLength": 1},
+    "coverage": {"type": "string"},
+    "click": {"type": "boolean"},
+    "patch": {"type": "object"},
+    "shapes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shape"}},
+    "snaps": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/snap"}}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "matrix": {"type": "array", "minItems": 9, "maxItems": 9, "items": {"type": "number"}},
+    "snap": {"type": "array", "minItems": 4, "maxItems": 5},
+    "shape": {
+      "type": "object",
+      "required": ["kind", "gender", "ori", "secs", "caps", "center", "slide", "group", "bounding", "fingers",
+                   "match", "verified", "source", "licence"],
+      "properties": {
+        "kind": {"enum": ["cyl", "clip", "finger", "gen", "sph"]},
+        "gender": {"enum": ["M", "F", null]},
+        "ori": {"$ref": "#/$defs/matrix"},
+        "secs": {"type": ["array", "null"], "items": {"type": "array", "minItems": 3, "maxItems": 3}},
+        "caps": {"type": ["string", "null"]},
+        "center": {"type": "boolean"},
+        "slide": {"type": "boolean"},
+        "group": {"type": ["string", "null"]},
+        "bounding": {"type": ["array", "null"]},
+        "fingers": {"type": ["object", "null"]},
+        "match": {"type": ["string", "null"]},
+        "verified": {"type": "boolean"},
+        "source": {"type": "string", "pattern": "^(shadow|derived|override|sets|patch:[a-z]+)$"},
+        "licence": {"const": "CC-BY-SA-4.0"},
+        "ldcad": {"type": "boolean"},
+        "role": {"type": ["string", "null"]},
+        "word": {"type": ["string", "null"]},
+        "turn": {"type": ["object", "null"]},
+        "seat": {"type": ["object", "null"]},
+        "turns": {"type": ["array", "null"], "items": {"$ref": "#/$defs/matrix"}}
+      },
+      "additionalProperties": false
+    }
+  }
+}

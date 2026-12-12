@@ -1,0 +1,89 @@
+{
+ "checked": 2,
+ "contacts": {
+  "beside": 0,
+  "rests": 0,
+  "unproven": 1
+ },
+ "counts": {
+  "error": 0,
+  "note": 0,
+  "warning": 2
+ },
+ "file": "broken-unproven-joint.ldr",
+ "issues": [
+  {
+   "code": "NOT_HELD",
+   "parts": [
+    {
+     "colour": "1",
+     "line": 3,
+     "part": "3003",
+     "pos": [
+      10.0,
+      -28.0,
+      0.0
+     ]
+    }
+   ],
+   "severity": "warning",
+   "text": "3003 (line 3) meets no neighbour by any connector pair; it rests on or against 3003 (line 2), held by no connector, and what it rests on is held up in turn."
+  },
+  {
+   "at": [
+    -7.704,
+    -4.0,
+    -4.457
+   ],
+   "code": "UNPROVEN_JOINT",
+   "parts": [
+    {
+     "colour": "4",
+     "line": 2,
+     "part": "3003",
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "colour": "1",
+     "line": 3,
+     "part": "3003",
+     "pos": [
+      10.0,
+      -28.0,
+      0.0
+     ]
+    }
+   ],
+   "severity": "warning",
+   "text": "3003 (line 2) and 3003 (line 3) touch where their connectors could mate, but no connector pair joins them: a misplaced part or a gap in the connector data."
+  }
+ ],
+ "joints": {},
+ "limits": [
+  "a joint's strength, clutch and friction, and any load but the model's own weight",
+  "whether a hinge, clip or pin is set firm at its angle",
+  "side contact between parts (only contact along the vertical is read)",
+  "parts embedded in the model file",
+  "tipping of a model in more than one piece, and tipping of a model's parts against each other",
+  "the build order",
+  "trust in the connector data: only connectors the data marks verified are verified data (rules.md 1.7)",
+  "overlap is read on voxels of the meshes (1 LDU; 2 or 4 LDU for a part too large for 64 million cells, which the run then names) with the cells next to a face left out: a crossing shallower than about 1 to 2 LDU, or a wall thinner than that, is not seen at the coarse pitch, and faces in contact read nothing",
+  "the fine pitch (0.5 LDU) is not read on a pair the coarse pitch reads 0 when both parts sit on the stud and plate grid, or when a connector pair joins them",
+  "holes are cut into each part's solid from its connector data before overlap is read: a hole the data places wrongly hides or shows an overlap",
+  "weight is read as one density (ABS) for every part; volumes are given to whole LDU^3 and the tipping margin to whole millimetres",
+  "this run: tipping was not read: the model is in 2 pieces, and it is read only as one rigid body"
+ ],
+ "notes": [
+  "tipping was not read: the model is in 2 pieces, and it is read only as one rigid body"
+ ],
+ "ok": false,
+ "parts": 2,
+ "pieces": 2,
+ "schema": "skridtvis.verdict/2",
+ "status": "incomplete",
+ "unverified_joints": 0
+}

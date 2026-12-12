@@ -1,0 +1,4 @@
+0 Fixture: FAINT_OVERLAP, two bricks side by side on a plate, their walls 2 LDU into each other: the coarse pitch reads 0, the fine one does
+1 7 0 0 0 1 0 0 0 1 0 0 0 1 3832.dat
+1 4 -40 -24 0 1 0 0 0 1 0 0 0 1 3001.dat
+1 1 38 -24 0 1 0 0 0 1 0 0 0 1 3001.dat

@@ -1,0 +1,136 @@
+{
+  "about": "a mini release of the parts the verdict fixtures place (rows of the LDCad Shadow Library and the rows the engine derives beside them, each labelled by its source; see ATTRIBUTION.md), not a release cut; sealed like a cut by conn_release.seal",
+  "skridtvis_commit": null,
+  "skridtvis_source": null,
+  "skridtvis_version": "0.3.4.dev0",
+  "counts": {
+    "by_kind": {
+      "clip": 1,
+      "cyl": 196,
+      "finger": 2,
+      "gen": 2
+    },
+    "parts": 20,
+    "with_snaps": 20
+  },
+  "created": "2026-12-11T08:42:17Z",
+  "index": {
+    "14417": {
+      "coverage": "shadow",
+      "file": "parts/14417.json",
+      "snaps": 8
+    },
+    "14704": {
+      "coverage": "shadow",
+      "file": "parts/14704.json",
+      "snaps": 8
+    },
+    "2780": {
+      "coverage": "shadow",
+      "file": "parts/2780.json",
+      "snaps": 4
+    },
+    "3001": {
+      "coverage": "inherited",
+      "file": "parts/3001.json",
+      "snaps": 19
+    },
+    "3003": {
+      "coverage": "shadow",
+      "file": "parts/3003.json",
+      "snaps": 9
+    },
+    "3004": {
+      "coverage": "shadow",
+      "file": "parts/3004.json",
+      "snaps": 5
+    },
+    "3005": {
+      "coverage": "inherited",
+      "file": "parts/3005.json",
+      "snaps": 2
+    },
+    "3008": {
+      "coverage": "inherited",
+      "file": "parts/3008.json",
+      "snaps": 23
+    },
+    "30374": {
+      "coverage": "shadow",
+      "file": "parts/30374.json",
+      "snaps": 1
+    },
+    "3062b": {
+      "coverage": "shadow",
+      "file": "parts/3062b.json",
+      "snaps": 4
+    },
+    "3068b": {
+      "coverage": "inherited",
+      "file": "parts/3068b.json",
+      "snaps": 5
+    },
+    "32064a": {
+      "coverage": "shadow",
+      "file": "parts/32064a.json",
+      "snaps": 7
+    },
+    "3700": {
+      "coverage": "shadow",
+      "file": "parts/3700.json",
+      "snaps": 7
+    },
+    "3705": {
+      "coverage": "shadow",
+      "file": "parts/3705.json",
+      "snaps": 1
+    },
+    "3795": {
+      "coverage": "shadow",
+      "file": "parts/3795.json",
+      "snaps": 29
+    },
+    "3832": {
+      "coverage": "shadow",
+      "file": "parts/3832.json",
+      "snaps": 49
+    },
+    "3937": {
+      "coverage": "shadow",
+      "file": "parts/3937.json",
+      "snaps": 3
+    },
+    "3938": {
+      "coverage": "shadow",
+      "file": "parts/3938.json",
+      "snaps": 5
+    },
+    "60478": {
+      "coverage": "shadow",
+      "file": "parts/60478.json",
+      "snaps": 6
+    },
+    "63868": {
+      "coverage": "shadow",
+      "file": "parts/63868.json",
+      "snaps": 6
+    }
+  },
+  "ldraw_release": "2026-10",
+  "licence": "CC-BY-SA-4.0",
+  "sha256sums": "56474868e8437650322f3c5e0af04c6ceee50c0ebd5f3a2c342e96cbc018ee37",
+  "shadow_library": {
+    "content_sha256": "d6b7eb197e49b80a3f87ce15502cbf5c331e58c561686534bf3db8f464393f12",
+    "files": 4286,
+    "git_commit": null
+  },
+  "verified_counts": {
+    "F": 103,
+    "M": 82
+  },
+  "verified_kinds": [
+    "cyl"
+  ],
+  "verified_rule": "One rule decides `verified` on every shape: rules.md 1.7 (shipped beside this manifest), with the sections it names. This manifest does not restate it; verified_note counts what it verified in this release.",
+  "version": "verdict-fixtures"
+}

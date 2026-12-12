@@ -1,0 +1,37 @@
+{
+ "checked": 2,
+ "contacts": {
+  "beside": 0,
+  "rests": 0,
+  "unproven": 0
+ },
+ "counts": {
+  "error": 0,
+  "note": 0,
+  "warning": 0
+ },
+ "file": "clean-pin.ldr",
+ "issues": [],
+ "joints": {
+  "cyl": 1
+ },
+ "limits": [
+  "a joint's strength, clutch and friction, and any load but the model's own weight",
+  "whether a hinge, clip or pin is set firm at its angle",
+  "side contact between parts (only contact along the vertical is read)",
+  "parts embedded in the model file",
+  "tipping of a model in more than one piece, and tipping of a model's parts against each other",
+  "the build order",
+  "trust in the connector data: only connectors the data marks verified are verified data (rules.md 1.7)",
+  "overlap is read on voxels of the meshes (1 LDU; 2 or 4 LDU for a part too large for 64 million cells, which the run then names) with the cells next to a face left out: a crossing shallower than about 1 to 2 LDU, or a wall thinner than that, is not seen at the coarse pitch, and faces in contact read nothing",
+  "the fine pitch (0.5 LDU) is not read on a pair the coarse pitch reads 0 when both parts sit on the stud and plate grid, or when a connector pair joins them",
+  "holes are cut into each part's solid from its connector data before overlap is read: a hole the data places wrongly hides or shows an overlap",
+  "weight is read as one density (ABS) for every part; volumes are given to whole LDU^3 and the tipping margin to whole millimetres"
+ ],
+ "ok": true,
+ "parts": 2,
+ "pieces": 1,
+ "schema": "skridtvis.verdict/2",
+ "status": "ok",
+ "unverified_joints": 1
+}

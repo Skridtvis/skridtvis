@@ -1,0 +1,156 @@
+# Runs the tests on a fresh download of both libraries: on Linux and macOS with a recent Python, and on the
+# oldest supported Python (3.9) in its official container, since the hosted runners no longer carry 3.9.
+# The pinned-count tests expect the LDraw update the README names and skip themselves, naming it, on another one.
+# The LDraw complete library is one file at one address that moves with every LDraw update, with no versioned
+# archive of the whole library. It is pinned by its SHA-256 as that address served it on 2026-12-11 (LDraw update
+# 2026-11, the file dated 2026-11-29 by the server), and checked before it is unzipped: when LDraw publishes a new
+# update the download no longer matches and the run stops there, saying so, until the pin is moved to the new file.
+# The shadow library is pinned to a full commit. These two pins are the inputs the README's counts are stated for;
+# moving either is described in RELEASING.md.
+# The quick jobs run the quick tests, the release text tests and the input and bounds tests, the last two also
+# without the libraries (the tests that need them skip, saying so). The release suites run in jobs of their own,
+# with a time limit and a 10 GB swap file added first, so a slow or stopped release build never hides the quick
+# results. test_conn_release (about 5 GB) runs on every push, on Linux with Python 3.13 only: swap cannot be added
+# inside the 3.9 container, so RELEASING.md asks for the release line on 3.9 locally before each release.
+# test_conn_release_library, which builds the whole release once and checks it with both readers, needs about 7.5 GB
+# in one process, more than a hosted runner leaves for the tests, so it does not run on push: it runs once a week and
+# on demand, in one process, and RELEASING.md asks for it, green on the commit, before each release.
+# The oldest Python runs in its official image, pinned by digest (that tag is no longer updated).
+name: tests
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+permissions:
+  contents: read
+env:
+  LDRAW_COMPLETE_SHA256: 5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241
+jobs:
+  quick:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ["3.13"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: libraries
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -sSfL -o complete.zip https://library.ldraw.org/library/updates/complete.zip
+          python -c "import hashlib, os, sys; h = hashlib.sha256(open('complete.zip', 'rb').read()).hexdigest(); print('complete.zip sha256', h); sys.exit(0 if h == os.environ['LDRAW_COMPLETE_SHA256'] else 'complete.zip does not match the pinned SHA-256: a new LDraw update; check it and move the pin')"
+          python -m zipfile -e complete.zip "$RUNNER_TEMP"
+          grep -m1 "LDRAW_ORG" "$RUNNER_TEMP/ldraw/LDConfig.ldr" || true
+          git clone -q https://github.com/RolandMelkert/LDCadShadowLibrary "$RUNNER_TEMP/shadow"
+          git -C "$RUNNER_TEMP/shadow" checkout -q 9b1131fb1991f8c0bfc072325e4e12f6271aba35
+      - name: tests
+        env:
+          SKRIDTVIS_LDRAW: ${{ runner.temp }}/ldraw
+          SKRIDTVIS_SHADOW: ${{ runner.temp }}/shadow
+        run: |
+          python -m unittest tests.test_verdict tests.test_verdict_read tests.test_conn tests.test_conn_words \
+            tests.test_conn_contact tests.test_main tests.test_cache_keys tests.test_conn_guards tests.test_tools
+          python -m unittest discover -s tests -p "test_release_*.py"
+          python -m unittest discover -s tests -p "test_input_*.py"
+          python -m unittest discover -s tests -p "test_bounds_*.py"
+      - name: tests without the libraries
+        run: |
+          python -m unittest discover -s tests -p "test_input_*.py"
+          python -m unittest discover -s tests -p "test_bounds_*.py"
+  oldest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    container: python:3.9@sha256:da5aee29682d12a6649f51c8d6f15b87deb3e6c524b923c41d0cb3304d07c913
+    env:
+      LIBS: /tmp/libs
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - name: libraries
+        run: |
+          python --version
+          mkdir -p "$LIBS"
+          cd "$LIBS"
+          curl -sSfL -o complete.zip https://library.ldraw.org/library/updates/complete.zip
+          python -c "import hashlib, os, sys; h = hashlib.sha256(open('complete.zip', 'rb').read()).hexdigest(); print('complete.zip sha256', h); sys.exit(0 if h == os.environ['LDRAW_COMPLETE_SHA256'] else 'complete.zip does not match the pinned SHA-256: a new LDraw update; check it and move the pin')"
+          python -m zipfile -e complete.zip "$LIBS"
+          grep -m1 "LDRAW_ORG" "$LIBS/ldraw/LDConfig.ldr" || true
+          git clone -q https://github.com/RolandMelkert/LDCadShadowLibrary "$LIBS/shadow"
+          git -C "$LIBS/shadow" checkout -q 9b1131fb1991f8c0bfc072325e4e12f6271aba35
+      - name: tests
+        run: |
+          export SKRIDTVIS_LDRAW="$LIBS/ldraw" SKRIDTVIS_SHADOW="$LIBS/shadow"
+          python -m unittest tests.test_verdict tests.test_verdict_read tests.test_conn tests.test_conn_words \
+            tests.test_conn_contact tests.test_main tests.test_cache_keys tests.test_conn_guards tests.test_tools
+          python -m unittest discover -s tests -p "test_release_*.py"
+          python -m unittest discover -s tests -p "test_input_*.py"
+          python -m unittest discover -s tests -p "test_bounds_*.py"
+      - name: tests without the libraries
+        run: |
+          python -m unittest discover -s tests -p "test_input_*.py"
+          python -m unittest discover -s tests -p "test_bounds_*.py"
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: swap
+        run: |
+          sudo fallocate -l 10G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile
+          free -h
+          df -h /
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: libraries
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -sSfL -o complete.zip https://library.ldraw.org/library/updates/complete.zip
+          python -c "import hashlib, os, sys; h = hashlib.sha256(open('complete.zip', 'rb').read()).hexdigest(); print('complete.zip sha256', h); sys.exit(0 if h == os.environ['LDRAW_COMPLETE_SHA256'] else 'complete.zip does not match the pinned SHA-256: a new LDraw update; check it and move the pin')"
+          python -m zipfile -e complete.zip "$RUNNER_TEMP"
+          grep -m1 "LDRAW_ORG" "$RUNNER_TEMP/ldraw/LDConfig.ldr" || true
+          git clone -q https://github.com/RolandMelkert/LDCadShadowLibrary "$RUNNER_TEMP/shadow"
+          git -C "$RUNNER_TEMP/shadow" checkout -q 9b1131fb1991f8c0bfc072325e4e12f6271aba35
+      - name: release suites
+        env:
+          SKRIDTVIS_LDRAW: ${{ runner.temp }}/ldraw
+          SKRIDTVIS_SHADOW: ${{ runner.temp }}/shadow
+        run: |
+          python -m unittest tests.test_conn_release
+  release-library:
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: swap
+        run: |
+          sudo fallocate -l 10G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile
+          free -h
+          df -h /
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: libraries
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -sSfL -o complete.zip https://library.ldraw.org/library/updates/complete.zip
+          python -c "import hashlib, os, sys; h = hashlib.sha256(open('complete.zip', 'rb').read()).hexdigest(); print('complete.zip sha256', h); sys.exit(0 if h == os.environ['LDRAW_COMPLETE_SHA256'] else 'complete.zip does not match the pinned SHA-256: a new LDraw update; check it and move the pin')"
+          python -m zipfile -e complete.zip "$RUNNER_TEMP"
+          grep -m1 "LDRAW_ORG" "$RUNNER_TEMP/ldraw/LDConfig.ldr" || true
+          git clone -q https://github.com/RolandMelkert/LDCadShadowLibrary "$RUNNER_TEMP/shadow"
+          git -C "$RUNNER_TEMP/shadow" checkout -q 9b1131fb1991f8c0bfc072325e4e12f6271aba35
+      - name: whole-library release
+        env:
+          SKRIDTVIS_LDRAW: ${{ runner.temp }}/ldraw
+          SKRIDTVIS_SHADOW: ${{ runner.temp }}/shadow
+          SKRIDTVIS_TEST_WORKERS: "1"
+        run: |
+          python -m unittest tests.test_conn_release_library
+          free -h

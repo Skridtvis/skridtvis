@@ -1,0 +1,505 @@
+{
+ "joins": [],
+ "models": [],
+ "pairs": [
+  {
+   "expect": {
+    "derivation": "s/3001s01.dat lines 32-39 place stud.dat (shadow: M R 6 4) at x +-10/+-30, z +-10, y 0; its shadow line 9 declares the anti-studs F R 6 20 at pos (0,24,0) grid C 4 C 2 20 20, the same 8 x/z positions, spanning y 24 up to 4. The top brick at y -24 brings them to world y 0 to -20; each stud spans 0 to -4: 8 coincident pairs, 4 LDU overlap each.",
+    "freedom": {
+     "rotate": "locked",
+     "slide": null
+    },
+    "pairs": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       15
+      ]
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       13
+      ]
+     ],
+     [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       14
+      ]
+     ],
+     [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       12
+      ]
+     ],
+     [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       10
+      ]
+     ],
+     [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       8
+      ]
+     ]
+    ],
+    "reason": "two 2x4 bricks stacked flush: all 8 studs meet, locked (parallel edges off-axis)."
+   },
+   "kind": "pair",
+   "name": "brick_on_brick_flush",
+   "placements": [
+    {
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "ref": "3001.dat",
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "pos": [
+      0.0,
+      -24.0,
+      0.0
+     ],
+     "ref": "3001.dat",
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "expect": {
+    "derivation": "the top brick's anti-stud x positions (s/3001s01.dat line 9 grid) shifted +20 read {50,30,10,-10}; the bottom brick's stud x positions (lines 32-39) are {30,10,-10,-30}: 3 shared columns times both z rows (+-10) = 6 coincident pairs.",
+    "freedom": {
+     "rotate": "locked",
+     "slide": null
+    },
+    "pairs": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       13
+      ]
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       12
+      ]
+     ],
+     [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       10
+      ]
+     ],
+     [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       8
+      ]
+     ]
+    ],
+    "reason": "offset one stud (20 LDU) along the 4-length: 6 of 8 studs still overlap."
+   },
+   "kind": "pair",
+   "name": "brick_on_brick_offset_one_stud",
+   "placements": [
+    {
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "ref": "3001.dat",
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "pos": [
+      20.0,
+      -24.0,
+      0.0
+     ],
+     "ref": "3001.dat",
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "expect": {
+    "derivation": "the top brick's anti-stud x positions shifted +10 read (40,20,0,-20); the bottom brick's studs are at (30,10,-10,-30), every one 10 LDU away, beyond ACROSS_TOL 0.5.",
+    "freedom": null,
+    "pairs": null,
+    "reason": "offset 10 LDU (half a stud pitch): no stud grid position coincides, no edge."
+   },
+   "kind": "pair",
+   "name": "brick_on_brick_offset_ten_ldu",
+   "placements": [
+    {
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "ref": "3001.dat",
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "pos": [
+      10.0,
+      -24.0,
+      0.0
+     ],
+     "ref": "3001.dat",
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "expect": {
+    "derivation": "3700's connhole (shadow line 9, connhole.dat line 8): F [R 8 2, R 6 16, R 8 2] centred at (0,10,0), axis +Z, R 6 section z -8 to 8. 3705 (shadow line 8, M A 6 80 centred) turned -90 about Y has axis +Z; at (0,10,0) it spans z -40 to 40, through the brick and out both faces. A female R takes a male A at equal radius: overlap 16, free.",
+    "freedom": {
+     "rotate": "free",
+     "slide": [
+      -15.0,
+      15.0
+     ]
+    },
+    "pairs": [
+     [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "reason": "an axle through an ordinary round connhole: an axle turns in a round hole of its size."
+   },
+   "kind": "pair",
+   "name": "axle_in_round_hole",
+   "placements": [
+    {
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "ref": "3700.dat",
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "pos": [
+      0.0,
+      10.0,
+      0.0
+     ],
+     "ref": "3705.dat",
+     "rot": [
+      6.123233995736766e-17,
+      0.0,
+      -1.0,
+      0.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      6.123233995736766e-17
+     ]
+    }
+   ]
+  },
+  {
+   "expect": {
+    "derivation": "3001's anti-stud grid (s/3001s01.dat line 9, C 4 C 2 20 20) is symmetric about x = 0; x -> -x maps it onto itself, so the flush stack gives the same 8 pairs, 4 LDU each.",
+    "freedom": {
+     "rotate": "locked",
+     "slide": null
+    },
+    "pairs": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       9
+      ]
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       11
+      ]
+     ],
+     [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       13
+      ]
+     ],
+     [
+      [
+       0,
+       3
+      ],
+      [
+       1,
+       15
+      ]
+     ],
+     [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       8
+      ]
+     ],
+     [
+      [
+       0,
+       5
+      ],
+      [
+       1,
+       10
+      ]
+     ],
+     [
+      [
+       0,
+       6
+      ],
+      [
+       1,
+       12
+      ]
+     ],
+     [
+      [
+       0,
+       7
+      ],
+      [
+       1,
+       14
+      ]
+     ]
+    ],
+    "reason": "the top brick placed through an X-mirrored transform: still connects, 8 studs."
+   },
+   "kind": "pair",
+   "name": "mirrored_part",
+   "placements": [
+    {
+     "pos": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "ref": "3001.dat",
+     "rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "pos": [
+      0.0,
+      -24.0,
+      0.0
+     ],
+     "ref": "3001.dat",
+     "rot": [
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  }
+ ]
+}

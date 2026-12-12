@@ -1,0 +1,10 @@
+0 FILE main.ldr
+0 Fixture: OVERLAP inside a submodel placed twice; the parts are named by their lines and the lines that placed them
+1 7 0 0 0 1 0 0 0 1 0 0 0 1 3795.dat
+1 16 -20 -24 0 1 0 0 0 1 0 0 0 1 tower.ldr
+1 16 40 -24 0 1 0 0 0 1 0 0 0 1 tower.ldr
+
+0 FILE tower.ldr
+0 tower, the top brick sunk 8 LDU
+1 4 0 0 0 1 0 0 0 1 0 0 0 1 3003.dat
+1 2 0 -16 0 1 0 0 0 1 0 0 0 1 3003.dat

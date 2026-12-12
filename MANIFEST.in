@@ -1,0 +1,5 @@
+include LICENSE LICENSE-DATA NOTICE README.md CHANGELOG.md CONTRIBUTING.md SECURITY.md CODE_OF_CONDUCT.md RELEASING.md
+include .gitignore
+recursive-include .github *.yml *.md
+recursive-include tests *.py *.ldr *.mpd *.json *.md SHA256SUMS
+recursive-include tools *.py *.txt
