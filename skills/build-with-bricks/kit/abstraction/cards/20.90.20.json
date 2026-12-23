@@ -1,0 +1,191 @@
+{
+ "ref": "20.90.20",
+ "name": "Skylines and cityscapes",
+ "covers": "Famous city skylines as a row of landmarks on a base (Architecture series), and a freeform city of towers and a statue.",
+ "stance": "The LEGO skyline is a souvenir strip: five to eight best-known landmarks of a city, shrunk to tiny scale and set shoulder to shoulder on one base. The city between them is gone. Each landmark is kept by its outline and colour.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Architecture skyline strip of a real city",
+   "tell": "Order names a real city and asks for its skyline or landmarks as a small display model, about 200 to 800 parts, no minifigures.",
+   "differs": "Landmarks are shrunk and lined up on a long thin black base with the city name; windows become texture; no figures or scene."
+  },
+  {
+   "id": "k2",
+   "kind": "Freeform city of towers",
+   "tell": "Order asks for a big generic city with towers and a famous statue, for play and display, 2,500 or more parts.",
+   "differs": "Large detailed towers and a statue stand in a staged scene with vehicles, not a strip with a name label."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Four to eight landmarks stand in one row on a long, narrow black base with the city name.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "One or two landmarks tower above the rest, topped by a thin spire or antenna; the others stay low.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Each landmark is picked out by its signature colour and outline: red lattice tower, blue glass slab, golden hotel.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Low gaps between landmarks, where there are any, hold trees, water or small bridges in green, blue or clear parts.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Landmarks stand far apart, in different districts, at very different heights.",
+   "lego": "They are packed shoulder to shoulder on one strip, so a whole city fits in the width of a few buildings.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A city is streets, traffic, crowds and thousands of ordinary buildings.",
+   "lego": "Only chosen landmarks remain. No streets, traffic, people or filler blocks.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "Towers have real width and depth, with windows on every storey.",
+   "lego": "Towers are slim and shallow; windows become rows of stripes, dots or plates, or plain bands.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "There is no base or label in a real city.",
+   "lego": "A long black base with the city name on a small label is added.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "Landmarks are tens to hundreds of times a person's height.",
+   "lego": "Far smaller than minifigure scale: no figure could stand in or beside any landmark.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "A strip seen from the front, a flat stage of landmarks on a long thin base, alone, with no figures or side builds. A freeform city is a staged scene with vehicles.",
+ "surface_colour": "Studs are mostly covered by smooth plates and tiles; a few show on greenery. Four to eight main colours, each taken from the real landmark (red tower, blue glass, gold hotel). Print is tiny: the city name label, a flag, a sign.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A strip of four to six landmarks on a thin black base with the city name.",
+   "proportions": "Tallest landmark is the star and rises far above the rest; the others are short, narrow and shallow.",
+   "scale": "Much smaller than minifigure scale.",
+   "appears": "The two or three best-known outlines, signature colours, a thin spire, sometimes a bridge or water gap.",
+   "absent": "Most of the city, side faces, interior, and most secondary landmarks.",
+   "direction": "Pick the three to six best-known outlines, make one clearly tallest, colour each by its landmark and keep everything else out.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A longer strip of five to eight landmarks, richer detail, still one row on a base.",
+   "proportions": "Tall landmarks are taller and slimmer than in smaller strips; the lower buildings are still short and shallow.",
+   "scale": "Much smaller than minifigure scale.",
+   "appears": "Window texture on towers, water, small named neighbours; on some lattice structure, trees, flags.",
+   "absent": "Streets, traffic, people, and any interior.",
+   "direction": "Add more landmarks and surface texture, not more depth; keep one dominant tower or two and the row on the labelled base.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A freeform city: several towers, a statue and vehicles on a staged ground."
+  }
+ ],
+ "direction": [
+  "Choose the most famous landmarks and line them up in one row on a long thin base; leave out the rest of the city.",
+  "Make the tallest landmark clearly tallest and finish it with a thin spire or antenna; keep the others low.",
+  "Give every landmark its signature colour and outline before adding any detail.",
+  "Turn windows into rows of stripes or dots, or plain bands; keep towers slim and shallow.",
+  "Fill low gaps, if you leave any, with trees, water or a small bridge in green, blue or clear parts.",
+  "Add a black base with the city name on a small label at the front."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not add streets, cars, crowds or minifigures between the landmarks.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not keep real distances between landmarks; do not spread them across a wide base.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not build every tower at full width and depth with a window on every side.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Statues are single solid-colour figure shapes (gold, green) on plinths or columns.",
+  "The base is black at the sides with a grey tiled top; the city name is printed on its front face.",
+  "Small local motifs ride on printed tiles (wall art, a traffic sign), not built.",
+  "Heights rise from a low statue at one end to the tallest tower near the other, a deliberate stepped silhouette.",
+  "Glass domes or roofs are given by a transparent coloured dome part."
+ ]
+}

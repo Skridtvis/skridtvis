@@ -1,0 +1,226 @@
+{
+ "ref": "70.40",
+ "name": "Programmable robotics kits",
+ "covers": "Education and Mindstorms: flagship humanoid robots built from hub, motors and sensors, wheeled rovers, and small built robot models.",
+ "stance": "An order for a programmable robot always means a built robot: rover or humanoid. Small sets show a toy-like robot with one big eye. The flagship shows a humanoid built around the programmable brick as its chest. Trays and boxes of sorted parts are not models.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Boxed kit of loose parts",
+   "tell": "Order asks for a kit, an education set or a tray with a hub, motors and sensors; about 150 parts or more. Some of these are meant as a wheeled base robot.",
+   "differs": "Not a model: trays and boxes of sorted parts are left aside. An order for a programmable robot means a built robot, rover or humanoid."
+  },
+  {
+   "id": "k2",
+   "kind": "Flagship humanoid robot",
+   "tell": "Order names a Mindstorms robot, a humanoid or a robot with a brick for a body; about 440 to 950 parts.",
+   "differs": "One built robot, mostly tall, stands as the hero, with arms, head and legs around the brick."
+  },
+  {
+   "id": "k3",
+   "kind": "Small built robot or machine model",
+   "tell": "Order asks for a small robot, mascot, creature or machine from a kit line; under about 400 parts. Also a tiny copy of the programmable brick itself.",
+   "differs": "A simple model with wheels, jaws or arms and no electronics in view, often with a big eye. A copy of the programmable brick has none of these."
+  },
+  {
+   "id": "k4",
+   "kind": "Rover",
+   "tell": "A wheeled programmable robot.",
+   "differs": "Build advice: two driven wheels and a ball or third wheel, hub flat on top with buttons free, sensor head in front at the height it must see, one arm or gripper."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The programmable brick with its screen and buttons forms the chest of the robot, or its head, in plain view.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Arms reach out from the shoulders and end in claws or grippers; one gripper is enough.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Sorted loose parts in a box or tray are packing, not a model to build.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Hub, motors and sensors with their cables are in view.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "On a robot or machine, one moving part shows: wheels, jaws, an arm or a hook.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "added",
+   "reality": "A real programmable robot is usually a wheeled base with a controller on top.",
+   "lego": "The flagship is often a tall humanoid with head, two arms and two legs or tracks; the wheeled rover with the controller on top is also the LEGO form, the usual first robot.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "A controller is a small box tucked inside a machine.",
+   "lego": "The brick is the largest single block, set at the centre as the chest or on top as the head.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real robot or machine has sensors or a camera, rarely a face.",
+   "lego": "Round eyes or a sensor pair mostly give the model a face.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A real robot is a finished machine.",
+   "lego": "The kit is not the model: build the robot it makes, not trays of sorted parts.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Real robot parts are metal and dark plastic.",
+   "lego": "Parts come in a bright set palette of three or four colours, with grey and black as base.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "merged",
+   "reality": "A small real robot has a visible frame, boards and separate motors.",
+   "lego": "The small model has one smooth blocky shell in few colours, with the electronics left out.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object. A box or tray of parts is packing, not the model. Flagship robots stand alone, sometimes with a small second robot. No scenes, no side builds.",
+ "surface_colour": "Small models show studs on flat parts; robots built from beams have none. Colours follow the line: grey, black and orange or red for Mindstorms; red and yellow for WeDo; cyan, magenta and yellow for SPIKE; teal, white and black for Robot Inventor. Stickers and prints are small: a screen, an arrow, a name.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A WeDo kit laid out as sorted bricks, hub, motor and sensor cables. No model built."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A tray or box of sorted loose parts for building many robots.",
+   "appears": "Wheels, gears and long beams sorted by shape and colour.",
+   "absent": "Any finished model.",
+   "direction": "Build a working robot, rover or humanoid; do not lay out a tray of parts.",
+   "usual": "no figure, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A tray or pile of many parts: frames, wheels, mostly with hub, motors and sensors with cables. No finished robot.",
+   "appears": "Large frames, wheels and mostly a spread of motor and sensor parts.",
+   "absent": "A finished robot.",
+   "direction": "Build a working robot, rover or humanoid; do not lay out a tray of parts.",
+   "usual": "no figure, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A standing humanoid robot, taller than wide, with the brick as chest or head, a sensor head, claw arms and legs or tracks.",
+   "proportions": "Mostly head small, torso large, arms long; a real controller is a small box, here it fills the chest or forms the head.",
+   "appears": "Display and buttons, cable runs, claws, feet or tracks, mostly a head with eyes.",
+   "absent": "Mostly a cover or skin: the frame, beams and cables stay open. Some have white panels on torso and legs.",
+   "direction": "Build a standing humanoid around the brick with its screen at the chest, a sensor head, claw arms and open frame legs. The other form: the hub as the head over a panelled torso, on wheeled feet.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A wheeled mascot with one big eye; a red crane with arm and hook."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A crocodile with jaws and a hub beside it; five small white robots."
+  }
+ ],
+ "direction": [
+  "Decide first whether the order is a rover, a flagship humanoid or a small model; they do not share rules. A kit order means a built robot.",
+  "A wheeled rover is also a LEGO form and the easiest to make work. For a flagship humanoid, build a tall humanoid with the programmable brick, screen out, as the chest or the head.",
+  "Give a flagship robot a sensor head with round eyes (or the hub as the head) and claw arms that reach out from the shoulders.",
+  "An order for a programmable robot always means a built robot, rover or humanoid; do not lay out a tray of parts.",
+  "For a small model, use a smooth blocky shell with at least one visible moving part: wheels, jaws or an arm.",
+  "Keep to a short palette of three or four colours that match the product line."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not hide the programmable brick or its screen inside the body of a flagship robot.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A kit is not a model: build a robot from it.",
+  "A common built form is a wheeled base with the brick on top, a sensor-eye head and one grabber arm.",
+  "The flagship can carry the hub as its head, with white panels skinning torso and legs.",
+  "A tiny promo model can copy the programmable brick itself in a few printed bricks.",
+  "Expansion kits can hold no electronics at all: only frames, wheels and beams."
+ ]
+}

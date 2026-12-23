@@ -1,0 +1,235 @@
+{
+ "ref": "60.20",
+ "name": "Objects and artefacts > Ornaments and decorations",
+ "covers": "Seasonal and festive decorations: Christmas trees, wreaths, snowmen, gift boxes, stockings, hearts, a lucky cat, Easter figures and a gingerbread train, a dried flower table piece and a perfume bottle display model.",
+ "stance": "A LEGO decoration is a tabletop stand-in that keeps one famous outline and one colour code of the real thing: green tree, white snowman, red heart or bow. Small ones drop all texture; large ones win it back with many small leaf, flower and needle parts. It sits alone and is looked at, not played with, except the very largest tree, which can hold rooms and figures.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small holiday motif, not for hanging",
+   "tell": "Under 150 parts, one named motif such as a snowman, heart, wreath, tree or present; no figure; sold as a polybag or store build.",
+   "differs": "Compact solid shape in flat colour blocks with one bold top accent; no texture."
+  },
+  {
+   "id": "k2",
+   "kind": "Hanging ornament with a loop",
+   "tell": "Asks for an ornament or keyring; flat or cube form under 150 parts with a loop at the top.",
+   "differs": "Flat or cube body with a loop; shows one face of the motif, not a full body."
+  },
+  {
+   "id": "k3",
+   "kind": "Display decoration, 150 parts and more",
+   "tell": "150 parts or more, a single decoration for a shelf or table, such as a tree, wreath, stocking, cat or flower model.",
+   "differs": "Keeps the real shape with smooth shaping, printed panels and many small extras; larger sets cover surfaces with texture."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One recognisable outline carries the subject: tiered tree, open wreath ring, heart, stacked snowman, ribboned cube."
+  },
+  {
+   "id": "c2",
+   "cue": "Colour names the subject: green for trees and wreaths, white for snowmen, red for hearts and bows, one to three accent colours."
+  },
+  {
+   "id": "c3",
+   "cue": "A bold accent sits on top: hat, raised bow, star, hanging loop or wreath bow."
+  },
+  {
+   "id": "c4",
+   "cue": "Surfaces are covered with many small leaf, needle, flower and berry parts, which give a lush look.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The body is one compact solid of flat colour blocks; the face or ribbon is one or two parts.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "merged",
+   "reality": "A tree or wreath has thousands of needles and leaves.",
+   "lego": "A few flat green tiers or squares in a ring; no needles are shown.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "A snowman's eyes and nose are small coal and a carrot.",
+   "lego": "Eyes and orange nose are large round parts, a big part of the face.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "A bow on a present is tied small and flat.",
+   "lego": "On a gift box the bow is raised and bold, and the ribbon crosses every face of the box.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Baubles and berries are small against a tree or wreath.",
+   "lego": "They are single oversized round parts dotted over the green body."
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "A real wreath or tree carries only baubles, ribbon or berries.",
+   "lego": "Large models mostly add themed extras: a bat, a rabbit, candles, orange slices.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object, alone, on a small base or none. Mostly no scene and no figures. A few larger sets add loose side items such as presents or eggs; a minifigure beside it is rare, except at the largest tree.",
+ "surface_colour": "Studs show on top of most small models and are covered by smooth tiles on larger ones. Mostly two to four main colours taken from the festive colours of the real thing; large sets use many shades of green. Faces and labels are stickers or printed panels.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "One small motif (snowman, heart, wreath, tree, present) built as one compact solid, no figure.",
+   "proportions": "Snowman and present are taller than wide; heart and wreath are flat; round forms become blocks.",
+   "scale": "Hand-sized, not for minifigures.",
+   "appears": "Face, ribbon or presents as one or two parts; a base plate on some.",
+   "absent": "Texture, needles, buttons, scarf and fine detail.",
+   "direction": "Build one clear outline in two or three main colours and add one bold top accent.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "The same motifs with more shaping: snowman with face and arms, present with layered ribbon and big bow, wreath of angled blocks.",
+   "proportions": "Snowman rounder and stacked; present near a cube; heart thick and stepped.",
+   "scale": "Hand-sized, not for minifigures.",
+   "appears": "Big eyes and nose, ribbon on all faces, arms, a small broom.",
+   "absent": "Needles, true round balls, buttons and lace.",
+   "direction": "Add a face or ribbon layers and arms; keep one compact solid in flat colour.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A flat stepped tree; a flat snowman face with hat; each with a loop at the top."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One small cube ornament with hearts on its faces and a loop on top."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "One display model with smooth shaping: stocking, tree, gingerbread train, lucky cat or perfume bottle, or a set of small Easter models.",
+   "proportions": "A stocking is long and slim, cat round with a big head; shapes mostly follow the real thing more closely.",
+   "scale": "A stocking stands well taller than a minifigure.",
+   "appears": "Curved shaping, mostly printed panels such as a coin plaque or label, baubles, candy cane, flowers.",
+   "absent": "Knit or fur texture; the tree shows no real needles.",
+   "direction": "Keep the real shape, curve it with smooth parts, and tell the story with small extras and, if they help, printed panels.",
+   "usual": "no figure, mostly side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "Large display wreaths and a tall tree covered in leaves, needles and many small extras; or a long flat dried flower spray on a dark base.",
+   "proportions": "Wreaths are wide flat rings with a big open middle; the tree is tall and narrow in tiers.",
+   "scale": "Far larger than a minifigure.",
+   "appears": "Leaf, needle and flower texture; mostly themed extras such as a bat, rabbit or candles.",
+   "absent": "The full density of real branches.",
+   "direction": "Cover the whole form in leaf, flower or needle parts and add two or three themed extras (a flower piece needs none).",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "One large Christmas wreath of dark green needles with berries, orange slices and cinnamon sticks."
+  }
+ ],
+ "direction": [
+  "Pick the one outline that names the subject and build only that, as the whole model; a tree may have presents and a base.",
+  "Use the colour code: green trees and wreaths, white snowmen, red hearts and bows, one to three accent colours for baubles and berries.",
+  "Under 150 parts, build one compact solid of flat colour blocks; make the face, ribbon or baubles one or two parts.",
+  "Put the bold accent on top: hat, raised bow, star or hanging loop.",
+  "Make faces and baubles big: round eyes, an orange nose, oversized round baubles and berries.",
+  "From 500 parts, cover trees and wreaths with leaf, needle and flower parts, and add two or three themed extras; a flower piece needs none."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model needles, leaves or twigs on a tree or wreath under 150 parts; use flat green tiers or squares.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "When the gift box is the subject, do not leave it plain; give it a ribbon on every face and a raised bow.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not add minifigures or a figure-sized scene to a small motif or a hanging ornament.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A small display object is shown whole and alone, not in a scene.",
+  "At small sizes colour names the subject first and shape second.",
+  "The largest tree (2,500 parts and more) can be a playset: rooms inside the branches, minifigures, sleigh and reindeer beside it.",
+  "Large tree branches are curved leaf parts in drooping tiers, dotted with clear round studs as snow or lights.",
+  "A decoration can be a festive vehicle: a gingerbread train in brown with pastel round tiles as sweets.",
+  "A dried flower centerpiece is a long flat spray on a dark base, many colours, no single outline."
+ ]
+}

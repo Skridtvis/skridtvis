@@ -1,0 +1,257 @@
+{
+ "ref": "10.50.20",
+ "name": "Ships, ferries and yachts",
+ "covers": "Watercraft: motor yachts, research and ice ships, fantasy and pirate sailing ships, container ships, a liner, steamboats, a car ferry and Technic racing yachts. Spaceships, vehicles and desert hover barges are not here.",
+ "stance": "Real ships are long, narrow and mostly hull. A playset ship is short and wide, with a roomy deck and one oversized feature: a crane or bridge on a working ship, a sail, tower or themed invention on a fantasy ship. A display ship keeps the long hull and its livery, and drops crew and interior. Decide which one first.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Figure-scale playset ship",
+   "tell": "Order mentions minifigures, a theme, crew or play features; 150 to 1,400 parts; often fantasy, pirate, licensed or City.",
+   "differs": "Short wide hull, open deck for figures and side builds next to the ship. Two sorts: a working ship has a solid hull in one strong colour, a white bridge, a crane, lifeboat or ramp, the name on the bow and no sail; a fantasy ship has a theme hull and an oversized sail, tower or jaws."
+  },
+  {
+   "id": "k2",
+   "kind": "Display model of a named ship",
+   "tell": "Order names a real, famous or story ship, asks for a shelf or display model, usually over 500 parts, often on a stand.",
+   "differs": "Long hull in the true livery with the name, rows of cargo or funnels, no crew, a stand or feet."
+  },
+  {
+   "id": "k3",
+   "kind": "Technic racing yacht",
+   "tell": "Order says Technic, mechanical or racing sailing yacht, with moving parts such as steering.",
+   "differs": "Beam-built frame, huge printed sail on a narrow hull, no minifigure, held up on a small frame at the top end."
+  },
+  {
+   "id": "k4",
+   "kind": "Plain ferry model without figures",
+   "tell": "Order asks for a ferry or boat with no minifigures, over 1,000 parts, perhaps with a car.",
+   "differs": "Boxy working ship with wheelhouse and ramp; a car and caravan stand in for crew."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A solid shell hull with a raised bow and a deck on top: the hull shape makes it a ship. A car ferry is a flat barge; a fantasy ship may take an animal's body."
+  },
+  {
+   "id": "c2",
+   "cue": "A deckhouse, bridge, tower or funnels on the deck that tells the ship's type.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "On sailing ships, tall masts with large sails or banners, the tallest part of the model.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A named real ship keeps its livery: hull colour split, name lettering, and its funnels or containers.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "An open deck with room for minifigures to stand, plus crew stations such as wheel, gun or crane.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Ships are long and narrow, often four or more times as long as wide.",
+   "lego": "Playset hulls are short and wide, about three to four and a half times as long as wide, to give figures room.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Masts, bridges and guns are small against the hull.",
+   "lego": "The mast, sail, tower, crane or weapon that names the ship is oversized against the hull.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "Container ships and liners are hundreds of metres long, crewed by people.",
+   "lego": "Display models shrink to shelf length with no minifigures; containers and windows become small blocks.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "The painted underwater hull is hidden by the water.",
+   "lego": "Display models of real ships show the red underwater hull and stand on a stand or feet.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Working ships are plain and functional.",
+   "lego": "Fantasy and licensed playsets add theme decoration: dragon or skull sails, jaws or castle walls on the hull. Real working craft stay plain.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "A ship is seen alone, without a dock or scene.",
+   "lego": "Most playset ships come with a side build next to them: a dock, reef, tower, wreck or small boat.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole ship, side or three-quarter view. Playsets stand alone mostly with one or two side builds (dock, reef, tower); display models sit alone on a stand or feet; the Technic yachts stand on a small frame.",
+ "surface_colour": "Studs show on decks and in many playset hulls; display hulls are mostly smooth sides with studs on the deck and cargo. Display models keep real hull colours (blue and red Maersk, black and red Titanic). Fantasy playsets use two to four theme colours, not the real ones; working ships have a hull in one strong colour and a white bridge. Print and stickers carry names and logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A white motor yacht with cabin and open aft deck, two diver figures and a reef side scene."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A working ship such as a ferry, or a fantasy sailing ship or barge with a tower or cabin, with a deck for figures.",
+   "proportions": "Hull two to three times as long as wide, real ships four or more. On fantasy ships sails and banners are large for the hull.",
+   "scale": "Deck sized for two or three figures.",
+   "appears": "Hull shell with a raised bow, a cabin or tower and a small side build; on a fantasy ship one big sail or banners, on a working ship a crane, lifeboat or ramp.",
+   "absent": "Most rigging, below-deck rooms, rails and real hull curves.",
+   "direction": "Working ship: a solid hull in one strong colour, a white bridge, a crane, lifeboat or ramp, the name on the bow, no sail. Fantasy ship: a short, wide theme hull with an oversized sail, tower or jaws, a cabin for figures and one small side scene.",
+   "usual": "2 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A large playset ship: a themed sailing or fantasy ship, or a working City vessel, with open deck, crew stations and a cabin or tower.",
+   "proportions": "Hull about two to three times as long as wide, real ones four or more; towers, masts and cranes rise high above the hull.",
+   "scale": "Two to eight figures fit on deck.",
+   "appears": "Cranes, lifeboats, guns, helicopter, stern castle, several masts, small boats or a sea scene beside the ship.",
+   "absent": "Deck rooms and fine rigging are mostly left out.",
+   "direction": "Pick the ship's one signature feature (crane, tower, skull sail, stern castle), enlarge it, and keep the deck open for figures.",
+   "usual": "3 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A battleship with three large black sails, a flat-sided hull, eight figures and a harbour stall beside it."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A tiny cartoon steamboat with black funnels, a paddle wheel and one figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A named ship in its livery, built for display: the Maersk container ship in three editions, and a cartoon steamboat.",
+   "proportions": "Maersk hull roughly five times as long as wide, real about seven. Cartoon steamboat is short and tall.",
+   "scale": "No minifigure scale; the steamboat has two cartoon figures, container ships none.",
+   "appears": "Hull in two colours with the name lettered on it; stacked containers or tall funnels and a paddle wheel; the ship on a stand.",
+   "absent": "Crew, interior, small deck gear and fine rigging.",
+   "direction": "Copy the livery and the name, keep the hull long, stack cargo or funnels in neat rows, and add no crew.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A Maersk container ship on a stand: long two-colour hull, a block of stacked containers, a small white bridge at the stern."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "The Titanic: very long black and red hull, four funnels, two masts, rigging lines, on feet."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Technic racing yacht with a printed sail sheet and a narrow hull."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A Technic AC75 racing yacht with a very large printed sail, a narrow foiling hull, held up on a frame."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A boxy blue and white car ferry with open car deck, wheelhouse and bow ramp; a car and caravan come with it, no figures."
+  }
+ ],
+ "direction": [
+  "First decide: figure-scale playset or display model of a named ship. They follow different rules.",
+  "Playset: make the hull shorter and wider than real, three to four times as long as wide (real ships six to eight), a solid shell with a raised bow. A car ferry is a flat barge, a fantasy ship may take an animal's body.",
+  "Playset: enlarge the part that names the ship (crane or bridge on a working ship; mast, sail, tower or weapon on a fantasy ship), and keep the deck open for figures.",
+  "Fantasy or licensed playset: invent theme decoration on hull and sails. A real working craft such as a yacht or icebreaker stays plain.",
+  "Playset: add one small side build, if there are parts for it, beside the ship, such as a dock, reef, tower, wreck or small boat.",
+  "Display model: copy the real livery and name, keep the hull long, show the underwater hull colour, add no crew, and give it a stand.",
+  "Give every ship but a racing yacht a deckhouse, bridge or funnels; it tells the ship's type."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not stretch a figure-scale playset hull to real length.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Large playsets come with many loose figures, sea creatures and small craft (submarine, dinghy, helicopter) beside the ship.",
+  "A working playset can carry a vehicle on deck or on a ramp, as the car ferry does.",
+  "A fantasy ship can take an animal body for its hull (shark jaws, fins, tail) with wheels below.",
+  "Large playsets may use a one-part moulded hull rather than a built one.",
+  "A large display riverboat shows open decks, railings and some interior through arches."
+ ]
+}

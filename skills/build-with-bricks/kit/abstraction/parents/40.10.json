@@ -1,0 +1,193 @@
+{
+ "ref": "40.10",
+ "name": "Animals",
+ "children": [
+  "40.10.10",
+  "40.10.20",
+  "40.10.30",
+  "40.10.40",
+  "40.10.50",
+  "40.10.60",
+  "40.10.70",
+  "40.10.80",
+  "40.10.90"
+ ],
+ "covers": "Built animals: wild mammals, pets, farm animals, birds, sea life, insects and spiders, reptiles and frogs, horses, mixed sets; mostly small single animals without figures, some large display animals, and beasts or mounts built for minifigures.",
+ "shared": [
+  {
+   "text": "Real fur, feathers, scales, whiskers and fine skin are dropped: small models are smooth slopes and blocks in flat colour.",
+   "children": [
+    "40.10.10",
+    "40.10.20",
+    "40.10.30",
+    "40.10.40",
+    "40.10.50",
+    "40.10.60",
+    "40.10.70",
+    "40.10.80",
+    "40.10.90"
+   ]
+  },
+  {
+   "text": "The one feature people know the species by is built bigger than real on toy animals and at true size on a lifelike display animal: ears, antlers, mane, beak, claws, tusk, trunk or fins.",
+   "children": [
+    "40.10.10",
+    "40.10.20",
+    "40.10.30",
+    "40.10.40",
+    "40.10.50",
+    "40.10.60"
+   ]
+  },
+  {
+   "text": "Two to six flat colours follow the real coat or plumage, but fewer and, on toys, brighter than the real animal.",
+   "children": [
+    "40.10.10",
+    "40.10.20",
+    "40.10.30",
+    "40.10.40",
+    "40.10.50",
+    "40.10.60",
+    "40.10.70",
+    "40.10.80",
+    "40.10.90"
+   ]
+  },
+  {
+   "text": "Small stand-alone models make the eye, and often the head, larger than real; realistic or fierce species keep smaller ones.",
+   "children": [
+    "40.10.20",
+    "40.10.30",
+    "40.10.40",
+    "40.10.50",
+    "40.10.70",
+    "40.10.80"
+   ]
+  },
+  {
+   "text": "Real slim legs with toes and claws become short stubs, blocks, flat foot plates or pegs in small models.",
+   "children": [
+    "40.10.10",
+    "40.10.20",
+    "40.10.30",
+    "40.10.40"
+   ]
+  },
+  {
+   "text": "A real animal lives in a habitat; the model is the whole animal alone, side or three-quarter, at most on a small base or with a prop.",
+   "children": [
+    "40.10.10",
+    "40.10.20",
+    "40.10.30",
+    "40.10.40",
+    "40.10.50",
+    "40.10.70",
+    "40.10.80",
+    "40.10.90"
+   ]
+  },
+  {
+   "text": "A creature built for minifigures is as big as the figure or far bigger, often armoured, jointed or fantasy coloured, whatever the real animal's size.",
+   "children": [
+    "40.10.10",
+    "40.10.40",
+    "40.10.50",
+    "40.10.60",
+    "40.10.70",
+    "40.10.80",
+    "40.10.90"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What carries the read",
+   "text": "Mammals: ears, antlers, mane. Pets: ears and breed colours. Farm: snout or beak and species colour. Birds: beak and wing plates. Sea: eye and one feature. Insects: legs, wings, face. Reptiles: green silhouette, pale belly. Horses: long neck and head."
+  },
+  {
+   "axis": "Cute toy or true to life",
+   "text": "Lifelike display kinds are on the cards of wild mammals, pets, birds and horse: natural proportions and head size, true colours, layered coat or feathers, small base. Sea life, reptiles and farm animals have none: a lifelike one follows the same rule, true to the animal. Farm, insects and mixed sets are mostly toys; insects also split lone animals into true-to-life and cartoon-faced kinds."
+  },
+  {
+   "axis": "Themed versions",
+   "text": "Pixel game animals in farm, wild and insects; screen characters in pets; fantasy or machine beasts in wild, mixed, reptiles and horses; the wooden pull-toy duck in farm; a printed display koi in sea."
+  },
+  {
+   "axis": "One animal or several",
+   "text": "Sea life and mixed sets often put several animals, sized alike, on a reef or in one box; farm adds chicks beside a hen; the other children are one animal."
+  },
+  {
+   "axis": "How large it grows",
+   "text": "Pets reach 2,100 part display puppies and cats, birds 900 part display birds; the other children stay mostly under 150 parts."
+  }
+ ],
+ "route": [
+  {
+   "if": "Fox, wolf, lion, panda, giraffe, monkey, bat, or a mammal beast or mech",
+   "go": "40.10.10"
+  },
+  {
+   "if": "Dog, cat, rabbit, puppy, or a cartoon pet character",
+   "go": "40.10.20"
+  },
+  {
+   "if": "Chicken, duck, turkey, sheep, pig, cow, bull, pixel farm mob, pull-toy duck",
+   "go": "40.10.30"
+  },
+  {
+   "if": "Penguin, parrot, eagle, owl, flamingo, hummingbird, any single bird",
+   "go": "40.10.40"
+  },
+  {
+   "if": "Fish, shark, crab, lobster, octopus, dolphin, whale, reef set, koi",
+   "go": "40.10.50"
+  },
+  {
+   "if": "Several species in one set, or a bright dream beast built from an animal",
+   "go": "40.10.60"
+  },
+  {
+   "if": "Spider, scorpion, bee, ant, butterfly, ladybug, caterpillar, snail",
+   "go": "40.10.70"
+  },
+  {
+   "if": "Frog, turtle, snake, crocodile, lizard, chameleon",
+   "go": "40.10.80"
+  },
+  {
+   "if": "Horse, pony, or a mecha, skeleton or winged horse",
+   "go": "40.10.90"
+  },
+  {
+   "if": "A dragon",
+   "go": "40.20.20"
+  }
+ ],
+ "kinds_common": "Three kinds recur. The small stand-alone animal: one animal, no figure, under about 150 parts, a promotional or seasonal build. The large display animal: no figure, more shaping, layered fur or feathers, often on a base. The creature for minifigures: a beast, mount or mech they fight or ride. Pets, farm and insects add cartoon or pixel game versions.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One animal alone, hand sized, no figure: a few colour blocks, an eye, the species feature, stub legs or foot plates; no fur, feathers, scales or toes."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Still one smooth animal: a rounder body of slopes, angled or hinged limbs, a two-tone pattern, and often one prop or story detail such as a base, bowl, egg or tongue."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A larger single animal or small group, more shaped and posed: jointed limbs, open mouth or spread wings, feather rows on birds, a base with plants or reef; fur still left out."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Display animals: a real species gets layered fur or feathers and sits on a base of water, reeds or a wave; cartoon ones keep a big head."
+  }
+ ],
+ "direction": [
+  "Pick the kind first: small stand-alone animal, display animal or creature for minifigures, and real or cartoon; each keeps different detail.",
+  "Under 150 parts leave out fur, feathers, scales, whiskers and toes; keep the body smooth slopes in flat colour.",
+  "Choose the one feature the species is known by; build it bigger than real on a toy animal, at true size on a lifelike display animal.",
+  "Use few colours that follow the real animal, brighter and simpler on a toy, true on a lifelike display animal.",
+  "Show the whole animal alone, at most on a small base or with one prop.",
+  "With minifigures, make the creature as big as the figure or bigger."
+ ]
+}

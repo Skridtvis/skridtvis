@@ -1,0 +1,594 @@
+[
+ {
+  "family": "pin",
+  "name": "Technic Pin with Friction and Slots + Technic Beam  3",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 10 0 -20 0 -1 0 1 0 0 0 0 1 32523.dat\n",
+  "source": "official model 1048__42006-1.mpd; this pair 124 times in 26 models, 7 times in this position",
+  "wrong": [
+   {
+    "why": "pushed 10 LDU deeper, collar in the bore",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 0 0 -20 0 -1 0 1 0 0 0 0 1 32523.dat\n"
+   },
+   {
+    "why": "2 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 10 2 -20 0 -1 0 1 0 0 0 0 1 32523.dat\n"
+   },
+   {
+    "why": "1 LDU deeper, collar out of its recess",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 9 0 -20 0 -1 0 1 0 0 0 0 1 32523.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "pin",
+  "name": "Technic Pin with Friction and Slots + Technic Brick  1 x  2 with Hole",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 10 -10 0 0 0 -1 0 1 0 1 0 0 3700.dat\n",
+  "source": "official model 1090__8032-1.mpd; this pair 50 times in 17 models, 11 times in this position",
+  "wrong": [
+   {
+    "why": "centred in the brick, collar in the bore",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 0 -10 0 0 0 -1 0 1 0 1 0 0 3700.dat\n"
+   },
+   {
+    "why": "3 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 10 -7 0 0 0 -1 0 1 0 1 0 0 3700.dat\n"
+   },
+   {
+    "why": "tilted 15 degrees",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 10 -10 0 0.2588 0 -0.9659 0 1 0 0.9659 0 0.2588 3700.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "pin",
+  "name": "Technic Pin with Friction and Slots + Technic Beam  5",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 -10 0 0 0 1 0 -1 0 0 0 0 1 32316.dat\n",
+  "source": "official model 1048__42006-1.mpd; this pair 106 times in 21 models, 5 times in this position",
+  "wrong": [
+   {
+    "why": "pushed 5 LDU deeper",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 0 0 0 0 1 0 -1 0 0 0 0 1 32316.dat\n"
+   },
+   {
+    "why": "2 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2780.dat\n1 4 -10 0 2 0 1 0 -1 0 0 0 0 1 32316.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "pin",
+  "name": "Technic Pin + Technic Brick  1 x  2 with Hole",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3673.dat\n1 4 -10 -10 0 0 0 1 0 1 0 -1 0 0 3700.dat\n",
+  "source": "official model 101__850-1.mpd; this pair 51 times in 18 models, 11 times in this position",
+  "wrong": [
+   {
+    "why": "centred in the brick, collar in the bore",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3673.dat\n1 4 0 -10 0 0 0 1 0 1 0 -1 0 0 3700.dat\n"
+   },
+   {
+    "why": "2 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3673.dat\n1 4 -10 -8 0 0 0 1 0 1 0 -1 0 0 3700.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "long pin",
+  "name": "Technic Beam  3 + Technic Pin Long with Friction and Slot",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32523.dat\n1 4 0 -20 20 0 -1 0 1 0 0 0 0 1 6558.dat\n",
+  "source": "official model 1048__42006-1.mpd; this pair 110 times in 23 models, 6 times in this position",
+  "wrong": [
+   {
+    "why": "pushed 25 LDU deeper, collar in the bore",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32523.dat\n1 4 0 5 20 0 -1 0 1 0 0 0 0 1 6558.dat\n"
+   },
+   {
+    "why": "2 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32523.dat\n1 4 2 -20 20 0 -1 0 1 0 0 0 0 1 6558.dat\n"
+   },
+   {
+    "why": "tilted 10 degrees",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32523.dat\n1 4 3.473 -19.6962 20 -0.1736 -0.9848 0 0.9848 -0.1736 0 0 0 1 6558.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "long pin",
+  "name": "Technic Beam  9 + Technic Pin Long with Friction and Slot",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 40490.dat\n1 4 0 20 20 0 -1 0 1 0 0 0 0 1 6558.dat\n",
+  "source": "official model 1048__42006-1.mpd; this pair 116 times in 19 models, 3 times in this position",
+  "wrong": [
+   {
+    "why": "pushed 10 LDU deeper, collar in the bore",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 40490.dat\n1 4 0 10 20 0 -1 0 1 0 0 0 0 1 6558.dat\n"
+   },
+   {
+    "why": "1 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 40490.dat\n1 4 1 20 20 0 -1 0 1 0 0 0 0 1 6558.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "long pin",
+  "name": "Technic Beam  3 x  5 Bent 90 + Technic Pin Long with Friction and Slot",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32526.dat\n1 4 0 19.9999 40.0001 0 -0.5987 -0.801 1 0 0 0 -0.801 0.5987 6558.dat\n",
+  "source": "official model 1048__42006-1.mpd; this pair 188 times in 25 models, 4 times in this position",
+  "wrong": [
+   {
+    "why": "pushed 5 LDU deeper, collar in the bore",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32526.dat\n1 4 0 14.9999 40.0001 0 -0.5987 -0.801 1 0 0 0 -0.801 0.5987 6558.dat\n"
+   },
+   {
+    "why": "3 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32526.dat\n1 4 0 19.9999 43.0001 0 -0.5987 -0.801 1 0 0 0 -0.801 0.5987 6558.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "axle in axle hole",
+  "name": "Technic Bush with Two Flanges + Technic Axle  3",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3713.dat\n1 4 0 0 0 0 0 1 0 1 0 -1 0 0 4519.dat\n",
+  "source": "official model 1062__8260-1.mpd; this pair 34 times in 21 models, 5 times in this position",
+  "wrong": [
+   {
+    "why": "turned 45 degrees in the cross hole",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3713.dat\n1 4 0 0 0 0 -0.7071 0.7071 0 0.7071 0.7071 -1 0 0 4519.dat\n"
+   },
+   {
+    "why": "3 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3713.dat\n1 4 3 0 0 0 0 1 0 1 0 -1 0 0 4519.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "axle in axle hole",
+  "name": "Technic Axle  4 + Technic Cross Block 1 x 2 (Axle/Pin)",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3705.dat\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 6536.dat\n",
+  "source": "official model 1051__75054-1.mpd; this pair 35 times in 19 models, 6 times in this position",
+  "wrong": [
+   {
+    "why": "turned 45 degrees in the cross hole",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3705.dat\n1 4 0 0 0 1 0 0 0 0.7071 -0.7071 0 0.7071 0.7071 6536.dat\n"
+   },
+   {
+    "why": "3 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3705.dat\n1 4 0 3 0 1 0 0 0 1 0 0 0 1 6536.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "axle in round hole",
+  "name": "Technic Brick  1 x  2 with Hole + Technic Axle  6",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3700.dat\n1 4 0 10 10 0 0 -1 0 1 0 1 0 0 3706.dat\n",
+  "source": "official model 101__850-1.mpd; this pair 67 times in 20 models, 7 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3700.dat\n1 4 3 10 10 0 0 -1 0 1 0 1 0 0 3706.dat\n"
+   },
+   {
+    "why": "tilted 20 degrees",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3700.dat\n1 4 3.4202 10 9.3969 0.342 0 -0.9397 0 1 0 0.9397 0 0.342 3706.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "axle in round hole",
+  "name": "Technic Beam  5 + Technic Axle  3",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32316.dat\n1 4 -0.0001 20 -40 0 -0.9994 -0.0352 -1 0 0 0 0.0352 -0.9994 4519.dat\n",
+  "source": "official model 1048__42006-1.mpd; this pair 27 times in 13 models, 4 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32316.dat\n1 4 -0.0001 20 -37 0 -0.9994 -0.0352 -1 0 0 0 0.0352 -0.9994 4519.dat\n"
+   },
+   {
+    "why": "tilted 20 degrees",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 32316.dat\n1 4 -6.8405 18.7938 -40 0.342 -0.9391 -0.0331 -0.9397 -0.3418 -0.012 0 0.0352 -0.9994 4519.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "bar in clip",
+  "name": "Tile  1 x  1 with Clip + Bar  4L Lightsaber Blade",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2555.dat\n1 4 0 -6 70 0 0 1 -1 0 0 0 -1 0 30374.dat\n",
+  "source": "official model 1014__10183-1_Tram.mpd; this pair 58 times in 18 models, 4 times in this position",
+  "wrong": [
+   {
+    "why": "2 LDU deeper into the clip",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2555.dat\n1 4 0 -4 70 0 0 1 -1 0 0 0 -1 0 30374.dat\n"
+   },
+   {
+    "why": "2 LDU to the side",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2555.dat\n1 4 2 -4 70 0 0 1 -1 0 0 0 -1 0 30374.dat\n"
+   },
+   {
+    "why": "tilted 20 degrees",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2555.dat\n1 4 23.9414 -6 65.7785 0 -0.342 0.9397 -1 0 0 0 -0.9397 -0.342 30374.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "bar in clip",
+  "name": "Bar  4L Lightsaber Blade + Plate  1 x  1 with Clip Vertical (Thick C-Clip)",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 30374.dat\n1 4 20 12 0 0 0 1 0 -1 0 1 0 0 60897.dat\n",
+  "source": "official model 1741__30025-1.mpd; this pair 67 times in 7 models, 9 times in this position",
+  "wrong": [
+   {
+    "why": "2 LDU off the bar line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 30374.dat\n1 4 20 12 2 0 0 1 0 -1 0 1 0 0 60897.dat\n"
+   },
+   {
+    "why": "tilted 20 degrees",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 30374.dat\n1 4 20 12 0 0 0 1 -0.342 -0.9397 0 0.9397 -0.342 0 60897.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "bar in clip",
+  "name": "Plate  1 x  2 with Handle Type 2 + Plate  1 x  1 with Clip Horizontal (Thick U-Clip)",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 48336.dat\n1 4 -10 0 -40 -1 0 0 0 1 0 0 0 -1 6019.dat\n",
+  "source": "official model 1267__7242-1.mpd; this pair 45 times in 13 models, 3 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU deeper",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 48336.dat\n1 4 -10 0 -37 -1 0 0 0 1 0 0 0 -1 6019.dat\n"
+   },
+   {
+    "why": "2 LDU off the bar line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 48336.dat\n1 4 -10 2 -40 -1 0 0 0 1 0 0 0 -1 6019.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "bar in clip",
+  "name": "Plate  1 x  2 with Handle + Plate  1 x  1 with Clip Horizontal (Thick U-Clip)",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2540.dat\n1 4 0 22 -18 1 0 0 0 0 1 0 -1 0 6019.dat\n",
+  "source": "official model 1018__10183-1_Tram-2.mpd; this pair 18 times in 12 models, 2 times in this position",
+  "wrong": [
+   {
+    "why": "on the thick arm of the handle, 10 LDU along",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2540.dat\n1 4 10 22 -18 1 0 0 0 0 1 0 -1 0 6019.dat\n"
+   },
+   {
+    "why": "2 LDU deeper",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2540.dat\n1 4 0 22 -16 1 0 0 0 0 1 0 -1 0 6019.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "bar in clip",
+  "name": "Plate  1 x  2 with Handle + Tile  1 x  1 with Clip",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2540.dat\n1 4 0 5.0002 -25.1966 0 0 -1 0.866 0.5 0 0.5 -0.866 0 2555.dat\n",
+  "source": "official model 1284__7741-1.mpd; this pair 14 times in 7 models, 4 times in this position",
+  "wrong": [
+   {
+    "why": "on the thick arm of the handle, 10 LDU along",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2540.dat\n1 4 10 5.0002 -25.1966 0 0 -1 0.866 0.5 0 0.5 -0.866 0 2555.dat\n"
+   },
+   {
+    "why": "2 LDU off the bar line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2540.dat\n1 4 0 7.0002 -25.1966 0 0 -1 0.866 0.5 0 0.5 -0.866 0 2555.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "bar in hollow stud or cone",
+  "name": "Bar  4L Lightsaber Blade + Cone  1 x  1 with Stop",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 30374.dat\n1 4 0 -10 0 1 0 0 0 1 0 0 0 1 59900.dat\n",
+  "source": "official model 1521__75969-1.mpd; this pair 4 times in 2 models, 2 times in this position",
+  "wrong": [
+   {
+    "why": "2 LDU off the hole line",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 30374.dat\n1 4 2 -10 0 1 0 0 0 1 0 0 0 1 59900.dat\n"
+   },
+   {
+    "why": "tilted 15 degrees",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 30374.dat\n1 4 2.5882 -9.6593 0 0.9659 -0.2588 0 0.2588 0.9659 0 0 0 1 59900.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "hinge",
+  "name": "Hinge Plate  1 x  2 Locking with Groove with Single Finger on End Vertical + Hinge Plate  1 x  2 Locking with Dual Finger on End Vertical with Groove on Short Side",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 44301.dat\n1 4 0 8 0 -1 0 0 0 1 0 0 0 -1 44302.dat\n",
+  "source": "official model 95__4915-1.mpd; this pair 1 times in 1 models, 1 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU closer",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 44301.dat\n1 4 -3 8 0 -1 0 0 0 1 0 0 0 -1 44302.dat\n"
+   },
+   {
+    "why": "2 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 44301.dat\n1 4 0 8 2 -1 0 0 0 1 0 0 0 -1 44302.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "hinge",
+  "name": "Hinge Plate  1 x  4 Base + Hinge Plate  1 x  4 Top",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2429.dat\n1 4 0 0 0 -1 0 0 0 1 0 0 0 -1 2430.dat\n",
+  "source": "official model 1053__75102-1.mpd; this pair 89 times in 24 models, 13 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU closer",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2429.dat\n1 4 3 0 0 -1 0 0 0 1 0 0 0 -1 2430.dat\n"
+   },
+   {
+    "why": "2 LDU down",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2429.dat\n1 4 0 2 0 -1 0 0 0 1 0 0 0 -1 2430.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "hinge",
+  "name": "Hinge Plate  1 x  2 with 3 Fingers and Hollow Studs + Hinge Plate  1 x  2 with 2 Fingers and Hollow Studs",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 4275b.dat\n1 4 54.392 -13.921 0 -0.7206 -0.6934 0 0.6934 -0.7206 0 0 0 1 4276b.dat\n",
+  "source": "official model 1094__8032-1_Helicopter.mpd; this pair 55 times in 19 models, 4 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU closer",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 4275b.dat\n1 4 51.392 -13.921 0 -0.7206 -0.6934 0 0.6934 -0.7206 0 0 0 1 4276b.dat\n"
+   },
+   {
+    "why": "2 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 4275b.dat\n1 4 54.392 -13.921 2 -0.7206 -0.6934 0 0.6934 -0.7206 0 0 0 1 4276b.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "hinge",
+  "name": "Hinge Car Roof  4 x  4 + Hinge Plate  1 x  4 with Car Roof Holder",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 4213.dat\n1 4 0 -8 -30 1 0 0 0 1 0 0 0 1 4315.dat\n",
+  "source": "official model 166__6894-1.mpd; this pair 1 times in 1 models, 1 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU closer",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 4213.dat\n1 4 0 -8 -33 1 0 0 0 1 0 0 0 1 4315.dat\n"
+   },
+   {
+    "why": "3 LDU down",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 4213.dat\n1 4 0 -5 -30 1 0 0 0 1 0 0 0 1 4315.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "hinge",
+  "name": "Hinge Brick  1 x  4 Top + Hinge Brick  1 x  4 Base",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3830.dat\n1 4 0 0 0 -1 0 0 0 1 0 0 0 -1 3831.dat\n",
+  "source": "official model 1231__6061-1.mpd; this pair 22 times in 9 models, 10 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU closer",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3830.dat\n1 4 3 0 0 -1 0 0 0 1 0 0 0 -1 3831.dat\n"
+   },
+   {
+    "why": "3 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3830.dat\n1 4 0 0 3 -1 0 0 0 1 0 0 0 -1 3831.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "ball joint",
+  "name": "Plate  1 x  2 with Ball Joint-8 on Side + Plate  1 x  2 with Socket Joint-8 with Friction Centre",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 14417.dat\n1 4 0 10.5363 -39.32 -1 0 0 0 0.866 0.5 0 0.5 -0.866 14704.dat\n",
+  "source": "official model 1390__31031-1_Fish.mpd; this pair 7 times in 3 models, 2 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU closer",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 14417.dat\n1 4 0 10.5363 -36.32 -1 0 0 0 0.866 0.5 0 0.5 -0.866 14704.dat\n"
+   },
+   {
+    "why": "4 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 14417.dat\n1 4 4 10.5363 -39.32 -1 0 0 0 0.866 0.5 0 0.5 -0.866 14704.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "ball joint",
+  "name": "Plate  1 x  4 with Towball + Plate  2 x  2 with Socket Joint-8 Square and Axlehole",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3184.dat\n1 4 -40 -8 -10 -1 0 0 0 1 0 0 0 -1 63082.dat\n",
+  "source": "official model 1693__10226-1.mpd; this pair 4 times in 1 models, 2 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU closer",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3184.dat\n1 4 -40 -8 -7 -1 0 0 0 1 0 0 0 -1 63082.dat\n"
+   },
+   {
+    "why": "4 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3184.dat\n1 4 -36 -8 -10 -1 0 0 0 1 0 0 0 -1 63082.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "tyre on rim",
+  "name": "Tyre  6/ 50 x  8 Offset Tread + Wheel Rim  6.4 x  8",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3641.dat\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 4624.dat\n",
+  "source": "official model 148__4016-1.mpd; this pair 145 times in 32 models, 130 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU off along the axle",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3641.dat\n1 4 0 0 3 1 0 0 0 1 0 0 0 1 4624.dat\n"
+   },
+   {
+    "why": "3 LDU off centre",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3641.dat\n1 4 3 0 0 1 0 0 0 1 0 0 0 1 4624.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "tyre on rim",
+  "name": "Tyre 12/ 50 x 16 Offset Tread + Wheel Rim  8 x 17.5 with Axlehole",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2346.dat\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3482.dat\n",
+  "source": "official model 1419__8281-1_Side-Car.mpd; this pair 25 times in 7 models, 9 times in this position",
+  "wrong": [
+   {
+    "why": "5 LDU off along the axle",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2346.dat\n1 4 0 0 5 1 0 0 0 1 0 0 0 1 3482.dat\n"
+   },
+   {
+    "why": "3 LDU off centre",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 2346.dat\n1 4 3 0 0 1 0 0 0 1 0 0 0 1 3482.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "turntable",
+  "name": "Turntable  2 x  2 Plate Top + Turntable  2 x  2 Plate Base",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3679.dat\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3680.dat\n",
+  "source": "official model 101__850-1.mpd; this pair 56 times in 24 models, 12 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU deeper",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3679.dat\n1 4 0 -3 0 1 0 0 0 1 0 0 0 1 3680.dat\n"
+   },
+   {
+    "why": "3 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3679.dat\n1 4 3 0 0 1 0 0 0 1 0 0 0 1 3680.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "minifig",
+  "name": "Minifig Arm Right + Minifig Hand",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3818.dat\n1 4 -4.9972 18.9918 -10 0.9991 0.0003 -0.0003 0 0.7069 -0.7069 0 0.707 0.707 3820.dat\n",
+  "source": "official model 10__7325-1.mpd; this pair 81 times in 49 models, 17 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU deeper into the arm",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3818.dat\n1 4 -4.9972 15.9918 -7 0.9991 0.0003 -0.0003 0 0.7069 -0.7069 0 0.707 0.707 3820.dat\n"
+   },
+   {
+    "why": "3 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3818.dat\n1 4 -1.9972 18.9918 -10 0.9991 0.0003 -0.0003 0 0.7069 -0.7069 0 0.707 0.707 3820.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "minifig",
+  "name": "Minifig Arm Right + Minifig Torso",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3818.dat\n1 4 13.7887 -11.5088 0 0.985 0.17 0 -0.17 0.985 0 0 0 1 973.dat\n",
+  "source": "official model 1136__6608-1.mpd; this pair 27 times in 23 models, 18 times in this position",
+  "wrong": [
+   {
+    "why": "3 LDU into the body",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3818.dat\n1 4 16.7887 -11.5088 0 0.985 0.17 0 -0.17 0.985 0 0 0 1 973.dat\n"
+   },
+   {
+    "why": "4 LDU down",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3818.dat\n1 4 13.7887 -7.5088 0 0.985 0.17 0 -0.17 0.985 0 0 0 1 973.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "stack",
+  "name": "Plate  2 x  4 + Plate  1 x  2",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3020.dat\n1 4 -30 -8 0 0 0 1 0 1 0 -1 0 0 3023.dat\n",
+  "source": "official model 1005__10183-1_Modern-urban-electric-locomotive.mpd; this pair 307 times in 135 models, 18 times in this position",
+  "wrong": [
+   {
+    "why": "4 LDU too low",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3020.dat\n1 4 -30 -4 0 0 0 1 0 1 0 -1 0 0 3023.dat\n"
+   },
+   {
+    "why": "half a stud to the side",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3020.dat\n1 4 -30 -8 10 0 0 1 0 1 0 -1 0 0 3023.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "stack",
+  "name": "Plate  1 x  2 + Technic Brick  1 x  2 with Hole",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3023.dat\n1 4 0 8 0 1 0 0 0 1 0 0 0 1 3700.dat\n",
+  "source": "official model 101__850-1.mpd; this pair 50 times in 24 models, 29 times in this position",
+  "wrong": [
+   {
+    "why": "8 LDU too high",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3023.dat\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3700.dat\n"
+   },
+   {
+    "why": "half a stud to the side",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3023.dat\n1 4 10 8 0 1 0 0 0 1 0 0 0 1 3700.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "stack",
+  "name": "Plate  1 x  1 + Brick  1 x  1 with Headlight",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3024.dat\n1 4 0 14 10 1 0 0 0 0 1 0 -1 0 4070.dat\n",
+  "source": "official model 1078__41492-1.mpd; this pair 77 times in 30 models, 33 times in this position",
+  "wrong": [
+   {
+    "why": "4 LDU closer",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3024.dat\n1 4 0 14 6 1 0 0 0 0 1 0 -1 0 4070.dat\n"
+   },
+   {
+    "why": "3 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3024.dat\n1 4 3 14 10 1 0 0 0 0 1 0 -1 0 4070.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "stud in Technic hole",
+  "name": "Technic Brick 1 x 2 with Hole + Plate 1 x 1 on its side",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3700.dat\n1 4 0 10 10 1 0 0 0 0 -1 0 1 0 3024.dat\n",
+  "source": "placed by hand from the drawings",
+  "wrong": [
+   {
+    "why": "3 LDU deeper",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3700.dat\n1 4 0 10 7 1 0 0 0 0 -1 0 1 0 3024.dat\n"
+   },
+   {
+    "why": "3 LDU to the side",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3700.dat\n1 4 3 10 10 1 0 0 0 0 -1 0 1 0 3024.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "hinge",
+  "name": "Hinge 1 x 2 Base + Hinge 1 x 2 Top",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3937.dat\n1 4 0 0 0 1 0 0 0 1 0 0 0 1 3938.dat\n",
+  "source": "placed by hand from the drawings",
+  "wrong": [
+   {
+    "why": "3 LDU deeper",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3937.dat\n1 4 0 3 0 1 0 0 0 1 0 0 0 1 3938.dat\n"
+   },
+   {
+    "why": "2 LDU sideways",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3937.dat\n1 4 2 0 0 1 0 0 0 1 0 0 0 1 3938.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "stack",
+  "name": "Brick 2 x 4 + Tile 2 x 2",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\n1 4 20 -8 0 1 0 0 0 1 0 0 0 1 3068b.dat\n",
+  "source": "placed by hand from the drawings",
+  "wrong": [
+   {
+    "why": "4 LDU too low",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\n1 4 20 -4 0 1 0 0 0 1 0 0 0 1 3068b.dat\n"
+   },
+   {
+    "why": "half a stud to the side",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3001.dat\n1 4 30 -8 0 1 0 0 0 1 0 0 0 1 3068b.dat\n"
+   }
+  ]
+ },
+ {
+  "family": "stack",
+  "name": "Jumper plate + Brick 1 x 1",
+  "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3794b.dat\n1 4 0 -24 0 1 0 0 0 1 0 0 0 1 3005.dat\n",
+  "source": "placed by hand from the drawings",
+  "wrong": [
+   {
+    "why": "8 LDU too low",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3794b.dat\n1 4 0 -16 0 1 0 0 0 1 0 0 0 1 3005.dat\n"
+   },
+   {
+    "why": "a quarter stud to the side",
+    "ldr": "1 4 0 0 0 1 0 0 0 1 0 0 0 1 3794b.dat\n1 4 5 -24 0 1 0 0 0 1 0 0 0 1 3005.dat\n"
+   }
+  ]
+ }
+]

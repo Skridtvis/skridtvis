@@ -1,0 +1,186 @@
+{
+ "ref": "40.20.30",
+ "name": "Unicorns and magical animals",
+ "covers": "Unicorns, a winged horse, phoenixes, snowy owls, a hippogriff and a Chinese qilin, built as small display models or as creatures beside minifigures, from 38 to 791 parts.",
+ "stance": "The LEGO creature is a toy character, not an animal study: one bold signature feature (horn, wings, flames) and a bright mane or plumage on a smooth body, with a big head on small models. Real anatomy shrinks to a few large blocks and panels.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Creature model alone, no figures",
+   "tell": "The order asks for the creature only, a display or desk model, or says nothing about minifigures. Often on a base or perch.",
+   "differs": "Stands alone as the whole product. Head, pose and colour carry it; no figure sets its size."
+  },
+  {
+   "id": "k2",
+   "kind": "Creature with minifigures",
+   "tell": "The order mentions minifigures, riders, characters or a scene. The set holds the creature plus figures or side builds.",
+   "differs": "Sized against figures and usually larger than them. Comes with figures, props or small side builds."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One signature feature is built bold and in its own colour: gold horn, wings, flame feathers, crest. An owl is plain, and its eyes carry the colour."
+  },
+  {
+   "id": "c2",
+   "cue": "Except on a white owl, the mane, tail or plumage is bright and set against a plainer body."
+  },
+  {
+   "id": "c3",
+   "cue": "Winged creatures mostly show wings spread wide, as the largest shape of the model."
+  },
+  {
+   "id": "c4",
+   "cue": "A large round eye, or a bold face, sits on the head so it reads at once."
+  },
+  {
+   "id": "c5",
+   "cue": "The creature stands on a base, perch or plinth, which often adds colour or a name."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A horse head is long and narrow, small against the body.",
+   "lego": "The head is a big blocky shape, as wide as the body or wider, with a huge eye.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "Legs are long and slim, about as long as the body is deep.",
+   "lego": "Legs are short thick columns or blocks, or hidden in a seated pose.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Horns are short; wings, tails and flames are fairly slim against the body.",
+   "lego": "Horn, wings, tail and flames are made larger than true, so they stand out from the body; owl wings stay near true size."
+  },
+  {
+   "id": "d4",
+   "aspect": "scale",
+   "reality": "A horse or hippogriff is about rider-sized; a phoenix in the books is swan-sized.",
+   "lego": "The creature is larger than the figures beside it, often several figures long or wide.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Creatures rest, graze or stand with wings folded.",
+   "lego": "Most are posed for display: rearing, wings raised or spread, head turned. Small models stand still."
+  },
+  {
+   "id": "d6",
+   "aspect": "merged",
+   "reality": "Fur, hair and feathers are many fine strands.",
+   "lego": "Body and limbs are smooth blocks; wings and manes are a few large stepped panels or curved strips."
+  }
+ ],
+ "frame": "Almost always the whole creature. Most small models stand alone, often on a base. Playsets add figures and props; two put the creature in a scene with trees or a hut.",
+ "surface_colour": "Studs are mostly covered on the body, left in view on bases and some wings. A small unicorn uses 4 to 6 colours: white body, bright mane and horn; an owl is white with grey and brown. Large ones use a few warm or grey tones. Eyes are printed or built.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A unicorn standing on a grass plate; a sitting winged unicorn."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A seated unicorn with a book; a rearing unicorn on a disc; a white owl on a log perch with wings half open."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A rearing winged horse on a plinth; a red phoenix on a perch; a set of five small seated baby unicorns."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One large grey hippogriff with wings raised."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One small unicorn and cat beside two figures in a pool scene."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A large red phoenix with figures; a hippogriff and thestral in a forest scene."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A large phoenix on a perch with a figure; an armoured qilin carrying figures; a large white owl on a named stand with one figure."
+  }
+ ],
+ "direction": [
+  "Build a bold horn, wings, crest or flames first, in a bright colour, and make it bigger than true. For an owl, build the eyes and wings near true size.",
+  "Give the head a large round eye and make the head big against the body in small models.",
+  "Set a bright mane, tail or plumage against a plain body (not on an owl, which is plain all over).",
+  "Spread the wings wide as the largest shape; build them from a few big stepped panels; a large owl can take rows of feather strips.",
+  "Pose the creature for display, rearing or wings raised; keep the smallest models standing still.",
+  "Put the creature on a base or perch that adds colour, unless the order asks for a scene.",
+  "With minifigures, build the creature larger than the figures."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build single feathers or hair strands; use a few large panels. Long feather strips at the wing tips of a large bird are fine."
+  },
+  {
+   "id": "x2",
+   "text": "Do not shrink the creature below the figures it is sold with.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not drop the horn, wings or crest to keep the body true to life."
+  }
+ ],
+ "also": [
+  "Real animal anatomy is reduced to a few large shapes and smooth blocks.",
+  "Small models rely on colour and one big feature to read as the subject.",
+  "An owl works at two sizes, as a small perched model and as a large display model.",
+  "A large owl can have a hand crank that flaps the wings.",
+  "A display model may come with a minifigure and a micro version of the same creature on its own stand.",
+  "A printed name plate on a coloured base, with a trim of transparent tiles, frames the large model.",
+  "Small creatures can come as several identical ones in one set."
+ ]
+}

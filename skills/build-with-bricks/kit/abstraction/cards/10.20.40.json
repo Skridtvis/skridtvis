@@ -1,0 +1,236 @@
+{
+ "ref": "10.20.40",
+ "name": "Space stations and satellites",
+ "covers": "Small satellites with astronauts, lunar and ring stations for minifigures, display models of the ISS and Hubble, and the Death Star as a fictional space station.",
+ "stance": "A satellite or station is read from a few big shapes: panel wings, a dish and white tubes. Playsets add cabins for figures. Display models keep the real layout. The Death Star is a grey ball with a trench and a dish.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure playset satellite or station",
+   "tell": "Ordered for minifigures, with an astronaut; a satellite as a small model or beside a shuttle, a lunar or orbital station at 150 parts or more.",
+   "differs": "Has astronaut figures and sized cabins, and the small ones are held by a figure."
+  },
+  {
+   "id": "k2",
+   "kind": "Display model of a real spacecraft",
+   "tell": "Named real craft such as the ISS or Hubble, 500 parts or more, shown on a stand or base.",
+   "differs": "Keeps the real layout and many panels; figures, if any, are tiny."
+  },
+  {
+   "id": "k3",
+   "kind": "Death Star, fictional station",
+   "tell": "Ordered as the Death Star, from about 230 parts up to a few thousand.",
+   "differs": "A sphere with a trench. Big ones for figures are cut open with floors and many figures. A closed display ball stands on a stand, usually small (150 to 499 parts). A small one may also be a flat piece of trench on a base."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Flat solar panel wings, blue or gold and black, stand out from the body.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Mostly a dish antenna on a short boom or on the body."
+  },
+  {
+   "id": "c3",
+   "cue": "An astronaut or minifigure stands beside the model and shows its size.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Body of white or grey cylinders or tubes in a row, or around a ring.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A grey sphere with an equator band and a dish with green beams. A flat trench model shows only the surface.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A satellite is the size of a bus, far larger than a person.",
+   "lego": "The satellite is about as big as the astronaut, who holds a tool beside it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Stations and telescopes carry many small modules, trusses and instruments.",
+   "lego": "A few large smooth white or grey cylinders stand for the modules.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "proportions",
+   "reality": "Panel wings are long and wide, many times the body width.",
+   "lego": "Panels are one or two small plates close to the body.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "The Death Star is a closed sphere the size of a moon.",
+   "lego": "The big version for figures is cut open, with floors, rooms and many figures inside.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "2,500 and more"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "proportions",
+   "reality": "A smooth metal ball with fine surface lines.",
+   "lego": "A ball of stepped grey plates, set on a stand, a flat base or cut open. A small one may be a flat piece of trench surface instead.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly the whole craft, alone or on a stand, with a few figures beside it. The big Death Star is a cutaway of one side for figures, the small one a closed ball on a stand. Playset stations have side builds such as a shuttle.",
+ "surface_colour": "Studs are in view on small models and covered on the larger display ones. Stations are white with blue, or gold and black, panels and orange or gold accents. A big Death Star may keep studs and small machinery in view. The Death Star is grey and black. Panels carry printed or sticker cells.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A small satellite on a boom or a stand, with an astronaut and a tool.",
+   "proportions": "About as large as the astronaut; panels are one or two plates.",
+   "scale": "Hand-held size for a minifigure.",
+   "appears": "Round body, panels and a dish.",
+   "absent": "Almost all instruments.",
+   "direction": "Build a round body, one or two panel plates and a dish; keep it near astronaut size.",
+   "usual": "1 figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A lunar station with white modules, panels and a shuttle for four figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A lunar station with a clear cabin, white modules and panels, five figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "The ISS: a long truss with eight panel wings and a shuttle, tiny figures on the base."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "The Hubble telescope: a long grey tube with two panels, on a stand with a plaque."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Death Star II ball with a dish and green beam, on a stand with a plaque."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "what_it_is": "A big Death Star cut open on the front, with floors, rooms and 20 or more figures.",
+   "proportions": "Whole ball with the front removed, dish on the upper side.",
+   "scale": "Rooms sized for minifigures.",
+   "appears": "Floors, rooms and many figures.",
+   "absent": "The outer surface detail and the front of the ball.",
+   "direction": "Keep the equator band and the dish. For figures, cut one side open and build floors. For a closed shelf ball see the last direction line.",
+   "usual": "25 figures, no side builds, studs partly covered, a part or a cutaway, not the whole"
+  }
+ ],
+ "direction": [
+  "Give a satellite or a real station blue panel wings and a dish first; the Death Star has a dish and no wings.",
+  "Build the body of a satellite or a real station as white or grey cylinders, not a detailed hull.",
+  "For a small satellite, make it about astronaut size with small panels.",
+  "Make the Death Star a grey ball with a trench band and a dish with beams. A small one can be a flat trench diorama instead.",
+  "At 2,500 parts or more, choose the Death Star's form. For figures: the ball cut open in front, floors and rooms, twenty or more minifigures. For the shelf, the small closed ball made larger: a closed ball of stepped plates with trench, dish and beams on a stand, one side left unfinished if it is the second Death Star."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not leave out the panel wings on a satellite or a real station.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a big Death Star for figures as a closed ball with no inside; a shelf model may be closed.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A small Death Star can be a flat trench surface diorama on a base with micro ships and a plaque.",
+  "A big display Death Star II is a closed ball on a stand with one side left as exposed skeleton.",
+  "A playset station can be a central ring hub with white cylinder modules radiating out and docking craft.",
+  "A small satellite can come as an accessory beside a shuttle.",
+  "Solar panels can be gold and black printed, not blue."
+ ]
+}

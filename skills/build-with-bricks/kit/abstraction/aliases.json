@@ -1,0 +1,666 @@
+{
+ "about": "Words people order in, and the branch that holds them; acard.py find looks here first (longest phrase first), then in the cards themselves. Singular, small letters, no hyphens.",
+ "words": {
+  "10.10.10": [
+   "race car",
+   "racing car",
+   "formula 1",
+   "f1",
+   "kart",
+   "go kart",
+   "dragster",
+   "rally car"
+  ],
+  "10.10.20": [
+   "car",
+   "small car",
+   "sports car",
+   "supercar",
+   "beetle",
+   "vw beetle",
+   "mini cooper",
+   "hot rod",
+   "limousine",
+   "convertible",
+   "cabriolet",
+   "sedan",
+   "hatchback",
+   "oldtimer",
+   "classic car",
+   "coupe",
+   "porsche",
+   "ferrari",
+   "opel",
+   "astra"
+  ],
+  "10.10.30": [
+   "truck",
+   "lorry",
+   "pickup",
+   "dump truck",
+   "tow truck"
+  ],
+  "10.10.40.10": [
+   "police car",
+   "police van"
+  ],
+  "10.10.40.20": [
+   "fire engine",
+   "fire truck"
+  ],
+  "10.10.40.30": [
+   "ambulance"
+  ],
+  "10.10.50": [
+   "motorcycle",
+   "motorbike",
+   "bicycle",
+   "bike",
+   "scooter",
+   "vespa",
+   "quad",
+   "trike"
+  ],
+  "10.10.60": [
+   "taxi",
+   "ice cream van",
+   "ice cream truck",
+   "food truck",
+   "food van",
+   "delivery van",
+   "garbage truck",
+   "post van"
+  ],
+  "10.10.70": [
+   "monster truck",
+   "jeep",
+   "off roader",
+   "buggy",
+   "land rover"
+  ],
+  "10.10.80": [
+   "carriage",
+   "horse cart",
+   "sleigh"
+  ],
+  "10.10.90": [
+   "van",
+   "camper",
+   "camper van",
+   "caravan",
+   "t1"
+  ],
+  "10.10.100": [
+   "bus",
+   "coach",
+   "double decker"
+  ],
+  "10.20.10": [
+   "spaceship",
+   "starfighter",
+   "ufo"
+  ],
+  "10.20.20": [
+   "rocket",
+   "space shuttle",
+   "moon lander"
+  ],
+  "10.20.30": [
+   "moon rover",
+   "mars rover"
+  ],
+  "10.20.40": [
+   "space station",
+   "satellite"
+  ],
+  "10.30.10": [
+   "plane",
+   "aeroplane",
+   "airplane",
+   "aircraft",
+   "biplane",
+   "jet",
+   "fighter jet"
+  ],
+  "10.30.20": [
+   "helicopter"
+  ],
+  "10.30.30": [
+   "airliner",
+   "passenger plane",
+   "concorde"
+  ],
+  "10.30.40": [
+   "hot air balloon",
+   "airship",
+   "zeppelin",
+   "glider"
+  ],
+  "10.40.10": [
+   "excavator",
+   "digger",
+   "bulldozer",
+   "wheel loader",
+   "mining truck",
+   "dump truck"
+  ],
+  "10.40.20": [
+   "tractor",
+   "combine harvester"
+  ],
+  "10.40.30": [
+   "crane"
+  ],
+  "10.40.50": [
+   "forklift"
+  ],
+  "10.50.10": [
+   "boat",
+   "small boat",
+   "rowing boat",
+   "canoe",
+   "raft",
+   "speedboat"
+  ],
+  "10.50.20": [
+   "ship",
+   "ferry",
+   "yacht",
+   "container ship",
+   "cruise ship",
+   "titanic"
+  ],
+  "10.50.30": [
+   "pirate ship",
+   "sailing ship",
+   "galleon",
+   "sailboat",
+   "longship",
+   "viking ship",
+   "flying ship"
+  ],
+  "10.50.40": [
+   "submarine"
+  ],
+  "10.60.10": [
+   "train",
+   "locomotive",
+   "steam engine"
+  ],
+  "10.60.30": [
+   "tram",
+   "monorail",
+   "cable car"
+  ],
+  "10.70.10": [
+   "speeder",
+   "speeder bike",
+   "hover bike",
+   "hovercraft"
+  ],
+  "10.70.20": [
+   "tank",
+   "army tank"
+  ],
+  "20.10.10": [
+   "house",
+   "cottage",
+   "hut",
+   "villa",
+   "cabin",
+   "dollhouse",
+   "doll house"
+  ],
+  "20.10.20": [
+   "room",
+   "kitchen",
+   "living room",
+   "bedroom"
+  ],
+  "20.10.30": [
+   "tent",
+   "igloo"
+  ],
+  "20.10.40": [
+   "treehouse",
+   "tree house"
+  ],
+  "20.10.50": [
+   "townhouse",
+   "town house",
+   "apartment building"
+  ],
+  "20.20.10": [
+   "shop",
+   "store",
+   "flower shop",
+   "florist",
+   "bakery",
+   "bookshop",
+   "book shop",
+   "toy shop",
+   "pet shop",
+   "market",
+   "supermarket"
+  ],
+  "20.20.20": [
+   "restaurant",
+   "cafe",
+   "coffee shop",
+   "pizzeria",
+   "bar",
+   "pub",
+   "diner"
+  ],
+  "20.20.30": [
+   "garage",
+   "gas station",
+   "petrol station",
+   "car wash"
+  ],
+  "20.20.40": [
+   "cinema",
+   "theatre",
+   "theater"
+  ],
+  "20.20.60": [
+   "hotel"
+  ],
+  "20.20.70": [
+   "bank"
+  ],
+  "20.30.10": [
+   "carousel",
+   "ferris wheel",
+   "roller coaster",
+   "circus"
+  ],
+  "20.30.20": [
+   "stadium",
+   "arena"
+  ],
+  "20.40.10": [
+   "fort",
+   "watchtower",
+   "clock tower"
+  ],
+  "20.40.20": [
+   "castle",
+   "knight castle"
+  ],
+  "20.40.30": [
+   "palace",
+   "throne room"
+  ],
+  "20.50.10": [
+   "farm",
+   "barn",
+   "windmill",
+   "stable"
+  ],
+  "20.50.20": [
+   "factory",
+   "workshop"
+  ],
+  "20.60.10": [
+   "train station",
+   "railway station"
+  ],
+  "20.60.20": [
+   "bridge"
+  ],
+  "20.60.30": [
+   "airport"
+  ],
+  "20.60.40": [
+   "harbour",
+   "lighthouse"
+  ],
+  "20.70.10": [
+   "school"
+  ],
+  "20.70.20": [
+   "police station",
+   "prison"
+  ],
+  "20.70.30": [
+   "fire station"
+  ],
+  "20.70.40": [
+   "hospital"
+  ],
+  "20.70.60": [
+   "museum",
+   "town hall",
+   "library"
+  ],
+  "20.80.40": [
+   "haunted house"
+  ],
+  "20.90.10": [
+   "eiffel tower",
+   "landmark",
+   "monument",
+   "famous building"
+  ],
+  "20.90.20": [
+   "skyline"
+  ],
+  "20.100.10": [
+   "temple",
+   "pagoda",
+   "monastery"
+  ],
+  "20.100.20": [
+   "pyramid"
+  ],
+  "20.100.30": [
+   "church",
+   "cathedral",
+   "mosque",
+   "chapel"
+  ],
+  "30.10.20": [
+   "minifigure",
+   "minifig"
+  ],
+  "30.20.10": [
+   "brickheadz"
+  ],
+  "30.20.20": [
+   "person",
+   "man",
+   "woman",
+   "figure",
+   "big figure"
+  ],
+  "30.20.30": [
+   "bust"
+  ],
+  "40.10.10": [
+   "fox",
+   "wolf",
+   "bear",
+   "lion",
+   "tiger",
+   "elephant",
+   "giraffe",
+   "monkey",
+   "gorilla",
+   "panda",
+   "deer",
+   "hedgehog",
+   "squirrel",
+   "mouse",
+   "kangaroo",
+   "zebra",
+   "rhino",
+   "hippo",
+   "koala",
+   "polar bear",
+   "wild animal"
+  ],
+  "40.10.20": [
+   "dog",
+   "puppy",
+   "dachshund",
+   "sausage dog",
+   "husky",
+   "poodle",
+   "labrador",
+   "retriever",
+   "golden retriever",
+   "terrier",
+   "bulldog",
+   "french bulldog",
+   "german shepherd",
+   "sheepdog",
+   "bobtail",
+   "collie",
+   "corgi",
+   "beagle",
+   "dalmatian",
+   "schnauzer",
+   "pug",
+   "boxer dog",
+   "chihuahua",
+   "spaniel",
+   "vizsla",
+   "greyhound",
+   "cat",
+   "kitten",
+   "rabbit",
+   "bunny",
+   "hamster",
+   "guinea pig",
+   "pet"
+  ],
+  "40.10.30": [
+   "cow",
+   "pig",
+   "sheep",
+   "goat",
+   "chicken",
+   "hen",
+   "rooster",
+   "farm animal"
+  ],
+  "40.10.40": [
+   "bird",
+   "owl",
+   "parrot",
+   "eagle",
+   "penguin",
+   "flamingo",
+   "duck",
+   "swan",
+   "heron",
+   "stork",
+   "robin",
+   "toucan",
+   "hummingbird",
+   "peacock"
+  ],
+  "40.10.50": [
+   "fish",
+   "shark",
+   "whale",
+   "dolphin",
+   "octopus",
+   "crab",
+   "koi",
+   "goldfish",
+   "seahorse",
+   "jellyfish",
+   "lobster",
+   "orca"
+  ],
+  "40.10.70": [
+   "insect",
+   "butterfly",
+   "bee",
+   "ladybird",
+   "ladybug",
+   "spider",
+   "ant",
+   "snail",
+   "dragonfly",
+   "beetle",
+   "stag beetle",
+   "mantis",
+   "scorpion"
+  ],
+  "40.10.80": [
+   "snake",
+   "frog",
+   "turtle",
+   "tortoise",
+   "lizard",
+   "chameleon",
+   "crocodile",
+   "gecko"
+  ],
+  "40.10.90": [
+   "horse",
+   "pony"
+  ],
+  "40.20.10": [
+   "monster",
+   "troll",
+   "ghost",
+   "yeti"
+  ],
+  "40.20.20": [
+   "dragon",
+   "sea serpent"
+  ],
+  "40.20.30": [
+   "unicorn",
+   "pegasus",
+   "phoenix",
+   "griffin"
+  ],
+  "40.20.40": [
+   "alien"
+  ],
+  "40.30.10": [
+   "dinosaur",
+   "t rex",
+   "trex",
+   "tyrannosaurus",
+   "triceratops",
+   "stegosaurus",
+   "velociraptor",
+   "brachiosaurus",
+   "mammoth"
+  ],
+  "50.20": [
+   "christmas scene",
+   "snowman",
+   "nutcracker"
+  ],
+  "50.60": [
+   "garden",
+   "park"
+  ],
+  "60.10": [
+   "sword",
+   "cannon",
+   "catapult"
+  ],
+  "60.20": [
+   "ornament",
+   "christmas bauble",
+   "wreath",
+   "heart"
+  ],
+  "60.30": [
+   "globe",
+   "treasure chest",
+   "compass",
+   "ship in a bottle"
+  ],
+  "60.40": [
+   "cake",
+   "burger",
+   "hamburger",
+   "pizza",
+   "sushi",
+   "cupcake",
+   "cup",
+   "teapot",
+   "bottle"
+  ],
+  "60.50": [
+   "chess",
+   "chess set",
+   "arcade machine",
+   "pinball"
+  ],
+  "60.60": [
+   "clock",
+   "wall clock",
+   "watch",
+   "lamp",
+   "chair",
+   "table",
+   "sofa",
+   "vase"
+  ],
+  "60.70": [
+   "camera",
+   "typewriter",
+   "telephone",
+   "phone",
+   "radio",
+   "game console",
+   "sewing machine",
+   "engine",
+   "microphone"
+  ],
+  "60.80": [
+   "helmet",
+   "mask"
+  ],
+  "60.90": [
+   "shoe",
+   "sneaker",
+   "handbag",
+   "hat"
+  ],
+  "60.100": [
+   "guitar",
+   "piano",
+   "violin",
+   "drum kit",
+   "trumpet",
+   "saxophone",
+   "record player",
+   "boombox"
+  ],
+  "70.20": [
+   "mech",
+   "exosuit"
+  ],
+  "70.30": [
+   "robot",
+   "droid"
+  ],
+  "80.10": [
+   "logo",
+   "letter",
+   "sign"
+  ],
+  "80.30": [
+   "mosaic",
+   "portrait",
+   "pixel art",
+   "painting"
+  ],
+  "80.40": [
+   "statue",
+   "sculpture"
+  ],
+  "90.10": [
+   "flower",
+   "orchid",
+   "rose",
+   "tulip",
+   "sunflower",
+   "bouquet",
+   "potted flower",
+   "lily"
+  ],
+  "90.20": [
+   "tree",
+   "bonsai",
+   "cactus",
+   "succulent",
+   "plant",
+   "mushroom",
+   "palm tree",
+   "christmas tree",
+   "pumpkin"
+  ]
+ }
+}

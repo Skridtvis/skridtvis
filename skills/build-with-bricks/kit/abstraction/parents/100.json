@@ -1,0 +1,153 @@
+{
+ "ref": "100",
+ "name": "Abstract and generic building",
+ "children": [
+  "100.10",
+  "100.20",
+  "100.30",
+  "100.40",
+  "100.50",
+  "100.60",
+  "100.70"
+ ],
+ "covers": "Sets sold as material rather than one named subject: accessory and parts packs, brick boxes and buckets, creative multi-model sets, education and robot challenge kits, small mechanism models, and plain or printed baseplates. Not a subject branch: design orders use it only for a tiny free-form toy (100.20), one kit with several builds (100.30) or a working mechanism or teaching model (100.60); otherwise choose the subject's branch.",
+ "shared": [
+  {
+   "text": "The set is a supply, a surface or a teaching tool, not a copy of one real thing; any built model is proof of what the parts can become.",
+   "children": [
+    "100.10",
+    "100.20",
+    "100.40",
+    "100.60",
+    "100.70"
+   ]
+  },
+  {
+   "text": "Where the real world offers one big object, these sets give several small separate models side by side, never one large realistic showpiece.",
+   "children": [
+    "100.10",
+    "100.20",
+    "100.30",
+    "100.40"
+   ]
+  },
+  {
+   "text": "Real animals, vehicles, houses and ground lose fur, interiors, fittings, texture and relief; a few parts and one signature shape stand for the whole.",
+   "children": [
+    "100.10",
+    "100.20",
+    "100.30",
+    "100.40",
+    "100.60",
+    "100.70"
+   ]
+  },
+  {
+   "text": "Colours are bright and plain, chosen for toy appeal, fun or function, not copied from the real object's paint or weathering.",
+   "children": [
+    "100.10",
+    "100.20",
+    "100.30",
+    "100.40"
+   ]
+  },
+  {
+   "text": "Product shown whole and alone on a plain white ground, not placed in a real setting.",
+   "children": [
+    "100.10",
+    "100.20",
+    "100.30",
+    "100.70"
+   ]
+  },
+  {
+   "text": "Real animal eyes and heads are small; here creatures get big round eyes, short chunky bodies and thick stub limbs so they read at a glance.",
+   "children": [
+    "100.20",
+    "100.30"
+   ]
+  },
+  {
+   "text": "Real machines hide their works in a casing; here the working part, wheels, hub or rotor, is left open, large and in view, with no body over it.",
+   "children": [
+    "100.40",
+    "100.60"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Built model or none",
+   "text": "Baseplates, loose parts packs and buckets show no finished model at all. Creative sets, education kits and mechanism studies always show built examples; brick boxes and accessory sets show models or figures beside the parts."
+  },
+  {
+   "axis": "What the model is for",
+   "text": "Creative sets and brick boxes make friendly toys of everyday things. Education kits teach one idea or give a robot something to push. Mechanism studies show how a part moves. Accessory sets equip minifigures."
+  },
+  {
+   "axis": "Figures or not",
+   "text": "Accessory sets make figures the product; themed brick boxes and young education kits put figures beside figure-sized scenes. Classic creative boxes, mechanism models and robot mission fields mostly have none; baseplates only suit them."
+  },
+  {
+   "axis": "Solid shapes or open works",
+   "text": "Creative sets merge a vehicle's body, wings and cabin into a few solid shapes. Mechanism studies and teaching kits do the opposite: open frames, beams and wheels in view, no body."
+  }
+ ],
+ "route": [
+  {
+   "if": "Not a design order (use the subject's own branch): minifigure accessory pack, bag of one part family, replacement or tiny ornament builds",
+   "go": "100.10"
+  },
+  {
+   "if": "A tiny free-form toy; not a design order: a bucket, tub or brick box with sample models",
+   "go": "100.20"
+  },
+  {
+   "if": "2-in-1 to 4-in-1 builds or a creative box of small ideas",
+   "go": "100.30"
+  },
+  {
+   "if": "Not a design order: LEGO Education, FIRST LEGO League mat, classroom science or robotics kit (a teaching model to build: 100.60, a robot: 70.40)",
+   "go": "100.40"
+  },
+  {
+   "if": "No card: motors, lights, battery boxes, sensors and other electronics. A model a motor should move",
+   "go": "100.60"
+  },
+  {
+   "if": "Gears, turbines, beam and motor machines, models built to show a mechanism",
+   "go": "100.60"
+  },
+  {
+   "if": "Not a design order: flat stud plate, pack of small plates or printed play mat",
+   "go": "100.70"
+  }
+ ],
+ "kinds_common": "Three kinds recur. The free-form sample model: a small chunky toy of an everyday thing, several to a set, often with big eyes. The themed figure set: minifigures with props or an open figure-sized scene. The parts-only offer: a heap, bag, container or plate, with no finished model. Working examples appear only in education and mechanism sets.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "What boxed sets hold, not a design rule: a few figures with gear and one or two props, a handful of named parts, or one flat plate. No large model, base scene or relief."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "What boxed sets hold, not a design rule: one to five small separate builds or one small scene, chunky, a few parts each, one bright feature; themed sets add two to six figures with oversized gear."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "What boxed sets hold, not a design rule: several small separate builds, not one larger one: about a dozen toys in a classic box, or three or four typical objects of one theme with minifigures."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "What boxed sets hold, not a design rule: more models, not bigger ones: about seven to fourteen hand-sized builds, or eight to twelve robot mission models on a mat; a bulk container may show no model."
+  }
+ ],
+ "direction": [
+  "Not a subject branch. Use only for a tiny free-form toy (100.20), one kit with several builds (100.30) or a working mechanism or teaching model (100.60). Otherwise choose the subject's branch.",
+  "In a kit with several builds, give several small separate models, each readable alone.",
+  "Cut every real thing to a few parts and one signature shape; leave out fur, interiors, fittings and texture.",
+  "Use two to four bright plain colours per model, chosen for appeal or function rather than the real paint.",
+  "For a mechanism or teaching kit, leave the working part open, large and in front; put no body over it.",
+  "A parts-only or base order is not a design subject: choose the subject's branch."
+ ]
+}

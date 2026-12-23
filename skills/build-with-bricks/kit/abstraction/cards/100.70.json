@@ -1,0 +1,179 @@
+{
+ "ref": "100.70",
+ "name": "Baseplates",
+ "covers": "Flat stud-covered base plates sold alone, in packs of small plates in several colours, and printed play mats with a few small plates. Plain plates carry no builds; a few mats have small ones.",
+ "stance": "A baseplate is not a model of ground but a flat building surface. LEGO shows the ground only as one colour (grass, water, road, snow) or as a printed picture, and leaves relief to the builder.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Single plain baseplate",
+   "tell": "One plate in one colour, one part, sold alone, often named Baseplate with a colour.",
+   "differs": "Studs cover the whole top and the colour is the only hint of ground. Nothing else is in the box."
+  },
+  {
+   "id": "k2",
+   "kind": "Pack of small plain plates",
+   "tell": "Several small plates in a pack, about 9 to 22 parts, in two to six colours.",
+   "differs": "Plates are small and rectangular, meant to be joined or used apart. The mix of colours stands for different ground."
+  },
+  {
+   "id": "k3",
+   "kind": "Printed play mat",
+   "tell": "Named Playmat; a printed sheet with a road, sea, park or paddock picture, plus about 11 to 105 parts.",
+   "differs": "The surface is a picture, not studs. A few small plates and bricks are packed to attach builds."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A thin flat plate with studs over the full top, edge to edge, no walls or raised parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Each plate is one plain colour chosen for the ground it stands for: green, blue, grey, white.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A plain square or rectangular outline with straight sides and square corners."
+  },
+  {
+   "id": "c4",
+   "cue": "A printed picture of ground, such as road, water, grass or sand, covers the surface.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A few small stud plates and bricks come with the mat to attach builds.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "Real ground has slope, texture, mixed materials and edges.",
+   "lego": "Ground is a perfectly flat plate with no relief, texture or irregular edge.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "Real ground is a built or natural surface with depth.",
+   "lego": "A flat printed picture stands in for the ground; its detail is drawn, not built.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "proportions",
+   "reality": "Ground is deep and effectively endless.",
+   "lego": "The plate is only a few millimetres thick and sized for a set of minifigures and small models."
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Ground changes from place to place: grass, soil, water, road.",
+   "lego": "One whole plate is one colour for one ground type; the mix comes from using several plates.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "A flat base alone. It is a base for other builds, not a model of a place. Plain plates carry no builds; larger mats carry a few small builds.",
+ "surface_colour": "Plain plates have studs in full view and one colour each: green, blue, grey, white. Packs use two to six colours. Mats cover or replace studs with a printed picture of ground.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "One flat plate, one colour, studs over the whole top, one part.",
+   "proportions": "Square or slightly long and a few millimetres thick; the real ground is deep and uneven.",
+   "scale": "Large enough for many minifigures and small builds; about 32 studs along each edge.",
+   "appears": "Nothing beyond colour and the stud grid.",
+   "absent": "Relief, texture, markings, edges, any ground detail.",
+   "direction": "Make one flat plate with studs everywhere, in one colour that names the ground. Add nothing else.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A pack of small plates in several colours."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A printed mat of one ground type, with a small bag of plates and bricks.",
+   "proportions": "Flat sheet, larger than the small parts; ground is a picture so depth and relief are dropped.",
+   "scale": "Sheet is wide enough for figures and small builds.",
+   "appears": "Printed detail such as lane lines, waves, a bridge, a fence.",
+   "absent": "Studs across the surface, any raised terrain.",
+   "direction": "Draw the ground as a flat picture of one ground type, or several, and add a few small plates for builds.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Several joined mats with small builds and a few furnishings."
+  }
+ ],
+ "direction": [
+  "Make the base a flat plate with studs over the full top, edge to edge. Leave walls and raised edges out.",
+  "Pick one colour for the ground type: green for grass, blue for water, grey for road, white for snow.",
+  "Give the plate a plain square or rectangular outline with straight sides.",
+  "For a mat, show the ground as a flat printed picture rather than built relief.",
+  "With a mat, add a few small plates and bricks so builds can attach.",
+  "Keep the base thin; the whole value is a flat place to build on."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not add hills, buildings or terrain relief to a plain baseplate; it is only the base.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Official sets of a base or board are sold as a surface for the builder's own models.",
+  "Each plate in an official set is one plain colour.",
+  "Sand (tan) is a plain baseplate colour too, not only green, blue, grey and white.",
+  "One playmat can mix several ground types on one sheet: road, parking, grass, sea and rocks.",
+  "Playmat panels can be joined edge to edge into a larger layout, with plates raised on brick legs as ramps or platforms.",
+  "Playmat print can include road markings, parking bays and a manhole, drawn as seen from above."
+ ]
+}

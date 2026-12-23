@@ -1,0 +1,275 @@
+{
+ "ref": "20.10.10",
+ "name": "Houses, cottages and huts",
+ "covers": "Dwellings and huts: cottages, cabins, mansions, film and fantasy houses, a few kennels and one carrot house. Not offices, loose bricks or characters.",
+ "stance": "The LEGO house is a front-facing shell: a big roof (on a mansion, the wide front of windows), one door, a few windows, on a base with props. Playsets are sized for figures and let hands in through an open side or back, a hinged wall or a roof that lifts off. Display models keep a real house's facade. Small ones shrink to a roof on a plain block.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset house for figures",
+   "tell": "The order says for minifigures or mini-dolls, names a character or film, or lists figures and a pet.",
+   "differs": "Rooms, doors and furniture are sized for figures, one side is often open, and figures and props stand around it."
+  },
+  {
+   "id": "k2",
+   "kind": "Display model of a house",
+   "tell": "The order says display, adult, Ideas or a real named house, or asks for a landscape scene.",
+   "differs": "Keeps a faithful facade with fine roof and wall texture, many natural parts, and a landscape base; figures are small extras."
+  },
+  {
+   "id": "k3",
+   "kind": "Small model of one house",
+   "tell": "The order gives under 500 parts, no figures, and says small house, cottage, kennel or hut.",
+   "differs": "A closed shell with a large roof and one or two details; no rooms, no figures, tiny base."
+  },
+  {
+   "id": "k4",
+   "kind": "Builder set of several houses",
+   "tell": "The order is a bricks set that makes several small houses and says creative or ultimate house building.",
+   "differs": "Several simple one-colour houses of a few storeys sit beside a pile of loose bricks."
+  },
+  {
+   "id": "k5",
+   "kind": "Mansion or manor",
+   "tell": "The order says mansion, manor, villa of a rich owner or haunted house.",
+   "differs": "A wide, nearly symmetrical front leads: three or four rows of framed windows, a marked central entrance, towers, dome or spires on top; the roof stays secondary."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Except on a mansion or manor, a pitched roof is the largest, most distinct mass, in a colour apart from the walls."
+  },
+  {
+   "id": "c2",
+   "cue": "A front door and several windows are set into the main facade and clearly readable."
+  },
+  {
+   "id": "c3",
+   "cue": "Wall and roof surfaces hint the real material: tiles, thatch, stone courses, logs, snow. (mostly)"
+  },
+  {
+   "id": "c4",
+   "cue": "The house stands on a base with garden, fence, plants or trees around it."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A house is many times a person's height, with rooms for furniture.",
+   "lego": "Rooms, doors and floors are sized for a figure, so the house is only a few figures tall.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A house has four closed walls and a ceiling.",
+   "lego": "One side or the back is left open so figures can reach the rooms, or a wall hinges or the roof lifts off.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Leaves, flowers and vines are tiny against a house.",
+   "lego": "Leaf and flower parts are large and bright, sitting on roofs, walls and posts. A mansion has few, dark plants. (often)"
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Roofs have many small tiles and edges; walls have many courses.",
+   "lego": "The roof is a few big slopes or studded plates; walls are plain blocks.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "A house stands alone on its lot.",
+   "lego": "The base adds an animal, a vehicle or yard items beside the house."
+  }
+ ],
+ "frame": "Mostly the whole house from the front or three-quarter view. Playsets open one side or the back, or have a hinged wall or a lifting roof. Display models show the whole facade. Most stand on a base; playsets and display models bring figures and side builds, small models bring one pet or none.",
+ "surface_colour": "Studs show on roofs and bases; walls are often smooth or in brick texture. Two to eight main colours, sometimes more: plain walls, a contrasting roof, trim for frames, green for ground. Bright playset colours depart from real muted walls. Print carries windows, shutters and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A garden shed for a mini-doll with arch door, window, fence and sunflowers, 46 parts."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A hut open at the front with flower roof; a carved-panel hut with arch; each with a boat or campfire."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A character house for figures: a closed stone hut, an open two-storey house, an open dollhouse, a domed hut.",
+   "proportions": "Each floor is only as tall as a figure needs; the house is often small beside its yard of props.",
+   "scale": "Doors and rooms fit figures.",
+   "appears": "Furniture, balcony, one shape that names the character (cone roof, cat ears).",
+   "absent": "Back wall in most; stairs, real roof structure.",
+   "direction": "Open one side, fit furniture for figures, give the roof one shape that names the owner, and add side props.",
+   "usual": "2 to 3 figures, mostly side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A full house for figures with pitched roof, or a modern villa with a flat roof, in a yard with a car, pets or figures.",
+   "proportions": "Two or three floors; one feature is exaggerated: balloons, a leaning tower, big roof windows.",
+   "scale": "Figures walk through the door.",
+   "appears": "Porch, balcony, garden furniture; on a pitched roof roof windows and tile texture; on a villa a pool.",
+   "absent": "Wall thickness, gutters, pipes, cellar, hidden rooms.",
+   "direction": "Build two floors with porch and balcony, pick one feature to exaggerate, and put a car or pets in the yard. Give access by an open back, a hinged wall or a roof that lifts off.",
+   "usual": "2 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A detailed cottage, cabin or manor front with its own yard, three to nine figures, a vehicle or animals.",
+   "proportions": "On a cottage the roof is steep and tall, often as tall as the walls, and walls look short; a manor has four tall storeys and narrow spires.",
+   "scale": "Figures stand at door and windows.",
+   "appears": "Thatch, snow or slate roof texture, timber frames, porch, wreaths, vines, outbuildings. On a manor: slate spires, stone window frames, a colonnade, a gate.",
+   "absent": "Most rooms inside; wall thickness, wiring, hidden rooms.",
+   "direction": "On a cottage or cabin give the roof a texture and make it tall (on a mansion or manor the wide front of window rows leads and the roof stays secondary), frame windows with timber or stone, and add a porch, plants and a side build.",
+   "usual": "4 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A family house with a tiled roof, bay windows, a garage with a car and a lawn, with seven figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A display model of one place with a story: a trailer snack bar, a mushroom house, and a long red replica of a real house.",
+   "proportions": "Shapes bend into the idea: a rounded trailer, a mushroom cap; the replica is long and low.",
+   "scale": "Figures about a door tall.",
+   "appears": "Plants, small props, animals, rows of windows.",
+   "direction": "Pick one idea for the house shape, add many small natural parts and a story prop, and keep the front clear.",
+   "usual": "1 figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A display house in a landscape with three or four figures: a cabin, a stilt house, a manor.",
+   "proportions": "The roof or facade is stretched tall; the real house would be plainer.",
+   "scale": "Figures stand by door and deck.",
+   "appears": "Roof texture, vines, stained glass, boats and carts, water and rocks.",
+   "absent": "Wall thickness, pipes, cellar, hidden rooms.",
+   "direction": "Build one dominant roof or facade, give it a rich texture, and set it in a landscape with trees, water and a boat or cart. Close all four sides, with the inside reachable by a hinged wall or a roof that lifts off.",
+   "usual": "3 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "what_it_is": "A large display facade true to a known place: a film house, a row of Venetian houses, a haunted house.",
+   "proportions": "Wide fronts with rows of windows and a tall roof.",
+   "scale": "Figures at door level.",
+   "appears": "Window rows, brick and trim, balconies, vehicles and side scenes.",
+   "absent": "Wall thickness, pipes, cellar, hidden rooms.",
+   "direction": "Copy the front facade window by window, keep the roof tall, and add the vehicle or scene that names the place. Close all four sides, with the inside reachable by a hinged wall or a roof that lifts off.",
+   "usual": "6 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A tiny house of a few parts: a rounded yellow house, a dome hut, a kennel with a seesaw.",
+   "proportions": "The roof takes half or more of the height; walls are small blocks.",
+   "scale": "No figures.",
+   "appears": "One roof shape, one colour block, one flower or chimney.",
+   "absent": "Windows with frames, interior, fence, garden.",
+   "direction": "Build a plain block with one big roof in a strong colour and add one detail near the door.",
+   "usual": "no figure, sometimes side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A closed cottage, cabin or kennel, with plain walls and a large roof, on a small base or none.",
+   "proportions": "The roof covers most of the top and the chimney is tall and thick; about as wide as tall.",
+   "scale": "No figures.",
+   "appears": "Door, window, chimney, shutters, a green base.",
+   "absent": "Interior, gutters, steps, most of the fence.",
+   "direction": "Build a closed shell with a large roof, a tall chimney, one door and one window, and a green base if there is a base.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A full small house built to look at: a two-storey red and white villa, a Moroccan townhouse, a carrot house.",
+   "proportions": "Two storeys, tall and narrow; the roof is plain, flat or odd.",
+   "scale": "No figures.",
+   "appears": "Window frames, shutters, fence, plants, patterns in the walls, a mailbox.",
+   "absent": "Interiors.",
+   "direction": "Build one two-storey block with a clear style, trim its windows, and add a fence, plants and one wall pattern.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A bright small house with blue roof, a car, a dog and a tree, beside a pile of loose bricks."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Five small coloured houses; a hotel sign and a kiosk; each a simple stack beside loose bricks."
+  },
+  {
+   "kind": "k5",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A brick mansion with columns, a dome and a lawn, with ten figures."
+  }
+ ],
+ "direction": [
+  "On a cottage, cabin or small house, make the roof the biggest shape and give it a colour apart from the walls. A lifelike display house keeps the real roof.",
+  "Put one door and at least one window on the front facade, big enough to read.",
+  "For a playset, size doors and rooms for a figure and give access: an open side or back, a hinged wall or a roof that lifts off.",
+  "Hint the real material in the surface: roof tiles, thatch, stone, logs, snow.",
+  "Except for a mansion, set the house on a base with a fence, plants or a path, and add one animal or vehicle.",
+  "On a playset or character house, use big leaf and flower parts for plants on walls and roofs.",
+  "For a small model without figures under 150 parts, build a closed shell with a few big roof slopes and no inside."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not give the house a flat boxy top where the real house has a pitched roof."
+  },
+  {
+   "id": "x2",
+   "text": "Do not build rooms inside a small model; make a closed shell.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Models for figures size doors and windows for a figure, not for the real house.",
+  "Display models add many small natural parts: vines, leaves, flowers.",
+  "Large playsets become castle-like manors with towers, spires and many rows of framed windows.",
+  "Character houses carry one signature gimmick: a slide, a roller coaster, a giant sign, a fountain.",
+  "Modern villas use large transparent glass walls that show the rooms from the front.",
+  "Large sets line up many figures in front of a flat facade rather than in a yard.",
+  "Mini-doll houses share the figure-sizing logic with minifigure houses."
+ ]
+}

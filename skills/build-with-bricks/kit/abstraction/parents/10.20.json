@@ -1,0 +1,157 @@
+{
+ "ref": "10.20",
+ "name": "Space",
+ "children": [
+  "10.20.10",
+  "10.20.20",
+  "10.20.30",
+  "10.20.40"
+ ],
+ "covers": "Real and fictional spacecraft: spaceships, starfighters and capital ships; launch rockets, shuttles and the Apollo lander; Mars and moon rovers; satellites, lunar stations, the ISS, Hubble and the Death Star; playsets, small, display and Technic models.",
+ "shared": [
+  {
+   "text": "The real craft's engineering gives way to a few big shapes kept at every size: hull outline and canopy, pointed nose and fins, panel wings and dish.",
+   "children": [
+    "10.20.10",
+    "10.20.20",
+    "10.20.40"
+   ]
+  },
+  {
+   "text": "On playsets and small models, features that are small on the real craft are made large so the shape reads: canopy, engines and guns, fins, tail and lander footpads.",
+   "children": [
+    "10.20.10",
+    "10.20.20"
+   ]
+  },
+  {
+   "text": "Real interiors, panel lines, tiles and many small modules are dropped or merged: a solid hull, a plain body, a few smooth cylinders.",
+   "children": [
+    "10.20.10",
+    "10.20.20",
+    "10.20.40"
+   ]
+  },
+  {
+   "text": "Playsets make room for minifigures the real craft lacks or cannot fit: widened cockpits, a cab on an uncrewed rover, station cabins, crew beside.",
+   "children": [
+    "10.20.10",
+    "10.20.20",
+    "10.20.30",
+    "10.20.40"
+   ]
+  },
+  {
+   "text": "Beside figures the craft is far below true scale: a shuttle a few figures long, a satellite the astronaut's size, a tiny Star Destroyer.",
+   "children": [
+    "10.20.10",
+    "10.20.20",
+    "10.20.40"
+   ]
+  },
+  {
+   "text": "Colour keeps the real craft's main colour, often white, and reduces the rest to one or two bold accents.",
+   "children": [
+    "10.20.10",
+    "10.20.20",
+    "10.20.30",
+    "10.20.40"
+   ]
+  },
+  {
+   "text": "Display models of named craft keep the real layout and slenderness, cover more studs, and often stand on a stand or base with a plaque.",
+   "children": [
+    "10.20.10",
+    "10.20.20",
+    "10.20.40"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "How figures are fitted",
+   "text": "Ships widen the cockpit to hold a figure. Rockets and shuttles shrink the craft below figure scale. Rovers add a cab the real one lacks. Small satellites shrink to astronaut size."
+  },
+  {
+   "axis": "What carries the read",
+   "text": "Ships: outline and one clear canopy. Rockets: pointed nose, fins and stacked colour bands. Rovers: big visible wheels and a raised arm. Stations: panel wings, dish and white cylinders. Death Star: a grey ball with a band."
+  },
+  {
+   "axis": "Technic share",
+   "text": "Technic is a main kind only for rovers: open beam frames, studs hidden, no figures. Ships and rockets show one Technic model each; stations none."
+  },
+  {
+   "axis": "Real or fictional subject",
+   "text": "Ships are mostly fictional. Rockets are mostly real NASA craft plus a comic rocket. Rovers mix real replicas with made-up playset rovers. Stations mix real satellites and the ISS with the Death Star."
+  }
+ ],
+ "route": [
+  {
+   "if": "Spaceship, starfighter, saucer, capital ship, Star Destroyer, Millennium Falcon",
+   "go": "10.20.10"
+  },
+  {
+   "if": "Space probe on a plaque, Technic cargo spaceship",
+   "go": "10.20.10"
+  },
+  {
+   "if": "Launch rocket, space shuttle, Saturn V, comic moon rocket",
+   "go": "10.20.20"
+  },
+  {
+   "if": "Apollo lunar lander",
+   "go": "10.20.20"
+  },
+  {
+   "if": "Mars or moon rover, Perseverance, Curiosity, Apollo moon buggy, crane rover",
+   "go": "10.20.30"
+  },
+  {
+   "if": "Satellite, lunar or orbital station, ISS, Hubble",
+   "go": "10.20.40"
+  },
+  {
+   "if": "Death Star",
+   "go": "10.20.40"
+  },
+  {
+   "if": "Walker on legs (AT-AT, AT-ST)",
+   "go": "10.70.30"
+  },
+  {
+   "if": "Landspeeder, snowspeeder, podracer or speeder bike",
+   "go": "10.70.10"
+  },
+  {
+   "if": "Robot or mech: not a space craft, its own branch",
+   "go": "70"
+  },
+  {
+   "if": "Space base on the ground",
+   "go": "20.80.50"
+  }
+ ],
+ "kinds_common": "The minifigure playset is in all four: a craft with figures and side builds or a scene. Small no-figure models (ships, rockets) are outline and oversized features only. Display models of named craft (ships, rockets, stations) keep the real layout on a stand or base. Technic beam models are mainly rovers.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A whole craft alone or beside one astronaut, mostly too small to enclose a figure (a tiny open rover seats one): the outline, one canopy, window or dish, oversized fins or guns, no interior or markings."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A playset craft for one to three figures, with a canopy, cab or seats, wings or big wheels, and usually one small side build or scene item."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A large craft that keeps the original's outline and proportions, with panel detail or printed marks, often on a stand or base; interior still left out."
+  }
+ ],
+ "direction": [
+  "Build the craft's few big shapes first (outline, nose and fins, wings, dish) and keep them at every size.",
+  "Use the real craft's main colour and one or two bold accents.",
+  "Under 150 parts keep the body solid and plain, and enlarge the features that name the craft.",
+  "For a minifigure playset, make room for figures, keep the craft below true scale, and add crew or a small side build.",
+  "For a display model, keep the real proportions, add panel detail or printed marks, and use a stand or base.",
+  "Leave out interiors and fine surface detail; let a few large shapes stand for many small ones."
+ ]
+}

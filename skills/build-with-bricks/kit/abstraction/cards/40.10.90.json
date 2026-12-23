@@ -1,0 +1,151 @@
+{
+ "ref": "40.10.90",
+ "name": "Horses and ponies",
+ "covers": "Built horses of two sorts: fantasy or machine horses (mecha, skeleton, winged) and natural-looking horses (a micro horse, a rearing display horse). Standing or walking, with or without a rider.",
+ "not_this_card": "A horse with a rider at minifigure size is a ready-made horse figure: spend the parts on saddle, jump, stable or cart, and build the horse only when it is armoured, mechanical, skeletal or winged.",
+ "stance": "A LEGO horse is a standing four-legged shape with a long neck and a shaped head. Under 150 parts it is built chunkier than the real animal and drops hair; the display horse has long slim legs and a small head. Fantasy versions keep that outline and add the theme feature.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Fantasy or machine horse",
+   "tell": "The order names a mecha, skeleton, winged or theme horse, often with a rider figure (an ordinary ridden horse is the ready-made horse figure, not a build).",
+   "differs": "Mostly keeps the horse outline but adds armour, wheels, wings or bone colours. Colours follow the theme, not a real horse."
+  },
+  {
+   "id": "k2",
+   "kind": "Micro horse",
+   "tell": "The order asks for a micro horse of about 40 parts, without a rider figure.",
+   "differs": "Big head and eye, stub legs, horse colours with mane and tail."
+  },
+  {
+   "id": "k3",
+   "kind": "Lifelike display horse",
+   "tell": "The order asks for a realistic or display horse, from about 400 parts, without a rider figure. A smaller one follows the same shape as far as the parts allow.",
+   "differs": "Smooth curved body, coat colour, white socks, arched neck, small base."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Four separate legs under a deep body, with a neck carrying the head forward and up. A machine horse may lose its legs."
+  },
+  {
+   "id": "c2",
+   "cue": "A saddle or a seat on the back, where a rider sits or would sit.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ],
+    "sizes": [
+     "under 50",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "On a natural horse the head is the most shaped part: a long wedge face, an eye and ears."
+  },
+  {
+   "id": "c4",
+   "cue": "Colour carries the type: tan, brown or white for natural horses; theme colours for fantasy ones."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A horse is slender and long-legged, with a head small for its body.",
+   "lego": "Under 150 parts the body is a deep block, legs are short and thick and the head large; a display horse has long slim legs and a small head. (mostly)"
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A horse has a flowing mane and a long tail of hair.",
+   "lego": "Under 150 parts, mane and tail are left off or become one solid wedge or a few stepped plates; a display horse builds them in overlapping curved parts."
+  },
+  {
+   "id": "d3",
+   "aspect": "pose",
+   "reality": "Horses walk, gallop and rear.",
+   "lego": "Most models stand still on four legs. A large display model can rear or walk with one leg lifted."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A horse carries nothing but tack.",
+   "lego": "The fantasy kind adds armour, cannons, wheels, wings or a horn to the horse shape.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole animal, seen from the side. Small models stand alone. Models with figures add a rider and side builds. The display horse stands on a small base with a jump, or on grass with flowers.",
+ "surface_colour": "Studs are mostly in view on small models and covered on the larger ones. Three to five main colours. Natural horses use real coat colours; fantasy ones use theme colours. Print often carries the face and eye on small ones; on a large natural one the eye is a round dark part.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A micro mecha horse; a skeleton horse with a rider figure. Both are blocky."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A motor horse on wheels, a vehicle with a horse head, beside a knight."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A large mecha horse; a winged flying horse; each much bigger than its rider figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A micro horse in white and brown, standing, with a big eye and a solid mane."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A display horse rearing over a jump on a base, with a saddle and shaped head."
+  }
+ ],
+ "direction": [
+  "Under 150 parts, build the horse standing on four legs, with a deep body and a long neck that carries the head forward and up.",
+  "Spend the detail on the head: a wedge face, an eye and ears; on a large horse also on mane, tail and jointed legs.",
+  "Under 150 parts, make mane and tail solid, with short thick legs and a standing pose. On a display horse from about 400 parts, build mane and tail in overlapping curved parts, with long slim legs, a small head and a rearing pose or one foreleg lifted.",
+  "Keep the legs short and thick and the body deep in small models.",
+  "For a fantasy horse, keep the horse outline and add one theme feature: armour, wheels, wings or a horn.",
+  "Pick horse coat colours for a natural horse, theme colours for a fantasy one."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Under 150 parts, do not build a mane and tail from many small parts."
+  },
+  {
+   "id": "x2",
+   "text": "Do not make a fantasy horse rear or gallop; stand it on four legs.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Animal bodies are simplified into a few blocky masses; hooves and ears become one solid part each.",
+  "The face carries the character: eyes are small dark dots or print, kept large on small models.",
+  "A large natural horse (500 to 999 parts) has long slim jointed, posable legs with white socks and hooves.",
+  "At that size mane and tail are many layered curved plates in a lighter tone, flowing.",
+  "Body built from curved slopes with studs covered; eye is a round dark part, not print.",
+  "A machine horse may lose its legs entirely and become a hover vehicle with a horse hint."
+ ]
+}

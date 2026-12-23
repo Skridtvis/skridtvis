@@ -1,0 +1,306 @@
+{
+ "ref": "10.10.10",
+ "name": "Race cars, karts and dragsters",
+ "covers": "Built models of road racing vehicles: go-karts, open-wheel and sports racers, rally cars, dragsters, Technic racers, and cartoon or game karts and race cars. Real and invented cars both appear.",
+ "stance": "A small LEGO racer other than a dragster is a short, wide wedge on very large wheels; large display racers keep near the real shape and wheel size. It reads as a racer through a rear wing, a low nose and bold colour blocks; a kart is a flat open tub without a wing. Technic ones show frame and engine. Playsets add a driver and extras.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small racer, no minifigure",
+   "tell": "Mostly under 150 parts, one car, no minifigure, studs in view: promotional, Creator or Racers pack.",
+   "differs": "Shrunk to a wedge with a wing, big wheels and a seat or canopy; a kart is a flat tub without a wing. No extras around it, no mechanics."
+  },
+  {
+   "id": "k2",
+   "kind": "Minifigure-scale racer or playset",
+   "tell": "Made for minifigures: a driver with a rival car, a pit crew or other extras, or a dragster. One named real car with one driver and nothing beside it: 10.10.20 k5. A large named racer for the shelf: k5.",
+   "differs": "Sized for a driver figure. Adds extras around the car; a dragster may come with its driver alone. Named real cars get true shaping and prints from about 150 parts."
+  },
+  {
+   "id": "k3",
+   "kind": "Beam-built Technic racer",
+   "tell": "Technic or Racers line, steering or pull-back, frame, engine or suspension visible, from about 140 parts up to 1,700.",
+   "differs": "Beam-built only: open frame with panels on it. The mechanics are the detail. Bodywork grows with the part count."
+  },
+  {
+   "id": "k4",
+   "kind": "Cartoon or game character vehicle",
+   "tell": "A named film or game character: Lightning McQueen, or a Mario Kart driver with a kart.",
+   "differs": "Has a face or a huge driver character. The shape follows the screen design, not a real car."
+  },
+  {
+   "id": "k5",
+   "kind": "Large brick-built race car for display",
+   "tell": "A named real racer, about 500 parts or more, not ordered as Technic.",
+   "differs": "Closed body in near true length and wheel size, wings in layers, livery in prints; no frame or engine on show; a driver figure beside it at most."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Low body, short on small racers and long on large ones, with the wheels sitting out at the four corners, big against the body on small racers."
+  },
+  {
+   "id": "c2",
+   "cue": "Except on karts, a raised rear wing or spoiler, on a stand or flat across the tail."
+  },
+  {
+   "id": "c3",
+   "cue": "Two to four bold colour blocks, often with a number, stripe or logo print."
+  },
+  {
+   "id": "c4",
+   "cue": "A low nose or wide front lip, reaching past the front wheels.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Frame, engine and suspension left open, with panels only on nose and sides; a closed body still shows the suspension arms.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Racers are long and low, about two to three times longer than wide.",
+   "lego": "Small racers, dragsters and long sports racers apart, are short and wide, nearer a box with a wedge top, and tall for their length.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Wheels fill about a third of the body height.",
+   "lego": "Wheels and tyres fill half the body height or more, and stand outside the body.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Cockpit with seat, mirrors, door seams, separate lights and panel gaps.",
+   "lego": "One seat or a clear canopy; mirrors, door seams and lights are left out or printed.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A racing car sits alone on the track.",
+   "lego": "Extras often come with it: a rival car, pit crew, tools, spare wheels, cones, a flag or weapons. A dragster comes with its driver alone.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "A vehicle has no face and a driver hides inside it.",
+   "lego": "The car gets eyes and a smile, or a huge driver character sits on top of a small kart.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole car, seen from the front three-quarter. Mostly alone. Playsets add figures and extras beside it; a few (pit stop, rally gantry, podium) are scenes with side builds. Mario Kart models sit on a tilting stand.",
+ "surface_colour": "Studs show on top of small kits; Technic has none. Two to four main colours in large blocks. Named real cars copy the real paint. Prints and stickers carry numbers, sponsors, flames and stripes.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A wedge body on four big wheels, with a wing or a front lip. Karts are a flat tub with a steering bar.",
+   "proportions": "Shorter and wider than the real car; wheels as tall as the body.",
+   "scale": "Too small for a seated minifigure.",
+   "appears": "One wing, one front lip, two colour blocks.",
+   "absent": "Cockpit detail, lights, mirrors, engine.",
+   "direction": "Build one wedge, four big wheels, one wing or lip, two colours. For a kart build a flat tub with a seat and a steering bar, no wing. Add nothing else.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A wedge racer with a canopy or seat, a wing and a front splitter. A few add a hood scoop or exhausts.",
+   "proportions": "Longer and lower than under 50 parts, still wider than the real car; wheels still very large.",
+   "scale": "Too small for a seated minifigure.",
+   "appears": "Canopy, wing, number or stripe print; sometimes a hood scoop.",
+   "absent": "Interior, mirrors, door seams, suspension.",
+   "direction": "Add a canopy, a layered wing and a print or stripe. Keep the body to a few large wedge blocks.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A go-kart with a driver figure; a burger-shaped fantasy soapbox racer with a driver."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A car with an open or canopy cockpit for one minifigure, plus an extra: a second car, a bike or a weapon.",
+   "proportions": "Wider and taller than the real car to take the figure; wheels huge.",
+   "scale": "Takes one minifigure.",
+   "appears": "Spikes, weapons, a rival vehicle, a hood scoop.",
+   "absent": "True real-car shape, interior, mirrors.",
+   "direction": "Size the cockpit to a minifigure, then add one themed extra beside the car.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A car with a seat for a driver. Named real cars get true shaping and prints; invented ones add weapons or a second vehicle.",
+   "proportions": "Close to the real car for named cars; invented ones are taller and wider.",
+   "scale": "Seat for one minifigure.",
+   "appears": "Headlights, grille, wheel arches, side prints, pit crew or a rival car.",
+   "absent": "Interior beyond seats, mirrors on most, engine.",
+   "direction": "Shape the body to the named car first, then give the driver seat and the setting extras.",
+   "usual": "4 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "An F1 car and a road car in one set with two drivers."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A Technic go-kart with open frame, seat and steering wheel."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A beam frame with panels and big tyres, with pull-back or steering: dragsters and off-road racers. An order for a monster truck goes to 10.10.70.",
+   "proportions": "Taller and chunkier than real; wheels huge on the off-road ones, long and thin in the dragster.",
+   "scale": "No figure; sized as a toy.",
+   "appears": "Printed stickers, flames, roll cage, engine block.",
+   "absent": "Closed body shell, interior, lights as detail.",
+   "direction": "Show frame, engine and tyres; cover only the nose and sides with panels.",
+   "usual": "no figure, mostly side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "A half-closed body of panels over a visible engine and frame: a drag racer, a GT car, a street racer. A closed brick-built F1 body with studs is the large display kind (k5), not this one.",
+   "proportions": "Near the real car in length and width; rides higher; wheels slightly big.",
+   "scale": "No figure.",
+   "appears": "Engine with exhausts, sponsor prints, rear wing; roll cage and headlights on road cars, not on an F1.",
+   "absent": "Full interior, door detail.",
+   "direction": "For a beam-built car, panel the body in the real car's shape but leave the engine and frame cut open; a brick-built display car stays closed.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A faithful model of a named F1, Le Mans or GT car, with panels, a visible engine and detailed wings.",
+   "proportions": "Near the real car in length, width and height; wheels near true size.",
+   "scale": "Display model, no figure.",
+   "appears": "Sponsor prints, multi-part wings, headlights, suspension arms, seat and wheel.",
+   "absent": "Full interior, small lights and mirrors on most.",
+   "direction": "Copy the real wing and nose layout, keep suspension and engine visible, and carry the sponsor look in prints.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A cartoon race car with eyes on the windscreen and a smile across the bumper."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Wario and King Boo in karts, with cones and a shell on the floor."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A huge driver character, Mario in one and Luigi in the other, seated in a kart on a tilting stand."
+  },
+  {
+   "kind": "k5",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A Williams F1 car with a closed body, F1 wings and sponsor prints, and a driver figure beside it."
+  }
+ ],
+ "direction": [
+  "For racers under about 500 parts, other than dragsters and karts, make a short, wide, low wedge with big wheels at the four corners, bigger against the body than on the real car. From there up go nearer the real length and wheel size.",
+  "Except for karts, add a rear wing, raised on a stand or flat across the tail, and a low front lip or nose. For a kart: a flat open tub, one seat, a steering wheel, a wide front bumper and an engine behind or beside the seat; no wing, no canopy.",
+  "Block the colour in two to four large patches and add a number, stripe or logo.",
+  "For a beam-built Technic racer (not a brick-built display car), leave the frame and engine open and cover only the nose and sides.",
+  "Under 150 parts leave out mirrors, door lines and lights. Keep one seat or a clear canopy.",
+  "For a minifigure model, size the cockpit to the figure and add one extra: a rival car, tool or crew. A dragster needs no extra.",
+  "For a cartoon or game character, give the vehicle a face or seat a huge character in it.",
+  "For a dragster, build a long, thin nose with two small wheels, two huge rear wheels, the engine standing open behind or before the driver, and a high rear wing."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not keep real wheel size: small wheels tucked under the body look wrong in small and Technic racers (a dragster's two small front wheels are the exception).",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not add mirrors, door seams or separate lights to a small racer.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Wheels are the first part LEGO enlarges on any wheeled vehicle.",
+  "Prints and stickers carry brand names, numbers and fine detail that the shape cannot.",
+  "Small cars without figures can stand on a track base with gantry, barriers and flags.",
+  "Large F1 replicas are brick-built with studs on top, not beam-built Technic.",
+  "Dragsters are long and thin with tiny front wheels and huge rear wheels, not short wide wedges.",
+  "A named real car can be nearly one colour, red, with prints carrying all the variety."
+ ]
+}

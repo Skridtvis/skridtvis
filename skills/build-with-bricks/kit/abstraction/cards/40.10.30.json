@@ -1,0 +1,216 @@
+{
+ "ref": "40.10.30",
+ "name": "Farm animals",
+ "covers": "Chickens, chicks, ducks, turkeys, sheep and lambs, pigs, a bull and an ox, a mooshroom cow and a pixel chicken.",
+ "not_this_card": "Moulded animals, animal-costume minifigures and animal houses (sheds, henhouses) are not this card.",
+ "stance": "The model is a plump toy of the animal, not a copy. The eye is enlarged, the head too on chicks and cute ducks; the body is a few boxes and slopes, legs are stubs or gone. One bright colour per species and a contrasting beak or snout say what it is.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small stand-alone animal model",
+   "tell": "An order for one animal, bird or mammal, with no figures and no game: Easter, Thanksgiving or store gift style, about 6 to 200 parts, a few up to 720.",
+   "differs": "Plump, rounded cartoon proportions, large eye, a large head on chicks and cute ducks, one species colour, a contrasting beak or snout. Sometimes a small base or flowers."
+  },
+  {
+   "id": "k2",
+   "kind": "Pixel game animal (Minecraft)",
+   "tell": "The order names Minecraft or pixel, blocky game style, or a mob such as mooshroom, baby pig or chicken jockey.",
+   "differs": "Cube body and square head follow the game design, with a pixel face. Often shown with game figures or other mobs. Not plump or rounded."
+  },
+  {
+   "id": "k3",
+   "kind": "Wooden duck pull toy on wheels",
+   "tell": "The order says wooden duck, toy duck, pull toy or duck on wheels. Duck in bold primary colours, from 19 to 620 parts.",
+   "differs": "Wheels replace legs. Body is bold colour blocks. Head is a round disc with one huge eye, or a hood with a long beak."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A beak or snout in a contrasting colour that sticks out of the head; a pig's snout may be body pink with dark nostrils."
+  },
+  {
+   "id": "c2",
+   "cue": "One strong colour for the species: yellow chicks and ducks, white sheep and hens, pink pigs, brown bulls and turkeys."
+  },
+  {
+   "id": "c3",
+   "cue": "A big round eye or a pair of eyes, with a white ring and a dark centre; pixel animals and some pigs have square eyes of white and black."
+  },
+  {
+   "id": "c4",
+   "cue": "Birds show wings or tail as flat angled plates or wedges held out from the body.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A bird or lamb head is small against its body.",
+   "lego": "On chicks and cute ducks the head is as big as the body. Hens, turkeys, sheep, pigs, cows and bulls have a box or rounded body with a head a quarter to a half of its size.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "Chickens, turkeys, sheep and ducks stand on visible, longer legs.",
+   "lego": "Legs are short stubs, one flat plate for feet, or left out and replaced by a base or wheels.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "The eye is a small dot.",
+   "lego": "The eye is a large round part, a third of the head or more.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "proportions",
+   "reality": "The body is a long rounded oval.",
+   "lego": "The body is a block or stack of boxes mostly about as high as long, with slopes for the curve."
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A duck has legs and feet.",
+   "lego": "A pull-toy duck has wheels instead of legs, on a flat base.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole animal, seen from the side or three-quarter front. Mostly alone. Some sit on a small base or have flowers, eggs or a tree beside it. Minecraft models are in a scene with game figures or other mobs.",
+ "surface_colour": "Studs are in view on the back and top in most models; wooden ducks cover them with tiles. Two to six main colours, mostly. Colours are the species colour made bolder, not the real hide. The eye is printed or round.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A tiny animal made of 6 to 46 parts: head, body, beak or snout, stub legs, often an eye.",
+   "proportions": "Head about as big as the body on chicks; on pigs, hens, sheep and ox a quarter to a half of its size, on a short body block or a longer box with stubs.",
+   "scale": "Far smaller than a minifigure.",
+   "appears": "Colour blocks for face and body; around 30 parts add a printed eye, a wing flap, a tail slope.",
+   "absent": "Wool, feathers, hooves, ears of birds, real neck. Legs are stubs or missing.",
+   "direction": "Build a head, a body block, a beak or snout in a contrast colour, and stub legs. Use one colour for the species.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A fuller bird or mammal of 54 to 125 parts: head with eyes, shaped body, wings or tail, feet. Often a group.",
+   "proportions": "Head still large on chicks and cute ducks. Wings and tail are flat angled plates. Bodies are stacked slopes, rounder than at under 50.",
+   "scale": "Smaller than a minifigure.",
+   "appears": "Fan of tail plates, a hat or accessory, chicks beside a hen, a base plate or tree.",
+   "absent": "Feather and wool texture, real leg length, toes. Faces stay simple.",
+   "direction": "Make a rounded body with wings and tail as angled plates. Add one or two extras such as chicks or a hat. Keep legs short.",
+   "usual": "no figure, sometimes side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A large chick in an egg shell, 204 parts."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A pixel sheep; a pixel mooshroom with a figure beside it."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A large cube pig, a pixel piglet with other mobs and cake, and a chicken ridden by a zombie. Square heads, cube bodies, pixel faces.",
+   "proportions": "Body and head are boxes. Chicken has tall thin legs, pig has four thick posable legs. Head is as wide as the body.",
+   "scale": "Mostly larger than a minifigure.",
+   "appears": "Posable legs and wings, a face made of coloured squares, a rider or a second mob.",
+   "absent": "Real animal curves, wool and fur texture, tail.",
+   "direction": "Build the head and body as boxes with a pixel face and posable legs. Match the game colours and add the mob's marking.",
+   "usual": "no figure, mostly side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small duck on wheels, 19 and 46 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A 91-part duck pull toy with a black inside."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A 621-part wooden duck on a wheeled base with a pull string."
+  }
+ ],
+ "direction": [
+  "Give the head a contrasting beak or snout and a big round eye first. This is what makes it read as the species. A pig can also read through pink, nostrils and ears.",
+  "On a plump toy animal, use one strong colour for the whole animal: yellow, white, pink or brown by species, not the real hide. The wooden duck has bold colour blocks, a pixel mob its game colours.",
+  "Chick or cute duck: head as big as the body. Hen, turkey, sheep, pig, cow or bull: a box or rounded body with a head a quarter to a half of its size.",
+  "For a bird, show wings and tail as flat angled plates held out from the body.",
+  "Keep legs to short stubs or one flat foot plate. At small sizes drop legs and sit the animal on a base.",
+  "For a wooden or toy duck, put it on wheels and a flat base. Use bold primary colour blocks and a round head disc or a hood with a beak.",
+  "For a Minecraft animal, build cubes with a pixel face and leave out real animal curves."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not give a farm animal long, realistic legs at under 150 parts. Use stubs or hide them.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a scene around a small animal. It stands alone or with one or two extras, such as chicks, flowers or eggs.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Official small animal models show the whole body from the side and stand alone on a table.",
+  "Eyes are big and round, and sit on the front of the head.",
+  "Large plump models exist: two chicks with a decorated egg at 318 parts, a sitting pig at 723 parts.",
+  "Pigs mark the snout by shape and dark nostrils in body pink, with square pixel eyes and big ears.",
+  "A 700-part pig can sit upright like a teddy, seen from the front, built in stepped bricks with studs everywhere.",
+  "Chicks stand upright on flat orange foot plates, wings on hinges, body taller than long.",
+  "A 76-part wooden duck can take about seven colours, not one species colour."
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "ref": "10.10.40",
+ "name": "Emergency vehicles",
+ "children": [
+  "10.10.40.10",
+  "10.10.40.20",
+  "10.10.40.30"
+ ],
+ "covers": "Police, fire and ambulance or rescue vehicles, mostly City, Juniors and Friends playsets: bikes, quads, cars, vans, trucks, police aircraft and boats, animal and beach rescue, plus Technic police and fire vehicles and display fire trucks.",
+ "shared": [
+  {
+   "text": "Unlike the real vehicle, the playset is sized for one or two figures, with an open seat or big clear windscreen so the driver shows.",
+   "children": [
+    "10.10.40.10",
+    "10.10.40.20",
+    "10.10.40.30"
+   ]
+  },
+  {
+   "text": "Roof lights stay as the main emergency sign, but the real many-lamp bar becomes one or two blocks or a short bar.",
+   "children": [
+    "10.10.40.10",
+    "10.10.40.20",
+    "10.10.40.30"
+   ]
+  },
+  {
+   "text": "One service mark (POLICE word, fire shield or number, rescue emblem) sits on side or bonnet; police and rescue print it far larger than real.",
+   "children": [
+    "10.10.40.10",
+    "10.10.40.20",
+    "10.10.40.30"
+   ]
+  },
+  {
+   "text": "The service colour is held fixed and bright: police colours even where real cars vary, a red fire body, a white ambulance with a coloured band.",
+   "children": [
+    "10.10.40.10",
+    "10.10.40.20",
+    "10.10.40.30"
+   ]
+  },
+  {
+   "text": "Under 150 parts doors, mirrors and interior are left out; small equipment such as pump panels is dropped and lamps and grille merge into a few blocks. What names the service stays: a tool, a stretcher, or a police truck's cell.",
+   "children": [
+    "10.10.40.10",
+    "10.10.40.20",
+    "10.10.40.30"
+   ]
+  },
+  {
+   "text": "Small models are mostly shorter and taller than the real vehicle, with fat tall wheels; a patrol car is long and low with wheels under arches; newer and larger trucks keep near real length.",
+   "children": [
+    "10.10.40.10",
+    "10.10.40.20",
+    "10.10.40.30"
+   ]
+  },
+  {
+   "text": "The box often adds what the real vehicle would meet: a crook's vehicle and loot, or flames, a trailer or villain.",
+   "children": [
+    "10.10.40.10",
+    "10.10.40.20"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Service colour",
+   "text": "Police: white with blue or dark blue. Fire: red with white, yellow or grey trim. Ambulance: white with a red, teal or aqua lower band, and Friends ones add pastels; beach, wildlife and animal rescue take one strong colour such as yellow or red."
+  },
+  {
+   "axis": "Range of kinds",
+   "text": "Police adds aircraft, a boat and small no-figure cars. Fire adds Technic and display trucks up to 2,499 parts. Ambulances are City and Friends playsets, sometimes Technic rescue trucks."
+  },
+  {
+   "axis": "Figure type",
+   "text": "Police and fire are built for minifigures. Ambulance splits: City for minifigures, Friends for mini-dolls with rounder noses and an animal."
+  },
+  {
+   "axis": "What the play centres on",
+   "text": "Fire raises or aims a ladder, crane or nozzle from 150 parts. Police pairs the car with a crook's vehicle. Ambulance puts a loose stretcher or case beside it."
+  }
+ ],
+ "route": [
+  {
+   "if": "Police car, van, bike, chase, police helicopter, jet or boat",
+   "go": "10.10.40.10"
+  },
+  {
+   "if": "Fire engine, ladder or crane truck, airport crash tender, fire command truck",
+   "go": "10.10.40.20"
+  },
+  {
+   "if": "Technic or display fire truck",
+   "go": "10.10.40.20"
+  },
+  {
+   "if": "Ambulance, air ambulance, rescue ATV, beach or animal rescue",
+   "go": "10.10.40.30"
+  },
+  {
+   "if": "Friends rescue vehicle for mini-dolls",
+   "go": "10.10.40.30"
+  }
+ ],
+ "kinds_common": "The minifigure playset dominates all three: a vehicle for one or two figures, crew beside it, often a prop or second model. Technic versions, police and fire, are open beam frames with no figure. Small no-figure police cars and display fire trucks stand alone. Friends mini-doll vehicles appear only under ambulances.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A one-seat open vehicle, bike, quad, buggy or small car, with one figure riding, in the service colour with a light block and a mark; no closed cab."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "A short car, van or small truck with a closed cab and clear windscreen for one or two figures, a roof light, the mark, and one tool or loose prop."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A larger vehicle with about three figures and a second model or prop; fire trucks carry a ladder, crane or nozzle; trucks run near real length."
+  }
+ ],
+ "direction": [
+  "For a playset, size the cab or seat for a minifigure and keep the driver in view through an open seat or big clear windscreen.",
+  "Paint the body in the service colour and put one large service mark on the side or bonnet.",
+  "Put roof lights on as one or two blocks or a short bar; a vintage display fire engine has none.",
+  "Under 150 parts leave out doors, mirrors and interior. Always keep what names the service: ladder, crane or water cannon for fire, stretcher for an ambulance; a police truck keeps its cell or command room.",
+  "Under 150 parts build short and tall with fat wheels, but a patrol car long and low with wheels under arches; let larger trucks run near real length.",
+  "For Technic or display models, drop the figure and show the vehicle alone."
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "ref": "10.50",
+ "name": "Water",
+ "children": [
+  "10.50.10",
+  "10.50.20",
+  "10.50.30",
+  "10.50.40"
+ ],
+ "covers": "Watercraft: motor and sailing boats, jet skis, rafts, hovercraft; yachts, ferries, container ships, liners, steamboats; pirate ships, galleons and fantasy sailing ships; crewed and mini submarines. Playsets, Technic, tiny and display models.",
+ "shared": [
+  {
+   "text": "Unlike the real craft, the playset hull is shorter and broader, with an open deck, cockpit or seat sized for minifigures; a small working boat (10.50.10) stays long and evenly proportioned, a working ship (10.50.20) is shortened.",
+   "children": [
+    "10.50.10",
+    "10.50.20",
+    "10.50.30",
+    "10.50.40"
+   ]
+  },
+  {
+   "text": "On playsets and small models the one feature that names the craft (sail, mast, bridge, crane, beast head or clear dome) is oversized against the hull, except on a small working boat.",
+   "children": [
+    "10.50.10",
+    "10.50.20",
+    "10.50.30",
+    "10.50.40"
+   ]
+  },
+  {
+   "text": "Real rigging, rails and below-deck rooms are cut away: playsets keep a bare mast or a few rope lines and no interior.",
+   "children": [
+    "10.50.10",
+    "10.50.20",
+    "10.50.30"
+   ]
+  },
+  {
+   "text": "Where a real craft sits alone on the water, playsets often add a side build: rocks, island, dock, wreck, second boat or sea creature.",
+   "children": [
+    "10.50.10",
+    "10.50.20",
+    "10.50.30",
+    "10.50.40"
+   ]
+  },
+  {
+   "text": "Fun and fantasy playsets take theme colours, working boats and ships one strong role colour with a name; display models keep the real livery or wood and white sails.",
+   "children": [
+    "10.50.10",
+    "10.50.20",
+    "10.50.30"
+   ]
+  },
+  {
+   "text": "Display models of a named craft keep far more of the real thing: a longer hull, finer detail, more lines, no play extras.",
+   "children": [
+    "10.50.10",
+    "10.50.20",
+    "10.50.30"
+   ]
+  },
+  {
+   "text": "Technic craft drop the smooth real hull for an open beam frame under printed panels, with no figure.",
+   "children": [
+    "10.50.10",
+    "10.50.20"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What carries the look",
+   "text": "Boats read by the hull and one active part. Ships read by the deckhouse, bridge or funnels. Sailing ships read by masts and sails first. Submarines read by the big clear dome."
+  },
+  {
+   "axis": "Display models in the family",
+   "text": "Ships carry the most display models (container ships, liner, steamboat) on stands. Sailing ships have display galleons from 2,500 parts. Boats and submarines have only one or two."
+  },
+  {
+   "axis": "Theme invention on the hull",
+   "text": "Sailing ships and fantasy ships add beast heads, skull or dragon sails. Large fantasy subs may now and then take an animal shape. Boats and real working ships stay plain."
+  },
+  {
+   "axis": "Smallest size held",
+   "text": "Boats, tiny sailing ships and mini subs go under 50 parts. Ships start near 150 parts and run to over 2,500."
+  }
+ ],
+ "route": [
+  {
+   "if": "Motor boat, jet skis, raft, canoe, small sailboat, hovercraft, fishing or rescue boat",
+   "go": "10.50.10"
+  },
+  {
+   "if": "Yacht, ferry, container ship, liner, research or ice ship, steamboat",
+   "go": "10.50.20"
+  },
+  {
+   "if": "Technic racing yacht",
+   "go": "10.50.20"
+  },
+  {
+   "if": "Pirate ship, galleon, frigate, longship or fantasy ship with masts and sails, flying ones too",
+   "go": "10.50.30"
+  },
+  {
+   "if": "Submarine, mini sub, underwater research or rescue craft",
+   "go": "10.50.40"
+  }
+ ],
+ "kinds_common": "The minifigure playset dominates: a craft with an open deck or seat for figures, often a side build. Display models of one named craft keep the long hull and real colours, usually on a stand. Technic models are beam frames with panels and no figure. Tiny models without figures are a hull and one shape.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A tiny wedge or stubby hull with one oversized feature: a sail, paddle, flat sail plates on masts, or a dome and claw. No cabin, rigging or crew space."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A playset craft for two or three figures: a hull with a cabin, tower or seat under a dome, one large feature, and often a small side build or scene."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A large playset with an open deck for three to six or more figures, crew stations, a cabin or castle, the signature feature enlarged, and side builds."
+  }
+ ],
+ "direction": [
+  "First decide: figure playset, Technic, tiny model or display model of a named craft. They follow different rules.",
+  "For a playset, keep an open deck or seat for figures and make the hull shorter and broader than real; a small working boat (police, fire, coast guard, fishing) stays long, a working ship is shortened.",
+  "Pick the one feature that names the craft. On a playset or small model enlarge it against the hull; on a small working boat or a lifelike display model keep it in proportion.",
+  "Leave out rigging, rails and interior; a bare mast or a few rope lines is enough.",
+  "For a playset, colour by theme, or in one role colour with a printed name on a working boat or ship; for a display model, copy the real livery, keep the hull long, add no crew.",
+  "From 150 parts, a playset may carry a small side build such as rocks, a dock or a second boat."
+ ]
+}

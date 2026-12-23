@@ -1,0 +1,293 @@
+{
+ "ref": "10.10.60",
+ "name": "Service and delivery vehicles",
+ "covers": "Road service and delivery vehicles: tow and recovery trucks, snow ploughs and groomers, street sweepers, garbage trucks, tankers, delivery and moving trucks, food and ice-cream vans (a news van: 10.10.90), taxis.",
+ "stance": "The LEGO service vehicle is a short, tall, boxy truck or van with a big cab and chunky wheels; a taxi is a long low car. One oversized working part (blade, boom, hatch, tank, cargo box), or on a taxi the roof sign, and a bold role colour say the job. Detail is cut to a few flat blocks.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset for minifigures",
+   "tell": "Comes with minifigures and props; mostly City, Friends or licensed theme; vehicle sized for a figure to sit in or stand beside.",
+   "differs": "Has figures and accessories around it; the most common kind, from 14 to over 1,000 parts."
+  },
+  {
+   "id": "k2",
+   "kind": "Small brick-built vehicle, no figure",
+   "tell": "No figure in the set; about 30 to 125 parts; promotional, Creator or bag set.",
+   "differs": "Studs stay in view on the roof; one working part, or a taxi's roof sign; no scene, no props."
+  },
+  {
+   "id": "k3",
+   "kind": "Technic beam-built model",
+   "tell": "Technic theme; beams and pins; working crane, blade or steering; from about 140 parts up to 2,000.",
+   "differs": "Frame and pin holes show; the working arm really moves; larger models near real truck length with printed livery."
+  },
+  {
+   "id": "k4",
+   "kind": "Icons display model",
+   "tell": "Icons theme; 300 to 320 parts; adult display model with retro styling, figures and props.",
+   "differs": "Vintage styling and full livery; the vehicle is a showpiece with a small scene."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One big working part names the job: blade, brush, boom, serving hatch, tank, cargo box or roof sign."
+  },
+  {
+   "id": "c2",
+   "cue": "A bold body colour fits the role: yellow plough or taxi, orange tow truck (or black or blue with a red boom), bright van with a colour band."
+  },
+  {
+   "id": "c3",
+   "cue": "On trucks and vans, a glazed cab with a clear windscreen sits at the front; the body or equipment sits behind it."
+  },
+  {
+   "id": "c4",
+   "cue": "A print or sticker names the job: TAXI, POST, RECYCLE, 24-7, a logo or a menu board.",
+   "scope": {
+    "sizes": [
+     "50 to 149",
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Long, low and narrow, with a long bonnet or body.",
+   "lego": "Trucks and vans are short, tall and boxy, a big cab and a plain box body; a taxi stays long and low.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Wheels and windows are modest against the whole vehicle.",
+   "lego": "Wheels and cab glass are oversized and chunky.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Many small details: mirrors, handles, grille slats, panel lines.",
+   "lego": "Merged into a few flat coloured blocks and one grille.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Working gear is complex: hydraulics, pistons, linkages.",
+   "lego": "A fixed or simply hinged blade, arm, hatch or box.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "The vehicle is many times the size of a person.",
+   "lego": "Shrunk to suit minifigures: cab holds a figure, body holds crates or a counter.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "A vehicle is alone on the road.",
+   "lego": "Props and figures are added round it: crates, cones, bins, tables, pets, signs.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "aspect": "dropped",
+   "reality": "Smooth closed bodywork hides the frame and drive.",
+   "lego": "Beams and pin holes show in the surface; panels cover only the cab and body.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Almost always the whole vehicle, alone. Playsets and display models add figures and a few props beside it; a few sit on a flat base.",
+ "surface_colour": "Studs show on roofs and flat tops of small models and are hidden on bonnets and sides of larger ones. Two to six colours. A role colour covers the body: yellow, orange, red, white, also pink, blue or black. Print or stickers often carry logos, signs and menu boards.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A tiny figure-sized vehicle, 14 to 41 parts, built for one minifigure to ride or stand beside: a sweeper, a delivery bike, a shark boat.",
+   "proportions": "Short and squat; the figure is nearly as big as the vehicle.",
+   "scale": "One minifigure rides or stands beside it.",
+   "appears": "One working part (brush, delivery box, pizza) and the figure carrying the job.",
+   "absent": "Cab, doors, grille, signs; mostly wheels and a frame.",
+   "direction": "Build a seat or platform and the one working part; let the figure carry the job.",
+   "usual": "1 figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small truck or van, 64 to 122 parts, with cab, rear body, one or two figures and a few props.",
+   "proportions": "Short, tall and boxy against the real vehicle; cab and wheels oversized. The taxi is nearer real proportion.",
+   "scale": "Cab fits one minifigure; the rear body holds crates or a counter.",
+   "appears": "A sign or print naming the job, an open serving side on a food van, and props: crates, bins, tables, pets.",
+   "absent": "Interior fittings, most door handles and panel lines.",
+   "direction": "Build cab, windscreen and one big working part or serving side (on a taxi only the roof sign); add print and two or three props that tell the job.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A larger truck or van, 191 to 330 parts, with equipment, several figures and a scene of props; or a vintage taxi with one figure and street props.",
+   "proportions": "Nearer the real length (tanker, garbage truck) but still tall and boxy; cabs are large for the figures. A vintage taxi is low, with a long bonnet and flared fenders.",
+   "scale": "Cab and body sized for several minifigures.",
+   "appears": "Opening sides, dishes, tanks, fork arms, hoses, a hitched trailer, and props such as pumps, bins and gifts. A taxi has a grille, round headlamps and a roof light instead.",
+   "absent": "Engine, full interior and real running gear; equipment moves in simple steps if at all.",
+   "direction": "Give the vehicle its working equipment and one prop the job uses, such as a pump or a bin; keep role colour and print. On a taxi the roof light names the job.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A food truck with a pig on the roof, bikes and figures; a recovery truck with a long boom lifting a dump truck."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A yellow trailer truck with an opening side and printed art, with a forklift, pallets and figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny brick-built vehicle, 34 to 44 parts, no figure: plough truck, groomer, taxi, tow truck, ice-cream van with a giant cone.",
+   "proportions": "Trucks are short, tall and boxy, a large cab with the equipment at one end; a taxi stays long and low.",
+   "scale": "No figure comes with it.",
+   "appears": "What names the job: roof lights, a blade or hook, a taxi sign, a serving hatch with a cone; a clear windscreen.",
+   "absent": "Doors, mirrors, interior and print; sides are flat colour.",
+   "direction": "Build the one working part (on a taxi the roof sign) in a contrasting colour at the front or roof; keep studs on the roof; add no more detail.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small brick-built truck, van or taxi, 52 to 124 parts, no figure, with a front grille and a sign.",
+   "proportions": "Longer and lower than the under 50 models; bonnet, cab and body are separate masses.",
+   "scale": "No figure comes with it; the cab is small.",
+   "appears": "Grille, headlights, side windows, a roof sign or beacon, a hook or print.",
+   "absent": "Interior, mirrors, door lines; boom and body detail are simple.",
+   "direction": "Give it a grille and lights, a role sign on the roof or side, and, except on a taxi, one working part, fixed or hinged.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A mini tow truck with an orange open-frame cab, a red boom and large tyres."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A snow groomer on tracks with a glazed cab, front blade and rear tiller."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A large snow groomer with an open red cab; a white and green electric garbage truck with panelled body; a black pick-up tow truck with open cab and red rear wheel lift."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A big beam-built tow or service truck, 1,276 to 2,017 parts, with a working crane, many axles and a printed livery.",
+   "proportions": "Long, multi-axle, close to a real heavy truck; cab and boom are large.",
+   "scale": "No figure; far larger than a minifigure.",
+   "appears": "Crane with winch and hooks, outriggers, hoses, lights, and a printed livery.",
+   "absent": "Real cab interior and full engine; panels are thin shells.",
+   "direction": "Make the boom the centre of the model; keep panels thin over an open frame; add hoses and a printed livery.",
+   "usual": "no figure, no side builds, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A vintage moving truck with furniture; a retro food van with an awning; both with figures and props."
+  }
+ ],
+ "direction": [
+  "Pick the job first. Except for a taxi, build its one big working part clearly: blade, brush, boom, serving hatch, tank or cargo box.",
+  "Paint the body in a bold role colour and name the job with a sign, print or sticker from about 50 parts up; on a vintage taxi the roof light is enough.",
+  "On a truck or van, build a glazed cab with a clear windscreen at the front and put the body or equipment behind it.",
+  "Under 150 parts, make a truck or van short, tall and boxy, with big wheels and a big cab, and fewer small details.",
+  "For minifigure playsets, size the cab and body to the figures and add two or three props round it that tell the job.",
+  "For Technic models, leave beams and pin holes in view and make the crane or blade the largest working part.",
+  "For a taxi, build a long low saloon car with bonnet and boot, in the city's taxi colour (yellow, or black for a vintage cab), and a lit sign on the roof; no working part."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not cover every stud with smooth tiles on a small brick-built vehicle; studs stay in view on the roof.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not copy the long, low real proportion on trucks and vans under 150 parts; keep them short and boxy.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Headlights are single round clear or yellow parts set at the front corners.",
+  "The windscreen is one clear sloped part and the side windows are flat.",
+  "Technic tow trucks carry a rear wheel lift or tow frame besides the boom, plus chains and warning stripes.",
+  "Small promotional sets may come with a figure and use the LEGO logo itself as the job print.",
+  "A taxi can be a vintage car with flared fenders, round headlamps, chrome grille and a roof light.",
+  "Technic cabs are open bar frames with seats in view and no glass.",
+  "Headlights are round transparent studs or tiles, often doubled, on small models."
+ ]
+}

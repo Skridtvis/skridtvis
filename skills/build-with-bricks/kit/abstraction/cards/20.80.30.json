@@ -1,0 +1,310 @@
+{
+ "ref": "20.80.30",
+ "name": "Dojos and training grounds",
+ "covers": "Ninja dojos, kendo pods, training yards and obstacle courses from Ninjago, Disney, Star Wars, Cars and City sets, from a single dummy to a police academy; also agility courses for dogs and puppies.",
+ "stance": "A LEGO dojo is not a hall. It is a few training props (dummy, target, rack, obstacle) on a flat base where figures can fight, with the building cut away. More parts add more props, not a bigger room. An obstacle or agility course is a few low stations on separate plates, without weapons.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Tiny base with one training prop",
+   "tell": "Under 50 parts, a small polybag or gift set, one or two figures, about a dummy, a gate or a target.",
+   "differs": "Just one prop on a small plate. No building at all."
+  },
+  {
+   "id": "k2",
+   "kind": "Dojo pod, capsule with a dummy",
+   "tell": "Under 50 parts, called a pod, a hinged round shell with one figure and one dummy or rack inside.",
+   "differs": "The whole dojo is shown in a sphere that closes. No base, a printed backdrop."
+  },
+  {
+   "id": "k3",
+   "kind": "Spinner and targets, no place",
+   "tell": "About 30 parts, called Spinjitzu training, with a clear spinner, a launcher, targets and one figure.",
+   "differs": "Toy and gear only. There is no ground or building to build."
+  },
+  {
+   "id": "k4",
+   "kind": "Ninjago dojo hall or stations",
+   "tell": "From about 100 parts up, a Ninjago dojo, monastery or training set with several figures and enemy figures.",
+   "differs": "A wall or stage with Asian roofs and many stations, and gimmicks like spinners and swinging gear."
+  },
+  {
+   "id": "k5",
+   "kind": "Licensed training place",
+   "tell": "Licensed training place: a film or show set called training, with the theme's own figures.",
+   "differs": "The film's own building with one prop, in the licence look; scenery and animals are added."
+  },
+  {
+   "id": "k6",
+   "kind": "Obstacle or agility course (dogs, police, bikes)",
+   "tell": "A training course for dogs or puppies, police or bikes.",
+   "differs": "Three to six low stations on small separate plates: ramp, seesaw, hoop, jump bar, cones, bright stripes, no weapons."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A training prop shows the purpose: wooden dummy, target, weapon rack, climb wall or ramp."
+  },
+  {
+   "id": "c2",
+   "cue": "Curved dark roofs with upswept corners, pillars (mostly red) and paper screens mark the place as a dojo.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A flat base or stage with free room in front of the props, where figures can stand and fight.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k4",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "At a dojo or training yard, weapons are shown big: swords, staffs and hammers on racks, in hands or standing in the dummy."
+  },
+  {
+   "id": "c5",
+   "cue": "Pod: one half holds the dummy or rack, the other half the figure, in the colour of the character.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "A clear spinner top in the colour of the ninja is the centre of the set.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A dojo is a hall with many stations and room for a class.",
+   "lego": "One dummy, gate or target on a base the size of a hand.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A dojo hall has four walls, a roof and a closed floor.",
+   "lego": "Walls cut to one wall or three sides, no roof over the floor, open to the figures.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "proportions",
+   "reality": "Dojo roofs are low and plain, with small eaves.",
+   "lego": "Roofs sweep up at the corners and sit high above the figures, with horns or flags on top.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Real training uses plain wooden gear.",
+   "lego": "Spinners, swinging logs, gears, flames and slides turn the ground into a play toy.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "shrunk",
+   "reality": "A training room is wide and holds many people.",
+   "lego": "One dummy or rack and one figure inside a round shell, closed like a toy box.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "A training ground is a bare yard with equipment.",
+   "lego": "Licence scenery and animals are added: horse, trees, cars, dog, porg, minions. They fill the base.",
+   "scope": {
+    "kinds": [
+     "k5"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a part of a place: a stage or wall with an open back, or one prop on a small base. Never a whole building with a closed interior. Larger sets add side builds and many figures on separate plates.",
+ "surface_colour": "Studs show on bases and stages and are covered on props and roofs. Four to six colours, most in the theme's own colours: red, black and gold, or dark blue, magenta and black, for Ninjago, pink and gold for Mulan. Print carries signs and screens.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A small base with one dummy, gate, target or rack, and one or two figures.",
+   "proportions": "Prop is about figure height or a little taller; the base is a few studs larger than the prop.",
+   "scale": "For minifigures.",
+   "appears": "A gate or roof, a hanging target; weapons in the hands.",
+   "absent": "Walls, floor details, any hall or second prop.",
+   "direction": "Build one prop that says training, set it on a small flat base and give figures room beside it.",
+   "usual": "2 figures, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A hinged round pod with a dummy or rack in one half and a figure in the other.",
+   "proportions": "The dummy fills the half shell, as tall as the figure; the room around it is cut away.",
+   "scale": "For minifigures; the shell is a little bigger than the figure.",
+   "appears": "Armour on the dummy, weapons mounted around it, a printed backdrop.",
+   "absent": "Floor, walls, roof, any place around the dummy.",
+   "direction": "Put a single dummy with weapons in one half and leave the other half for the figure.",
+   "usual": "1 figure, no side builds, studs mostly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A clear spinner, a launcher, a target and loose gear for one figure, with no ground.",
+   "proportions": "The spinner is wider than the figure is tall; targets are about figure size.",
+   "scale": "For minifigures; the spinner is oversized beside them.",
+   "appears": "Colour swirl on the spinner, shuriken and a round target disc.",
+   "absent": "Ground, building, any dojo look.",
+   "direction": "Make the spinner the centre and add one target; do not add a base or a building.",
+   "usual": "1 figure, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A dojo wall with a hanging bag and a roof, and loose dummies beside it."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "what_it_is": "An open hall front with Asian roofs, a raised stage, weapon racks and several fighters.",
+   "proportions": "The roofs are tall and wide, more than the stage below; about twice figure height.",
+   "scale": "For minifigures; the stage holds three or four.",
+   "appears": "Gate and screens, stage, flames or gears, spinner, many weapons.",
+   "absent": "Roof over the stage, the back and side halls, any inner rooms.",
+   "direction": "Build a wall and stage with upswept roofs, racks on the sides and one gimmick, and keep the front open.",
+   "usual": "3 figures, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A row of small stations and gates with a slide, a tree and a spinner."
+  },
+  {
+   "kind": "k5",
+   "size_class": "50 to 149",
+   "what_it_is": "A small scene set with one prop or a few, such as a dummy or a ramp, and scenery from the licence.",
+   "proportions": "Props are figure height; scenery such as trees and signs is as big as the prop.",
+   "scale": "For figures of the theme; some are larger dolls or cars.",
+   "appears": "A pavilion or ramp, a dummy, animals, a tea table or sign.",
+   "absent": "A yard and walls.",
+   "direction": "For a licensed training place, build the film's own building or scenery with one prop.",
+   "usual": "1 figure, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k5",
+   "size_class": "150 to 499",
+   "what_it_is": "A small themed ground: pavilion with trees, a rock hut or a tower, with one or two animals or figures; or a car with trailer that brings a dog course.",
+   "proportions": "The building, where there is one, is taller than the figures and fills a base; props are small beside it.",
+   "scale": "For minifigures; a building is about two to three figures tall.",
+   "appears": "Trees, lanterns, animal, a tower, hut or vehicle, a few items of gear.",
+   "absent": "A real yard and crowds.",
+   "direction": "For a licensed training place, make the film's own building the main model and give it one prop.",
+   "usual": "2 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k6",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A police bike jump course: a ramp, logs, cones and a sign on a green base."
+  },
+  {
+   "kind": "k6",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A police academy with a climb wall, a zipline and an obstacle track."
+  }
+ ],
+ "direction": [
+  "Start from one training prop: a dummy, a target or a ramp. Add more props only as the part count grows.",
+  "At a dojo or training yard, keep the model open: cut the walls and the roof away, so figures can reach every prop.",
+  "For a Ninjago dojo, use curved black or dark blue roofs, red or magenta pillars and screens, and make the roofs taller than the figures.",
+  "Except on an obstacle or agility course, show weapons large, on racks or in the hands, and mount them on the dummy.",
+  "At a dojo or training yard, put a flat free floor in front of the props for fighting figures.",
+  "Except on an obstacle or agility course, add one toy feature for fun: a spinner, a swinging log, a slide or flames.",
+  "For a pod, use one dummy in one half and one figure in the other. No floor or walls.",
+  "For an obstacle or agility course, build three to six low stations on small separate plates (ramp, seesaw, hoop, jump bar, cones), bright stripes, no weapons."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed hall with walls, a roof and an interior when the order is under 50 parts.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the ground bare. Always put a dummy, target, rack or obstacle in it.",
+   "scope": {
+    "kinds": [
+     "k4",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not put more than one dummy or a whole room in a pod.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Playsets are built for minifigures to stand and act on them.",
+  "A place is cut away at the back or front so a hand can reach in.",
+  "Dog and pet agility training (Friends, City police) is a common subject: cones, hoops, seesaws, stepping posts, treats.",
+  "A vehicle with trailer can be the main build that carries the training course.",
+  "A Minecraft training ground: a two-storey open house over a cave, studded roof, trees and mobs.",
+  "Large Ninjago temples use dark blue, magenta and black, with a fighting mat stage in front.",
+  "Small sets may split props over several tiny bases rather than one base."
+ ]
+}

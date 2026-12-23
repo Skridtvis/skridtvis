@@ -1,0 +1,193 @@
+{
+ "ref": "20.40.30",
+ "name": "Palaces and royal halls",
+ "covers": "Fairy tale and film palaces: Arabian, undersea, ice, candy and space palaces, a desert crime lord hall, a dark villain palace, plus one pet palace and one throne room. A real royal palace has its own direction line.",
+ "stance": "The LEGO story palace is not a palace but the best-known part of one: a tall tower, dome or spire over an open arched front, with one or two rooms for figures to play in. Colour and story props do the rest.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Figure playset palace with story figures",
+   "tell": "Sold for minifigures or mini dolls, named for a story heroine or film, about 140 to 1,100 parts.",
+   "differs": "Open front or back for play, rooms for figures, side builds, creatures and story props around the palace."
+  },
+  {
+   "id": "k2",
+   "kind": "Small or toy scale palace without figure play",
+   "tell": "Under 50 parts, or a small mini or toy palace, or a throne scene; mostly not sized for the usual figures.",
+   "differs": "One pavilion, tower or throne only. Much smaller and simpler than the playset, with a pet or one figure beside it."
+  },
+  {
+   "id": "k3",
+   "kind": "Micro display palace",
+   "tell": "Ordered as a mini or display model of a named film palace, with no figures.",
+   "differs": "Closed all around with many small domes and towers packed on a base; no rooms, no play."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On a story palace, one tall tower, dome or spire gives the silhouette."
+  },
+  {
+   "id": "c2",
+   "cue": "On a story palace, a strong colour scheme taken from the story world, such as gold and white, ice blue, pink, black and purple."
+  },
+  {
+   "id": "c3",
+   "cue": "Front or back opens so that figures can stand in a room, with a balcony, throne or fountain.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "An arched gateway or doorway is the focal point of the front."
+  },
+  {
+   "id": "c5",
+   "cue": "Side builds beside the palace: creatures, a vehicle, a market stall or story props.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A palace holds dozens of halls and spreads over a large ground.",
+   "lego": "A palace mostly stands only a few figures high, with one or two rooms and one or two towers. A larger playset spreads wide, with three towers and several rooms.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Wings, courtyards, walls, kitchens, gardens and a closed outer shell.",
+   "lego": "Mostly everything but the front tower and one or two rooms is left out; the rest is open or flat.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Towers and domes sit modestly on a broad building.",
+   "lego": "On a story palace, towers, domes and spires are tall and narrow, often higher than the hall below, and carry the look."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A real palace holds staff, guards and rulers, and no creatures or vehicles.",
+   "lego": "Story heroes, villains, pets and vehicles are added beside the palace; the hero figure stands in front."
+  }
+ ],
+ "frame": "Most are an open front or back of one hall and tower on a small base, with side builds and several figures around. A few are a facade only. The micro display is a whole closed building.",
+ "surface_colour": "Studs mostly show on bases and rooftops, and are covered on walls and spires; ice models are mostly translucent. Four to seven colours, taken from the story world, not from real stone. Print and sticker carry crests, windows and wall patterns.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A gateway with two gold domes and a fountain, a stall and a palm around it."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A playset with one tower or dome and one or more open rooms for figures, set on a base with a few props.",
+   "proportions": "About as tall as wide; one tower or dome stands clearly higher than the rest.",
+   "scale": "Figures stand in the rooms; the palace is a few figures high.",
+   "appears": "Balcony, furniture, a slide or carpet, and a creature or pet beside it.",
+   "absent": "Back rooms, outer walls, mostly the wings.",
+   "direction": "Build one tall tower or dome, one open room with a few furnishings, and two or three props beside it.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A taller or wider palace with several towers or one great spire, a gate, a balcony, stairs and a hall that figures can enter.",
+   "proportions": "Taller than wide in most; spires and domes are slim and oversized against the hall below.",
+   "scale": "Figures stand in gates and rooms; the palace is several figures high.",
+   "appears": "Stairs, balcony, several towers or one great spire, a throne or fountain, a creature or vehicle and three to eight figures.",
+   "absent": "Most interior rooms, a full back, a wide outer wall.",
+   "direction": "Add height with spires or domes, a gate and balcony, then stairs and a throne or fountain, and set two side builds beside it.",
+   "usual": "4 figures, side builds, studs mostly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A black palace with a very tall spire, side wings and tubes, with a jet beside it."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A pet palace, one small arched pavilion with columns and a pink roof, and a poodle on a stand."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A throne room scene with a king, red carpet and a stone wall."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A mini undersea palace, two small spired towers with a ship and a dolphin, and a mini figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A closed white palace with six gold onion domes, a stair and a base, no figures."
+  }
+ ],
+ "direction": [
+  "For a story palace, start from one tall tower, dome or spire and make it taller and slimmer than a real palace would be.",
+  "For a playset, open the front or back and fit one room where figures can stand, with a balcony, throne or fountain.",
+  "For a story palace, choose the colours of the story world and keep to four to seven; do not copy real stone.",
+  "On a story palace, make an arched gateway the focal point of the front.",
+  "Place two or three side builds and figures beside a playset palace: a creature, a stall, a vehicle.",
+  "Keep a story palace shallow: below 500 parts one or two rooms and one or two towers; above that more towers or one great spire, a stair and a balcony. Leave out wings and walls.",
+  "A real royal palace: build it as a landmark in microscale, with a long symmetrical front, even window rows, a raised centre, real stone colours and a forecourt."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed palace with a full outer wall and many rooms; open the front for play.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not choose grey or brown stone colours for the palace walls; take colours from the story world.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Fantasy buildings are sold with figures and one pet or vehicle beside them.",
+  "A slide down the side is a good play feature.",
+  "Walls carry large printed translucent or column panels instead of built detail.",
+  "The figures are often mini-dolls, not minifigures.",
+  "A small throne model comes with a separate table of props, its only side build.",
+  "A side build may stand on its own small base, a little outpost of the palace."
+ ]
+}

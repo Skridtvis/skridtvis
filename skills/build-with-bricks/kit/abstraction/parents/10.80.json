@@ -1,0 +1,78 @@
+{
+ "ref": "10.80",
+ "name": "Vehicles (mixed or unspecified)",
+ "children": [
+  "10.80.10"
+ ],
+ "covers": "Invented and themed toy vehicles: buggies, hot rods, bikes, flyers, tracked and creature-shaped machines, plus a few licensed vans and cars and one city scene of buses and trams.",
+ "shared": [
+  {
+   "text": "Real wheels are a third to half the body height; here wheels or tracks are nearly as tall as the body on invented machines and sit visibly at the corners.",
+   "children": [
+    "10.80.10"
+   ]
+  },
+  {
+   "text": "A real vehicle carries many people; the playset seats one or two figures, up to four in a transport, and the rest is cargo or weapon.",
+   "children": [
+    "10.80.10"
+   ]
+  },
+  {
+   "text": "Real vehicles carry no weapons; most playset vehicles add shooters, claws, flames, dishes or spikes as one theme feature at front or top.",
+   "children": [
+    "10.80.10"
+   ]
+  },
+  {
+   "text": "Doors, mirrors, lights and interior are mostly dropped or printed, and a canopy stands in for the cabin; larger and Creator models build more of it.",
+   "children": [
+    "10.80.10"
+   ]
+  },
+  {
+   "text": "Instead of real paint, two to four bold theme colours with stickers or print for flames, numbers and logos; fire and licensed models keep real colours.",
+   "children": [
+    "10.80.10"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Figure playset or stand-alone model",
+   "text": "Inside the one child: playsets are built around the figure, with seat, weapons and side builds; stand-alone models have no figure and let shape and colour carry the look, though some keep a seat."
+  },
+  {
+   "axis": "Fantasy or licensed original",
+   "text": "Fantasy machines get huge wheels and weapons; licensed vans, cars and film craft keep their real shape, colours and built detail more closely."
+  }
+ ],
+ "route": [
+  {
+   "if": "Any mixed, invented, themed or unspecified vehicle, with or without figures",
+   "go": "10.80.10"
+  }
+ ],
+ "kinds_common": "Three kinds, all in the one child: the minifigure playset vehicle, built around an open or glazed seat with a theme feature and, from 150 parts, a scene of side builds; the small stand-alone car, bike, helicopter or jet with no figure, shown alone; and the real or licensed vehicle, which keeps its own shape, colours and wheel size.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A short tub on wheels as tall as the body: a rover, trike or bike for one figure with one feature, or a tiny low race car with one printed detail."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Wheels as tall as the cab and an oversized feature: a buggy or flyer for one or two figures in an open seat, or a stand-alone car, helicopter or jet."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A larger themed vehicle for two to four figures with gadgets and often side builds; fantasy keeps huge wheels, licensed vans and cars keep nearer real shape."
+  }
+ ],
+ "direction": [
+  "On an invented ground vehicle, make wheels or tracks nearly as tall as the body and never shrink them to real proportions; a real or licensed one keeps its own wheel size.",
+  "Use two or three bold theme colours with one accent, unless the subject is a real or licensed vehicle, which keeps its own.",
+  "Give an invented machine one standout theme feature at the front or top, larger than real.",
+  "Size the seat for one or two figures and keep the driver in view where the theme allows.",
+  "On an invented machine leave out a full interior and opening doors; a real or licensed vehicle gets seats inside; print or sticker small detail on small models."
+ ]
+}

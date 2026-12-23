@@ -1,0 +1,262 @@
+{
+ "ref": "10.10.80",
+ "name": "Carriages, carts and sleighs",
+ "covers": "Carriages, coaches, chariots and sleighs, mostly fairytale, castle and winter play sets with animals and figures; also hand carts, a rickshaw, a hay trailer and two fantasy war chariots.",
+ "stance": "A LEGO carriage is a small open platform on big wheels or runners, with a seat or arched hood for minifigures and usually one animal ahead. Wheels or runners, animal and gold trim carry the read; the cabin stays open and simple.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Animal-drawn carriage, chariot or sleigh",
+   "tell": "Order names a carriage, coach, chariot, wagon or sleigh, often with a horse or reindeer and minifigures; about 25 to 430 parts.",
+   "differs": "Has a draught animal or stands ready for one; wheels or runners, a seat or cabin, and in mid and large sets side builds."
+  },
+  {
+   "id": "k2",
+   "kind": "Hand cart or small wagon, no animal",
+   "tell": "Order names a push cart, stall on wheels, rickshaw or hay trailer; a seller or figure stands beside it.",
+   "differs": "No animal. The cart carries goods such as flowers, cakes, balloons or hay, and often has an awning."
+  },
+  {
+   "id": "k3",
+   "kind": "Fantasy war chariot",
+   "tell": "Order names a chaos or battle chariot in a fantasy theme, with weapons and a rider.",
+   "differs": "A machine with spikes and weapons, sometimes a wagon drawn by a creature on a chain."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On wheeled carriages, large spoked wheels, wide apart and as tall as the seat or taller; a sleigh has runners instead.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "One or two animals ahead, joined to the body by a bar, pole or chain.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "An open seat, cage or arched cabin where a minifigure sits.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Goods on show on the cart: flowers, cakes, balloons, hay.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A striped awning or hood over the cart.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "A coach is drawn by a team of two to six horses.",
+   "lego": "One animal in most; two in about a third of the sets with animals, and those are larger sets.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Coaches and carriages have closed cabins with doors, windows and glass.",
+   "lego": "The cabin is open or an arched frame, with no door and no glass in most.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Lamps, trim and badges are small and plain.",
+   "lego": "Gold scrolls, gems, flags, wings and lanterns are made big so they read from afar. (often)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A carriage on the road stands alone.",
+   "lego": "Mid and large sets often add side builds: trees, a stall, a garden, a fountain, a hut.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "Harness is a web of straps, collars, traces and reins.",
+   "lego": "One bar, pole or chain joins animal to body; reins are mostly absent.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole vehicle, never cut away, on open ground or a small base. Mid and large sets add side builds and one to five figures around it.",
+ "surface_colour": "Studs mostly covered on hoods and bodies, in view on seats, floors and bases. Three to seven colours. Fairytale carriages use pastel bodies with gold wheels; castle ones use dark or red. Print and stickers add a few crests and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A skeleton chariot, a royal coach with one horse or none, an abstract sleigh: each a few wedges, wheels or skids.",
+   "proportions": "Platform short; wheels or skids oversized against the body.",
+   "scale": "Chariot sized for one minifigure; the coach far smaller.",
+   "appears": "A seat or hood and gold wheels.",
+   "absent": "Doors, windows, harness, reins.",
+   "direction": "Build wheels (on a sleigh, runners), one animal and a seat; skip the cabin.",
+   "usual": "no figure, no side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "Open cart, carriage or sleigh with one animal, one to four figures, often a base or a small side build.",
+   "proportions": "Cabin short and open; wheels as tall as the seat; animal mostly smaller than real.",
+   "scale": "Cabin holds one or two minifigures.",
+   "appears": "Gold or lace wheels, gems, flags, a pet or garden side build.",
+   "absent": "Doors, glass, springs, reins in most.",
+   "direction": "Make wheels (on a sleigh, runners), one animal on a bar and an open seat; add one small side build.",
+   "usual": "1 figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "Fuller carriage or sleigh, one or two animals, two to five figures and one or two side builds.",
+   "proportions": "Cabin longer, sometimes closed; wheels big; animals still small against the body.",
+   "scale": "Cabin seats two figures.",
+   "appears": "Closed cabins with doors in a few; second animal; sometimes trees, huts, fountains.",
+   "absent": "Interior, brakes, reins in most; mostly glass too.",
+   "direction": "Keep the open seat unless the subject is a real coach; add a second animal and one or two side builds.",
+   "usual": "3 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A toy wagon with heaped blocks; a stall cart with awning."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "Small push cart or trailer with goods, an awning or load, and one to three figures; a gate or crate beside it.",
+   "proportions": "Cart small; goods and balloons enlarged against it.",
+   "scale": "Cart reaches a minifigure's waist to shoulder.",
+   "appears": "Striped awning, rows of flowers, balloons, hay and pumpkin.",
+   "absent": "Handles, side panels, working parts.",
+   "direction": "Build a low cart on one or two wheels, load it with oversized goods and add an awning.",
+   "usual": "2 figures, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A red hooded rickshaw beside a big gate."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A micro chariot as a black war machine with a lance."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A large fantasy chariot with two spiked orbs, chains and a rider."
+  }
+ ],
+ "direction": [
+  "For a wheeled carriage, start with big spoked wheels and an open seat for a minifigure; they carry the read.",
+  "Put one animal ahead on a single bar or chain; use two only in larger sets.",
+  "Make gold trim, gems, flags or lanterns big and simple; they stand for the real ornament.",
+  "From about 50 parts, you can add one side build such as a tree, stall or garden; from 150 parts two.",
+  "For a hand cart, load it with oversized goods and put an awning over it.",
+  "Keep the cabin open or an arch; close it only for a true stagecoach or a large licensed coach.",
+  "For a sleigh, build two long runners that curl up at the front, a curved tub with a high back seat, a pile of gifts or a fur, lanterns, and one or two reindeer ahead; no wheels."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed cabin with doors and glass unless the subject is a stagecoach or a large licensed coach.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the animal out; a carriage or sleigh with nothing in front reads as half a model. Only a micro coach under 50 parts goes without.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not add reins or harness straps; one bar or chain is the usual join.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x4",
+   "text": "Do not leave a hand cart empty; goods tell what the cart is for.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Wheels, a seat and oversized ornament carry a small vehicle better than correct body shapes.",
+  "Side builds and figures appear in mid and large sets.",
+  "A fantasy war wagon can be drawn by a troll on a chain.",
+  "A display popcorn wagon of about 600 parts has glazed windows, an interior, a seller inside and a paved base.",
+  "The micro coach under 50 parts has solid disc wheels and no animal.",
+  "Several sets surround the vehicle with loose accessories (lantern, books, chest) instead of built side builds.",
+  "The two-horse coach dresses its horses in printed caparisons; the horses clip on separately."
+ ]
+}

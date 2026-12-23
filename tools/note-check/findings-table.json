@@ -1,0 +1,7 @@
+{
+  "_about": "The only place that says how a finding of the check is worded and counted. counts: look = a place to look at; no = it has to be mended before the note can go in. Today every finding counts as look. The note itself is never refused by the program.",
+  "K-COLLIDE": {"counts": "look", "say": "two parts seem to take the same space"},
+  "K-FLOAT":   {"counts": "look", "say": "something is held by nothing and rests on nothing"},
+  "K-REST":    {"counts": "look", "say": "something only rests there, no stud, clip or pin holds it"},
+  "K-WEAK":    {"counts": "look", "say": "a group hangs on very few joints"}
+}

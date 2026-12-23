@@ -1,0 +1,189 @@
+{
+ "ref": "60",
+ "name": "Objects and artefacts",
+ "children": [
+  "60.10",
+  "60.20",
+  "60.30",
+  "60.40",
+  "60.50",
+  "60.60",
+  "60.70",
+  "60.80",
+  "60.90",
+  "60.100"
+ ],
+ "covers": "Single made things built as models: siege engines and hero props, festive decorations, keepsakes and curios, food, games and arcade machines, desk furniture and frames, devices, helmets and masks, clothing, musical instruments and players.",
+ "shared": [
+  {
+   "text": "Where the real object sits among other things, the model is shown whole and alone, never cut open, with little or no scene; large sets are the exception.",
+   "children": [
+    "60.10",
+    "60.20",
+    "60.30",
+    "60.40",
+    "60.50",
+    "60.60",
+    "60.70",
+    "60.90",
+    "60.100"
+   ]
+  },
+  {
+   "text": "Of all the real object's shapes, one recognisable outline is kept and carries the subject: tiered tree, cup with handles, cabinet profile, waisted guitar, brimmed hat.",
+   "children": [
+    "60.10",
+    "60.20",
+    "60.30",
+    "60.60",
+    "60.70",
+    "60.90",
+    "60.100"
+   ]
+  },
+  {
+   "text": "Real texture, grain, engraving, seams and cloth are dropped; surfaces become smooth flat colour areas with a few lines, studs or one printed mark.",
+   "children": [
+    "60.30",
+    "60.40",
+    "60.60",
+    "60.70",
+    "60.90",
+    "60.100"
+   ]
+  },
+  {
+   "text": "Small signature details of the real thing are made bigger and chunkier: buttons, dials, keys, stems, candles, bows, buckles, snowman eyes, wheels.",
+   "children": [
+    "60.10",
+    "60.20",
+    "60.40",
+    "60.50",
+    "60.70",
+    "60.90",
+    "60.100"
+   ]
+  },
+  {
+   "text": "Smooth real curves become stepped or faceted shapes, so a sphere, cup, brim or dome reads as a polygon or stacked rounds.",
+   "children": [
+    "60.30",
+    "60.40",
+    "60.80",
+    "60.90"
+   ]
+  },
+  {
+   "text": "A large model of a named original stands on a base or stand with a name plaque, as a display object rather than in use.",
+   "children": [
+    "60.10",
+    "60.30",
+    "60.80"
+   ]
+  },
+  {
+   "text": "Names, screens, logos and labels the real object carries are printed tiles or stickers, not built from bricks.",
+   "children": [
+    "60.30",
+    "60.50",
+    "60.70",
+    "60.80"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Real colours or playful colours",
+   "text": "60.10, 60.20, 60.40, 60.70, 60.80 and 60.90 keep the real thing's signature colours. 60.50 and 60.60 swap in bright or theme colours; 60.100 keeps the real instrument's colour when a real one is named or meant, else bold colour."
+  },
+  {
+   "axis": "Close copy or themed dress-up",
+   "text": "60.70, 60.80 and 60.10's props copy a named original closely. 60.60 dresses a plain object in a theme, 60.40 gives faces only to character or children's food, 60.10's fantasy engines get fantasy trim."
+  },
+  {
+   "axis": "Display object or figure playset",
+   "text": "60.80, 60.90 and 60.20 are mostly display objects. 60.10 siege engines, 60.40 stalls and rigs, 60.50 arcade venues, 60.100 jukebox and stage, 60.30 safes and snow globes are built for minifigures."
+  },
+  {
+   "axis": "Studs covered or in view",
+   "text": "Large models in 60.40, 60.70, 60.100 and racing helmets in 60.80 cover studs with smooth tiles. 60.60, 60.50 grid boards and 60.80 pixel masks leave studs in view."
+  }
+ ],
+ "route": [
+  {
+   "if": "a weapon, catapult, siege engine, tower or famous film prop",
+   "go": "60.10"
+  },
+  {
+   "if": "a festive decoration: tree, wreath, snowman, gift box, heart, ornament",
+   "go": "60.20"
+  },
+  {
+   "if": "a keepsake: lantern, trophy, globe, book, chest, safe, snow globe, bottle",
+   "go": "60.30"
+  },
+  {
+   "if": "food, sweets, drink, a food stall or a food-shaped vehicle",
+   "go": "60.40"
+  },
+  {
+   "if": "a board game, arcade cabinet, pinball, game controller or toy",
+   "go": "60.50"
+  },
+  {
+   "if": "a chair, desk, picture frame, pencil pot, bookend, candle or wall art",
+   "go": "60.60"
+  },
+  {
+   "if": "a camera, typewriter, telephone, radio, console or other device",
+   "go": "60.70"
+  },
+  {
+   "if": "a helmet or mask shown as an object",
+   "go": "60.80"
+  },
+  {
+   "if": "a hat, sunglasses, boot, sneaker, dress or other garment",
+   "go": "60.90"
+  },
+  {
+   "if": "a musical instrument, record player, boombox or jukebox",
+   "go": "60.100"
+  }
+ ],
+ "kinds_common": "Three kinds recur. A small single object with no figure, often a desk or promotional gift. A display model of one named original, larger, smoother, often on a stand with a plaque. A playset sized for minifigures: siege engine, stall, arcade venue, stage or safe, with figures beside or inside.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One small object built as a compact solid with one outline in two to four colours, no figure, no scene; texture gone."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "The same single object with more shaping: a face, arms, a bow, a tall candle or side towers; one bold giveaway detail."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A display model: smoother panels, printed labels, a base, lid or stand, often one to three companion items beside it."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A display model of a named original on a stand or base with a name plaque, richer surfaces, or a full decorated game set."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A large display model framing a scene: a diorama, framed panel, tableau or landscape chess set, often with figures."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "A large whole copy of one named object, such as a desk globe, trophy or grand piano."
+  }
+ ],
+ "direction": [
+  "Build the one outline that names the object, whole and alone, with no scene around it.",
+  "Turn real texture, seams and cloth into smooth flat colour areas with a few lines or one printed mark.",
+  "On a small or toy object, make the signature details bigger and chunkier than real: buttons, dials, bows, stems, trim. A true copy of a named original keeps them at true size.",
+  "Under 150 parts, keep only the outline in two to four colours and one bold detail.",
+  "For a large model of a named original, stand it on a base or stand with a name plaque.",
+  "Put names, screens and logos on printed tiles, not built from bricks."
+ ]
+}

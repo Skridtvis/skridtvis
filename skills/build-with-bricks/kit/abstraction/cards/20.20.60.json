@@ -1,0 +1,153 @@
+{
+ "ref": "20.20.60",
+ "name": "Hotels and resorts",
+ "covers": "Hotels and resorts: Friends grand hotels and a beach resort, one cottage hotel, a tiny promotional hotel tower, an art deco hotel and one modular boutique hotel.",
+ "stance": "A LEGO hotel is a few rooms and a lobby with the entrance sign and roof enlarged to read at once. Except in microscale it is not a many-floor block. Playsets add leisure and guests; large display hotels stay realistic.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Friends playset hotel or resort",
+   "tell": "For minifigures or mini-dolls, from Friends, 150 parts and up, with several figures and play extras.",
+   "differs": "Bright pastel colours, open back, wide low facade, play extras such as slides, taxi, fountain, garden, pets or a wedding."
+  },
+  {
+   "id": "k2",
+   "kind": "Display or small model hotel",
+   "tell": "The order asks for a display hotel: a micro hotel under about 300 parts, or a modular hotel from about 2,000 parts. Between them: a closed display hotel with fewer storeys or a narrower front.",
+   "differs": "Two sorts. A micro hotel has no figure: thin bands of glass and wall stacked, one sign, two trees. A modular hotel is for adults: a corner building of three storeys on a pavement plate, rich roof, arched windows, muted colours, a shop beside, each floor furnished and lifting off."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A hotel sign or lettering marks the entrance, on a large one also an awning or canopy."
+  },
+  {
+   "id": "c2",
+   "cue": "Several storeys with rows of windows and balconies, not a single box. (mostly)"
+  },
+  {
+   "id": "c3",
+   "cue": "Palms, garden, fountain or other outdoor leisure beside the building."
+  },
+  {
+   "id": "c4",
+   "cue": "A distinct roofline: mansard, dome, tower or arch. A small one may have a flat top."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "A hotel sign and entrance are small against a large building.",
+   "lego": "The sign, medallion or entrance canopy is mostly oversized so the model reads as a hotel at a glance."
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A hotel has dozens or hundreds of rooms over many floors.",
+   "lego": "Only a lobby and a few rooms, two to four storeys or one.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A hotel has no slides, wedding arches or piano on its forecourt.",
+   "lego": "Play extras are added around the hotel: slides, taxi, fountain, wedding, lift.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "proportions",
+   "reality": "A grand hotel is often a tall block.",
+   "lego": "Most large playsets are wider than tall, a wide facade of three storeys.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole building from the front. Playsets are open at the back or a pavilion with rooms in view, on a base with garden and side builds and two to seven figures. Display models are closed and on a street base.",
+ "surface_colour": "Studs mostly in view on bases and roofs. Friends hotels use four to seven bright pastel colours not tied to a real hotel. The display hotel uses muted brick, cream and green. Sign and logo are printed or stickered.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Heartlake Bunny Hotel (161 parts): a one storey cottage with a hotel sign, a bunny head on the roof, a garden and three figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A wide hotel or resort for mini-dolls: lobby, balconies, roof feature, garden and play extras, with four to seven figures.",
+   "proportions": "Wide and about three storeys; tall towers in the resort. Sign and roof oversized against a real hotel.",
+   "scale": "Sized for mini-dolls, doors about a figure tall.",
+   "appears": "Lobby, balconies, fountain, vehicle, terrace, slides, lift or wedding extras.",
+   "absent": "Most guest rooms and the back of the building.",
+   "direction": "Build a wide facade with sign, canopy and a strong roof, then add two or three play extras around it.",
+   "usual": "6 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Art Deco Hotel (142 parts): a small striped stylised hotel with palms and no figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Bricktober Hotel (204 parts): a tiny six storey tower with sign, glass bands, garden, bus and plane, no figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "Boutique Hotel (3,068 parts): a closed corner building with dome, arched windows, shop, stair and eight minifigures."
+  }
+ ],
+ "direction": [
+  "On a playset or a tiny model, put a hotel sign and an entrance canopy on the front, larger than a real one. A display hotel keeps them at true size.",
+  "Give a playset hotel one strong roof shape: a mansard, dome, tower or arch. A display hotel keeps the real roof line, flat or not.",
+  "Stack storeys with rows of windows and balconies where the size allows.",
+  "Add palms, a garden or a fountain next to a playset hotel; a display hotel stands on its pavement.",
+  "For a playset, build a wide front and add two or three play extras.",
+  "For a playset, show a lobby and a few rooms; do not try to build every floor.",
+  "For a micro hotel under about 300 parts, stack thin bands of glass and wall and add one sign and two trees; no figure.",
+  "For a modular hotel from about 2,000 parts, build a corner building of three storeys on a pavement plate, with a rich roof, arched windows, muted colours and a shop beside; furnish each floor and let it lift off."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not use realistic muted hotel colours in a playset; use bright pastel colour blocks.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "On a playset, do not leave the hotel alone on a bare base; add garden, vehicle or leisure extras. A display hotel needs only its pavement or a tree."
+  }
+ ],
+ "also": [
+  "Playsets carry hotel service props: luggage trolley, porter, suitcases.",
+  "A microscale tower suggests a glass curtain wall with transparent bands between storeys.",
+  "A corner hotel can be mixed use: ground floor shop, outside stair and terrace.",
+  "A pet hotel has animals as guests.",
+  "An Art Deco front is symmetric, with curved horizontal bands and round porthole details."
+ ]
+}

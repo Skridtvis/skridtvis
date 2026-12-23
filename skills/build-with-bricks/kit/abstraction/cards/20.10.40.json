@@ -1,0 +1,214 @@
+{
+ "ref": "20.10.40",
+ "name": "Treehouses",
+ "covers": "Houses and cabins built in or on a tree, mostly play sets for figures: friendly camps, jungle huts, fantasy and licensed worlds. Also small models of a tree and cabin, and a realistic display kind.",
+ "stance": "A LEGO play tree house is a play stage. A short thick trunk holds a cabin that is large for its tree, open on one side so hands and figures reach in. The tree is cut down to a trunk and a few leaf clusters. On a realistic display tree house it is the reverse: the tree leads and the cabins are small and closed.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Tiny tree with cabin or bird house",
+   "tell": "Under 50 parts; one small model, an animal or one figure, no play scene.",
+   "differs": "Smaller than the rest: one tree, one animal, almost no ground scene, no figure play."
+  },
+  {
+   "id": "k2",
+   "kind": "Own-world play set for figures",
+   "tell": "Friends, Creator or Camp theme; for minifigures or mini-dolls; 150 parts or more; friendly colours, no licence. A large realistic tree with no theme is the display kind.",
+   "differs": "Realistic tree and cabin in bright, real colours, with garden, slide, pets and daily-life play."
+  },
+  {
+   "id": "k3",
+   "kind": "Licensed or fantasy tree house",
+   "tell": "Minecraft, Disney, Frozen, Ninjago or Super Mario named in the order, or another fantasy look.",
+   "differs": "Look is borrowed from the source world; the tree may be pale, blocky or just stilts. It may also be a full branching trunk."
+  },
+  {
+   "id": "k4",
+   "kind": "Realistic display tree house",
+   "tell": "Realistic, adult and large, with no theme named.",
+   "differs": "The tree leads: a tall bark-textured trunk with roots, long branches and a wide full crown; two or three small closed wooden cabins with lift-off roofs, muted colours."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A thick trunk, usually brown, holds the living space off the ground."
+  },
+  {
+   "id": "c2",
+   "cue": "A raised cabin or deck with a roof or railing sits high in the tree."
+  },
+  {
+   "id": "c3",
+   "cue": "A ladder, stairs, rope bridge or slide joins ground and platform."
+  },
+  {
+   "id": "c4",
+   "cue": "The model stands on a green base with water, path or garden."
+  },
+  {
+   "id": "c5",
+   "cue": "Small play extras: animals, swing, flag, telescope, boat, picnic.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A treehouse is a small cabin inside a very large tree.",
+   "lego": "The cabin is as big as the trunk or bigger, so a figure can stand in it.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A tree has roots, bark, many branches that carry the house.",
+   "lego": "One or two thick trunk columns with a few stubby branches, often root flares, little bark detail; large sets have long branches and bark texture.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "The crown is wide and covers the house.",
+   "lego": "The crown is reduced to a few leaf clusters on top, wide only on the largest; the cabin stays in view. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A plain tree house has a platform and little else.",
+   "lego": "Play features are added: slide, swing, zip line, pets, boat, workshop, waterfall.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "A cabin has four closed walls and a back.",
+   "lego": "One side or the back is left open so hands and figures can reach inside.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "A whole tree house on a base plate with a garden, stream or camp, side builds and figures around it. Larger sets spread over several towers or two separate scenes.",
+ "surface_colour": "Studs show on the base and on decks; walls and trunk are smooth. Most use 8 to 12 colours: brown trunk, green leaves, bright cabin colours. Licensed sets use the source world's colours. A display tree has a studded bark trunk; a fantasy one may have dark red trunks and purple or blue leaves.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A squirrel in a leaf-roofed cabin on a trunk; a tiny tree with bird house on a base."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A tree with a cabin or deck high up, a ladder or slide, and a garden or stream on a base, with figures and small animals.",
+   "proportions": "Cabin is large against the trunk, big enough for a figure; the tree is shorter than a real one.",
+   "scale": "Sized for minifigures or mini-dolls, who stand on the deck.",
+   "appears": "Railed deck, ladder, small bridge or slide, pond or stream, a pet or bird.",
+   "absent": "Most branch structure and inside rooms, walls on the back side.",
+   "direction": "Build one trunk, one cabin with roof and deck, one climb, and a small ground scene.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A cabin, slide and rock wall or workshop in a tree, on a base with several figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A wide tree with many rooms, balconies, swing and slide; three linked towers with bridges."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A fantasy tree house with a waterfall, a fancy roof and gold leaves, with figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "A tree house in the style of a licensed world: blocky jungle, stacked modern rooms, ninja tower, ape hut. Or an elf tree pair with a bridge. Figures and often vehicles beside it.",
+   "proportions": "Hut or rooms are large against the trunk; the trunk may be real, only legs, or none.",
+   "scale": "Sized for minifigures or mini-dolls.",
+   "appears": "Style of the source world: square blocks, stilts, thatch, a rope bridge, flower leaves, water, vehicles.",
+   "absent": "On blocky or stilted ones real branches, a full crown, a true tree shape.",
+   "direction": "Take the source world's look first, then add platform, climb and base.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A fantasy tree house of two pale towers with a zip line, a slide and many small figures."
+  }
+ ],
+ "direction": [
+  "Build a thick brown trunk first and put the cabin on it, high enough to read as up in the tree.",
+  "On a play set, make the cabin big enough for a figure and open one side or the back.",
+  "Add one way up: a ladder, stairs, bridge or slide.",
+  "On a play set, keep the crown small: a few leaf clusters on top, not a full canopy.",
+  "Stand it on a green base with water, path or garden.",
+  "On a play set, add play extras such as an animal, swing or flag.",
+  "For a realistic display tree house, let the tree lead: a tall bark-textured trunk with roots, long branches and a wide full crown, with two or three small closed wooden cabins with lift-off roofs in muted colours."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On a play set, do not close the cabin on all four sides."
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave out the platform or cabin and show only a tree."
+  },
+  {
+   "id": "x3",
+   "text": "Do not put the tree house on bare ground with no base scene."
+  }
+ ],
+ "also": [
+  "Play sets are sized for figures, with side builds and pets around the main model.",
+  "A realistic display model of more than 2,500 parts: studded bark trunk, many branches, full canopy, muted wood cabins, spare autumn leaves.",
+  "Large sets stack several rooms or storeys on one tall trunk.",
+  "Root flares at the trunk base are common.",
+  "Several play sets are sized for mini-dolls rather than minifigures."
+ ]
+}

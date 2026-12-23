@@ -1,0 +1,153 @@
+{
+ "ref": "20.50.40",
+ "name": "Mines and quarries",
+ "covers": "Mine entrances in rock, with rails, carts, cranes and diggers, for play with minifigures: city mining sites, fantasy or western mines, Minecraft caves, and one large display mine town.",
+ "stance": "A LEGO mine is a small cut-open rock face with one tunnel mouth, a little mining gear and an open back, so minifigures can reach everything. The real mine is deep, hidden underground and spread wide.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minecraft blocky cave mine",
+   "tell": "Minecraft theme or cube style, with a creeper, zombie or TNT, built for minifigures.",
+   "differs": "Rock and trees are blocky cubes, mostly with a grass top; creatures and TNT matter more than machines."
+  },
+  {
+   "id": "k2",
+   "kind": "Themed story mine playset",
+   "tell": "Fantasy, western or sci-fi mine with its own heroes, mostly enemies, and loot; about 270 to 999 parts.",
+   "differs": "A tall fantasy rock tower, hall or tower frame; a story and enemies lead, not real mining work. A small one is a low timber-framed rock hut without enemies."
+  },
+  {
+   "id": "k3",
+   "kind": "City mining site with machines",
+   "tell": "City line mining set with trucks, diggers or a drill, workers in helmets.",
+   "differs": "Real-looking big machines lead and the rock is a small backdrop; no fantasy story."
+  },
+  {
+   "id": "k4",
+   "kind": "Large display mine town",
+   "tell": "Display model for adults, over 2,500 parts, mine with surrounding buildings.",
+   "differs": "A whole mining town on one base, with buildings, a headframe and a wheel, shown from the outside."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A rock mass or frame with a visible dark tunnel mouth or arch is the centre of the model."
+  },
+  {
+   "id": "c2",
+   "cue": "Rails with carts, a winch, crane or cable car runs out of the mine."
+  },
+  {
+   "id": "c3",
+   "cue": "Except on a small fantasy mine, one big machine or lifting gear: drill, digger, crane, winch or headframe."
+  },
+  {
+   "id": "c4",
+   "cue": "Ore, gold, gems or TNT shown as loose, bright, single items."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A mine is a huge network of tunnels, many metres underground.",
+   "lego": "Only a rock face about a few figures high, with one tunnel mouth a minifigure can enter."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Deep shafts, many levels, ventilation, crushing and processing plants.",
+   "lego": "One entrance, one or two levels, back open for play; processing mostly absent."
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Gold, ore and TNT are small and hidden in rock.",
+   "lego": "Single oversized items shown in the open: nuggets, gems, TNT blocks; machines near the size of the tunnel. (often)"
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A working mine has workers and machines only.",
+   "lego": "Spiders, trolls, bears, rock monsters or creatures are added to give the figures something to do."
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A mine site spreads over a wide area: pit, rail, workshops, roads.",
+   "lego": "Mountain, track, machine and sheds packed onto one small base."
+  }
+ ],
+ "frame": "Most are a rock face or frame with an open back on a base, with side builds such as carts and vehicles. Most show several figures. Box scenes are tidy and lit for play.",
+ "surface_colour": "Studs show on the base, grass tops and flat decks; rock is stacked slopes (square bricks in Minecraft) in grey, tan or brown. Three to eight colours, bright yellow, orange or green for machines and loot. Prints carry signs and warnings. A fantasy mine may use purple, teal and pink.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A small blocky cave mine under a grass top, with creatures and a rail or stream."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A multi-level open frame; a mine merged with a giant creeper tower; both blocky."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A mine as a story set: fantasy tower, station, hall or western rock face, with enemies and carts or cable.",
+   "proportions": "Mostly taller than wide; rock tower or tower frame about two to three figures per storey.",
+   "scale": "Large, many figures play at once.",
+   "appears": "Tunnel, carts or cable car, a winch or wheel, loot in carts, and a big enemy or rock monster.",
+   "absent": "Real shaft depth, ore processing, buildings for workers, most real signage.",
+   "direction": "Build one tall rock or tower face with a tunnel, a cart route and one big enemy or machine; add loot items.",
+   "usual": "6 to 7 figures, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A rock hut with a gem and a large drill machine, one miner."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A mountain or arch with rails, plus several big yellow machines, a truck and workers."
+  },
+  {
+   "kind": "k4",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A western gold mine town with headframe, wheel, buildings and rails."
+  }
+ ],
+ "direction": [
+  "Make one rock face or frame with a visible tunnel mouth the centre of the model.",
+  "Leave the back open and the interior reachable, so figures can use it.",
+  "Add a rail or cable run with a cart, a winch or a crane, coming out of the mine.",
+  "Add one big machine or lifting gear, near the size of the tunnel mouth; a small fantasy mine does with a gem cart and a pickaxe stand.",
+  "Show ore, gold, gems or TNT as single bright oversized items out in the open.",
+  "Keep to one base and compress the site: mountain, track, machine and shed together."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not close the back or hide the tunnel; the mine must be open to reach inside."
+  },
+  {
+   "id": "x2",
+   "text": "Do not colour the whole model in one dull rock grey; add bright machine or loot colours."
+  }
+ ],
+ "also": [
+  "Real work sites shown as a small open cut-out on a base are the general pattern of LEGO places.",
+  "Creatures and enemies are added to many play sets to give figures a story.",
+  "Small fantasy mines (Elves, 150 to 499) have no machine: a gem cart on a short track and a pickaxe stand do the work.",
+  "The mine is shown as a timber-framed arch or shed against rock, not a bare rock tunnel.",
+  "A water feature (stream, slide) can run beside the mine.",
+  "Brick-built pickaxe shapes and hand tools stand as giant signs of mining."
+ ]
+}

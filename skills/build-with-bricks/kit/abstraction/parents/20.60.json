@@ -1,0 +1,143 @@
+{
+ "ref": "20.60",
+ "name": "Transport places and infrastructure",
+ "children": [
+  "20.60.10",
+  "20.60.20",
+  "20.60.30",
+  "20.60.40",
+  "20.60.50"
+ ],
+ "covers": "Places where transport stops or runs: railway stations, crossings and track; road plates and bridges; airports with plane, tower and terminal; lighthouses, quays and harbours; rocket launch sites. Mostly minifigure playsets, some small or large display models.",
+ "shared": [
+  {
+   "text": "A real site spreads hundreds of metres; the model keeps one of each: one platform and short track, one road feature, one terminal and plane, one quay, one rocket.",
+   "children": [
+    "20.60.10",
+    "20.60.20",
+    "20.60.30",
+    "20.60.40",
+    "20.60.50"
+   ]
+  },
+  {
+   "text": "Real sites hold working machines only; the model adds small vehicles, boats, figures or story props beside it so the set can be played; small stations bring a taxi, bus or works vehicle too.",
+   "children": [
+    "20.60.10",
+    "20.60.20",
+    "20.60.30",
+    "20.60.40",
+    "20.60.50"
+   ]
+  },
+  {
+   "text": "The real thing is huge against a person; the model shrinks it to a few figure heights: a short platform, a stout lighthouse, a rocket figures stand large beside.",
+   "children": [
+    "20.60.10",
+    "20.60.40",
+    "20.60.50"
+   ]
+  },
+  {
+   "text": "Real identity marks are small or absent; playsets and small models make them loud: an oversized station clock, an invented bold airline livery, bold tower bands, printed mission patches.",
+   "children": [
+    "20.60.10",
+    "20.60.30",
+    "20.60.40",
+    "20.60.50"
+   ]
+  },
+  {
+   "text": "Instead of weathered steel, stone and concrete, the model uses four to nine bright, simple colours: one bold building, tail or tower colour over white or grey.",
+   "children": [
+    "20.60.10",
+    "20.60.30",
+    "20.60.40",
+    "20.60.50"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What leads the model",
+   "text": "Stations lead with track, platform and a sign or clock. Roads are a flat strip or a span. Airports lead with plane or terminal. Harbours lead with a lighthouse tower or quay. Launch sites lead with the upright rocket."
+  },
+  {
+   "axis": "Flat or tall",
+   "text": "Road plates are flat, with nothing standing on them in the small sets. Lighthouses and launch sites are tall: a stout tower or an upright rocket beside a lattice tower. Stations and airports sit low."
+  },
+  {
+   "axis": "Which vehicle comes along",
+   "text": "Small stations bring a taxi, bus or works vehicle, rarely a train; large stations hold a rail vehicle on the track. Airports bring a plane and baggage tractors. Harbours bring a ship and a crane. Launch sites bring rovers and vans. Bridges bring jeeps, taxis or helicopters."
+  },
+  {
+   "axis": "Size spread",
+   "text": "Road plates stay under about 150 parts. Airports and lighthouses mostly run 150 to 999. Stations, harbours and launch sites reach large designer or display models of 1,000 to 2,500 parts and more."
+  }
+ ],
+ "route": [
+  {
+   "if": "Railway station, platform, level crossing, rails, mine track or trestle",
+   "go": "20.60.10"
+  },
+  {
+   "if": "Road, crossing, junction, kerb, street furniture or an unnamed bridge for figures",
+   "go": "20.60.20"
+  },
+  {
+   "if": "Airport, terminal, control tower, cargo plane at a gate, air show hangar",
+   "go": "20.60.30"
+  },
+  {
+   "if": "Lighthouse, quay, marina, dock, container port or canal lock",
+   "go": "20.60.40"
+  },
+  {
+   "if": "Rocket or shuttle on a pad, launch tower, mission control desk",
+   "go": "20.60.50"
+  },
+  {
+   "if": "A real famous bridge",
+   "go": "20.90.10"
+  },
+  {
+   "if": "A railway trestle or viaduct",
+   "go": "20.60.10"
+  }
+ ],
+ "kinds_common": "The minifigure playset dominates: one hero object, a vehicle and a few figures on or around a base. Every child but roads has a small display or micro kind with no figures: one facade, a tiny lighthouse, or a whole site shrunk onto one base. Large display models follow the real subject more closely.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A tiny model with one feature and no story: a road plate, loose rails, a micro lighthouse, or a control desk with one figure."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One small unit with one or two figures or none: a level crossing, a quay strip with a boat, a kerb section, or a station arch."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A playset for two to five figures: one hero object (platform and short track, plane, stout lighthouse on rock, rocket with tower) plus a vehicle or boat."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "The hero object plus a second building or zone and several vehicles, four to six figures: terminal with tower, lighthouse with cottage or cave, shuttle with tower."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A large set with many figures and side builds, or a display model: a suspension bridge, a stone display lighthouse, a big rocket site with dome and hall."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "A display model that follows the real subject closely, figures few or none: a long trestle carrying a train, a real rocket in its tower. A large station or engine shed is a whole hall with the tracks inside and keeps its figures."
+  }
+ ],
+ "direction": [
+  "Keep one of each thing that names the place; leave out the rest of the real site.",
+  "Build the one object that names the place first: track, road strip or span, plane or terminal, lighthouse tower, rocket.",
+  "On a playset, size it for minifigures, so the hero object is only a few figure heights tall.",
+  "Add the vehicle or boat that goes with the place and a few figures, for play.",
+  "On playsets and small models, mark the place loudly with a big sign, clock, bands, invented livery or printed logo. A lifelike display model keeps its marks at true size.",
+  "On playsets and small models, use few bright colours, one bold colour over white or grey, not real weathering. A lifelike display model keeps the real colours."
+ ]
+}

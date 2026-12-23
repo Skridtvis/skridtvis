@@ -1,0 +1,214 @@
+{
+ "ref": "20",
+ "name": "Buildings and places",
+ "children": [
+  "20.10",
+  "20.20",
+  "20.30",
+  "20.40",
+  "20.50",
+  "20.60",
+  "20.70",
+  "20.80",
+  "20.90",
+  "20.100",
+  "20.110"
+ ],
+ "covers": "Built places: homes, shops and businesses, leisure and sport venues, castles and palaces, workplaces, stations and ports, civic and emergency buildings, story lairs and bases, landmarks and skylines, temples and tombs, unnamed town buildings. Mostly minifigure playsets, some display models.",
+ "shared": [
+  {
+   "text": "A real site has many rooms, halls or buildings; the playset keeps one room, front, counter, tower or hero object and lets it stand for the whole.",
+   "children": [
+    "20.10",
+    "20.20",
+    "20.30",
+    "20.50",
+    "20.60",
+    "20.70",
+    "20.80",
+    "20.100",
+    "20.110"
+   ]
+  },
+  {
+   "text": "A real building is closed; the playset leaves the front, back, one side or the roof open so hands and figures reach inside; a modular street building has no open side.",
+   "children": [
+    "20.10",
+    "20.20",
+    "20.30",
+    "20.40",
+    "20.50",
+    "20.70",
+    "20.80",
+    "20.100"
+   ]
+  },
+  {
+   "text": "On a playset, doors, rooms, gates and decks are sized for a minifigure, so the building is only a few figures tall.",
+   "children": [
+    "20.10",
+    "20.30",
+    "20.40",
+    "20.50",
+    "20.60",
+    "20.70",
+    "20.100"
+   ]
+  },
+  {
+   "text": "A real place stands quietly; the playset adds vehicles, animals, creatures, traps or props beside it so the figures have something to do.",
+   "children": [
+    "20.10",
+    "20.20",
+    "20.30",
+    "20.40",
+    "20.50",
+    "20.60",
+    "20.70",
+    "20.80",
+    "20.100"
+   ]
+  },
+  {
+   "text": "On playsets and small models the sign, clock, crown, ride or prop that names the place is built bigger and louder than on the real thing, so the use reads first.",
+   "children": [
+    "20.10",
+    "20.20",
+    "20.30",
+    "20.40",
+    "20.60",
+    "20.70",
+    "20.80",
+    "20.110"
+   ]
+  },
+  {
+   "text": "Instead of real stone, steel, brick or grey, playsets use bright theme, story or team colours; display buildings come closer to real materials.",
+   "children": [
+    "20.20",
+    "20.30",
+    "20.40",
+    "20.50",
+    "20.60",
+    "20.70",
+    "20.80",
+    "20.100",
+    "20.110"
+   ]
+  },
+  {
+   "text": "Small figureless models show the whole building from outside as one closed outline on a base, with no rooms or play parts.",
+   "children": [
+    "20.10",
+    "20.40",
+    "20.60",
+    "20.90",
+    "20.100",
+    "20.110"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Figure playset or below-figure display",
+   "text": "Ten children are led by the open minifigure playset. Landmarks alone are display models far below figure scale: outside only, no figures, true outline and signature colour, often on a named black base."
+  },
+  {
+   "axis": "Real place or source world",
+   "text": "Strongholds and lairs take shape and colour from films, games and Minecraft. Castles and palaces follow theme or story. Homes, shops, workplaces, temples and tombs each hold some licensed or fantasy kinds; landmarks copy reality."
+  },
+  {
+   "axis": "What leads the build",
+   "text": "Homes lead with roof or shelter; businesses with one counter or bay; venues with one ride, goal or slide; castles with tall towers, a knight's castle with battlemented walls; transport with track, plane, lighthouse or rocket; civic buildings with a tower or sign."
+  },
+  {
+   "axis": "How large the family grows",
+   "text": "Every family reaches large models: above about 1,000 parts playsets grow by units, display buildings by true facade or landscape. For large civic, leisure and religious subjects take the modular street building or the landmark model as guide."
+  },
+  {
+   "axis": "Who occupies the place",
+   "text": "Lairs always show the owner, monster or ghost. Civic and work sets bring a cast of staff, crooks or workers. Sanctuaries, vets and pet playgrounds make animals the users. Landmarks show nobody."
+  }
+ ],
+ "route": [
+  {
+   "if": "A house, cottage, room, tent, tree house, town house or apartment",
+   "go": "20.10"
+  },
+  {
+   "if": "A shop, stall, cafe, car garage, stage, salon, hotel or bank",
+   "go": "20.20"
+  },
+  {
+   "if": "A ride, park, pitch, track, playground, pool, sanctuary, aquarium or studio",
+   "go": "20.30"
+  },
+  {
+   "if": "A tower, gate, fort, castle, palace (a real royal palace too), clock tower or throne room",
+   "go": "20.40"
+  },
+  {
+   "if": "A farm, workshop, lab, factory, building site, mine or research station",
+   "go": "20.50"
+  },
+  {
+   "if": "A station, track, road plate, bridge, airport, harbour, lighthouse or launch site",
+   "go": "20.60"
+  },
+  {
+   "if": "A school, police, fire, hospital, vet, rescue base, town hall or museum",
+   "go": "20.70"
+  },
+  {
+   "if": "A hero or villain base, cave, dungeon, dojo, haunted place or alien base",
+   "go": "20.80"
+  },
+  {
+   "if": "A real famous building, monument or city skyline (a castle, a royal palace or a clock tower: 20.40)",
+   "go": "20.90"
+  },
+  {
+   "if": "A temple, pagoda, shrine, pyramid, tomb, ruin, church or mosque",
+   "go": "20.100"
+  },
+  {
+   "if": "A generic town building or modular with no stated use (a modular with a use goes to its use card above)",
+   "go": "20.110"
+  }
+ ],
+ "kinds_common": "The minifigure playset dominates: one open place on a base with figures, props and a side build or vehicle. Small figureless models are one closed outline or one tiny fragment on a base. Display models for adults show a whole building or site: a landmark from outside with no figures and no rooms, others with figures as extras. Licensed and game kinds borrow the source world. Modular street building, about 2,000 parts and more, any use: complete front and sides in true brick or stone, shop-scale door, cornice, pavement base with lamp and tree, few figures outside, rooms reached by lifting floors, no open side. The use adds only its sign and feature.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One feature or fragment alone on a small base: a stall, desk, cell door, road plate or tiny closed outline, with one figure or none and no building around it."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One small unit for one to three figures or none: a kiosk, hut, station arch, small tower or closed cottage, with one sign or feature and a few props. No full building."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A playset for two to five figures: one open room, building, gate or hero object with the props that name its use and one side build, vehicle or animal."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Two or three linked floors, zones or buildings, about four to eight figures, several side builds or vehicles; still open and shallow, the real depth left out."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A large playset of several units or levels with many figures, side builds and scenery, or a display building with a rich facade; most of the interior left out. From about 2,000 parts a modular street building has rooms on floors that lift off."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "Three forms. Street building: complete outside, rooms inside, normal figures on the pavement. Landmark: complete outside, no figures, no rooms. Landscape castle or lair: whole from the front, rooms open at the back."
+  }
+ ],
+ "direction": [
+  "For a playset or a small model, build one room, front, tower or hero object that stands for the place, never the full real site; a modular street building or a landmark is built whole.",
+  "For a playset, size doors, rooms and gates for a minifigure, and leave one side, the back or the roof open.",
+  "On a playset or small model, make the one sign, crown, ride or prop that names the place bigger and louder than real; on a display building it keeps its true size.",
+  "On a playset, add vehicles, animals, creatures or props beside the place so the figures have something to do.",
+  "Use bright theme or story colours on a playset; keep display buildings and real landmarks close to real materials.",
+  "For a small figureless model, build the one known outline whole and closed on a base."
+ ]
+}

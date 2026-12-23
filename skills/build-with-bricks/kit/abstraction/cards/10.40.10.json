@@ -1,0 +1,265 @@
+{
+ "ref": "10.40.10",
+ "name": "Excavators, loaders and earthmovers",
+ "covers": "Excavators, wheel loaders, bulldozers, backhoes, telehandlers, skid loaders, dump trucks (mining ones too) and a road roller, real or invented, from pocket size to 4,000 parts.",
+ "stance": "A LEGO digger is a chunky caricature of a working machine: a short, tall body on big wheels or tracks, with a bucket, blade or tipping body made too big. Small models keep only cab, wheels and working end. Technic models add the open frame and arms. Only the 1,000 part and larger ones become close copies.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Technic beam-built working machine",
+   "tell": "Technic theme, mentions a real maker, motor, or moving arm; no minifigure; parts from about 40 up to 4,000.",
+   "differs": "Built from beams and pins with the frame in view; moving arm, boom or tipper; no figure space; the only kind that reaches replica level."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset machine for minifigures",
+   "tell": "City, Juniors or licensed theme; mentions a driver, worker or figures; extras like barriers, tools, bricks or a scene.",
+   "differs": "Cab or seat sized for a minifigure; studs in view; figures and side builds come with it; the machine is shaped round the figure."
+  },
+  {
+   "id": "k3",
+   "kind": "Small brick-built model, no figure",
+   "tell": "Creator or mini theme, no figure, under 150 parts, often rebuildable into other models.",
+   "differs": "Studs in view, slopes and clear windscreen, no figure space, no moving frame; the smallest and simplest look."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The working end (bucket, blade, fork or tipping body) is the biggest, clearest part of the model."
+  },
+  {
+   "id": "c2",
+   "cue": "Chunky running gear: big tyres or wide crawler tracks, set wide and low."
+  },
+  {
+   "id": "c3",
+   "cue": "A cab sits on top, with a seat, glass or frame, over the running gear."
+  },
+  {
+   "id": "c4",
+   "cue": "Hinged moving parts are plain to see: arm in two parts, bucket, tipping body."
+  },
+  {
+   "id": "c5",
+   "cue": "With no maker named, construction yellow with black and grey for tyres, tracks and arms; otherwise the maker's or company's own colour."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Bucket, blade or body is moderate against the whole machine.",
+   "lego": "Under 150 parts the working end is mostly as big as the body or bigger.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Hydraulic hoses, engine bay, steps, mirrors, wipers and lights cover the machine.",
+   "lego": "Under 150 parts all of that is gone: a bare arm, a block body, one light at most.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "scale",
+   "reality": "The machine is several times a person's size; the cab is above head height.",
+   "lego": "Playsets size the seat or cab for one minifigure and shrink the rest around it.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A closed painted steel body hides frame, engine and cylinders.",
+   "lego": "Technic models leave beams, pins and cylinders in view; panels cover only the hood and cab.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Parked machines rest with arm and bucket low.",
+   "lego": "Technic and small brick models are shown with arm, boom or tipper lifted, to say it moves.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "One whole machine, three-quarter view, alone. Playsets add figures, a barrier, rocks or bricks; a few sit in a scene such as a bank or building site. Large ones may come with a dump truck and loose ore.",
+ "surface_colour": "Technic shows beams and no studs; playset and small brick models show studs on hoods and roofs. Mostly three or four colours: a yellow body or the maker's colour, black or grey for tyres, tracks and arms. Stripes and maker names are printed from about 100 parts.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "Pocket Technic machine: a few beams, one big working end, chunky wheels or a short track.",
+   "proportions": "Short and tall; blade or bucket as wide as the body; real machines are long and low.",
+   "scale": "No figure.",
+   "appears": "A cab frame and one moving arm, blade or drum.",
+   "absent": "Hydraulics, engine, steps, lights, seat.",
+   "direction": "Build body, cab frame, one big working end and wheels or track; add nothing else.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "Technic machine with open cab frame, working arm or tipper and four big wheels: skid loader, telehandler, dump truck.",
+   "proportions": "Body short and deep; bucket or boom large; wheelbase short against the real machine.",
+   "scale": "No figure.",
+   "appears": "Open cab frame, two-part arm, steering rod; colour may leave yellow.",
+   "absent": "Hoses, engine, ladders, lights.",
+   "direction": "Make the working end oversized; keep the frame open and cab a simple frame.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A six-wheel Technic tipper; a mine loader with front gripper; both open frames, no figure."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "Technic tracked or wheeled machine with open sides, full cab or open seat frame, two-part arm and large bucket or grapple; excavator, loader, backhoe, logger.",
+   "proportions": "Arm and bucket long and near real reach; body short; wheels oversized, tracks less so.",
+   "scale": "No figure.",
+   "appears": "Panels over the hood, hazard stripes, maker names, cylinders on the arm, a seat.",
+   "absent": "Engine and interior mostly bare; hose runs simplified.",
+   "direction": "Show the arm frame and cylinders; panel only the hood and cab.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "Large Technic copy of a named machine: full cab, long arm, heavy tracks or tyres; motor or remote in some.",
+   "proportions": "Near real shape; arm long and slim, bucket large, body still tall for its length.",
+   "scale": "No figure.",
+   "appears": "Printed maker names, railings, body panels over most of the body, bucket teeth.",
+   "absent": "Small items (mirrors, wipers, interior) thin; arm frame stays open.",
+   "direction": "Panel the engine and cab, print the maker name, keep arm frame open with cylinders in view.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A white tracked mining excavator; a yellow bulldozer; panelled, railings, cylinders, maker name, no figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "Pocket playset machine built round one minifigure: mini loader, mini dumper, road roller.",
+   "proportions": "Short and tall; wheels or drums large against the body; figure fills the seat.",
+   "scale": "Seat fits one minifigure.",
+   "appears": "A seat or steering wheel, a warning light, a bucket, body or drums.",
+   "absent": "Cab walls, hydraulics, engine.",
+   "direction": "Fit the seat to the figure, then add one big working end on big wheels.",
+   "usual": "1 figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "Playset machine with roomy cab for one figure plus extras: tracked digger, backhoe, toy dump truck.",
+   "proportions": "Machine about twice the figure's height long; arm, bucket or body oversized for the figure.",
+   "scale": "Cab fits one minifigure; the figure is about half the machine's height.",
+   "appears": "Windscreen, grille, stripes, two-part arm, a barrier or tool beside it.",
+   "absent": "Hydraulics, engine, interior beyond the seat.",
+   "direction": "Size the cab to the figure; keep arm and bucket big; add one prop.",
+   "usual": "1 figure, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A mining dump truck with huge tipper and tyres as tall as the standing worker."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Yellow and red bulldozers with cab, blade and tracks, the red one inside a bank scene with six figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "An articulated dump truck and a wheel loader with cabs for figures, plus a site cabin and sign."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small dump truck; a wheeled excavator; brick-built with a block cab, no figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "Mini brick-built machine with studs on show, slopes and clear windscreen or a domed cab, no figure: dumper, mini loader, power digger.",
+   "proportions": "Compact and chunky, about as tall as long; wheels and bucket large against the body.",
+   "scale": "No figure.",
+   "appears": "Clear windscreen or dome, light plates, bucket or claw on an arm; mostly a grille.",
+   "absent": "Hydraulics, engine, interior.",
+   "direction": "Build a block body with slopes and a clear windscreen or a domed cab, big wheels and one clear working end.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  }
+ ],
+ "direction": [
+  "Make the working end (bucket, blade, fork or tipping body) the biggest, clearest part of the model. A mining dump truck gets a tipping body over the cab, huge wheels and a ladder at the grille.",
+  "For a model for minifigures, fit the seat or cab to the figure first, then size the machine round it.",
+  "Give it big wheels or wide tracks, set low and wide.",
+  "Use construction yellow with black and grey when no maker is named; otherwise use the maker's or company's own colour at any size.",
+  "Under 150 parts leave out hoses, engine, steps and mirrors; keep cab, running gear and working end.",
+  "In Technic leave the frame in view: beams, pins and cylinders; put panels on the hood and cab only.",
+  "Show the arm, boom or tipper lifted, so the hinges read."
+ ],
+ "do_not": [
+  {
+   "id": "x2",
+   "text": "Do not add hose runs, mirrors, wipers or ladders at under 150 parts.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not shrink the bucket, blade or body to its real share of the machine at under 150 parts.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Yellow and black are the colours of building-site machines when no maker is named.",
+  "Models for minifigures are shaped round the figure; Technic models ignore it.",
+  "A mining-scale bucket wheel excavator has conveyor booms, a companion dump truck and loose ore parts.",
+  "A Technic dump truck of about 180 parts can carry a printed haulier logo, number plate and lights, and need not be yellow.",
+  "A small brick model can be white and orange with a domed cab and claw, like a space rover.",
+  "A grapple claw can be the working end instead of a bucket.",
+  "At 2,500 parts and more the model is mostly grey frame with yellow accents and walkways."
+ ]
+}

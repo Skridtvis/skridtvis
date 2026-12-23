@@ -1,0 +1,210 @@
+{
+ "ref": "60.80",
+ "name": "Helmets and masks",
+ "covers": "Display helmets of film and comic characters, Formula 1 driver helmets, and flat pixel masks of cartoon ninjas. Real masks and helmets as worn, shown as objects.",
+ "stance": "A helmet or mask is rebuilt as a display object: a head-sized shell on a stand with a nameplate, carried by the real colours and markings, with the face opening as the focus. The cartoon ninja panels are flat colour pictures instead.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Character helmet display bust",
+   "tell": "Named film or comic character helmet, 450 to 950 parts, no figure, sold as a collector or display item.",
+   "differs": "Fictional design, rebuilt from screen or page; surface stepped with studs showing, or smooth slopes and tiles; stand carries a franchise nameplate."
+  },
+  {
+   "id": "k2",
+   "kind": "Racing driver helmet replica",
+   "tell": "Named real Formula 1 driver helmet, about 800 to 950 parts, comes with a driver minifigure.",
+   "differs": "Real livery with sponsors printed on a smooth shell; glossy visor; a driver minifigure beside the stand."
+  },
+  {
+   "id": "k3",
+   "kind": "Cartoon ninja eye panel",
+   "tell": "Cartoon ninja mask in the 90 to 100 part range, built as a wall panel.",
+   "differs": "No depth at all: a rectangle of studs showing only the eye area in colour."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The helmet stands alone on a tapered black stand with a flat base, like a bust.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The face opening (visor, eyes or T-slot) is the focal feature and is clearly darker or coloured.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "The colour scheme and graphic markings of the original are carried over."
+  },
+  {
+   "id": "c4",
+   "cue": "A black nameplate on the stand names the character or driver.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Eyes are two yellow shapes with a white dot each on a field in the ninja's colour.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "pose",
+   "reality": "A helmet is worn on a head or lies on a shelf.",
+   "lego": "Shown alone on a stand, facing front, tilted slightly, as if worn by an invisible head.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "The shell is one smooth curved surface.",
+   "lego": "Curves are stepped; the dome and back are built from visible studs in many character helmets, or smooth curved slopes on others.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "The helmet has no stand and no label.",
+   "lego": "Black stand, base and nameplate are added to every display helmet.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "scale",
+   "reality": "A helmet is about head-sized.",
+   "lego": "The shell is about three times as tall as a minifigure and slightly taller than wide, by eye.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A mask is a moulded face with brow, nose and mouth.",
+   "lego": "A flat single layer of studs, about 16 wide and 6 high; only eye shapes remain.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object on its own stand, front three-quarter view; the F1 sets and Sauron add one minifigure beside the stand. The pixel masks are flat panels with no base.",
+ "surface_colour": "Character helmets mostly show studs on the dome and some panels, though some are smooth all over; smooth tiles and slopes carry the face. F1 helmets are mostly smooth with printed sponsor logos. Three to six main colours follow the real scheme. Pixel masks keep studs in view throughout.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Spider-Man variant mask on a stand with smooth black shell, red web lines and white eyes."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A character helmet, front view, on a stand with nameplate, all faces and ear details modelled.",
+   "proportions": "Shaped like the real helmet, mostly tall and rounded; side parts and crests may be slightly enlarged to read.",
+   "scale": "No minifigure in most; Sauron has one, helmet much taller than it.",
+   "appears": "Ear discs, antennae, flags, microphone arms, visor glass and stud-covered domes.",
+   "absent": "Inner padding and the open underside; no hollow shown.",
+   "direction": "Build the face opening first, then the silhouette add-ons; let the dome show studs or keep it smooth, as the original asks; end with stand and nameplate.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A racing helmet with smooth shell, glossy visor, side hardware and the driver's livery, with a driver minifigure beside it.",
+   "proportions": "Rounded, slightly taller than wide; chin guard and visor are wide, the real helmet is narrower.",
+   "scale": "The shell is about three times as tall as a minifigure, by eye.",
+   "appears": "Visor, vents, tear-off strip, sponsor prints, side hardware.",
+   "absent": "Interior and straps.",
+   "direction": "Match the livery in blocks of the real colours, keep the shell smooth, use a clear visor, add figure and nameplate.",
+   "usual": "1 figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A flat rectangle of studs about 16 by 6 with yellow eye shapes, black outline and a white dot per eye.",
+   "proportions": "Wide and flat, about 2.7 times wider than tall; real masks are taller than wide.",
+   "scale": "Larger than a minifigure head; no minifigure shown.",
+   "appears": "Eye shapes and a coloured border.",
+   "absent": "Nose, brow, mouth, ties and every 3D form.",
+   "direction": "Fill the panel with the ninja's colour, place two yellow eyes with white dots, nothing else.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  }
+ ],
+ "direction": [
+  "Build the face opening (visor, eyes or T-slot) first and make it the darkest or most coloured area.",
+  "Carry over the original colour scheme and its main graphic marks; use the real colours, not a simplified palette.",
+  "Mount a display helmet alone on a black stand with a nameplate, tilted slightly forward.",
+  "For a character helmet, add the silhouette extras of the original, if it has any: ear discs, antennae, crests; let the dome show studs unless the original is sleek.",
+  "For a racing helmet, keep the shell smooth, use a clear visor and print sponsors, and put the driver minifigure beside the stand, with the shell about three times as tall as the figure.",
+  "For a cartoon ninja eye panel, build a flat panel in the field colour with only two yellow eyes and white dots.",
+  "For other small masks, shape the outline, raise the nose and brow and keep the eye holes open."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not make a cartoon ninja eye panel a 3D relief with nose and brow.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave a display helmet without stand and nameplate.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A display model of a worn object is shown alone on a stand with a nameplate, not as the object in use.",
+  "Spider-Man eyes are white lenses in thick black frames: the opening is the lightest area, framed dark.",
+  "Fine markings (web lines, Cody's sigil) are printed on slopes and tiles, not built from colour blocks.",
+  "Character helmets can be almost entirely smooth curved slopes (Spider-Man), not only stud-stepped.",
+  "Small coloured lights and greebles (red stud, vents, grilles) mark helmet hardware."
+ ]
+}

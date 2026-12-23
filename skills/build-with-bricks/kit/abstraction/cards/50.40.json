@@ -1,0 +1,210 @@
+{
+ "ref": "50.40",
+ "name": "Wilderness: jungle, forest, mountain, desert, polar",
+ "covers": "Built outdoor landscapes: jungle, forest, snow and ice, desert, badlands, mountain with waterfall, shown as a small stage with figures or animals. Includes the Mario expansion levels and animal habitats.",
+ "stance": "For play, a wilderness is not built as land (a shelf landscape with no figures is its own kind). It is a small play stage on a base: a few trees, one rock or water feature, one animal, and a climate colour. Distance, weather and wide terrain are dropped; props for play are added.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Scene for minifigures or dolls",
+   "tell": "An order that names a jungle, forest, mountain or ice place with characters to play in it, and a rescue, trap or camp.",
+   "differs": "Holds figures and play props (camp, trap, bridge). Grows from one corner at 50 parts to a mountain with several features, or a long strip, at 1,000 and more."
+  },
+  {
+   "id": "k2",
+   "kind": "Small animal habitat, no figure",
+   "tell": "A tiny set under 50 parts for one animal, with a tree, water or ice. No figure is named.",
+   "differs": "The animal is the point and is mostly large against its setting. One tree or slide, a food item, gift or sled, no props for figures."
+  },
+  {
+   "id": "k3",
+   "kind": "Mario expansion course",
+   "tell": "A Super Mario expansion set with a snow, desert or jungle theme, listed as a course to attach.",
+   "differs": "Flat course of thin plates, with cartoon enemies and big plants. Climate shown by colour of the plates and a few trees."
+  },
+  {
+   "id": "k4",
+   "kind": "Micro display with a frame",
+   "tell": "A promotional mini model, about 100 parts, a season or landscape inside a black box frame.",
+   "differs": "A whole season squeezed into a small box with a tiny logo plate; no figure at all."
+  },
+  {
+   "id": "k5",
+   "kind": "Landscape to look at, no figures",
+   "tell": "Names a landscape, no characters, for a shelf.",
+   "differs": "Layered rock, water and plants on one rounded base, one or two animals, no play props; follow card 50.50, kind k3."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The landscape sits on a flat base or plate (a shelf landscape on a rounded one), with the rock, water and trees built up from it."
+  },
+  {
+   "id": "c2",
+   "cue": "Trees and plants are few, simple shapes: a cone, a stack of leaf shapes, a palm crown."
+  },
+  {
+   "id": "c3",
+   "cue": "One colour family tells the climate: green and brown jungle, white and pale blue ice, yellow and tan desert. A few props may break it."
+  },
+  {
+   "id": "c4",
+   "cue": "An animal or creature lives in the scene and is the first thing the eye finds."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A wilderness is huge: forests, mountains and rivers with distance and weather.",
+   "lego": "A stage a few figures wide. One or two trees stand for a forest, one rock for a mountain."
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Waterfall, camp, forest, cave and track lie far apart in nature.",
+   "lego": "From about 200 parts, several features are packed side by side in one set: waterfall, bridge, camp and trees together. (often)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "A penguin, turtle or cub is small against a tree or ice block; plants are small too.",
+   "lego": "The animal or creature is large and rounded, near figure size, against trees and rocks.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Land runs to a horizon with sky, weather and far hills.",
+   "lego": "No horizon, sky or far ground. The model stops at the edge of the base and is seen from the front."
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Wild land has no tents, traps, chests, slides, bridges or signs.",
+   "lego": "Play props and traps are added so the figure has something to do: tent, treasure, slide, trap.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "For play, a model of a place, whole and seen from the front, with an open back. It sits alone on a base, or as loose islands in the Mario sets. Figures and animals are part of the scene; no side builds apart from props. A shelf landscape stands on a rounded base, without figures.",
+ "surface_colour": "Studs show on the ground, ice and plates mostly; trees and rocks cover them. Three to six colours, each standing for the climate, not the real mix. Print is rare; a few tiles carry faces, signs or flowers.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A jungle cube; a dark forest nook; each with a figure and a tree."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single corner of wild: a tree, a rock or small water, a camp, trap or desk, and one or two figures. A corner with props, not a landscape.",
+   "proportions": "About two figures wide and one tall; trees reach one to two figures high, the real ones tower.",
+   "scale": "Sized for minifigures.",
+   "appears": "One play prop with a use (trap, tent, treasure) and mostly one animal.",
+   "absent": "Distance, ground texture, weather, mostly second plant types, any wide water.",
+   "direction": "Build one corner on a small base: one tree, one rock or water, one animal if you like, one prop for the figures.",
+   "usual": "2 figures, mostly side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A scene with two or three features: tree tower, boat or vehicle, ice palace or dark forest, with two to four figures and an animal.",
+   "proportions": "Features are taller than the figures, up to two or three figures; width about five to six figures; real forest dwarfs it.",
+   "scale": "Sized for minifigures.",
+   "appears": "Vehicles or boats, creature figures, a second climate feature such as a waterfall or ice arch.",
+   "absent": "Terrain depth, weather, often small plants, distant mountains.",
+   "direction": "Give the stage two or three play features, often with a vehicle or a boat to move, and keep the stage near figure size; a giant or a dinosaur may tower over it.",
+   "usual": "2 figures, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A badlands mineshaft with tower, track and creatures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A grey mountain with waterfall and many monkeys; an ice festival on a wide base."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny habitat for one animal: a palm hut, a tree with a cub, an ice slide. Ten to 43 parts, no figure.",
+   "proportions": "The animal is half as high as the tree or hut, or nearly as big. Everything is about hand size.",
+   "scale": "Not for minifigures.",
+   "appears": "One animal with a food prop (bone, fish, leg), or a gift box and a sled.",
+   "absent": "Everything but one tree, one or two features and the animal.",
+   "direction": "Build one animal, one tree or slide and one food item or gift on a small base, mostly with the animal oversized.",
+   "usual": "no figure, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One snow course with ice, a tree, a hat and an enemy."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A desert course; a snow course with a slide or hammer; each with a tree or cactus and a big enemy."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A snow course; a jungle course; with larger creatures and several plants on plates."
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A winter garden in a black frame, with a tiny pagoda and two white trees."
+  }
+ ],
+ "direction": [
+  "For play, build one small stage on a flat base: a few features side by side, and nothing behind them. A shelf landscape with no figures is its own kind: see 50.50, the nature diorama.",
+  "Show the climate with one colour family: white and pale blue for ice, green and brown for jungle, yellow and tan for desert. Keep other colours for props.",
+  "In a play scene or a small habitat, put one animal or creature in front and make it larger than the real one would be against the trees.",
+  "Make trees from a few simple shapes: a cone, a stack of leaf shapes, a palm crown. Use one to three, not a forest.",
+  "For figure sets, add a play prop with a use: a trap, a tent, a treasure, a bridge. From about 200 parts pack several features close together."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "For play, do not build a wide realistic landscape with distance and far hills. Keep one compact stage."
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the scene empty of animals or creatures."
+  }
+ ],
+ "also": [
+  "Turn a real place into a compact play stage seen from the front, with the back open.",
+  "Colour tells the setting, not the exact colours of the real place.",
+  "Big creatures (a giant, a dinosaur) are separate builds standing beside the stage, taller than its scenery.",
+  "Vehicles and boats are loose builds next to the base, not part of it.",
+  "A large display set can lay the scene as a long strip on a black base with a nameplate and separate stands.",
+  "A small doll set can put the scene inside a plastic container with a printed back wall.",
+  "Scenery opens or hinges (a split tree) for play."
+ ]
+}

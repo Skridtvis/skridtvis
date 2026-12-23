@@ -1,0 +1,252 @@
+{
+ "ref": "70.20",
+ "name": "Mechs and exosuits",
+ "covers": "Fantasy and sci-fi walking mechs and suits with arms and legs, from tiny pilot mechs to giant playset mechs, a few robots without pilot, and display exo-suits.",
+ "stance": "The LEGO mech is a toy hero in armour: broad chest, thick limbs, big boots, small head and an oversized weapon. Real or film mechs show frames and machinery; LEGO shows colour blocks and a visible pilot. Bigger sets mostly add more figures, not more realism; a large licensed suit is the exception. Small mechs may have thin limbs.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Pilot mech, figure shown in the body",
+   "tell": "The order names a pilot or a hero in a mech or battle suit; about 30 to 400 parts; one or two figures.",
+   "differs": "The minifigure pilot is visible in the chest or head, and the mech is sized around it."
+  },
+  {
+   "id": "k2",
+   "kind": "Giant playset mech with figures beside",
+   "tell": "The order asks for a big mech, a titan or a mech versus a rival, mostly with several figures; from 150 parts up.",
+   "differs": "A small cockpit with a clear window sits in the chest, and the pilot may sit in it or stand beside; the mech has its own head; extra builds and second mechs come in the box."
+  },
+  {
+   "id": "k3",
+   "kind": "Small robot without a pilot",
+   "tell": "The order says mini mech or robot, no figure; about 50 to 250 parts.",
+   "differs": "No pilot, no cockpit: a slim posed robot with one blade or staff."
+  },
+  {
+   "id": "k4",
+   "kind": "Display exo-suit or mech on a base",
+   "tell": "The order says exo-suit, display model or mech on a stand or base; from about 150 parts up.",
+   "differs": "Built to be looked at: an open frame or closed heavy armour, mostly a base with plaque, claws or wings, not played with."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Upright body with torso, head, two arms and two legs, not a vehicle or a beast.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The pilot's head and chest show in the cockpit in the front of the body.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "One arm ends in a clear weapon or tool (sword, staff, hammer, gun, claw), not only a hand."
+  },
+  {
+   "id": "c4",
+   "cue": "Large, flat boots or feet, wider than the legs, give a firm stance."
+  },
+  {
+   "id": "c5",
+   "cue": "Chest and shoulders are wider than the hips, with armour plates on each shoulder."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real or screen mech is a tall slim frame with the pilot lost inside.",
+   "lego": "Torso, arms and legs are chunky blocks; the chest is the widest part and the limbs are thick. (mostly)"
+  },
+  {
+   "id": "d3",
+   "aspect": "pose",
+   "reality": "A mech stands upright or walks in a neutral stance.",
+   "lego": "Legs wide, one arm raised or out with the weapon, joints bent as in a fight."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A working machine has no flags, wings or spikes.",
+   "lego": "Flags, wings, antennae, spikes, tails or jets are added for the theme and the silhouette."
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "A giant mech is many times human height.",
+   "lego": "It is four to seven figures tall, with the figures standing beside it for scale.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "enlarged",
+   "reality": "A tool or weapon on a machine is the size of an arm.",
+   "lego": "A large weapon is as long as the arm or the leg, sometimes taller than the whole mech; claws and saws are shorter."
+  }
+ ],
+ "frame": "The whole mech, standing. Small sets show it alone; larger ones mostly show it with figures and one or two side builds (a cart, cannon, base, vehicle). The display kind sits on a base or stands beside a plaque.",
+ "surface_colour": "Studs are covered on the chest and limbs by plates and slopes, and show on the feet, the rear, the small sets and some shoulders. Mostly three to five colours in blocks by hero or theme costume, not the real metal; chest badges are printed or stickered.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A figure rides a short frame: a pod on legs, a trike or a tall-legged stand, with one claw, blade or jet; or stands in an upright frame with two clawed arms.",
+   "proportions": "Frame is one to two figures tall; weapon or jets reach wider than the body.",
+   "scale": "One figure; machine is one to two figures tall.",
+   "appears": "Seat or handles for the pilot, one big weapon, jets or two claws.",
+   "absent": "Torso, head and hands that real mech designs have; mostly a seat plus legs is enough.",
+   "direction": "Seat the figure on short legs and add one oversized weapon or jet. Mostly skip the torso; else a plain frame with two clawed arms.",
+   "usual": "1 figure, sometimes side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A mech with an upright torso, arms and legs, with the pilot's head and chest showing in the front of the body.",
+   "proportions": "Chest and shoulders wide, limbs mostly thick, head small or the pilot's own; weapon half as long as the arm or as long.",
+   "scale": "Pilot fits the torso; mech about two to three figures tall.",
+   "appears": "Pilot cockpit in the chest, joint bends at elbow and knee, big feet, a theme badge on the chest.",
+   "absent": "Cables, hydraulics, hands with fingers, an inside; most hands are plain grips.",
+   "direction": "Build a broad chest around the pilot, thick limbs, large boots and one big weapon held out, or a tool on each arm.",
+   "usual": "1 figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A taller pilot mech with the pilot still seen in the chest or head, plus a second figure and often a small side build.",
+   "proportions": "Torso slab and arm weapon larger than at 50 to 149; legs thick, feet flat; head still small.",
+   "scale": "Mech three to four figures tall; one or two figures stand beside it.",
+   "appears": "More armour layers on shoulders and legs, spikes, jet pack, a weapon longer than the leg.",
+   "absent": "Interior, full finger hands and real machinery are still left out.",
+   "direction": "Keep the pilot visible, add armour layers on shoulders and legs and one weapon as long as the leg.",
+   "usual": "2 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A giant mech or beast mech that stands over the figures; the cockpit is a small one with a clear window in the chest, and figures stand beside it.",
+   "proportions": "Chest and arms huge, head small, feet flat; the beast form has no human shape.",
+   "scale": "Towers over the figures; two to four figures stand beside.",
+   "appears": "Claws, saw or fists as big as the torso, spikes, a tail or tube limbs.",
+   "absent": "Fine hands and inner machinery.",
+   "direction": "Make the body fill the frame, with oversized claws or fists, its own head and a small cockpit with a clear window in the chest.",
+   "usual": "3 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A tall mech with a large weapon pair, several figures and one or two side builds such as a cannon, cart or base.",
+   "proportions": "Body boxy and tall, arms long; weapon or crane as long as the leg or longer.",
+   "scale": "Four to five figures tall; five figures or more stand around.",
+   "appears": "Some of these: cranes, drills, flags, antlers or tongue, a second small vehicle or mech.",
+   "absent": "Fine hands and cables.",
+   "direction": "Add one theme gadget as tall as the head, a long weapon and a side build with two or more figures.",
+   "usual": "5 figures, side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "The largest mechs: wide, posed with sword, staff or spear, mostly in a set of six to eight figures and small builds.",
+   "proportions": "Chest very wide, weapons longer than the leg, wings or halos wider than the body.",
+   "scale": "Four to seven figures tall; six to eight figures stand around.",
+   "appears": "Some of these: wing plates, halo, crossed chest armour, a second mech or vehicle in the box.",
+   "absent": "Hands with fingers and cables. The pilot can be seen in a small chest cockpit or stands beside.",
+   "direction": "Pose it wide with a sword, staff or wings; add figures and a second build unless the mech stands alone.",
+   "usual": "7 figures, side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A small robot with no pilot: head, chest, arms, legs and one or two blades or a staff.",
+   "proportions": "Slim arms and thick feet; blade or staff as long as the body; head small.",
+   "scale": "The robot is about one figure tall.",
+   "appears": "Antennae, a chest disc, swords or wheels on the arms.",
+   "absent": "Cockpit and pilot, cables, hands with fingers.",
+   "direction": "Give a slim posed robot, thick boots and one blade or staff as long as the body.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A green robot with claw hands and antennae, no pilot."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "An open-frame exo-suit with a figure seated in front and claws."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A monkey mech on a cloud base with wings and staff."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A Hulkbuster on a display base with plaque, arms and legs thick."
+  }
+ ],
+ "direction": [
+  "Make a broad chest and shoulders, thick limbs and flat boots, with a small head.",
+  "On a toy or playset mech, give one arm a big weapon or tool, as long as the arm or longer. A display suit carries what the original carries, at its true size.",
+  "For a pilot mech, show the figure's head and chest in the front of the body.",
+  "Pose it wide with one arm raised and legs apart.",
+  "On a toy or playset mech, add one theme extra on the back or head: a flag, wings, antennae or spikes.",
+  "For a giant mech, make it four to seven figures tall, give it its own head, and put a small cockpit with a clear window in the chest; the pilot may sit in it or stand beside."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not hide the pilot inside a closed body.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a thin skeleton frame with open gaps and many cables."
+  },
+  {
+   "id": "x4",
+   "text": "Do not use one realistic metal grey or white; use two to four colour blocks.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Pose the model in action, not standing stiffly.",
+  "Licensed sets dress the model in the character's colours and chest badge.",
+  "Giant titan mechs can show the pilot in the chest too, not only small pilot mechs.",
+  "Small pilot mechs often carry a claw or tool on both arms, not one weapon.",
+  "The pilot often sits under a clear canopy or inside an open cage.",
+  "A very large licensed suit (over 2,500 parts) can stand neutral, hands with fingers, no weapon, plaque and one figure beside.",
+  "Large display suits show grey joint mechanics between the coloured armour."
+ ]
+}

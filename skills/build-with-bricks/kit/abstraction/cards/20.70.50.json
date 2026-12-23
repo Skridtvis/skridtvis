@@ -1,0 +1,139 @@
+{
+ "ref": "20.70.50",
+ "name": "Rescue, coast guard and ranger stations",
+ "covers": "Lifeguard posts, sea and coast guard rescue bases, a lighthouse centre, a jungle rescue base, animal rescue centres (dogs, dinosaurs). All are small playsets with figures and animals.",
+ "stance": "A rescue station in LEGO is a small, open, bright play scene around one tall lookout, in Friends with animals, a boat and a slide, in City with a vehicle, a ship or a helicopter. The real station is a large plain building; the model keeps one landmark and a few furnished spots.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Friends rescue centre for mini-dolls",
+   "tell": "Friends theme, rescue centre or base for mini-dolls and animals, pastel colours, slide, sea animals or pets.",
+   "differs": "Cute animals, slides and pastel colour lead; more rooms open to the front or back."
+  },
+  {
+   "id": "k2",
+   "kind": "City or licensed minifigure station",
+   "tell": "City coast guard or lifeguard station, or a licensed rescue centre, for minifigures; boats, buggies or jeeps are a big part.",
+   "differs": "Realistic colours and vehicles lead; the station itself is smaller beside them."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A raised lookout: tower, deck, treehouse or lighthouse, taller than the rest of the model."
+  },
+  {
+   "id": "c2",
+   "cue": "Rescued animals or sea life shown beside the building: dolphin, seals, dogs, panda, dinosaurs, shark."
+  },
+  {
+   "id": "c3",
+   "cue": "A beach or water setting: blue water plate, sand, dock or pier."
+  },
+  {
+   "id": "c4",
+   "cue": "Rescue signs and marks: ring buoy, emblem, red cross, rescue sign, bone sign."
+  },
+  {
+   "id": "c5",
+   "cue": "A small rescue vehicle or boat: jet ski, boat, buggy, jeep, helicopter."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A real station is a large building with many rooms and a yard.",
+   "lego": "None to three small rooms and a tower on a small base, sized for figures."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real stations hold offices, wards, kennels, stores and equipment.",
+   "lego": "Interior, if any, is one to three furnished spots: a desk, a bed, a radio. The rest is left out."
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real station has no slide, ice cream cart or sandcastle.",
+   "lego": "In Friends, play and holiday extras fill the base: slides, carts, sandcastles, fruit, treats."
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Signs, buoys and dishes are small against the building.",
+   "lego": "Ring buoys, emblems, bone signs and radar dishes are oversized so they read at once. (mostly)"
+  }
+ ],
+ "frame": "Mostly a scene: a small building, open at the front or back, or a bare tower or lighthouse, with side builds, a vehicle or boat, animals and figures on a base or beside it.",
+ "surface_colour": "Studs show on the base and on small plates, mostly covered on walls. Five to eight colours. Real stations are white, red or grey; models add bright blue, orange, yellow or pastel. Prints and stickers carry emblems and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A lifeguard post: a small tower with a flag, buoy and binoculars on a small beach plate, with one mini-doll and a dolphin."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A sea rescue centre on stilts with two glass rooms, a tower, a slide and sea animals, open at the back."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A rescue base of two to four linked parts: tower, hall or huts, slide, boat or buggy, animals, on one or two bases.",
+   "proportions": "Tower is the tallest part, at most as high as the rest is wide; a real station would be far longer. Animals and signs are oversized.",
+   "scale": "The tower is a few to about seven mini-dolls tall.",
+   "appears": "Slide, boat or buggy, several animals, small shed or hut, plants and a sign.",
+   "absent": "Offices, most medical gear, stores, kennel rows and the real harbour or jungle size.",
+   "direction": "Build one tall lookout first, add one open furnished hall, a boat or buggy and three animals; keep the rest small and bright.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A baby dinosaur rescue centre: a rock and hut corner with pens, a jeep and young dinosaurs; most of the model is animals and the vehicle."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A beach lifeguard station: slim open tower with a deck and ladder, a small beach base, a buggy and an ice cream cart."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A coast guard base: a pier station with a tower, a large ship, a helicopter and boats; the station is small beside the ship."
+  }
+ ],
+ "direction": [
+  "Make one tall lookout the landmark: tower, deck, treehouse or lighthouse. Keep the rest lower.",
+  "Leave the building, if there is one, open at the front or back, with one or two furnished spots.",
+  "Put rescued animals or sea life beside the building; they are part of the subject.",
+  "Add a small boat, buggy or jeep and set the base as beach or water.",
+  "Make signs, buoys and emblems big enough to read the purpose at once.",
+  "In a Friends base, add play extras (slide, cart, sandcastle) on the base rather than real equipment."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed, full-size station with many sealed rooms."
+  },
+  {
+   "id": "x2",
+   "text": "Do not use only plain real colours of white and grey; add bright accents."
+  }
+ ],
+ "also": [
+  "Models of buildings are open on one side and shown with figures on a base.",
+  "City coast guard sets wear one livery: white with orange and blue stripes and a shield emblem.",
+  "A lighthouse on a rock with a water plate can stand in for the whole station.",
+  "Small sets are separate loose builds with no shared base: tower, vehicle, figures apart.",
+  "Sharks appear as the danger, not as rescued animals.",
+  "A Friends base can join two raised platforms with a rope bridge over water."
+ ]
+}

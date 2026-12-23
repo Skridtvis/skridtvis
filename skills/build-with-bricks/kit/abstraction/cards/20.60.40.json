@@ -1,0 +1,219 @@
+{
+ "ref": "20.60.40",
+ "name": "Harbours, docks and lighthouses",
+ "covers": "Lighthouses, small quays and marinas, a container port, a harbour of tiny scenes, and a canal lock model.",
+ "stance": "A LEGO lighthouse is a short stout tower with a big lantern room, bold bands and a rocky base, sized for minifigures. A LEGO port is one short quay with a cargo ship and a tall crane, a marina a jetty, hut and small boat.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure lighthouse playsets",
+   "tell": "Order says play set, minifigures, a story theme such as police, ninja or Friends, about 150 to 999 parts, and a tower as the centre.",
+   "differs": "Tower plus story: cottage, cave, foes or animals added. Figures use the tower, the dock and, where there is one, the gallery."
+  },
+  {
+   "id": "k2",
+   "kind": "Harbour and dock playsets",
+   "tell": "Order says harbour, dock, marina, port, boat or crane, with minifigures, from about 100 parts up.",
+   "differs": "No tower leads. In a port a cargo ship about as long as the quay leads, with a crane above both; a marina is a jetty, hut and small boat; above 1,000 parts one or two waterfront houses stand behind the quay."
+  },
+  {
+   "id": "k3",
+   "kind": "Small and micro lighthouse or dock",
+   "tell": "About 20 to 30 parts with no figures, or a micro scale dock model with no figures.",
+   "differs": "Figures play no part. One tiny lighthouse, or a dock squeezed to micro size."
+  },
+  {
+   "id": "k4",
+   "kind": "Large display or working model",
+   "tell": "Over 1,000 parts, a display lighthouse or a teaching model with gears and moving parts.",
+   "differs": "Built to look at or to study. Fits a few figures, with much more detail or working gears."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On lighthouse orders, a tapering or straight tower with a lantern room on top: glass, a roof, usually a railed gallery.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "On lighthouse orders, bold bands, red and white or pastel, give the tower its identity.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "The model sits on a base that shows rock, quay or blue water."
+  },
+  {
+   "id": "c4",
+   "cue": "Harbour props sit beside it: a boat, a jetty or timber dock, a crane."
+  },
+  {
+   "id": "c5",
+   "cue": "Gallery, quay and steps are sized so minifigures can stand on them.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real tower is far taller than wide, often eight to ten times.",
+   "lego": "On lighthouse orders, the model tower is about three to six times taller than wide, stubby and stout."
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A real harbour has many quays, ships, sheds and cranes over hundreds of metres.",
+   "lego": "One short quay with a cargo ship about as long as it and a tall crane, or a jetty, hut and small boat, stands for the whole harbour; large sets add one or two waterfront houses.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real lighthouse stands alone on rock with a keeper building at most.",
+   "lego": "Story is added: cottage, cave, shark, whale, ghosts, foes, a helicopter. The tower shares the model.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Real towers are often plain white, grey stone or brick, and many have no bands.",
+   "lego": "On lighthouse orders, bold red and white bands or pastel stripes are added to read as a lighthouse."
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "A real lantern room is about a tenth of the tower height.",
+   "lego": "On lighthouse orders, the lantern room with gallery is about a fifth to a quarter of the height."
+  }
+ ],
+ "frame": "Most show the whole model on a base with boats and figures. A few open the back to show rooms. The harbour set is a scene of eight small models, not one object.",
+ "surface_colour": "Studs mostly in view on bases and roofs, covered on the tower walls. Five to nine colours: bright white, red, blue water, grey rock. Real colours are simplified to bands. Print and stickers carry windows, signs and small marks.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "Playset with a tower on a small rocky base, a boat or vehicle and two to five figures. The tower may be a boathouse.",
+   "proportions": "Tower about four to five times taller than wide, the real one far thinner; it is the tallest part.",
+   "scale": "Tower about three to five figures high.",
+   "appears": "Railed gallery, lantern glass, bands, a boat, a dock and a story item.",
+   "absent": "Stairs and rooms inside the tower, harbour buildings.",
+   "direction": "Build one tower with lantern and gallery, a small rock and water base, a boat, and a quay deck for figures.",
+   "usual": "2 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "Larger playset: tower plus cottages or cave, rocks, jetty and story foes. Fantasy themes bend the tower into a pagoda or ghost cave.",
+   "proportions": "Tower about five to seven figures high, still stout; base spreads wide with rocks and steps.",
+   "scale": "Tower five to seven figures high.",
+   "appears": "Stairs, a cottage or cave, a jetty bridge, windows, a door, extra story figures.",
+   "absent": "The real light mechanism, a fog signal house, harbour buildings.",
+   "direction": "Add a cottage or cave and a jetty beside the tower. Keep the tower stout and the lantern large.",
+   "usual": "5 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A short quay strip with bollards, a ladder and a fire boat, with two figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A marina with a jetty, a lookout tower, a cafe and a dinghy, with four figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A container port with ship, crane and truck; a harbour set of eight tiny scenes with a lighthouse."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A micro lighthouse on rocks (20 parts); a striped tower (25 parts); no figures, no boat."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A micro dock with two lookout towers, a timber pier and water."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A stone lighthouse on a rock island; a gear-driven canal lock teaching model with ships."
+  }
+ ],
+ "direction": [
+  "On a play lighthouse, make the tower short and stout, about three to six times taller than wide, with a big lantern room and gallery on top. A lifelike display lighthouse follows the real tower.",
+  "On a play lighthouse, give the tower bold bands, red and white or one bright colour, so it reads as a lighthouse at once. A lifelike display lighthouse keeps its real surface.",
+  "Set the model on a base with rock, a quay edge and blue water.",
+  "Add one boat, a jetty or a crane beside the tower or quay.",
+  "For a port, build one cargo ship about as long as the quay, one crane taller than everything, one truck or forklift and a few containers. For a marina, a jetty, hut and small boat. Above 1,000 parts add one or two waterfront houses behind the quay.",
+  "For minifigure play, size the gallery, quay and steps so figures can stand on them.",
+  "In a story theme, add a cottage, cave or foe beside the tower and let it share the model.",
+  "For a harbour or dock, no tower leads; at most put a small red and white beacon at the quay corner."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On a lighthouse order, do not end the tower with a flat or plain top; give it a lantern room and a roof.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not stand the model bare: give it a base of rock, quay or water."
+  }
+ ],
+ "also": [
+  "Official sets use bright, simple colours rather than the weathered grey of real structures.",
+  "Props and figures are added around a model to tell a story.",
+  "A harbour can put a small red and white beacon at a quay corner instead of a full lighthouse.",
+  "Quays are grey plate decks on piers with timber fenders, often with no water base at all.",
+  "Vehicles work the quay: a truck, a forklift, a conveyor, a container gantry.",
+  "Large harbours (over 1,000 parts) can be minifigure playsets with shops, houses and a beach.",
+  "The ship is a separate full model with a moulded or built hull, as long as the quay."
+ ]
+}

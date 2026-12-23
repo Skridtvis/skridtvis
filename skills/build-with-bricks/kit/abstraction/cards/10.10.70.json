@@ -1,0 +1,284 @@
+{
+ "ref": "10.10.70",
+ "name": "Off-road vehicles, buggies and monster trucks",
+ "covers": "Four-wheeled off-road vehicles: monster trucks and pickups on raised big tyres, dune, race and desert buggies, 4x4 crawlers, Jeep and Bronco style SUVs, and one tracked arctic truck. Playsets, Technic models and small Creator models.",
+ "stance": "The LEGO off-roader is a stance, not a copy. A monster truck or crawler has huge wheels and a raised body, a buggy is a low open tub with the wheels outside, a Jeep or SUV is an upright box with wheels under arches. A grille with lamps marks the front. Small models cut the length and drop the doors; Technic models show frame and engine.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure playset vehicle",
+   "tell": "Sold with a figure, often with a ramp, a crane or a scene; labelled City, Friends, Jurassic World or Super Heroes.",
+   "differs": "Built around one figure in the cab; adds play extras and scene builds; wheels are big but the body is toy-like."
+  },
+  {
+   "id": "k2",
+   "kind": "Technic mechanical off-roader",
+   "tell": "Technic theme; beams and pins show; no figure; parts from about 77 up to about 1,600.",
+   "differs": "Shows frame and cage, often the engine; carries stickers and racing numbers; the large ones copy a named SUV."
+  },
+  {
+   "id": "k3",
+   "kind": "Small model with no figure",
+   "tell": "Creator or promo small model, mostly about 30 to 320 parts, a single vehicle, no figure.",
+   "differs": "On small ones a solid body block with studs on top; bright main colour; reads from wheels, hood and lamps only. A model of about 1,000 parts has a detailed cab and interior."
+  },
+  {
+   "id": "k4",
+   "kind": "Display replica or scene",
+   "tell": "A named real vehicle with plaque, or a vehicle sitting inside a landscape scene; 978 to 1,924 parts.",
+   "differs": "Vehicle belongs to a display: base, sign, trees or figure with a purpose beyond play."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Except on a Jeep or a low buggy, wheels are oversized and the body sits high above them."
+  },
+  {
+   "id": "c2",
+   "cue": "Except on a monster pickup or a Jeep, the driver area is open or shows a roll cage or open frame."
+  },
+  {
+   "id": "c3",
+   "cue": "Extra lamps: a roof light bar or a row of lamps at the front."
+  },
+  {
+   "id": "c4",
+   "cue": "Racing numbers, stickers or printed grille detail on the body.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Exposed beam frame, engine or suspension shows rather than a closed body.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Off-road tyres are tall but still a fraction of the body height.",
+   "lego": "On monster trucks, wheels are about as tall as the cab or taller, with the body lifted high; a buggy sits low and a Jeep or SUV has moderate wheels under arches."
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "A real off-roader is much longer than wide, with a long bonnet.",
+   "lego": "Short, boxy body, hood and cab squeezed together; the wheelbase is cut. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A real vehicle has doors, mirrors, door handles and bumpers.",
+   "lego": "Side is one flat panel; no mirrors or door lines.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Engine and drivetrain are hidden under the body.",
+   "lego": "Technic shows the frame, often the engine, through open sides or the grille.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "A real vehicle seats a full crew with room behind the seats.",
+   "lego": "The cab fits one or two figures; seats and rear space are cut to the minimum.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  }
+ ],
+ "frame": "A whole vehicle, seen alone. Playsets add a figure and one or two small builds beside it; larger ones add a scene. Display models add a plaque or base.",
+ "surface_colour": "Studs mostly in view on playset and small models; hidden under panels on Technic. Most use two or three bold colours (yellow, lime, red, blue) with black tyres, not the dull paint of real vehicles. Stickers carry numbers, flames and grille detail.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "An open buggy; an open rover; each built for one figure, with small chunky wheels."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A one-figure or two-figure vehicle (buggy, snow SUV, tracked truck, monster truck) shown with its figure and a small extra or a whole small scene.",
+   "proportions": "Cab and wheels are large against the body; the monster truck's tyres are taller than its cab.",
+   "scale": "Cab fits one figure; vehicle is about two to three figures long.",
+   "appears": "A grille, lamps and a clear windscreen; one extra such as a crane or ramp. A creature truck has a face front instead.",
+   "absent": "Doors, mirrors, rear seats, engine.",
+   "direction": "Build a one-figure cab, big wheels and a grille; add one play extra beside it, or a small scene.",
+   "usual": "1 figure, mostly side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A monster truck with a ramp; an open off-road truck with a dinosaur scene."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A large buggy shown with six figures and small builds."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small Technic buggy or off-roader with four big wheels, open frame and a roll bar, no figure.",
+   "proportions": "Wheels are almost as tall as the body; the body is short and wide against the real one.",
+   "scale": "Not figure sized.",
+   "appears": "Roll bar, exposed frame, a bonnet or engine block.",
+   "absent": "Doors, seats, windscreen, a closed body.",
+   "direction": "Build a frame with four oversized wheels and an open driver area; show the engine.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Technic race buggy with a rear wing, big front lamps and stickers."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A Technic 4x4: a monster-style crawler or a named SUV replica with closed body panels, grille and roof lamps.",
+   "proportions": "Named replicas keep the real long bonnet and tall cab; the crawler has oversized tyres.",
+   "scale": "Not figure sized.",
+   "appears": "Printed grille, roof light bar, open roll cage, often the engine seen through the side.",
+   "absent": "Full interior; seats, winch, spare wheel and door shapes are there.",
+   "direction": "For a named vehicle copy its grille and roof; for a crawler make wheels the biggest thing.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large Technic 4x4 or pickup, bodywork closed with stickers, engine and cage visible, huge tyres.",
+   "proportions": "Tyres are very large against the body; bonnet and cab are fuller than in smaller models.",
+   "scale": "Not figure sized.",
+   "appears": "Panelled bodywork, stickers, engine seen through the grille, rear cargo area.",
+   "absent": "Full dashboard and every door line.",
+   "direction": "Add panelled bodywork and stickers over the frame; keep the engine in view.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A small model of a Jeep or monster-style truck, one body block, four wheels, no figure.",
+   "proportions": "Short and boxy, shorter than the real vehicle; wheels are chunky on the monster-style one.",
+   "scale": "No figure.",
+   "appears": "Windscreen or open cargo bed, round lamps, a grille.",
+   "absent": "Doors, interior, mirrors, bumpers.",
+   "direction": "Use a short box body, a grille with round lamps and four chunky wheels.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A small model with no figure: monster truck, buggy or yellow off-roader, one bold body colour and a contrasting trim.",
+   "proportions": "Short and tall; wheels are about as tall as the cab; hood is large.",
+   "scale": "No figure.",
+   "appears": "Roof lamps, a hood, an open buggy frame, a rear wing.",
+   "absent": "Doors, interior, mirrors, fine trim.",
+   "direction": "Make the wheels and hood big, add roof lamps or a rear wing, keep one bold colour.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A teal monster truck with a small red car beside it; a blue buggy with a Pokemon figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A camp scene on a rock base with an off-road van among trees and figures."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A Jurassic Park Jeep replica with a figure, plaque and sign."
+  }
+ ],
+ "direction": [
+  "On monster trucks and crawlers, make the wheels very large and lift the body above them.",
+  "Give the vehicle a grille with round lamps; add a roof light bar or front lamps on larger models.",
+  "Keep the driver area open or caged on buggies, crawlers and rovers.",
+  "On small models, shorten the body and drop doors and mirrors.",
+  "For a Technic-style model, show the frame, and the engine unless a closed bonnet hides it, and add racing numbers or stickers.",
+  "Size a playset cab for one or two figures and add one play extra or more beside it.",
+  "For a monster truck, build a closed pickup body held high, tyres as tall as the body and a clear gap with axles showing.",
+  "For a buggy, build a low open tub with a roll bar, the engine behind and the wheels standing outside.",
+  "For a Jeep or SUV, build an upright box with a flat slotted grille, round lamps, wheels under arches and a spare wheel behind."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not fit road-car-sized wheels to a monster truck, buggy or crawler; a Jeep or SUV takes moderate wheels under arches."
+  },
+  {
+   "id": "x2",
+   "text": "Do not add side mirrors, door lines or a full interior to a model under 150 parts.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not add mud, rust or dust to the body; models are clean."
+  }
+ ],
+ "also": [
+  "Models are shown clean and bright; real dirt and wear are left out.",
+  "A grille with round lamps marks the front of road vehicles of most kinds.",
+  "A spare wheel is often carried on the back or the bed.",
+  "Front winch with hook and a bush bar or heavy bumper on the larger models.",
+  "A large pickup without figures (over 1,000 parts) can come with a trailer and a quad.",
+  "A small racer model shows a chrome engine and exhaust on top of the bonnet.",
+  "Raised suspension is visible under the body on the larger models (springs, axles)."
+ ]
+}

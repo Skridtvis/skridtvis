@@ -1,0 +1,208 @@
+{
+ "ref": "10.10",
+ "name": "Road",
+ "children": [
+  "10.10.10",
+  "10.10.20",
+  "10.10.30",
+  "10.10.40",
+  "10.10.50",
+  "10.10.60",
+  "10.10.70",
+  "10.10.80",
+  "10.10.90",
+  "10.10.100"
+ ],
+ "covers": "Wheeled road vehicles as built models: racers and karts, cars, trucks, police, fire and rescue vehicles, motorcycles and quads, service vans, off-roaders, carriages and carts, campers and caravans, buses; small toys, minifigure playsets, Technic and display models.",
+ "shared": [
+  {
+   "text": "Small models make the wheels far bigger against the body than real, often half its height or more; large Technic and display models return to near true wheels.",
+   "children": [
+    "10.10.10",
+    "10.10.20",
+    "10.10.30",
+    "10.10.40",
+    "10.10.50",
+    "10.10.60",
+    "10.10.70",
+    "10.10.80",
+    "10.10.100"
+   ]
+  },
+  {
+   "text": "Under 150 parts the long, low real vehicle becomes short, tall and boxy, with bonnet, cab and body squeezed together; a taxi, a patrol car and a dragster keep their long shape.",
+   "children": [
+    "10.10.10",
+    "10.10.20",
+    "10.10.30",
+    "10.10.40",
+    "10.10.60",
+    "10.10.70",
+    "10.10.90",
+    "10.10.100"
+   ]
+  },
+  {
+   "text": "Small models drop doors, handles, mirrors, wipers and interior that the real vehicle has; one windscreen, canopy or open seat stands for the cabin.",
+   "children": [
+    "10.10.10",
+    "10.10.20",
+    "10.10.30",
+    "10.10.40",
+    "10.10.50",
+    "10.10.60",
+    "10.10.70",
+    "10.10.80",
+    "10.10.100"
+   ]
+  },
+  {
+   "text": "Playset cabs and seats are built around one or two minifigures, wider and taller than a real driver needs, so the figure shows.",
+   "children": [
+    "10.10.20",
+    "10.10.30",
+    "10.10.40",
+    "10.10.50",
+    "10.10.60",
+    "10.10.70",
+    "10.10.90",
+    "10.10.100"
+   ]
+  },
+  {
+   "text": "A real vehicle stands alone; the playset adds figures, props, a side build or a second vehicle beside it.",
+   "children": [
+    "10.10.20",
+    "10.10.30",
+    "10.10.40",
+    "10.10.60",
+    "10.10.80",
+    "10.10.90",
+    "10.10.100"
+   ]
+  },
+  {
+   "text": "Technic models leave frame, beams and engine in view where the real body hides them, with panels only on the outside and no glass.",
+   "children": [
+    "10.10.20",
+    "10.10.30",
+    "10.10.40",
+    "10.10.50",
+    "10.10.60",
+    "10.10.70"
+   ]
+  },
+  {
+   "text": "Two to four bold colour blocks stand for real paint, a named vehicle's own livery included, and prints or stickers carry numbers, logos, signs and stripes the shape cannot.",
+   "children": [
+    "10.10.10",
+    "10.10.20",
+    "10.10.30",
+    "10.10.40",
+    "10.10.50",
+    "10.10.60",
+    "10.10.70",
+    "10.10.100"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What carries the read",
+   "text": "Racers: wing and low nose, but on a kart an open tub and a steering wheel. Cars: lights, grille, bumper. Trucks and service: cab plus a body or tool naming the job. Emergency: service colour, roof light. Bikes: seat and handlebar. Buses: window row. Carriages: animal, wheels, gold trim."
+  },
+  {
+   "axis": "Mix of kinds",
+   "text": "Racers, cars, trucks, bikes, service and off-road vehicles spread over toy, playset, Technic and display models. Carriages, vans and buses are mostly minifigure playsets, with no Technic."
+  },
+  {
+   "axis": "Opened for play",
+   "text": "Vans, campers and playset buses open a side, hatch or roof so figures use the inside. Cars, trucks and racers stay closed shells, the figure seen through the windscreen."
+  },
+  {
+   "axis": "How far wheels grow",
+   "text": "Off-roaders lift the body over wheels as tall as the cab; bike playsets use fat tyres; carriages use tall spoked wheels; buses and vans keep wheels large but closer to real."
+  },
+  {
+   "axis": "Drawn or powered",
+   "text": "Carriages, sleighs and horse wagons put one animal ahead on a single bar or chain; caravans show a tow bar. Every other child is a powered vehicle."
+  }
+ ],
+ "route": [
+  {
+   "if": "Race car, kart (also a cartoon or game kart), dragster or F1; rally version of a road car, built as the road car with lamps and livery",
+   "go": "10.10.10"
+  },
+  {
+   "if": "Road car, sports car, supercar, screen car such as a Batmobile",
+   "go": "10.10.20"
+  },
+  {
+   "if": "Road tipper, container truck, transporter, tractor unit, truck with a loading crane, pickup on normal tyres (a dump truck for a site or mine: 10.40.10; a crane truck built to lift: 10.40.30)",
+   "go": "10.10.30"
+  },
+  {
+   "if": "Police (vans too), fire or ambulance and rescue vehicle",
+   "go": "10.10.40"
+  },
+  {
+   "if": "Motorcycle, quad, trike, scooter or bicycle",
+   "go": "10.10.50"
+  },
+  {
+   "if": "Tow truck, plough, sweeper, garbage truck, tanker, delivery or food van, taxi",
+   "go": "10.10.60"
+  },
+  {
+   "if": "Monster truck, stunt truck, pickup on raised big tyres, desert raid truck, buggy of any kind, 4x4 crawler, Jeep or Bronco style SUV",
+   "go": "10.10.70"
+  },
+  {
+   "if": "Carriage, coach, chariot, sleigh, hand cart or rickshaw",
+   "go": "10.10.80"
+  },
+  {
+   "if": "Camper van, motorhome, caravan, horse wagon, work or news van",
+   "go": "10.10.90"
+  },
+  {
+   "if": "Bus, double-decker, school bus, tour coach",
+   "go": "10.10.100"
+  },
+  {
+   "if": "Speeder bike or hover bike: no wheels",
+   "go": "10.70.10"
+  }
+ ],
+ "kinds_common": "Four kinds recur. The minifigure playset: a vehicle sized for one or two figures, with props or a second build. The small brick-built toy without figure: under 150 parts, studs in view, one loud feature. The Technic model: an open beam frame with working parts. The display model: one named original, near true shape, often on a stand or base.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A few blocks on four big wheels: mostly short, tall and wide, one canopy, windscreen or open seat, one or two colours, no doors, mirrors or interior; at most one figure riding."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Mostly still short and boxy on oversized wheels, but bonnet, cab and body start to separate; a clear windscreen, lights and a print or stripe; a playset adds one figure and a prop."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "Playsets carry two to five figures and a second vehicle or side build; named real vehicles begin true shaping; Technic is an open beam frame on big tyres."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Nearer real length; playsets become scenes with several figures; Technic shows one working function or smooth panels over an open frame; door lines and mirrors begin to appear."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "Technic or display: near real proportions and wheel size, a panelled body, brand or sponsor prints and trim such as badges and plates; Technic keeps frame or cabin open. Or a large playset with several figures."
+  }
+ ],
+ "direction": [
+  "Pick the kind first: small toy, minifigure playset, Technic or display model; each keeps different detail.",
+  "Under 150 parts build short, tall and boxy on oversized wheels, and leave out doors, mirrors, handles and interior; a taxi and a patrol car stay long and low, a dragster long and thin.",
+  "For a playset, size the cab or seat to one or two minifigures and add a prop, figure or second vehicle beside it.",
+  "For Technic, leave frame and engine in view, panel only the outside and fit no glass.",
+  "Use two to four bold colour blocks and carry numbers, logos and livery in print or stickers.",
+  "On a toy or playset make the one feature that names the subject bigger than real: wing, lights, working tool, roof light or ornament. A lifelike display model and a named real car for one driver keep it at true size."
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "ref": "20.30.30",
+ "name": "Playgrounds, pools and beach houses",
+ "covers": "Play and leisure places: playgrounds, pools, skate parks, water parks, indoor play areas, pet playgrounds, and beach houses, from tiny sets to about 800 parts.",
+ "stance": "The LEGO version is a toy stage, not a site. A real playground or beach is a large plot; the model keeps two or three bold, oversized features, one small base, and a figure or pet to use them.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Play, pool and skate place for figures",
+   "tell": "Order names a playground, pool, skate park or water park, usually with one to four minifigures or dolls.",
+   "differs": "Mostly several separate stations around a base, built for people, with a slide, ramp or pool as the main feature."
+  },
+  {
+   "id": "k2",
+   "kind": "Beach house for figures",
+   "tell": "Order names a beach house, hut or surf house, with figures living in it.",
+   "differs": "One house, mostly open to reach inside, with deck or stairs, on a small beach or garden base. No equipment stations."
+  },
+  {
+   "id": "k3",
+   "kind": "Pet or animal playground",
+   "tell": "Order names a playground for puppies, hamsters, bunnies, a penguin or other animals; animals are the users.",
+   "differs": "Equipment is drawn for animals but built up to about two figures tall, with several small ready-made animals on it; built block animals only when the order names characters."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One big signature feature leads: a slide, ramp, wheel or pool, the largest and most colourful part.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The house shows a deck or balcony, often stairs, and a beach or garden edge on its base.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Bold saturated colours: pink, aqua, yellow, lime, red, in blocks of one colour."
+  },
+  {
+   "id": "c4",
+   "cue": "Small extras beside the main build: umbrella, drinks, toys, food bowls, balls."
+  },
+  {
+   "id": "c5",
+   "cue": "Animals are the users: pets sit on the equipment; big built animals only in character sets.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "One large fenced site with many users and many stations.",
+   "lego": "A few separate stations on one small base or loose, each one to two figures tall.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Fences, safety surfacing, signs and crowds mark the site.",
+   "lego": "Most models drop them, a skate park keeps barriers: equipment stands open on a flat green or coloured base.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Pets use tiny things: a hamster wheel is palm sized.",
+   "lego": "Wheels, slides and ramps are built as tall as a minifigure or taller. Pet equipment is lower, two or three pets tall.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "shrunk",
+   "reality": "Water is deep and moving.",
+   "lego": "Water is a flat blue plate or tray, or a few clear wave parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "A house has solid walls and several closed rooms.",
+   "lego": "One side is open or glazed so figures reach inside; rooms are one deep.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "merged",
+   "reality": "A beach house sits on a plot with road, neighbours and garden.",
+   "lego": "One house on one small base with deck, sand and a few extras. No street or neighbours.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a scene: several equipment items on a base with figures and loose extras. Beach houses are one building on a base, often open at the back. Side builds are common.",
+ "surface_colour": "Studs show on bases, pool plates and roofs; equipment is often smooth. Six to ten colours in the larger sets, fewer in small ones. Colours are brighter than real life; faces, signs and wave patterns are printed.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single station: a small pool, a slide or a mini golf hole, with one figure and a few extras.",
+   "proportions": "One feature fills the base; the real place is far larger and has many parts.",
+   "scale": "Figure stands beside it, about as tall as the feature.",
+   "appears": "Umbrella, drink, float ring, flag.",
+   "absent": "Fence, buildings, second station, any crowd.",
+   "direction": "Build one station and one figure. Use two or three bright colours.",
+   "usual": "1 figure, mostly side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A playground tower with slide and ladder, or a pool with a slide, with one to three figures and pets.",
+   "proportions": "Tower and slide stand taller than the figure; the real site is much wider.",
+   "scale": "Figure is a little shorter than the tower.",
+   "appears": "Second station such as roundabout, seesaw or fountain; small extras.",
+   "absent": "Fences, surfacing, real crowd, buildings.",
+   "direction": "Make the tower and slide the hero. Add one second station and extras.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A set of three to five stations: pool or ramps, kiosk, tower or stage, with two to four figures; or one large themed structure.",
+   "proportions": "Slides and half pipes are tall and wide; stations are far fewer than on a real site.",
+   "scale": "Several figures spread across the stations.",
+   "appears": "Many small extras; on some a kiosk, stage, lights, a vehicle.",
+   "absent": "Mostly fences, lanes, tiles, wide crowds, changing rooms.",
+   "direction": "Add a kiosk, a stage or a vehicle. Keep a flat plate for water.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A water park with a tall slide tower and kiosks; an indoor play hall with three arches."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A house of one to two floors, open to the back or front, with deck or stairs, on a small beach base, plus a boat or board.",
+   "proportions": "Narrow, one room deep, one to two floors; real houses are wider.",
+   "scale": "Two or three figures fit inside the rooms.",
+   "appears": "Balcony, stairs, pier, boat, surfboard, hammock.",
+   "absent": "Neighbours, road, full garden, walls on every side.",
+   "direction": "Open one side. Add deck, stairs and a boat or board.",
+   "usual": "2 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A larger house with garden, balcony and porch, sometimes tall or wide, with figures and a few animals.",
+   "proportions": "Wide or tall, two floors with a roof; the garden is a thin strip against the real plot.",
+   "scale": "Two to five figures stand around it.",
+   "appears": "Porch or deck, palms, small animals; on some shutters, signs, a fence, a roof terrace, water vehicles.",
+   "absent": "Neighbours, road, rooms behind every window, real garden.",
+   "direction": "Give it a large roof or a roof terrace, a porch and a garden strip. Add signs and animals.",
+   "usual": "2 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A small slide, hurdle or steps for one animal, with the animal and a bowl or fish.",
+   "proportions": "Equipment is a bit taller than the animal; the real animal has no such kit.",
+   "scale": "Animal sits on or beside it.",
+   "appears": "Steps, bowl, fish, bone, cones.",
+   "absent": "Fence, pool, any person.",
+   "direction": "Build one or two items for one animal. Add its food bowl.",
+   "usual": "no figure, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A tower or tree with slide, wheel or ramp for pets, with one or two figures and several animals. Or loose agility items for one puppy.",
+   "proportions": "Tower or wheel is as tall as a figure; real pet equipment is much smaller.",
+   "scale": "A figure kneels or stands beside it.",
+   "appears": "Ladder, arch, cones, bowls, small toys.",
+   "absent": "Fences, cage, real pet size, surfacing.",
+   "direction": "Build a tower or tree figure tall and put several animals on it; keep agility items about two pets tall.",
+   "usual": "1 figure, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A tree or tube slide with wheel and ramps, built for animals.",
+   "proportions": "Tree or wheel is taller than a figure. Animals are small ready-made ones; built character animals only when the order names them.",
+   "scale": "Figures stand beside it, or none.",
+   "appears": "Eggs, balls, ramps, logs, flowers, fire pit.",
+   "absent": "Fence, cage, real pet size, surfacing.",
+   "direction": "Build two or three linked stations (a wheel, a tube or spiral slide and a tree or tower), one to two figures tall, with several small ready-made animals on them and one or two children. Use built block animals only if the order names characters.",
+   "usual": "no figure, mostly side builds, studs mostly covered, a part or a cutaway, not the whole"
+  }
+ ],
+ "direction": [
+  "Build one big signature feature first: slide, ramp, wheel or pool. Make it the largest, boldest part.",
+  "Set the model on one small base. Use a few separate stations, not a whole site.",
+  "Use bold single colours in blocks. Pink, aqua, yellow and lime read as play.",
+  "Show water as a flat blue plate or tray, not a deep volume.",
+  "For a beach house, open one side and add a deck and a balcony or roof terrace, with stairs if there is room.",
+  "For pets, build the equipment one to two figures tall (a small one, or an agility course, two or three pets tall) and put the animals on it.",
+  "Add small extras beside the build: umbrella, drinks, balls, bowls."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not add fences, safety surfacing or signs around the play area; a skate park may have barriers and flags.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build water as a deep realistic volume.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not use muted real colours (grey concrete, brown wood) for the whole model."
+  },
+  {
+   "id": "x4",
+   "text": "Do not leave the place empty: add a figure or an animal."
+  }
+ ],
+ "also": [
+  "Sets for children add a figure or pet and a pile of small extras beside the main build.",
+  "Bright, saturated colour blocks are chosen over real surface colours.",
+  "A playground can be themed as another object: a pirate ship climbing frame with slide and a character octopus.",
+  "Skate parks add a vehicle and a figure mid-stunt in the air on a stand.",
+  "A large beach house can carry several vehicles: scooters, jet ski, towed banana boat.",
+  "Pet sets use moulded animal figures, with treats, bones and droppings as extras.",
+  "Some equipment is studded and blocky (cat tower, ship hull), not smooth."
+ ]
+}

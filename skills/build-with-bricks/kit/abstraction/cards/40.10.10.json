@@ -1,0 +1,221 @@
+{
+ "ref": "40.10.10",
+ "name": "Wild mammals",
+ "covers": "Built wild mammals: fox, wolf, lion, reindeer, polar bear, panda, koala, kangaroo, monkeys, rat, bat, giraffe, a cartoon tiger, and fantasy beasts made from them. Mostly single animals; a few in minifigure sets.",
+ "stance": "Below display size, or as a cartoon, the LEGO animal is a friendly toy, not a portrait (a lifelike display animal keeps natural proportions). The head is big, the eyes are round and bright, ears, antlers or mane are enlarged, and the coat is two to four flat colours. The species is told by colour and one signature feature.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small animal model, no figure",
+   "tell": "Under 150 parts, one animal, no minifigure in the order; often a store or promotional build.",
+   "differs": "Smallest and simplest: smooth surfaces, plain limbs, mostly huge eyes. No fur texture at all."
+  },
+  {
+   "id": "k2",
+   "kind": "Large display animal model",
+   "tell": "150 parts or more, no minifigure; one animal meant for a shelf.",
+   "differs": "Two sorts. Lifelike (the order names a species): natural head, small dark eyes, layered fur, a stalking, sitting or lying pose. Cartoon (cute, mascot or a named cartoon): huge head and eyes."
+  },
+  {
+   "id": "k3",
+   "kind": "Beast built for minifigure play",
+   "tell": "The set has minifigures and the animal is a beast or mech they fight, ride or capture.",
+   "differs": "Fantasy beast or armoured mech, larger than the figures, with joints and added flames, flags or weapons."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On toy-like animals, big round eyes, set wide on the face, mostly with a pupil; a realistic or cubic animal has small dark ones.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The species reads from colour blocks plus one signature feature: ears, antlers, mane, tail, wings or black and white patches."
+  },
+  {
+   "id": "c3",
+   "cue": "Few main colours, two to four, that follow the animal's coat.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "On small and cartoon animals, a calm pose: sitting or standing still, facing the viewer; a lifelike display animal may stalk, sit or lie.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "The head is small beside the body.",
+   "lego": "On small and cartoon animals the head is as big as the body or bigger, and carries most of the detail; a lifelike display animal keeps a natural head.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Fur, whiskers and fine texture cover the animal.",
+   "lego": "Smooth flat colour, no fur or whiskers.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "Legs and arms have joints, paws and claws.",
+   "lego": "Limbs are short plain columns or flat stubs; paws are blocks, hands are simple clips.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Ears, tail, antlers or mane are modest.",
+   "lego": "On small and cartoon animals they are made big, as a separate shape that stands out from the body; on a lifelike display animal they keep their true size.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "A wolf, lion or panda is about person-sized or smaller.",
+   "lego": "The beast is larger than the minifigures beside it, often a mech with joints.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole animal, alone, in most. About a third add a small prop or base (grass plate, bamboo, heart, pumpkin, tree). Only the minifigure sets bring figures and side builds.",
+ "surface_colour": "Studs mostly covered on larger models, partly in view on the small ones. Two to four colours that follow the coat, flat and bright; beast mechs use more, with stickers. Eyes are mostly round tiles or printed; noses are dark. Little printing otherwise.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single animal, seated or standing: fox, wolf, kangaroo, lion, rat, reindeer, groundhog, or a reindeer head.",
+   "proportions": "Mostly the head as big as the body; legs short; ears and tail large. A polar bear has a small head and small ears.",
+   "scale": "Mostly alone; a cubic panda is about the size of a minifigure.",
+   "appears": "Mostly big eyes, a dark nose, ears and a tail as separate shapes.",
+   "absent": "Fur, whiskers, claws, toes, small body marks.",
+   "direction": "Build a big head with round eyes, one big ear or tail feature, plain body and stub legs. A realistic one reads by its snout and colour instead.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single animal, seated or standing: koala, panda, monkeys, giraffe, reindeer. A small prop or tree at most.",
+   "proportions": "Head big, body short and round; arms thin, ears large.",
+   "appears": "Movable arms, a base or prop, two-tone body patches.",
+   "absent": "Fur, claws, facial detail beyond eyes and nose.",
+   "direction": "Keep it seated or standing and smooth; spend the extra parts on arms, ears and one prop.",
+   "usual": "no figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A single animal for display: a bat with pumpkin, a stalking lion and a Minecraft fox.",
+   "proportions": "Mixed: the bat has a big head; the lion and fox do not.",
+   "appears": "Teeth, claws, wings or mane, more shaped body.",
+   "absent": "Fur texture, except as blocks.",
+   "direction": "Build one pose with the species feature clear; enlarge the head for cute species only.",
+   "usual": "no figure, mostly side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A single animal for display: a pixel rat, a red fox with layered coat and a cartoon tiger.",
+   "proportions": "Fox is near real; rat and tiger have big heads.",
+   "appears": "Layered fur on the fox, patterned fur on the rat, fangs and raised paw on the tiger.",
+   "absent": "Real anatomy on the cartoon ones; fine fur everywhere.",
+   "direction": "Pick real or cartoon first; real species get layered fur, cartoon ones keep the huge head.",
+   "usual": "no figure, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A skeletal wolf beast fighting a viking, larger than the figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A fire lion and a panda mech, both larger than the figures beside them."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A lion guardian mech with flags, much larger than the figures."
+  }
+ ],
+ "direction": [
+  "For a small or cartoon animal, build the head big and round-eyed, as big as the body or bigger, and put most of the detail on it.",
+  "Make the species readable with one signature feature: ears, antlers, mane, tail or wings; enlarged on a small or cartoon animal, at true size on a lifelike one.",
+  "Use two to four flat colours that follow the real coat; add white or black patches where the animal has them. A beast mech may take more.",
+  "Pose a small or cartoon animal calm, seated or standing, facing the viewer, with legs and arms short, plain columns. A lifelike display animal may stalk, sit or lie.",
+  "Under 150 parts, leave out fur, whiskers and claws; keep surfaces smooth.",
+  "If the order has minifigures, make the beast larger than the figures and armoured or jointed."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model fur, whiskers or claws on a small animal under 150 parts.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "On a small or cartoon animal, do not use more than four main colours, or copy a mixed real coat patch by patch.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Most small animal sets are sold in a bag or store promotion, not as a full box.",
+  "Eyes are round tiles on animals meant for children.",
+  "A large display animal (over 1,000 parts) lies in a natural pose on a scenic base with water, plants and a shell.",
+  "Large display models can have whiskers and a near-real head size.",
+  "Micro builds can be realistic: a polar bear reads by long snout, dark nose and white body, with small eyes.",
+  "Minifigure-play beasts carry vehicle parts (tracks, wheels, cannons) and a side build such as a towed cage cart.",
+  "Minecraft animals are cubic, with printed pixel faces, and stand beside a minifigure at about its size."
+ ]
+}

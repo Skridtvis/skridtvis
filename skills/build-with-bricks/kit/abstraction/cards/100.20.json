@@ -1,0 +1,237 @@
+{
+ "ref": "100.20",
+ "name": "Basic bricks, buckets and boxes",
+ "covers": "Buckets and tubs are not for design use. Boxes, buckets and tubs of loose bricks, a pile of bricks and small sample models (animals, vehicles, houses), plain or in a licence theme. Models are free-standing toys, not named originals.",
+ "stance": "For a small free-form toy, build one everyday thing. A boxed classic set shows many small, simple, colourful models beside a heap of loose bricks. Never one realistic showpiece.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Classic creative box with free-form sample models",
+   "tell": "Order asks for a creative or classic brick box, a mix of animals, vehicles and houses, no theme, often a rainbow pile.",
+   "differs": "No licence or theme. Models are toy-like and varied, eyes on creatures, figures are rare."
+  },
+  {
+   "id": "k2",
+   "kind": "Themed brick box with figures",
+   "tell": "Order names a theme (police, ninja, Friends, Minecraft, Unikitty) or asks for figures and a scene that suits it.",
+   "differs": "Builds follow the theme and are sized for minifigures or mini-dolls, with open backs and theme props."
+  },
+  {
+   "id": "k3",
+   "kind": "Bucket, tub or bulk bricks only",
+   "tell": "Order asks for the bucket, tub, canister or a plain heap of bricks, with no sample models or only a tiny one.",
+   "differs": "Not for design use: the container or the heap is the product, and any model is tiny or printed on the box."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c2",
+   "cue": "Several different small models are shown together, each free-standing, not one large model.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Animals and creatures are a common subject, beside houses and vehicles, with big round eyes on a simple blocky body.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Theme figures or minifigures stand with the models, and the builds suit the theme.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "Real vehicles, houses and animals are large and complex.",
+   "lego": "Each is shrunk to a toy a few bricks wide: a car is a block on four wheels.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real things have fur, limbs, window frames, interiors and surface texture.",
+   "lego": "These are left out. One block or wedge stands for the body; windows and doors are single marks.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Animal eyes and heads are small against the body.",
+   "lego": "Eyes and heads are made big and round so the creature reads at a glance.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "scale",
+   "reality": "Real buildings and vehicles are many times a person's size.",
+   "lego": "They are cut down to just fit minifigures or mini-dolls, usually open at the back or front.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "pose",
+   "reality": "Real animals and vehicles move and have action poses.",
+   "lego": "Models stand still, facing front or side, often on their own legs or wheels.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole models stand free, with no base, or on one small green plate. Themed boxes add figures and props in a small scene or open-back build. A bulk heap or the container sits beside them.",
+ "surface_colour": "Studs are in view on most models. Models use two to five bright colours chosen for toy appeal (blue unicorn, pink house), not real colour; themed builds keep the theme's colours. Prints and stickers are few; eyes are printed or built.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A plane, a cart and a unicorn; a building site scene with figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A pink suitcase with a house, garden and bike with figures; a medium box with about ten small models."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A dozen small free-standing models: vehicles, animals, a house, a camera, beside a colour-sorted pile, or a goose with three ducklings.",
+   "proportions": "Models are small blocky toys, bodies short and heads or eyes large, far smaller than a minifigure household.",
+   "scale": "Mostly no figures.",
+   "appears": "Eyes on every creature, windmill sails, double-decker shape, wings and beaks.",
+   "absent": "Fur, interiors, fine window frames, limbs, real texture.",
+   "direction": "These counts are for the whole box, not for one toy. Build one tiny free-form toy of about 20 to 80 parts; for a single model of 500 to 999 parts, go to the card of its subject.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "About a dozen to fourteen free-standing models of animals, houses, vehicles, a train, a parrot or faces, mostly beside a large rainbow pile.",
+   "proportions": "Each model is still small and chunky, creatures flat or stacked, long parts like necks and tails kept short. Houses are tall flat facades, larger than the rest.",
+   "scale": "Few figures.",
+   "appears": "More varied subjects (rhino, panda, penguin, snail, houses with chimneys, a three-part train, brick people), bolder colour mixes.",
+   "absent": "Fur, interiors, wheel detail, real surface texture.",
+   "direction": "These counts are for the whole box, not for one toy. Build one tiny free-form toy of about 20 to 80 parts; for a single model of 1,000 to 2,499 parts, go to the card of its subject.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A fire patrol case with a truck, trailer, burning house and bike for two firefighters."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "Four themed boxes: a police station with car and tow truck, a park with stage, a dollhouse case, a Unikitty box. Figures and props are shown.",
+   "proportions": "Buildings are two storeys tall and open at the back; vehicles are about a figure and a half long.",
+   "scale": "Mostly sized for minifigures or mini-dolls.",
+   "appears": "Theme props: siren, cell bars, stage, furniture, horse. Open backs and rooms for figures.",
+   "absent": "Interiors beyond a few props, fine texture, real wall detail.",
+   "direction": "Build open, figure-sized scenes with two or three theme vehicles or rooms and plenty of props; skip the pile.",
+   "usual": "2 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A ninja box with dojo, car and bike for figures; a Friendship box of toy items; a Minecraft pile with figures.",
+   "proportions": "Dojo and vehicles are sized for figures; the Friendship items are oversized toys with no figure.",
+   "scale": "Figure sized where figures come with it.",
+   "appears": "Pagoda roofs, training gear, antennas, lens, game mobs.",
+   "absent": "Interiors, real surface detail.",
+   "direction": "Follow the theme: sized for figures where figures come in the box, otherwise bold oversized everyday items.",
+   "usual": "3 figures, sometimes side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A red bucket with brick-shaped lid; a heap of loose bricks.",
+   "direction": "Not for design use."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A gold-lidded bucket with a small ship; colour-sorted heaps.",
+   "direction": "Not for design use."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A canister, a tub and a box with printed bricks; a large heap sorted into colours. The container is the subject.",
+   "proportions": "The container is far larger than any single brick; the lid is a giant brick with big studs.",
+   "appears": "Colour sorting into arcs or sectors; printed pile on the side of the box.",
+   "absent": "Sample models, mostly.",
+   "direction": "Not for design use.",
+   "usual": "no figure, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  }
+ ],
+ "direction": [
+  "Tiny free-form toy: one everyday thing in about 20 to 80 parts, two to four colours, one signature shape, big eyes on creatures, studs in view, standing by itself.",
+  "Leave out fur, limbs, interiors and fine window detail. One block stands for a body.",
+  "For a themed box, build figure-sized open scenes with props that suit the theme, and keep the models standing still."
+ ],
+ "do_not": [
+  {
+   "id": "x2",
+   "text": "Do not add small real details such as window panes or textured walls to classic models.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not stage a figure scene in a plain classic box; show the toy free-standing.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Colour is chosen for toy appeal, not copied from the real thing.",
+  "Classic boxes include brick-built people with printed smiling faces, not minifigures.",
+  "Classic houses are tall flat facades on a thin green plate, the largest models in the box.",
+  "A small themed box (50 to 149 parts) can hold three builds and two figures."
+ ]
+}

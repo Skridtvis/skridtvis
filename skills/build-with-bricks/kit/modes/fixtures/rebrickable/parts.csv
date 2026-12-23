@@ -1,0 +1,16 @@
+part_num,name,part_cat_id,part_material
+3001,Brick 2 x 4,11,Plastic
+3003,Brick 2 x 2,11,Plastic
+3010,Brick 1 x 4,11,Plastic
+30160,Brick Magnet 2 x 4,11,Plastic
+3062a,Brick Round 1 x 1 Solid Stud,20,Plastic
+3062b,Brick Round 1 x 1 Open Stud,20,Plastic
+3062c,Brick Round 1 x 1 Open Stud [second number],20,Plastic
+3626c,Minifig Head,59,Plastic
+3626cpr0001,Minifig Head with Smile Print,59,Plastic
+973c01h01,"Torso, Red Arms, Yellow Hands",60,Plastic
+3814,Torso [Plain],60,Plastic
+999999,Part Never In A Set,11,Plastic
+3062apr0001,Brick Round 1 x 1 Solid Stud with Dot Print,20,Plastic
+3062bpr0001,Brick Round 1 x 1 Open Stud with Dot Print,20,Plastic
+973pr0001c01h01,"Torso Dot Print, Red Arms, Yellow Hands",60,Plastic

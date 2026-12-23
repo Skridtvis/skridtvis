@@ -1,0 +1,178 @@
+{
+ "ref": "20.60.50",
+ "name": "Spaceports and launch sites",
+ "covers": "Rocket and shuttle launch sites: a rocket on a pad, usually with a tower, a control building, a dish and a few vehicles. Also one control desk and one display model of a real rocket with its tower.",
+ "stance": "A launch site is the rocket, tall and white or orange, with mostly a tower and a control building around it. The real site is a huge area. The LEGO site squeezes the few parts that tell the story close together, a playset sized for minifigures.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset for minifigures",
+   "tell": "Sold as a play set, parts from about 15 to 1,000, comes with figures and often small vehicles.",
+   "differs": "Rocket stands free beside a tower (a shuttle may ride a wheeled transporter) and a control building, figures are large against the rocket, and vehicles are added."
+  },
+  {
+   "id": "k2",
+   "kind": "Micro scale promotional set",
+   "tell": "Promotional set of a few hundred parts with one tiny figure, in the retro space style.",
+   "differs": "Rocket, cabin, rover and ship are all built small."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model of a real rocket",
+   "tell": "Named real rocket and its tower, thousands of parts, adult display, no figures.",
+   "differs": "Rocket and tower follow the real ones closely, with many tower levels, and nothing is made for play."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A tall rocket or shuttle, white or orange, stands upright as the tallest thing in the model, the tower beside it apart."
+  },
+  {
+   "id": "c2",
+   "cue": "A lattice tower stands beside the rocket, with platforms and an arm or crane.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "On a playset, one or two support items or more: a control building, a dish, or a vehicle with a dish."
+  },
+  {
+   "id": "c4",
+   "cue": "Figures in work clothes or spacesuits stand on the ground near the rocket.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A real rocket is dozens of times taller than a person.",
+   "lego": "The rocket is only a few figure heights tall, so figures look large beside it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A real site spreads over a huge area with fuel farms, roads and many buildings.",
+   "lego": "One rocket, one tower or none, and one or two small buildings, packed close together."
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real site has trucks and crawlers for work only.",
+   "lego": "Small rovers, buggies and vans are added for play, often with a dish or a figure.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "A real rocket is held upright on its pad by the tower.",
+   "lego": "The rocket stands free on its base or a stand beside the tower, so a hand can lift it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole sites, not cutaways. The parts sit on or around a base plate, or apart on the table, with the rocket, a tower, a building and vehicles as side builds, and figures standing about.",
+ "surface_colour": "Studs show on the base and on flat roofs, and are covered on the rocket body. Few colours, five or so: white rocket, one bright tower colour, grey base. Mission patches and agency logos are printed or stickered on the rocket.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A control desk with a dish, an antenna and a seated figure on a small base, without a rocket."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A rocket or shuttle on a small pad, with a small tower or a van and a dish, a few figures and vehicles.",
+   "proportions": "Rocket a few figure heights tall and slim; tower about as tall as the rocket; figures large against both.",
+   "scale": "Sized for minifigures; the rocket reaches only a few figure heights.",
+   "appears": "Tower with platforms, control cabin or dome, a small buggy or van, a dish.",
+   "absent": "Fuel tanks, roads, hangars, flame trench, any second pad.",
+   "direction": "Build the tall rocket first, then a tower or van beside it, one control item and one small vehicle for the figures.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A shuttle with its tank and boosters, with a tower or a transporter, plus a dish or shelter and a buggy."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "An orange and white rocket with two boosters, a tall blue tower, a dome, a glass hall and several rovers, with seven figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A small rocket in a gantry, a control cabin with a dish, a rover and a small ship, with one tiny figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "The real SLS rocket in its grey tower, on a platform, with a small capsule and a plaque beside it."
+  }
+ ],
+ "direction": [
+  "Make the rocket the most prominent object, upright and mostly white or orange.",
+  "Put a lattice tower with platforms next to the rocket, about as tall as the rocket.",
+  "Add one control building or dish and one small vehicle, not a whole site.",
+  "For a play model, keep the rocket a few figure heights tall and let it stand free beside the tower.",
+  "Place a few figures on the ground near the rocket."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the rocket to true scale against figures. It would be far taller than the model.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not add fuel farms, roads and hangars in a model under 500 parts.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Most spaceport models carry a printed agency logo or mission patch on the rocket.",
+  "Bright, saturated tower colours stand in for real steel.",
+  "A shuttle can ride a wheeled crawler-transporter instead of standing at a tower.",
+  "Countdown boards and payloads (satellite, capsule) make good small extra builds.",
+  "A larger playset grows by more buildings and rovers, not by a larger rocket.",
+  "On a display model the tower is taller than the rocket and sits on a big grey platform with a plaque."
+ ]
+}

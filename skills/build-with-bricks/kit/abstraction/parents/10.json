@@ -1,0 +1,181 @@
+{
+ "ref": "10",
+ "name": "Vehicles",
+ "children": [
+  "10.10",
+  "10.20",
+  "10.30",
+  "10.40",
+  "10.50",
+  "10.60",
+  "10.70",
+  "10.80"
+ ],
+ "covers": "Every vehicle as a built model: road vehicles, spacecraft, aircraft, working machines, watercraft, trains and trams, sci-fi speeders, tanks and walkers, and mixed themed vehicles; minifigure playsets, small models, Technic and display models.",
+ "shared": [
+  {
+   "text": "Unlike the real vehicle, the playset is built round the minifigure: cab, cockpit, seat or deck enlarged so figures fit and show, the vehicle shrunk around them.",
+   "children": [
+    "10.10",
+    "10.20",
+    "10.30",
+    "10.40",
+    "10.50",
+    "10.70",
+    "10.80"
+   ]
+  },
+  {
+   "text": "On toys and playsets the one feature that names the vehicle is made bigger than real: wing, lights, working tool, sail, canopy, weapon or theme feature.",
+   "children": [
+    "10.10",
+    "10.20",
+    "10.40",
+    "10.50",
+    "10.70",
+    "10.80"
+   ]
+  },
+  {
+   "text": "Real interiors, panel lines, rigging, hoses, rods and small fittings are dropped; the inside is shut, empty or one seat, and a few large shapes stand for many.",
+   "children": [
+    "10.10",
+    "10.20",
+    "10.30",
+    "10.40",
+    "10.50",
+    "10.60",
+    "10.70",
+    "10.80"
+   ]
+  },
+  {
+   "text": "Real paint gives way to two to four bold colours set by role, theme or film, with prints or stickers carrying numbers, names and liveries; a client's or named vehicle keeps its own livery.",
+   "children": [
+    "10.10",
+    "10.20",
+    "10.30",
+    "10.50",
+    "10.60",
+    "10.70",
+    "10.80"
+   ]
+  },
+  {
+   "text": "Small ground models put the body on wheels, tracks or bogies bigger and chunkier than real, under a short, tall body; a modern train, taxi, patrol car or dragster stays long.",
+   "children": [
+    "10.10",
+    "10.40",
+    "10.60",
+    "10.80"
+   ]
+  },
+  {
+   "text": "Where the real vehicle hides its frame under smooth skin, Technic models leave beams in view, panel only parts and carry no figure.",
+   "children": [
+    "10.10",
+    "10.20",
+    "10.40",
+    "10.50"
+   ]
+  },
+  {
+   "text": "Display models of one named original return to near real proportions and livery, add no play extras, and often stand on a stand or base.",
+   "children": [
+    "10.10",
+    "10.20",
+    "10.30",
+    "10.50",
+    "10.60",
+    "10.70"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What it moves on",
+   "text": "Road, machines, rail and mixed vehicles show big wheels, tracks or bogies. Walkers stand on jointed legs. Watercraft read by hull. Aircraft, spacecraft and speeders have no running gear; stands often lift them."
+  },
+  {
+   "axis": "Real or invented subject",
+   "text": "Road, machines, rail, airliners and real watercraft copy a real type. Sci-fi, most spaceships and mixed vehicles follow a screen or theme design, with no real machine to copy."
+  },
+  {
+   "axis": "Share of Technic",
+   "text": "Technic is a main kind for road vehicles and machines (cranes mostly Technic) and for space rovers. Air and water have some. Rail, sci-fi and mixed vehicles have almost none."
+  },
+  {
+   "axis": "Where realism peaks",
+   "text": "Space, air, water, rail and sci-fi reach it in display models on a stand. Machines reach it in large Technic copies. Mixed vehicles stay toys; licensed ones keep nearer real shape."
+  },
+  {
+   "axis": "Weapons and added gear",
+   "text": "Sci-fi, mixed and many air playsets add guns, nets, winches or spikes the real vehicle lacks. Road, rail and machines add tools or props tied to the job instead."
+  }
+ ],
+ "route": [
+  {
+   "if": "Car, truck, bus, bike, emergency, off-road, carriage, camper or van",
+   "go": "10.10"
+  },
+  {
+   "if": "Spaceship, starfighter, rocket, shuttle, lander, rover, satellite or station",
+   "go": "10.20"
+  },
+  {
+   "if": "Aeroplane, jet, helicopter, airliner, glider, balloon or airship",
+   "go": "10.30"
+  },
+  {
+   "if": "Excavator, loader, tractor, crane, drill, mining machine or forklift",
+   "go": "10.40"
+  },
+  {
+   "if": "Boat, raft, ship, ferry, yacht, sailing ship, galleon or submarine",
+   "go": "10.50"
+  },
+  {
+   "if": "Locomotive, train, wagon, coach, tram, monorail or cable car",
+   "go": "10.60"
+  },
+  {
+   "if": "Speeder, podracer, hover or battle tank, walker (a piloted mech: 70.20)",
+   "go": "10.70"
+  },
+  {
+   "if": "Invented, themed or unspecified vehicle fitting no other branch",
+   "go": "10.80"
+  }
+ ],
+ "kinds_common": "The minifigure playset is in every child: a vehicle sized to figures, adding props, side builds or a second vehicle as it grows. The small no-figure model is a chunk of a few blocks with one signature feature. Technic is an open beam frame with working parts. The display model copies one named original, often on a stand.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A few blocks with one oversized signature feature: canopy, wing, sail, tool or barrel; no interior, no markings, at most one figure riding."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "The full silhouette, still short and chunky, studs in view: oversized wheels or feature, a plain seat for one figure or none, one print or prop, inside empty."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A playset for two or three figures with a role tool or gadget and often a side build or second vehicle; Technic is an open frame with one function."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A large playset scene with several figures, side builds and the signature feature enlarged; interiors still plain; Technic adds panels over an open frame."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "Technic or display models near real proportions: panelled body, printed names or livery, no figure at vehicle scale, often on a stand; interior still left out. Or a large playset with several figures and units."
+  }
+ ],
+ "direction": [
+  "Pick the kind first: minifigure playset, small model, Technic or display model; each keeps different detail.",
+  "Build the one feature that names the vehicle first. On a toy or playset make it bigger than real; on a lifelike display model keep it at true size.",
+  "For a playset, size the cab, cockpit, seat or deck to the minifigures first, then build the vehicle round them.",
+  "Leave out interiors, panel lines, rigging and small fittings; let a few large shapes stand for many.",
+  "A client's or named vehicle keeps its own livery: main colour, one stripe or band, name and number in print. Without one, use two to four bold colours by role or theme.",
+  "Under 150 parts keep only the signature parts, and the body short and chunky, except where the long shape is the read: dragster, taxi, patrol car, modern train, working boat."
+ ]
+}

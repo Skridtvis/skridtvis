@@ -1,0 +1,118 @@
+{
+ "ref": "20.30.50",
+ "name": "Film, TV and music studios",
+ "covers": "Friends-style photo, music recording and TV studios, as a stage or set for minifigures, plus one tiny photo studio in a capsule.",
+ "stance": "The LEGO studio is not a room. It is one backdrop wall or stage with its gear laid out in front, open to the figure. The gear that says what kind of studio it is, lights, camera, microphones, is enlarged and bright.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Open studio set for minifigures",
+   "tell": "Order names a photo, recording or TV studio or stage, and asks for a playset with a figure and about 100 to 200 parts.",
+   "differs": "Has a full backdrop wall or stage, several gear items around it and a figure to play with."
+  },
+  {
+   "id": "k2",
+   "kind": "Tiny studio in a capsule",
+   "tell": "Order asks for a very small photo studio, under 50 parts, that closes up like a case.",
+   "differs": "The studio is squeezed into one half of a capsule; the figure sits in the other half."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One backdrop wall or stage at the back, with the front left open for the figure."
+  },
+  {
+   "id": "c2",
+   "cue": "Studio gear that names the job: lights, camera, microphone, speakers or mixing desk, standing on their own stands."
+  },
+  {
+   "id": "c3",
+   "cue": "A printed picture, poster or screen on the backdrop that shows what the studio makes.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "A studio is a closed room with ceiling, several walls, doors and a control room.",
+   "lego": "Only one wall or stage and a floor remain. No ceiling, no side rooms, no doors."
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Lights, cameras and speakers are modest next to a person.",
+   "lego": "Lights, headphones and speakers are large and bright against the figure, so the job reads at once.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A working studio holds technical gear and little else.",
+   "lego": "Friendly props are added for the figure: a cat, a sofa, a guitar, a brush, a trophy."
+  },
+  {
+   "id": "d4",
+   "aspect": "shrunk",
+   "reality": "A studio is a big space for crew, stage and equipment.",
+   "lego": "The whole studio shrinks to one stage corner that a figure can reach across."
+  }
+ ],
+ "frame": "Whole set, alone, no base street. Open front, never a cutaway of a building. The figure and small loose props stand beside the main wall, so the scene is a stage with side builds.",
+ "surface_colour": "Studs mostly in view on floors and stages, covered on walls. Four to six bright colours, mostly pink, purple and white, with black for lights, speakers and camera. Printed tiles and stickers carry pictures, screens and posters.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A photo studio: a flower backdrop with lights and a camera, an umbrella reflector and a small desk."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A recording studio wall with mixing desk; a TV stage with light towers, camera and clapper."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A capsule with a photo corner: a few lamps and a backdrop in one half, figure and cat in the other."
+  }
+ ],
+ "direction": [
+  "Build one backdrop wall or stage and leave the front open. Do not close the room.",
+  "Name the studio with its gear: lights, camera, microphones or speakers, each on its own stand and larger than real.",
+  "Put a printed picture or screen on the backdrop to show what is made here.",
+  "Add a few friendly props for the figure beside the wall, such as a cat or a sofa.",
+  "Keep the whole studio to one corner that a figure can reach across."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed room with a roof, four walls and a control room."
+  },
+  {
+   "id": "x2",
+   "text": "Do not use the real grey and black studio colours throughout; use bright accents."
+  }
+ ],
+ "also": [
+  "A set for minifigures leaves one side open so a hand can reach in.",
+  "Bright accent colours and printed tiles carry the detail that real surfaces would.",
+  "Gear is built as several separate small builds scattered loose around the backdrop, not fixed to it.",
+  "A TV stage uses black truss towers carrying many lamps around and above the backdrop.",
+  "A large symbol on top of the wall can name the studio: giant headphones and a music note.",
+  "The figure holds the job in hand: guitar, headphones on, microphone on a stand.",
+  "A TV camera rides a wheeled dolly; a photo studio has a printer desk with printed photos."
+ ]
+}

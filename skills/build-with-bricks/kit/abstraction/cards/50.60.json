@@ -1,0 +1,222 @@
+{
+ "ref": "50.60",
+ "name": "Parks and gardens",
+ "covers": "Park picnics, garden corners, wishing wells, fountains, flower patches, pavilions and display gardens. Most are one corner of a garden or park; large ones are a building with its garden round it.",
+ "stance": "A small LEGO garden (under 1,000 parts, or with no building) is one small corner chosen to be read at a glance: a base, one focal feature (well, fountain, arch, gazebo), a few oversized flowers or foods, and a figure or animal. Real parks are wide, green and quiet; the model is compact, bright and busy.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Garden or park scene for figures",
+   "tell": "Sold for minifigures or mini-dolls and includes at least one figure; named park, picnic, garden party or fountain; themes like Friends, City or Minecraft.",
+   "differs": "Built around a figure doing something, with props and, if there is room, a small animal; the garden is a stage for play."
+  },
+  {
+   "id": "k2",
+   "kind": "Small model of one garden object",
+   "tell": "No figure sold with it; named for one thing (well, fountain, picnic set, flower garden); mostly under 170 parts, often a polybag.",
+   "differs": "One object or one patch on a tiny base; no one plays in it; the object is oversized."
+  },
+  {
+   "id": "k3",
+   "kind": "Display garden for adults",
+   "tell": "Marked 10+ or adult lines (Icons, Ideas, Botanicals); no figures; a tray or planter as the base; from about 150 parts up (a large garden led by a building is its own kind).",
+   "differs": "Garden as a decorative tabletop display with dense plants and a tray frame, built to look at."
+  },
+  {
+   "id": "k4",
+   "kind": "Garden with a building",
+   "tell": "A glasshouse, cottage or pavilion garden, from 1,000 parts.",
+   "differs": "The building fills half or more, with flower beds and two or three trees round it; figures welcome, paths kept short."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Ground is a flat base with studs in view, mostly green, standing for the lawn; autumn ground is olive and tan."
+  },
+  {
+   "id": "c2",
+   "cue": "Plants are the colour: big blooms on thin stems, trees as a brown trunk under a crown of leaf shapes."
+  },
+  {
+   "id": "c3",
+   "cue": "On a small or middle set, one compact focal feature holds the scene: a well, fountain, arch, gazebo, pond, swing or stage."
+  },
+  {
+   "id": "c4",
+   "cue": "In a park, park-life props stand about: bench, bicycle, picnic blanket and food, watering can, stroller.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Sometimes a small moulded animal lives in the scene: bird, squirrel, dog, hedgehog, rabbit.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Flowers, pumpkins and food are small against a person.",
+   "lego": "Flowers, fruit and food are drawn as big as a figure's head or larger so they read at once."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A park is a wide lawn with paths, many trees, benches and people.",
+   "lego": "On a small model one corner stays: a small base with a few features. Paths, extra trees and crowds are left out; a garden with a building keeps short paths and two or three trees."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Water is moving, deep and fills a basin or pond.",
+   "lego": "Water is clear or blue parts, a jet shape or a flat blue plate set into the base."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A real garden sits in open ground with no frame.",
+   "lego": "The display garden gets a tray, planter wall or plinth that frames it like a model on a table.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "A slice of a garden: one corner or a single object, alone on a small base; a large garden is led by its building, with beds and trees round it. Playsets add side builds (bench, bike, stall) and figures beside it; display gardens sit on a tray and have no figures.",
+ "surface_colour": "Studs mostly show on the lawn and blanket; ice and courtyard tiles cover them. Greens carry the ground, sometimes blue water, olive or tan; pink, purple, yellow and red are used freely for flowers, roofs and food. Stone is grey or white. Print and stickers mostly carry signs, menus and faces.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A picnic, a fountain or a garden corner for one figure on one small base, with one to three props.",
+   "proportions": "Food, pumpkins and flowers are as big as the figure's head or larger; a tree is one to two figure heights, a fountain about one.",
+   "scale": "Made for one mini-doll or minifigure.",
+   "appears": "Some of these: a tree or scarecrow, a bench or bike, one small animal, small flowers.",
+   "absent": "Paths, ponds, buildings, a second lawn.",
+   "direction": "Build one corner for one figure: a small base, one tree, plant or fountain, one or two oversized props, one animal if parts allow.",
+   "usual": "1 figure, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A themed garden scene for one to four figures: a fountain, flower stand, picnic or arch, often plus a vehicle or bench.",
+   "proportions": "The focal feature stands two to three figure heights; flowers and food are still oversized.",
+   "scale": "Figures stand beside the focal feature.",
+   "appears": "Some of these: clear water parts, a bicycle or cart, benches, a pet, a second small base.",
+   "absent": "Whole lawns, many trees, paths, crowds.",
+   "direction": "Pick one focal feature, add one moving prop (bike, cart, swing) and one pet if parts allow; keep the ground small.",
+   "usual": "1 to 2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A larger park scene or garden for two to four figures, with several features in a row on a wide base.",
+   "proportions": "Gazebo, stage or trees stand a few figure heights tall; the lawn is a narrow strip.",
+   "scale": "Two to four figures.",
+   "appears": "Bridge, pond, stage, stall, balloons, a second tree, several animals.",
+   "absent": "A real park layout, path networks, crowds.",
+   "direction": "Line up three or four features along the base, each readable alone; use water and animals as colour.",
+   "usual": "2 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny tabletop model of one garden object (well, fountain, bower, flowers, picnic), no figure to play.",
+   "proportions": "The object is chunky and rounded; roof and pillars are oversized; it is about as tall as it is wide.",
+   "scale": "No figure; an ornament size.",
+   "appears": "A roof or canopy, two or three flowers, one small animal.",
+   "absent": "Lawn beyond a small plate, paths, trees beyond a leaf fan.",
+   "direction": "Build one object on a small green plate; add two or three flowers and one animal.",
+   "usual": "no figure, no side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A Yoda statue on a pool with clear jets; a flower patch with a big sunflower, a rose and a fence."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Two hedgehogs, each larger than a minifigure, at a picnic under a big red mushroom on a small lawn."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Three planter beds around an arch and fountain; a huge flower with a dragonfly in a black planter."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A tray garden with a pavilion, pond and bridge; a tray garden with a fountain, arches and hedges. No figures."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A Friends botanical garden, a glasshouse with a dome, a waterfall, a bench and a picnic for three figures."
+  }
+ ],
+ "direction": [
+  "Without a main building, build one corner of a garden, not a park: a small base with one focal feature and a few features.",
+  "Make plants the colour: oversized flowers on thin stems, trees as a brown trunk under a leaf crown.",
+  "Leave studs in view for the lawn, in green, or olive and tan for autumn.",
+  "For a playset, add park props and, if you can, one small animal beside the figure.",
+  "Show water as clear or blue parts, a jet or a flat blue plate.",
+  "For a display garden, set it on a tray or planter frame and leave figures out."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model a whole park with paths and many trees at under 150 parts; keep one corner.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave a playset garden empty: put a figure with a prop or two in it; a small animal helps.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not cover the lawn with smooth tiles; leave green studs in view.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A scene is a slice on a base, not a whole landscape.",
+  "Plants and trees are simple crowns of leaf shapes on a thin trunk.",
+  "A large garden can be built around a building: a timbered cottage or a domed glasshouse dominates it.",
+  "An adult garden of over 2,500 parts can also hold many minifigures (eleven in one).",
+  "A fantasy fountain scene (pirates, a waterfall arch) can do without lawn, flowers and park props.",
+  "Autumn colours: ground in olive and tan, trees in orange and yellow, not green.",
+  "Display trays hide play features, such as a small drawer in the tray front."
+ ]
+}

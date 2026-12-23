@@ -1,0 +1,259 @@
+{
+ "ref": "10.10.40.20",
+ "name": "Fire engines and fire vehicles",
+ "covers": "Fire service road vehicles: small fire cars, quads, motorcycles, 4x4s, ladder trucks, crane trucks, airport crash tenders and command trucks. Also Technic and display fire trucks.",
+ "stance": "The LEGO fire playset vehicle is a red toy-like truck built around a minifigure driver, with big wheels and a seat or clear cab for the figure. It keeps red, blue lights, a badge and one fire tool, and drops pump detail. Technic and display engines carry no figure, and a vintage display engine has no blue lights.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure-scale fire playset vehicle",
+   "tell": "Sold for minifigures, a City-type set with fire figures, flames and often a side build. Any size from about 30 parts up.",
+   "differs": "Built for play with the figure in view; ladders, cranes and nozzles, where there are any, move or aim, and flames or rescue props come with it."
+  },
+  {
+   "id": "k2",
+   "kind": "Technic beam-built fire truck",
+   "tell": "A Technic or mechanical fire truck with a visible frame, no minifigure, boom or ladder that moves.",
+   "differs": "Open frame, exposed beams and a working boom instead of closed bodywork."
+  },
+  {
+   "id": "k3",
+   "kind": "Display fire truck, no figure",
+   "tell": "A display or Creator-type fire engine for older builders, no minifigure, close to a real model of the truck. A small one can be toy-like.",
+   "differs": "More surface detail, scaled to the truck rather than the figure; a modern one has a closed body, grille and lockers, a vintage one an open seat and running boards."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Red body, with white, yellow or grey trim lines along the sides; gold on a vintage display engine."
+  },
+  {
+   "id": "c2",
+   "cue": "Blue light or light bar on the cab roof.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A ladder, crane, boom or nozzle on the truck.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Open seat or large clear windscreen so the minifigure driver is in view.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A flame or shield badge, number or the word FIRE on the side or door.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Truck wheels are a modest part of the body height; the body is long and tall.",
+   "lego": "Fat wheels about half the body height, body sitting high and short on them. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "A fire engine is a large truck with a crew cab and pump, seating several.",
+   "lego": "A one-seat open car, quad, buggy or motorbike with one figure, not a truck.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "pose",
+   "reality": "A parked engine keeps ladder, boom or nozzle folded down on the roof.",
+   "lego": "Ladder, crane or cannon is raised or aimed, ready to play.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A fire engine arrives alone, with its crew, to a fire.",
+   "lego": "Flames, a burning bin or tree, a small building or a rescue scene is often added around it; else a trailer with props or a monster.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "shrunk",
+   "reality": "A real light bar runs across the cab roof with many lights.",
+   "lego": "One or two small blue lights on the roof; on the smallest sets a single part.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Most models are the whole vehicle, shown with firefighter figures and often a flame, a trailer, a drone or a small side build such as a burning bin, tree or building. Technic and display models stand alone.",
+ "surface_colour": "Studs are in view on the roof and hood in most playsets; Technic models show beams. Three or four main colours: red body, white, yellow or grey trim, blue lights on all but a vintage display engine. Shield badges and numbers are print or stickers.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "About 30 to 40 parts: a one-seat open fire car, quad or motorbike with one firefighter figure and a flame or small prop beside it.",
+   "proportions": "Short, small buggy shape; wheels half the body height; no truck length.",
+   "scale": "One figure fills the seat; the vehicle is about one figure long and wide.",
+   "appears": "Blue light, a red body with a grille, a nozzle or extinguisher.",
+   "absent": "Pump panels, ladders, hoses, side lockers.",
+   "direction": "Build a red open car or quad with big wheels, blue lights and one tool.",
+   "usual": "1 figure, sometimes side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "Either a small red truck or car with a cab for one or two figures, a light bar and one tool, or a cartoon truck and station.",
+   "proportions": "A short cab-sized truck; wheels fat, body high; ladder or plough small beside the cab.",
+   "scale": "About one and a half figures long, a 4x4 pickup about three; the cab seats one or two figures.",
+   "appears": "Shield badge, rescue props, sometimes flames, a short ladder or hose.",
+   "absent": "Side lockers; pump panel and hose reel, unless they ride on a trailer.",
+   "direction": "Make a small red truck or car with fat wheels, a seat for a figure, a badge and one tool.",
+   "usual": "1 to 2 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A full red fire truck with a crew cab and closed body, plus a ladder, crane or cannon, or a red 4x4 pickup without them; often a boat, bike, drone or building built with it.",
+   "proportions": "Long, tall truck; the ladder or crane is raised and long.",
+   "scale": "A truck is about four to five figures long and its cab seats two or more; a pickup about three and a half, for one or two.",
+   "appears": "On a truck: side lockers, hose reel, raised ladder or crane, number or name print. On a pickup: a small hose nozzle, a light bar and a badge.",
+   "absent": "Pump panel detail, many hoses, real rear equipment.",
+   "direction": "Build a long red truck with side lockers, a raised ladder or crane and the vehicle number on the side; for a pickup, a short body with a light bar and a yellow stripe, no ladder.",
+   "usual": "3 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A command truck with a roof cannon, bike and drone; an airport truck with a raised boom; each with three figures and side extras."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small Technic ladder fire truck, red with grey beams and a short ladder."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A Technic fire truck with a long boom, basket and outriggers on an open frame."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A detailed ladder fire truck for builders, no figure, with a grille and side lockers."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "An old-style round-nosed fire engine with a ladder, no figure."
+  }
+ ],
+ "direction": [
+  "Make the body red and use white, yellow or grey for trim lines along the sides; a vintage display engine takes gold trim.",
+  "For a minifigure playset, seat a driver in view: an open seat or a big clear windscreen.",
+  "For a minifigure playset, put one or two small blue lights on the cab roof.",
+  "Under 150 parts, build a short truck or car with fat wheels, not a long engine.",
+  "For a minifigure playset, from 150 parts, add a ladder, crane or nozzle and raise or aim it.",
+  "Add a shield badge, number or FIRE print on the side or the hood.",
+  "For a minifigure playset, give it flames, a burning prop, a trailer or rescue props beside the vehicle, when the set has room.",
+  "For a display engine, choose modern or vintage. Vintage: long bonnet, upright grille, round lamps, open seat, running boards, hose reel and a wooden-coloured ladder lying flat on top, gold trim, no blue lights."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not close the cab with solid panels and leave no seat or window for a figure.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not make the main body any colour but red.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not build a plain truck with no fire gear at 150 parts or more.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Emergency vehicles come with minifigure crew in work gear and helmets.",
+  "Blue lights mark an emergency vehicle in the playset kind.",
+  "A 4x4 pickup can be the fire vehicle even in a 295-part set; no truck needed.",
+  "Small fire cars tow a trailer carrying pump, hose reel and extinguisher.",
+  "Fantasy reskins swap blue lights for gadget cannons and grey-blue add-ons.",
+  "Small Creator trucks with no figure still carry a raised ladder and nozzle.",
+  "Antique display engine: gold brass trim, brown wood, folded ladders, open seat."
+ ]
+}

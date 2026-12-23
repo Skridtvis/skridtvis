@@ -1,0 +1,165 @@
+{
+ "ref": "50",
+ "name": "Landscapes and scenes",
+ "children": [
+  "50.10",
+  "50.20",
+  "50.30",
+  "50.40",
+  "50.50",
+  "50.60",
+  "50.70"
+ ],
+ "covers": "Built places and moments: fights and chases, festive objects and scenes, streets and villages, wild land, framed dioramas and story scenes, garden corners, beaches and islands, from tiny promotional models to large street and display sets.",
+ "shared": [
+  {
+   "text": "A real place or event is huge; the model is one small stage, corner or object on a base, and a few elements stand for the whole.",
+   "children": [
+    "50.10",
+    "50.20",
+    "50.30",
+    "50.40",
+    "50.50",
+    "50.60",
+    "50.70"
+   ]
+  },
+  {
+   "text": "Real places hold crowds and run to a horizon; the model keeps a few figures, drops sky, distance and far ground, and stops at its base.",
+   "children": [
+    "50.10",
+    "50.20",
+    "50.40",
+    "50.50",
+    "50.60",
+    "50.70"
+   ]
+  },
+  {
+   "text": "On playsets and small models the thing that names the subject is made larger than real: weapons and claws, festive trims, signs and towers, animals, flowers and food.",
+   "children": [
+    "50.10",
+    "50.20",
+    "50.30",
+    "50.40",
+    "50.60"
+   ]
+  },
+  {
+   "text": "Places that lie far apart in reality stand side by side on one base, so figures can reach every feature.",
+   "children": [
+    "50.10",
+    "50.40",
+    "50.70"
+   ]
+  },
+  {
+   "text": "Real places have no toys; the model adds play props and extras: traps, tents, chests, slides, rides, wreaths, gifts and lanterns.",
+   "children": [
+    "50.20",
+    "50.40",
+    "50.70"
+   ]
+  },
+  {
+   "text": "Playsets for figures are seen from the front like a stage, with the back left open or plain. A modular display street and a garden model are finished on all sides; a plinth diorama or book nook is open to the front.",
+   "children": [
+    "50.10",
+    "50.30",
+    "50.40",
+    "50.50"
+   ]
+  },
+  {
+   "text": "Colours are fewer and brighter than the real place, chosen to name the setting: the climate, the festival, the beach.",
+   "children": [
+    "50.20",
+    "50.40",
+    "50.70"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Figures to play, or none",
+   "text": "Most kinds are playsets sized around figures. Without figures: festive objects (50.20), animal habitats (50.40), nature dioramas (50.50), garden objects and display gardens (50.60), micro towns (50.30)."
+  },
+  {
+   "axis": "A place, or one icon object",
+   "text": "50.20 builds the best-known object of a festival, not the event. All the others build a place or a moment: a stage, a corner, a row of fronts, an island."
+  },
+  {
+   "axis": "Frame around the scene",
+   "text": "50.50 puts the scene in a book, plinth with plaque or tall frame; 50.60 display gardens sit on a tray. The others stand on a plain base, or none for 50.10 vehicle pairs."
+  },
+  {
+   "axis": "Built from buildings, or from land",
+   "text": "50.30 is buildings with the road dropped; 50.10 builds vehicles, facades and foes. 50.40, 50.60 and 50.70 build ground, plants and water; 50.50 mixes both."
+  },
+  {
+   "axis": "Blocky game worlds",
+   "text": "50.40 (Mario courses), 50.50 (micro landscape blocks) and 50.70 (Minecraft islands) hold game kinds with squared or flat plate shapes; the rest use rounded natural forms."
+  }
+ ],
+ "route": [
+  {
+   "if": "A fight, chase, escape, siege, hero against foe",
+   "go": "50.10"
+  },
+  {
+   "if": "A holiday, festival, birthday, wedding or its symbol object",
+   "go": "50.20"
+  },
+  {
+   "if": "A street, shop row, square, village or town with buildings",
+   "go": "50.30"
+  },
+  {
+   "if": "Jungle, forest, mountain, desert, snow or ice land",
+   "go": "50.40"
+  },
+  {
+   "if": "One story or film moment, a framed diorama, book nook or nature diorama",
+   "go": "50.50"
+  },
+  {
+   "if": "A park, picnic, garden, fountain, well or flower display",
+   "go": "50.60"
+  },
+  {
+   "if": "A beach, island, cove or reef",
+   "go": "50.70"
+  }
+ ],
+ "kinds_common": "Minifigure or mini-doll playset: a stage sized for figures, with props, the main kind in every child. Small object or habitat without figures: one icon or animal, oversized, on a small base. Adult display: a plinth, tray, frame or modular row, finer detail, figures as accents. Micro or game-world model: far below figure scale, squared or packed shapes.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One object or one small corner on a small base, with at most one figure or one animal, and two or three props."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One corner with one focal feature, a tree, fountain, craft or stall, plus one play prop, and one to five figures; or one festive object as a clean display."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "Two or three features or buildings on one base with two to six figures; one main build may dominate. Still one corner, never the whole place."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "One large main build or stage, often a front only, with side builds and four to eleven figures; a display diorama sits on a plinth."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "One block, float or row of two to six fronts with six to fourteen figures and many props; display versions build fewer, finer buildings."
+  }
+ ],
+ "direction": [
+  "Build one corner, stage or moment on a base, never the whole place; cut any crowd to a few figures.",
+  "On a playset or small model, make the thing that names the subject larger than real: the weapon, the festive trim, the sign, the animal, the flower. A lifelike display scene keeps it at true size.",
+  "Set the features side by side so a figure can reach each one. In a playset for figures leave the back open or plain. Finish a modular display street or a garden model on all sides; keep a plinth diorama open to the front.",
+  "Use a few bright colours that name the setting, not the real mix of colours.",
+  "As parts rise, add figures, features and side builds rather than wider ground.",
+  "For a model without figures, set it on a small base, tray, plinth or frame and make the front the richest side."
+ ]
+}

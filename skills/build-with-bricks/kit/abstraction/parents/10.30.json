@@ -1,0 +1,143 @@
+{
+ "ref": "10.30",
+ "name": "Air",
+ "children": [
+  "10.30.10",
+  "10.30.20",
+  "10.30.30",
+  "10.30.40"
+ ],
+ "covers": "Propeller planes, jets and fictional winged craft; rescue, fire and police helicopters and a gyrocopter; passenger airliners; gliders, balloons and airships. Built as minifigure playsets, small models, Technic models and display models of named craft.",
+ "shared": [
+  {
+   "text": "Unlike real cockpits, cabins and baskets, the playset craft is built round the minifigure: cockpit, cabin, windows or seat enlarged so figures fit and show.",
+   "children": [
+    "10.30.10",
+    "10.30.20",
+    "10.30.30",
+    "10.30.40"
+   ]
+  },
+  {
+   "text": "Where the real craft has smooth skin, playsets and small models show studs on wings, rotor or body tops, built from stepped plates and slopes.",
+   "children": [
+    "10.30.10",
+    "10.30.20",
+    "10.30.30"
+   ]
+  },
+  {
+   "text": "Real panel lines, flaps, seats, controls and rigging are dropped; the inside is shut, empty or one seat, and stickers or prints carry markings.",
+   "children": [
+    "10.30.10",
+    "10.30.20",
+    "10.30.30",
+    "10.30.40"
+   ]
+  },
+  {
+   "text": "Real paint gives way to a few bold colours set by role or theme rather than plain metal or white finish; an airliner or named craft keeps its own livery.",
+   "children": [
+    "10.30.10",
+    "10.30.20",
+    "10.30.30",
+    "10.30.40"
+   ]
+  },
+  {
+   "text": "Playsets, other than civil planes and real gliders, add what one real craft never carries: guns, nets, winches, water jets or cannons, mostly from about 150 parts.",
+   "children": [
+    "10.30.10",
+    "10.30.20",
+    "10.30.40"
+   ]
+  },
+  {
+   "text": "A real craft stands alone; larger playsets surround it with figures, side builds, ground vehicles or a scene.",
+   "children": [
+    "10.30.10",
+    "10.30.20",
+    "10.30.30",
+    "10.30.40"
+   ]
+  },
+  {
+   "text": "Display models stand on a stand with a plaque, shaped closely to one named original, with no figures at craft scale.",
+   "children": [
+    "10.30.10",
+    "10.30.30"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What makes it read",
+   "text": "Aeroplanes and gliders: wide wings. Helicopters: a long solid rotor and tail boom. Airliners: a white tube, window row and airline livery. Balloons and airships: an envelope over a basket, deck or hull."
+  },
+  {
+   "axis": "Real or fictional subject",
+   "text": "Airliners are real types. Helicopters are mostly real roles (rescue, fire, police). Aeroplanes are mostly fictional or themed craft, real types mainly as small and Technic models. Gliders and airships are fantasy or play versions."
+  },
+  {
+   "axis": "Range of kinds",
+   "text": "Aeroplanes and helicopters add small no-figure models and Technic beam models. Aeroplanes and airliners add display models on a stand. Gliders and airships hold only minifigure craft."
+  },
+  {
+   "axis": "Body proportions",
+   "text": "Airliner playsets are short and thick, and so are aeroplanes under about 150 parts, which grow long above that; helicopters fat in the cabin; fantasy gliders keep wings short and broad, real gliders long and slim. Display and large Technic models return to long, slim real shapes."
+  }
+ ],
+ "route": [
+  {
+   "if": "Propeller plane, jet, float plane, biplane or Technic aeroplane",
+   "go": "10.30.10"
+  },
+  {
+   "if": "Fictional winged craft such as Batwing, Quinjet, dragon jet or ornithopter",
+   "go": "10.30.10"
+  },
+  {
+   "if": "Helicopter, twin-rotor heavy lifter or gyrocopter, any kind",
+   "go": "10.30.20"
+  },
+  {
+   "if": "Passenger jet, airport playset or display model of a named airliner",
+   "go": "10.30.30"
+  },
+  {
+   "if": "Hang glider, creature glider, hot air balloon, airship or zeppelin (a flying ship with a ship's hull and masts: 10.50.30)",
+   "go": "10.30.40"
+  }
+ ],
+ "kinds_common": "The minifigure playset recurs in all four: a craft sized to figures, with gadgets and side builds as it grows. Small no-figure models (planes, helicopters) are chunky with only the main cues. Technic models are beam-built, studs covered, no figure. Display models of named planes and airliners stand on a stand with a plaque.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A tiny craft of a few blocks with only the main cue: flat wing plates or a long bar rotor, a canopy or open seat for one figure at most; no interior."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "The full silhouette: wings or rotor, canopy, propeller or engine and tail fin. Figure versions add one play part or side item; inside still empty, studs in view."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A longer craft for two or three figures often with a role gadget such as a gun, net or winch (not on a civil plane), plus a side build or vehicle; inside still plain."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A large playset: several figures, side builds and vehicles around a big craft in theme or role colours with printed text; the cabin is still left plain."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "Technic or display models with no figure at craft scale: a long slim body near the real shape, smooth panels and printed livery; interior left out. Or a large figure playset: a wide craft with side builds and several figures."
+  }
+ ],
+ "direction": [
+  "Build the part that says the craft first: wide flat wings, a long solid rotor, or an envelope over a deck.",
+  "In a playset, size the cockpit, cabin, seat or basket to the minifigure and keep the figure in view.",
+  "Keep studs in view on playsets and small models; use smooth panels only for Technic and display models.",
+  "Leave out interior, panel lines and flaps; let a few colour blocks and stickers carry markings.",
+  "Keep a client's, airline's or named craft's own livery; otherwise use bold role or theme colours, not plain metal grey. Only a real glider stays plain.",
+  "From about 150 parts add a side build or vehicle, and a gadget unless it is a civil plane or a real glider; stand a display model alone on a stand."
+ ]
+}

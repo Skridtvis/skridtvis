@@ -1,0 +1,171 @@
+{
+ "ref": "20.30.40",
+ "name": "Zoos, aquariums and animal parks",
+ "covers": "Animal sanctuaries and wildlife rescues for minifigures, with a few animals, large and small, around one building, and display aquariums with fish and coral behind glass.",
+ "stance": "The LEGO version is not a zoo. It is one small building with a few simple, chunky animals beside it, sized in real order, for figures to play with. The aquariums are display models: one tank, many colourful shapes.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Sanctuary or rescue playset for figures",
+   "tell": "Orders that name a sanctuary, rescue or animal park, give a part count under 600, and mention figures to play with.",
+   "differs": "Open to the front or side for play, or led by a rescue truck; animals are separate figures at figure scale, mostly with a base and trees."
+  },
+  {
+   "id": "k2",
+   "kind": "Aquarium display model",
+   "tell": "Orders for an aquarium, tank or reef for display, often over 500 parts, with no figures mentioned.",
+   "differs": "One tank seen through glass or a frame, filled with fish and coral, no figures and no play side."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A few animals stand next to the building as separate figures, big ones taller than a minifigure, small ones at the knee or lower.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Mostly one main building or shelter is open on the front or side, so figures can reach the animals inside.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A green base with trees and plants around the building says park or nature. An aquarium playset takes a blue base.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "In a sanctuary, care props sit about: food, bowls, crates, tools, a vehicle.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A sanctuary has large fenced grounds, many animals and paths.",
+   "lego": "Mostly one small base holds one building, a pond or tree, and two to six animals.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "Animals have fine shapes and natural markings.",
+   "lego": "Animals are single ready-made shapes with printed markings that keep the size order: big ones tower over figures, small ones reach the knee or lower.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Enclosures, fences, paths, visitors and services fill the site.",
+   "lego": "Almost all of it is left out; at most a short fence or a crate remains.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Clinic, kitchen, shelter and enclosure are separate places.",
+   "lego": "They are folded into one building or hut with a few rooms.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Playsets are mostly scenes on a base with side builds, figures and a vehicle; the building is open to the front. Aquariums are one object seen through glass or a frame, alone.",
+ "surface_colour": "Playsets show studs on the base and on flat roofs, but walls are smooth. Five to seven bright colours, chosen for play, not copied from real buildings. Animals carry printed spots and faces. Aquariums use many colours on small shapes.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A sanctuary scene: one open building, a tree or two, two to six animals, and one to four figures; or a rescue truck with small side builds, loose animals and three figures.",
+   "proportions": "Building about as tall as three figures; animals sized by their kind, small ones well below a figure; ground area small.",
+   "scale": "For minifigures.",
+   "appears": "Care props, a vehicle or tractor, a tree with a play feature, a bowl or crate for each animal.",
+   "absent": "Fences all round, large enclosures, visitors, real zoo paths and signs.",
+   "direction": "Build one open building, a green base, a tree, three or so animals and a few care props; or let a rescue vehicle lead, with small stations around it.",
+   "usual": "2 to 3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A rescue scene with elephants, crocodile, pond, helicopter, truck and hut."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A tank on a wooden cabinet with a few fish, weed and a crank."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A framed tank full of coral, anemones, fish and a crab on sand."
+  }
+ ],
+ "direction": [
+  "For a minifigure playset, build one building open to the front and put the animals beside it (a rescue set can be led by a truck instead).",
+  "Use ready-made single animal shapes. Keep the size order: giraffe about two figures tall, elephant clearly taller than a figure, big cat up to the chest, hen, rabbit or pet to the knee. Very large animals may be smaller than life.",
+  "Fold clinic, kitchen and shelter into one building instead of separate zones.",
+  "Add a green base, a tree and a few care props to say park. For an aquarium use a blue base, coral and sea props.",
+  "Keep the grounds small: one base, a pond or tree, a handful of animals.",
+  "For an aquarium, build one box: a dark frame with an open or clear front, a blue back wall and a sand floor. Fill the floor with corals in unlike shapes and colours and hang a few large fish at different heights. No figures."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a full zoo layout with fenced enclosures all round and visitor paths.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build the animals from many small bricks in a playset; use simple single shapes.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Rescue sets can be vehicle-led: a truck carries the scene, with small stations around it and no building.",
+  "Aquariums also appear as fantasy playsets for figures under 150 parts: printed tank tile, slide, tube, coral, mermaids.",
+  "Animals in rescue sets are mostly small moulded figures.",
+  "Several small separate builds (owl post, picnic table, barrier) instead of one main build."
+ ]
+}

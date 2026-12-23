@@ -1,0 +1,304 @@
+{
+ "ref": "80.30",
+ "name": "Mosaics, portraits and pixel art",
+ "covers": "Flat and relief picture models to hang or stand: pixel and dot portraits, logo and pattern mosaics, small brick portraits of characters, and framed copies of famous paintings.",
+ "stance": "The LEGO version is a picture made of parts, built to be seen from the front. Small ones keep only a bold outline in flat colours. Big ones use a fine grid of dots or squares so colour mixing does the shading. Others add depth by layering parts.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Wall-sized dot or pixel mosaic",
+   "tell": "Order asks for a portrait, logo or photo as wall art, 1,000 parts or more, as a flat grid of dots or squares (a readable face needs about 48 by 48 dots, about 38 cm square).",
+   "differs": "One flat layer; colour mixing in a fine grid carries all the shading. No relief, no easel."
+  },
+  {
+   "id": "k2",
+   "kind": "Relief picture with layered parts",
+   "tell": "Order asks for a painting, animal or scene as a display model, wanting depth, texture or a frame.",
+   "differs": "Parts stand out from the background in layers, so the picture has shadow and texture, unlike the flat kinds."
+  },
+  {
+   "id": "k3",
+   "kind": "Small brick portrait of a character",
+   "tell": "Order asks for the head or face of a named character, roughly 50 to 250 parts, a shelf or desk model.",
+   "differs": "A few large smooth parts, raised ears or hood, mostly one flat background colour; no fine grid."
+  },
+  {
+   "id": "k4",
+   "kind": "Small flat picture or pattern on a plate",
+   "tell": "Order asks for a simple picture, logo, letters or pattern, under 600 parts, on one plate.",
+   "differs": "Flat and graphic; bold shapes or repeat patterns, often in curved tiles; no relief."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Built to be seen from the front like a picture; the main subject fills most of the frame."
+  },
+  {
+   "id": "c2",
+   "cue": "A bold outline of the subject is kept and filled with flat colour; shading is cut to a few tones.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Shading comes from mixing colours in a fine grid of single dots or squares; faces read from a distance.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Parts stand out from the background in layers (petals, fur, bridge rail, hair), giving real depth and shadow.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The head fills the frame, cut off at neck or shoulder; big shapes are a few large smooth parts.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "Mostly a frame or border around the picture marks it as a work of art.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A portrait or photo has continuous shading and fine detail.",
+   "lego": "Detail finer than one dot is dropped; the image is a coarse grid of dots or squares.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real colours blend through thousands of shades.",
+   "lego": "A limited set of colours stands for all shades; tone steps show as bands or patches.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A painting, photo or drawing is flat.",
+   "lego": "Parts are raised or layered (ears, hood, petals, fur, rails), so the surface has depth.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A character portrait sits in a setting with detail behind it.",
+   "lego": "The background is mostly one flat colour or cut away; only the head and its sharpest shape remain.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "A brushstroke is a thin film of paint.",
+   "lego": "Each stroke becomes a row of small parts laid along it; the texture is exaggerated. (mostly)",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole picture, seen face-on, mostly alone. Large ones mostly come with a frame or border. A small one can stand on an easel. No figures.",
+ "surface_colour": "Studs are in view on the dot, pixel and small portrait models. Relief copies of paintings mostly cover studs with tiles and show a few on the frame. Colours are few and flat in small models and many in large dot mosaics. Colours follow the original.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "Wall-sized flat mosaic of a face, logo or shape, in a fine grid of squares or dots; most have no frame.",
+   "proportions": "Upright or square crop; the face or shape fills the whole panel.",
+   "scale": "A readable face needs about 48 by 48 dots: about 2,300 dots plus backing, about 38 cm square. At 1,000 parts (32 by 32) use a simple graphic face, not a photo.",
+   "appears": "Faces read from a distance; one legend lists 7 colours, two others use about 6 to 12.",
+   "absent": "Depth, texture, background scene, fine skin detail.",
+   "direction": "Use a fine single-part grid, 6 to 12 colours, face or shape filling the panel.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "what_it_is": "Large flat mosaic of round dots or square studs mostly in a dark or white frame: a portrait, a map or a set of small pictures (mostly one panel, one face or motif).",
+   "proportions": "One panel, mostly one face or motif, about 48 by 48 dots; a set of small pictures divides the panel.",
+   "scale": "A readable face needs about 48 by 48 dots: about 2,300 dots plus backing, about 38 cm square.",
+   "appears": "Many colours blended for tone, a frame.",
+   "absent": "Relief, texture, and mostly small islands and fine borders.",
+   "direction": "Use round dots or square studs, many colours for tone, mostly a frame, and a dark ground to make the subject stand out.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Floral relief painting on a plate with an easel and a brush and paint beside it."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A tiger head with flowers; an abstract face of circles and bars."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A framed Mona Lisa in tiles and a framed cherry blossom landscape in layered relief."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "what_it_is": "Framed relief copies of famous paintings: sunflowers, water lilies, The Kiss; the strokes of the original become layers of small parts.",
+   "proportions": "Upright frame like the original; the subject fills it edge to edge.",
+   "scale": "No figures.",
+   "appears": "Raised petals, rails and robes; thin tan or white frame, a signature on one.",
+   "absent": "Fine light effects, brush softness, the gold leaf shine.",
+   "direction": "Layer small parts along the strokes of the painting and fill the frame edge to edge.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "Brick portrait of a character head: Batman, Mickey, Iron Man, built to stand or hang on a shelf.",
+   "proportions": "Head and shoulders fill a portrait frame; ears and hood are oversized against the face.",
+   "scale": "No figures; palm to hand sized by part count.",
+   "appears": "Raised ears or hood layer over one flat background colour; the main face shapes are a few large parts.",
+   "absent": "Neck, texture, most small costume detail, background.",
+   "direction": "Keep the mask or face shape in big smooth parts, raise ears or hood, and use one flat background colour.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Stormtrooper or Miles Morales portrait, a large mask or helmet in big curved parts."
+  },
+  {
+   "kind": "k4",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "One small letter picture, PARIS, made of curved quarter-round tiles on a plate."
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "what_it_is": "Small flat picture on a plate: a pixel face, sunflowers, and two skull flags, in a few bold colours.",
+   "proportions": "Subject fills the plate; skull and flowers as bold simple shapes.",
+   "scale": "No figures.",
+   "appears": "Recognisable outline and a few colour areas; flowers and wings as large single parts.",
+   "absent": "Shading, fine line detail, background.",
+   "direction": "Build the bold outline in large parts and flat colour; keep to about 3 to 6 colours.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "what_it_is": "Small flat pictures or patterns on a plate: a rocket and sun, a nebula image, and tile pattern squares.",
+   "proportions": "Pictures fill the plate; the patterns repeat in symmetry.",
+   "scale": "No figures.",
+   "appears": "More colours and curved tiles; blended tones on the nebula; patterns need no subject.",
+   "absent": "Fine detail, any 3D depth.",
+   "direction": "Use flat colour shapes; for abstract patterns use repeats of curved tiles in symmetry.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A shark or a crab, simple enough for a child, built on a clear plate."
+  }
+ ],
+ "direction": [
+  "Build it as a picture seen from the front: one face, mostly one frame, the subject filling most of it.",
+  "Under 500 parts, keep a bold outline in flat colours and a few tones; drop the background, shading and small detail.",
+  "For a character portrait, raise ears, hood or hair as layers over a flat background, mostly of one colour.",
+  "From 1,000 parts for a portrait, use a fine grid of single dots or squares and let colour mixing make the shading. A readable face needs about 48 by 48 dots, about 2,300 dots plus backing, about 38 cm square; at 1,000 parts (32 by 32) use a simple graphic face, not a photo.",
+  "For a painting at 1,000 parts or more, layer parts in relief and lay small parts along the brushstrokes.",
+  "Give wall-sized pictures a frame or border. A mosaic on studded plates can end at the plate edge."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not blend shades of one colour to copy photo shading in a small model; use flat colour areas.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not turn the picture into a free-standing sculpture with figures and props; keep it a picture.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not copy the original background detail in a small portrait; make it one colour or a few simple blocks of colour.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Picture models are meant to be seen from one side only.",
+  "A tiny dot picture can come as a prop on an easel inside a minifigure play scene, figure and painter's tools beside it.",
+  "The relief kind also works under 1,000 parts as cut-out animals with no frame or background: two parrots on a branch, feathers as layered tiles.",
+  "A large mosaic can use studded plates as square pixels and combine logo, lettering and characters in one wide unframed panel.",
+  "Small character portraits may use a patterned background of triangles in several blues instead of one flat colour.",
+  "Small portraits leave studs on show as texture and use round plates for ears and polka dots."
+ ]
+}

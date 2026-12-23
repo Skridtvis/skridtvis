@@ -1,0 +1,262 @@
+{
+ "ref": "40.20.10",
+ "name": "Monsters, beasts and undead",
+ "covers": "Built monsters and beasts: Frankenstein types, werewolf, ghosts, dragons and dragon-like beasts, rhino and spider creatures, Minecraft mobs, and a few film beasts. Skeleton and werewolf minifigures are not covered.",
+ "stance": "The LEGO small or playset monster is a face and one oversized feature on a simple body (a display beast is led by body mass, spines, neck or wings). Small ones are friendly blocky characters; playset ones are jointed beasts built to tower over minifigures; display ones are big, posed and mostly smooth.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small blocky character monster",
+   "tell": "A named simple monster, ghost or werewolf, mostly no minifigure mentioned, from about 20 to 170 parts, often a shop or seasonal model.",
+   "differs": "Stacked boxes, mostly with big eyes and one accent colour. Mostly friendly rather than scary, standing alone, nothing jointed."
+  },
+  {
+   "id": "k2",
+   "kind": "Jointed creature for a playset",
+   "tell": "A beast, dragon or monster sold with minifigures or as a posable creature, from about 50 parts up, usually in a toy theme.",
+   "differs": "Jointed legs and wings, towers over the figures, caught in a threat pose, often with a scene around it."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model of a named beast",
+   "tell": "A named creature from a film or game sold as a display or collector model, mostly with a stand, no playset around it.",
+   "differs": "One creature alone, head as in the film and small; body mass, spines, neck or wings lead; smooth surfaces and a stand."
+  },
+  {
+   "id": "k4",
+   "kind": "Cube-built Minecraft mob",
+   "tell": "A large Minecraft mob such as the Creeper or Skeleton, mostly 500 parts and up, from about 180.",
+   "differs": "Built from boxes in a mosaic of colours that copies the game block texture, not a smoothed shape."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On small character monsters and playset beasts a face reads first: eyes, mouth, fangs, horns or a skull, larger than the real proportion; a display beast keeps its film head size."
+  },
+  {
+   "id": "c2",
+   "cue": "Mostly one signature feature is oversized: horns, claws, fangs, wings, long legs or a tail."
+  },
+  {
+   "id": "c3",
+   "cue": "One or two body colours say the creature (white ghost, black dragon), plus a bright accent on eyes or claws."
+  },
+  {
+   "id": "c4",
+   "cue": "Legs, wings or tail are jointed so the creature can take a pose.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Human-like monsters have natural limbs and a head about one seventh of height.",
+   "lego": "Head and torso are one box each with short thick limbs; the ghost is one arch with no limbs; an Enderman has long thin limbs, as in the game.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Skin, fur and body curves flow into each other.",
+   "lego": "Bodies become boxes, wedges and slopes with hard edges; curves appear on tentacles and horns, and across large display beasts."
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Fictional beasts have no fixed size; in the films the big ones tower over people.",
+   "lego": "Playset beasts are built several minifigures high, so figures can fight or ride them.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Creatures have skin, fur, feathers and scales.",
+   "lego": "Surfaces are smooth colour blocks; texture is left out or carried by a printed panel; a large scaly beast may use exposed studs.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Creatures appear in many poses, often standing at rest.",
+   "lego": "The model is fixed in a threat pose: wings spread, claws or arms raised, legs wide.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "The monsters are menacing in the stories.",
+   "lego": "Small ones are mostly softened: big round eyes, a flat grin, no gore, a friendly look.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "aspect": "merged",
+   "reality": "Wings are bones with stretched skin.",
+   "lego": "Wings become blades or one flat thin panel on a few arms, longer than the body.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a whole creature seen from the front or three-quarter. Small ones stand alone, often on a plate. Playset creatures come with a small scene, side builds and two to nine figures; display ones sit on a stand or on their own feet and tail.",
+ "surface_colour": "Studs show on tops and bases of small models and stay mixed on playset creatures; large display and Minecraft models are mostly smooth, though a scaly beast may show studs as skin. Colours are few and tied to the creature type, with one bright accent. Print or sticker carries eyes, marks and wing patterns.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A stacked-block character, mostly alone: a Frankenstein monster, a ghost, an Enderman; 21 to 49 parts.",
+   "proportions": "Head and torso are about equal boxes with short limbs; the ghost is one arch. Heads read larger than the real monster's. An Enderman has a small cube head on a thin body with long limbs.",
+   "scale": "Mostly without a minifigure; an Enderman is about twice as tall as one.",
+   "appears": "What names the monster: neck bolts, round eyes, one jacket or trouser colour; for an Enderman a black body and purple eyes.",
+   "absent": "Hands, hair, skin texture, scars.",
+   "direction": "Stack a box head, box torso and short legs (long for an Enderman), add the one feature that names the monster, and stop.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A werewolf with fangs; a red cartoon monster; 52 and 78 parts."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "One tall white ghost with chained arms, a bat and a pumpkin, 167 parts."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "One small six-legged beast, 49 parts, no figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small creature that is a toy: a jointed eagle with a rider, an ice dragon, or a blocky Bantha or Creeper, alone or in a small scene.",
+   "proportions": "Wings and horns are the largest parts; the body is a short block.",
+   "scale": "The eagle carries a minifigure on its back; the Creeper is about one figure high.",
+   "appears": "Jointed legs and wings, curled horns, fangs.",
+   "absent": "Feathers, scales and teeth beyond a few flat blades.",
+   "direction": "Give it a face, one huge feature such as wings or horns, and a short block body; joint it if it must pose.",
+   "usual": "one figure or none, sometimes side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A large jointed creature in the middle of a playset, with two to four minifigures: spider craft, cage monster, skull-faced beast.",
+   "proportions": "Thin long limbs and a narrow or low body; the creature is wider or taller than it is thick.",
+   "scale": "The creature stands several figures high.",
+   "appears": "Claws, spikes, armour plates, a place for a figure to sit or stand.",
+   "absent": "Skin or fur texture, muscle shape, small face detail.",
+   "direction": "Build it several figures high with thin jointed limbs, a face or skull, and a seat or cage for a figure.",
+   "usual": "2 figures, side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A big creature plus a scene and four to eight figures: dragon with towers, ice dragon, rhino beast, and a prison transport with two rathtars.",
+   "proportions": "Wings and horns are longer than the body; the body is a low block on thin limbs, or bulky and upright.",
+   "scale": "Creatures stand several figures high, but the rathtars are about one figure high.",
+   "appears": "Wing blades or thin panels, tails, banners, gold or ice-blue accents, towers and side builds.",
+   "absent": "Muscle shape, skin, any inside of the creature.",
+   "direction": "Make the beast the tallest object, spread the wings as flat blades, add a scene of towers or banners and several figures.",
+   "usual": "5 to 6 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "One huge scene with several bone monsters and nine figures, 1,383 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A black winged beast with a rider; a grey beast with a rider on a base; 270 and 338 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One Ender Dragon display model on a stand, 710 parts, wings spread."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A huge cube-built Creeper (665 parts) or Skeleton (502 parts)."
+  }
+ ],
+ "direction": [
+  "Small character monster: a head a third to half of the height with big eyes. Playset beast: a clear skull or horned head. Display beast: head size as in the film, small; body mass, spines, neck or wings lead.",
+  "Choose the one feature that names the creature and oversize it: horns, claws, wings, long legs or a tail. A cube-built Minecraft mob copies the game shape and oversizes nothing.",
+  "Use one or two body colours for the creature type, and one bright accent on eyes, claws or horns. A cube-built Minecraft mob takes the game's colour mosaic.",
+  "For a small character monster, stack a box head, box torso and short limbs, and give it big simple eyes, unless the game or film gives it long limbs and narrow eyes.",
+  "For a big playset beast, build it several minifigures high, with jointed limbs and a threat pose.",
+  "Make wings flat blades or a thin panel, longer than the body, on a few arms.",
+  "Leave out skin, fur and scale texture; use smooth blocks and let colour carry the surface. A large scaly beast can use exposed studs as skin."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not give a small character monster a detailed, realistic or gory face; use large simple eyes and a flat mouth.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not make a big playset beast the size of a minifigure; figures fight or ride it, so it must tower over them. A small creature or figure-like mob may be about one figure high.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Small and playset creatures are given an enlarged head or face so the character reads first.",
+  "Texture is left out; colour blocks carry fur, skin and scales.",
+  "Minecraft mobs also come small: an Enderman at 27 parts, a Creeper at 184, beside minifigures or companions.",
+  "A large scaly display beast can use exposed studs and plates as skin texture, not smooth surfaces.",
+  "A many-headed beast takes many small jointed heads with fangs instead of one face.",
+  "Translucent or bright blue parts show breath or energy effects on a display beast.",
+  "A display beast can stand on its own feet and tail, with no stand."
+ ]
+}

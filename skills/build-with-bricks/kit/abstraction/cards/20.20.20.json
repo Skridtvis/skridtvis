@@ -1,0 +1,253 @@
+{
+ "ref": "20.20.20",
+ "name": "Restaurants, cafes and food stands",
+ "covers": "Food stands, carts and booths, cafes, diners, restaurants, ice cream and juice shops and cantinas, from 20 part stands to 3,600 part display buildings.",
+ "stance": "A food place is a counter, one trade machine, a roof or sign and oversized food. Stands are tiny and figure-led. Playsets open the dining room for play. Display models rebuild a real street building in its style on a base.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Food stand, cart or booth",
+   "tell": "Order names a stand, cart, booth or shop under 150 parts, one counter, with or without a figure.",
+   "differs": "One counter and a trade machine, sized for one or two figures; no dining room or interior."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset restaurant for figures",
+   "tell": "Order names a restaurant, cafe, diner or cantina for minifigures or dolls, 150 parts or more, with figures and side builds.",
+   "differs": "Mostly an open-sided dining room with tables and figures inside; a big sign or emblem; a cooking counter at most, no real kitchen."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model of a street building",
+   "tell": "Order says display model, street building, modular or collector, 1,000 parts or more, in a named real style.",
+   "differs": "Two sorts, both with period style, tiles over studs and outdoor tables. A modular restaurant, from about 2,000 parts, has three storeys, is closed on all sides on a square plate with pavement, with flats above and floors that lift off. A display cafe or diner, about 1,000 to 1,500 parts, has one storey, a wide front, a rich entrance, terrace tables and a small street strip or plinth."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A counter or serving window with food, drinks or goods standing on it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A roof, awning, umbrella or oversized food sign over the counter.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "One machine of the trade, such as grill, waffle iron, blender, oven or popcorn maker.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A named sign or one oversized emblem of the food or theme on the roof or front.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Tables, chairs or stools and figures serving or eating, inside or on a terrace, with the counter in view.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "A recognisable regional style (Parisian, 1950s diner, Japanese) shown by roof, facade, signs and outdoor tables.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A real stall is a walk-in booth with room for staff.",
+   "lego": "A counter one to two figures wide with room for one figure, who looks large beside it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A real restaurant is a closed building with kitchen, back rooms and several walls.",
+   "lego": "One front room with counter and tables; the back or a side is open; kitchen and back rooms are left out. A closed building may open by a lift-off roof instead.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Food, bottles and signs are small against the stall.",
+   "lego": "Food, bottles, cones and sign toppers are enlarged so they read from afar. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A real cafe stands in a street of other buildings.",
+   "lego": "The model brings its own street: base, lamps, tables, awnings, a car, scooter or bike.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Stands are whole, alone on a small base, with one or two figures and a few side builds. Playsets are mostly an open-back or open-side front with figures and side builds. Display models are whole street buildings on a base.",
+ "surface_colour": "Studs show on counters and bases of stands and on playset floors; display models cover most studs with tiles and slopes. Stands use three to six bright colours chosen by theme, not copied from real stalls. Signs and menus are printed or sticker panels.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single stand or cart: a small counter with a roof or umbrella, one machine and two to four food items; most come with a figure.",
+   "proportions": "One to two figures wide; real stalls are walk-in booths. Figure and food look large beside it.",
+   "scale": "For one or two figures in most; a few have none.",
+   "appears": "Goods on the counter, one trade machine, a roof or umbrella.",
+   "absent": "Walls, back room, seating, stock, queue and readable sign text.",
+   "direction": "Build a counter, a roof or umbrella and one machine; add two to four oversized food items. Leave out everything behind the counter.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A stand, cart or booth with a roof, a sign, a machine and several goods; many add a scooter, crate or chair.",
+   "proportions": "Still one to two figures wide, but a top sign or oversized food rises well above the figure.",
+   "scale": "Figure stands at or inside the counter.",
+   "appears": "A named sign or menu boards, side builds such as scooter, crate and board, wheels on carts.",
+   "absent": "Interior behind the counter, walls beyond the booth, seating for several.",
+   "direction": "Add a readable sign and one or two side builds to the stand; keep it a single counter.",
+   "usual": "1 to 2 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A restaurant, cafe or cantina front: one dining room with counter and a few tables, open at the back or side, with two to four figures.",
+   "proportions": "One room wide and about two figures tall inside; roof and sign add the height. Real eateries are bigger and closed.",
+   "scale": "Figures stand and sit inside.",
+   "appears": "A big roof emblem or sign, tables and chairs, a kitchen counter, a bike, kiosk or terrace beside it.",
+   "absent": "Kitchen rooms, upper floors, back rooms, toilets and storage.",
+   "direction": "Build one open room with counter, two or three tables and a big sign or emblem on top; add one vehicle, kiosk or outdoor table beside it.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A fuller restaurant or cantina: a dining room plus a second area, terrace or level, with two to nine figures and several side builds.",
+   "proportions": "Wider than smaller sets and split in two or three joined areas; still without the real depth.",
+   "scale": "Figures fit all areas.",
+   "appears": "A terrace or second level, a kitchen corner or oven, outdoor tables, scooters, pets.",
+   "absent": "Full kitchens, toilets, storage and a closed back wall.",
+   "direction": "Add a terrace or second level and a kitchen corner; keep the back open and give each area its own table set or a counter with stools.",
+   "usual": "4 figures, side builds, studs mostly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A pink garden restaurant with terraces and a pool; a timber inn and teahouse; both with many figures and open at the back."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A ship-shaped floating restaurant with decks, a doorway and nine figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A whole street building or a one-storey cafe or diner as a display model: styled facade, signs, a furnished ground floor, outdoor tables, a base with a car or bike.",
+   "proportions": "A modular restaurant has three storeys of packed detail; a display cafe or diner of about 1,000 to 1,500 parts has one storey and a wide front. Figures are small against it.",
+   "scale": "Figures fit doors and counters.",
+   "appears": "Facade detail such as arches, cornices and windows; shop signs, awnings, lamps, a car, scooter or bike.",
+   "absent": "Full kitchen and storage rooms; on a one-storey cafe or diner, any upper floor.",
+   "direction": "Build the whole building in its regional style on a base, with signs, awnings, outdoor tables and one vehicle.",
+   "usual": "7 figures, side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A Japanese sushi restaurant street with a tram, a food cart and many figures on a base."
+  }
+ ],
+ "direction": [
+  "For a stand under 150 parts, build one counter, a roof or umbrella and one trade machine; leave out all that is behind the counter.",
+  "On a stand or playset, make food, bottles and sign toppers oversized so the trade reads at once.",
+  "For a playset over 150 parts, build one open dining room with counter, tables and figures; leave the back or a side open, or make the roof lift off.",
+  "Put a named sign or one big emblem of the food or theme on the roof or front.",
+  "For a display model, build the whole building in its regional style on a base, with signs, awnings, outdoor tables and one vehicle: one storey and a wide front for a cafe or diner of about 1,000 to 1,500 parts, three storeys for a modular restaurant from about 2,000 parts."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not enclose a playset restaurant with four walls and a roof; leave one side open.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build the kitchen, stock room or queue behind a stand.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not add a dining area with seating to a stand under 150 parts; one table under an umbrella is the most.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Figures are part of the model: the set shows the person serving or eating.",
+  "Colours follow the theme or brand, not the real building.",
+  "Big playsets can bring a vehicle (tram, landspeeder, ice cream bike) and separate neighbouring buildings or kiosks.",
+  "A cantina can be a whole closed building whose roof panels lift off, not an open back.",
+  "Friends sets use transparent front walls and big printed fruit or flower emblems, with outdoor terrace seating.",
+  "Food carts appear as side builds beside larger restaurants."
+ ]
+}

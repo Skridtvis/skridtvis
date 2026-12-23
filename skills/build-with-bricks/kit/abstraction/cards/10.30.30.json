@@ -1,0 +1,192 @@
+{
+ "ref": "10.30.30",
+ "name": "Airliners and passenger planes",
+ "covers": "Passenger jets and one propeller airliner: small and mid-size playset jets with figures, a large city airliner, and three display models of named airliners (787, Concorde, DC-3). Also a tiny jet without figures.",
+ "stance": "The LEGO airliner is a white tube with a row of windows, wings low on the body, a tail fin and the airline colours. Playsets make it thick and flat-winged for figures. Display models keep the real slim shape on a stand.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure playset airliner",
+   "tell": "The order mentions figures, an airport or play, or asks for under about 900 parts.",
+   "differs": "Built to stand on its wheels beside figures and ground vehicles, with a thick body, big window openings and flat studded wings. A tiny jet has no wheels, no figures and a glazed strip for windows."
+  },
+  {
+   "id": "k2",
+   "kind": "Display model of a named airliner",
+   "tell": "The order names a real type (Concorde, DC-3, 787) and asks for about 1,000 parts or more, for a shelf.",
+   "differs": "Mounted on a stand with a plaque, no wheels, smooth slim body, real livery. No figures at plane scale."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A row of window openings runs along the white fuselage.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The airline colours sit on the tail fin or in one stripe along the body, sometimes both."
+  },
+  {
+   "id": "c3",
+   "cue": "Two wings low on the body and a tailplane with a fin at the rear."
+  },
+  {
+   "id": "c4",
+   "cue": "A glazed cockpit at a rounded or pointed nose."
+  },
+  {
+   "id": "c5",
+   "cue": "The plane stands on its wheels like a plane at the gate. A tiny one goes without.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "The model is level or tilted up on a stand with a plaque.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real airliner body is very long and slim against its width.",
+   "lego": "Playset body is thicker and shorter for its wingspan, with a tall nose.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Cabin windows are small and close together.",
+   "lego": "Windows are larger openings, fewer and evenly spaced, sized for figures. A tiny jet has one glazed strip.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "An airliner flies alone or stands at a gate.",
+   "lego": "Playsets add figures and ground gear around it: stairs, tug, cart, bags, sometimes a tower or gate.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "An airliner stands on its wheels or flies.",
+   "lego": "Display models hang level or in a climb on a stand with a plaque; the wheels are left off.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "Wings are smooth, curved and carry flaps.",
+   "lego": "Playset wings are flat plates with studs showing.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "A whole plane in all cases. Playsets, but for a tiny jet, sit in a scene with figures, vehicles and sometimes a tower or gate. Display models stand alone on a stand with a plaque; the DC-3 adds a small base with four figures.",
+ "surface_colour": "Playsets show studs on the top of body, wings and tail fin. Display models cover studs on the body. Mostly white with one or two livery colours, often blue, set by the airline; stickers carry logos, names and window stripes.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small passenger jet with window row, blue wings and tail, beside a baggage cart and three figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A white passenger jet with a window row, flat wings, a tail fin and airline colours, with figures and gear.",
+   "proportions": "Body thick and short against the real one; wings flat and short; nose tall.",
+   "scale": "A figure stands under the wing, about as tall as the wheel and engine.",
+   "appears": "Engines under or beside the wings, an opening door with stairs (largest ones), a stripe along the body.",
+   "absent": "Cabin, flaps, curved wing skin and the small real windows are left out.",
+   "direction": "Build a white tube body with a window row, flat swept wings, tail fin in livery colours, and put figures and a vehicle beside it.",
+   "usual": "2 figures, mostly side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A large city airliner with orange and blue livery, nine figures, a tower and terminal, vehicles."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A display model of a named airliner (787, Concorde, DC-3) on a stand with a plaque, no wheels, in real livery.",
+   "proportions": "Long and slim like the real type; Concorde has the delta wing, the DC-3 round body and big engines.",
+   "scale": "No figures at plane scale; a DC-3 has four on a small base.",
+   "appears": "Real wing shape, a window stripe or stepped painted stripes and a pointed or round nose true to the type.",
+   "absent": "Wheels, cabin and flaps are left out; windows are tiny stripes.",
+   "direction": "Build a slim smooth shell with the real nose and wing plan, in livery stripes, on a stand with a plaque.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Build a white tube body with the real nose shape, wings low on the body and a tailplane with fin at the rear.",
+  "Put the airline colours on the tail fin or one stripe, or both, along the body.",
+  "For a playset, make a window row of larger openings, a thick body and flat studded wings. Under 50 parts one glazed strip is enough.",
+  "For a playset, stand the plane on its wheels and add figures and ground gear beside it. A tiny jet needs none of these.",
+  "For a display model, set it level or tilted up on a stand with a plaque and leave the wheels off."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "From about 50 parts, do not show a playset airliner alone; add figures and a ground vehicle.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not put a display model on wheels as if parked.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "The airline livery on tail and stripe tells the type apart more than the shape does.",
+  "Display models of aircraft stand on a stand with a plaque.",
+  "An airliner under 50 parts has no figures, no wheels and a glazed strip for windows.",
+  "Big playsets open up: hinged rear cargo door, a door that swings open onto mobile stairs.",
+  "Large round engine nacelles with fan detail under the wings appear at 500 parts and up.",
+  "A display model may carry a rider (the shuttle) and keep grey wings against a white body, studs left on the wing tops.",
+  "Contrasting wingtips and a studded tail fin in livery colour on the large playset."
+ ]
+}

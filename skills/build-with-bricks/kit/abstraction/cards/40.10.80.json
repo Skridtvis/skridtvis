@@ -1,0 +1,177 @@
+{
+ "ref": "40.10.80",
+ "name": "Reptiles and amphibians",
+ "covers": "Built frogs, turtles, a gecko, a chameleon, a cobra, a snake and crocodiles, from 9 part promotional models to an 866 part festival snake, plus two creatures built for minifigures.",
+ "not_this_card": "Moulded turtles and chameleons, and vehicles or characters named after snakes and toads, are not this card.",
+ "stance": "The LEGO reptile or amphibian is a friendly cartoon animal, not a study. The head and eyes are enlarged on frogs and chameleons (a turtle has a small head, a crocodile long jaws and a small eye), the skin is smooth blocks of colour, the limbs are blunt stubs. The species is told by silhouette and two or three colours. Small ones sit in the hand with no figure.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small stand-alone animal, no figure",
+   "tell": "No minifigure in the order, under about 125 parts, one animal, often on a tiny base or none.",
+   "differs": "The whole model is one cartoon animal. Eyes, a belly colour and simple limbs carry it; a crocodile is carried by its open toothed jaw and spiked back."
+  },
+  {
+   "id": "k2",
+   "kind": "Creature for minifigures",
+   "tell": "The order names minifigures, a rider, a hero or a play theme, and is over 200 parts.",
+   "differs": "Built large enough to ride or fight, in fantasy colours, with figures and side builds in a scene."
+  },
+  {
+   "id": "k3",
+   "kind": "Large display animal, no figure",
+   "tell": "Over 400 parts, no figure, a display or festival model.",
+   "differs": "Detail returns at this size: spikes, teeth, jointed jaw and limbs, a long body. It is still a toy animal; a lifelike one keeps the real head, eye, toes and scales."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On frogs, chameleons and turtles, a round eye much bigger than real on each side of the head; a crocodile has a small eye high on a long jaw."
+  },
+  {
+   "id": "c2",
+   "cue": "The body in green, in two or more shades, for frogs, turtles and crocodiles; a snake is green or warm banded colours."
+  },
+  {
+   "id": "c3",
+   "cue": "Limbs stick out from the body as separate, mostly blunt shapes, flippers on turtles, angled legs on frogs and lizards."
+  },
+  {
+   "id": "c4",
+   "cue": "A lighter belly or throat (tan, yellow, white, orange) under a darker back."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Head is small against the body; eyes are small.",
+   "lego": "On frogs and chameleons the head is huge and carries the eyes; a turtle head is small with a big eye; a crocodile is long flat jaws with a small eye high on the head. (mostly)"
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Skin has scales, pores, patterns and texture.",
+   "lego": "The body is smooth slopes and plates in flat colour; scales appear only on the largest, and as back scutes on a crocodile."
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "Feet and hands have toes and claws.",
+   "lego": "Feet are one flat plate, a round plate or a blunt flipper; a crocodile may have claws.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "A turtle shell is a smooth dome with a pattern of plates.",
+   "lego": "A faceted dome of slopes, the pattern cut down to two colour blocks or a few lines."
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "A frog has long folded hind legs and a low flat body.",
+   "lego": "The frog sits upright and squat, head wide as the body, legs as side blocks."
+  },
+  {
+   "id": "d6",
+   "aspect": "proportions",
+   "reality": "A snake is very long and thin.",
+   "lego": "Most rear up on a thick short neck with a big head; a tiny one stays a long flat chain."
+  }
+ ],
+ "frame": "Whole animal, alone, side or three-quarter view. Under 150 parts it stands on a tiny base or none. The playset animals come in a scene with figures and side builds.",
+ "surface_colour": "Studs are mostly covered on the body by slopes, but show on backs and shells of small ones. Three to six colours. Green in several shades for most animals (a snake may be red, yellow and orange), one belly colour, bright accents (orange feet, red tongue). Fantasy versions use red, teal and blue. Eyes carry print.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "One cartoon animal of 9 to 49 parts: big eyes, a big head on frogs, a few colour blocks, often a tiny base or none.",
+   "proportions": "Frogs and turtles are squat, about as wide as long; a frog's head is a third of the model or more, a turtle's small; limbs short wedges or plates.",
+   "scale": "No figure; hand-sized.",
+   "appears": "A big eye, one belly colour, flat plate feet or flippers.",
+   "absent": "Toes, nostrils, scales, teeth, tail detail.",
+   "direction": "Build the silhouette with slopes, add one big eye and one belly colour, then stop. A snake may have bands of colour and a tongue.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "The same cartoon animal, mostly rounder, 50 to 124 parts, with angled or hinged limbs and mostly one story detail; a crocodile is long and flat with a hinged jaw.",
+   "proportions": "Heads stay large on frogs and chameleons, legs thick; chameleon and gecko have longer limbs and a curled or long tail.",
+   "scale": "No figure; hand-sized.",
+   "appears": "Hinged legs, and by animal: a tongue with a fly, a shell of slopes, an open jaw with teeth, a lily pad or flower beside it.",
+   "absent": "Mostly scales, toes, nostrils, patterned skin; a crocodile shows claws, teeth and rows of back scutes.",
+   "direction": "Add one story detail such as a tongue and fly, angle the limbs, keep the body smooth (a crocodile's back may be studded).",
+   "usual": "no figure, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A large blue water turtle; a fire chameleon; built for minifigures in a scene with side builds, in fantasy colours."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A 454 part crocodile with jointed jaw, teeth, claws and a spiked back, no figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "An 866 part festival snake with raised beak-like head and thick red coils, no figure."
+  }
+ ],
+ "direction": [
+  "Frog and chameleon: a huge head with one big round eye on each side. Turtle: a small head with a big eye. Crocodile: long flat jaws, hinged open, white teeth, a red or pink mouth and a small eye high on the head.",
+  "Cover the body in smooth slopes: one or two greens for frogs, turtles, lizards and crocodiles, the order's own colour for a snake or fantasy creature. Leave out scales and skin texture, except on a large display animal.",
+  "Give a lighter belly or throat colour so the animal reads from the side.",
+  "Set the limbs out from the body as separate blunt shapes with flat plates or flippers for feet; a large display animal has jointed limbs with toes.",
+  "Turtle: a faceted dome of slopes for the shell. Frog: squat and upright with a wide head.",
+  "Snake: rear the head up on a thick neck."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model scales or skin texture on an animal under 150 parts, except a row of back scutes on a crocodile.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not make small realistic eyes on a small animal; a crocodile and a lifelike display animal are the exceptions.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not add a minifigure or a human to a small stand-alone animal.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Natural dull colours are brightened: greens, lime and orange replace browns and greys.",
+  "At small sizes feet and hands become flat plates or blunt blocks.",
+  "A crocodile is told by a hinged open jaw with white teeth and a red mouth.",
+  "Claws and back scutes are possible on a crocodile of about 90 parts.",
+  "A snake may be warm banded colours (red, yellow, orange) with a forked tongue, not green.",
+  "Studs left in view on the back are common in small built models."
+ ]
+}

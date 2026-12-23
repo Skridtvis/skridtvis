@@ -1,0 +1,210 @@
+{
+ "ref": "100.30",
+ "name": "Creative and multi-model sets",
+ "covers": "Sets built to give several small separate models or free building: classic creative boxes with bulk bricks, 2-in-1 to 4-in-1 themed builds, small themed vignettes with figures, and some single large licensed models.",
+ "stance": "A creative set shows several small, simple models side by side, each hand-sized and chunky. LEGO turns real animals, vehicles and houses into friendly toys: big faces, blocky bodies, bright colours, no fine detail, and no shared scale. A licensed or designer set may lead with one large, detailed model in its source colours.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Classic creative box with bulk bricks",
+   "tell": "Words like creative, classic or build box; many loose bricks in rainbow colours; mostly 150 to 1,800 parts, with a few ideas to build.",
+   "differs": "Models are the smallest and most numerous, ten or more, with faces."
+  },
+  {
+   "id": "k2",
+   "kind": "Themed alternate builds of one set",
+   "tell": "Set named 2-in-1, 3-in-1 or 4-in-1, or pods and robots; one theme, under 300 parts.",
+   "differs": "One small kit gives one to four themed models, creatures or vehicles, with no loose pile and no scene."
+  },
+  {
+   "id": "k3",
+   "kind": "Themed playset or vignette with figures",
+   "tell": "Licensed or story theme with minifigures or dolls; houses, stages or desk items made for them, or one large character with a minifigure beside it.",
+   "differs": "Models are mostly sized for figures and read as a small scene, not as toys for free play."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "In a creative set, several small separate models stand side by side, each readable alone."
+  },
+  {
+   "id": "c2",
+   "cue": "Subjects are everyday and friendly: animals, vehicles, houses, food, plants.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Creatures get big round eyes or a clear face.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Bright saturated colours, one or two per model; a licensed model takes its source's colours."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Real animals have small heads, slim limbs and long bodies.",
+   "lego": "Heads and eyes are large, bodies short and chunky, limbs thick stubs.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real things have fur, texture, panel lines and fine parts.",
+   "lego": "In small models surfaces are smooth blocks; only the main shapes and one or two details stay."
+  },
+  {
+   "id": "d3",
+   "aspect": "scale",
+   "reality": "A house, a plane and a cat differ hugely in size.",
+   "lego": "Each model is mostly about hand-sized, so a plane equals a house and a rocket equals a cat."
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Vehicles have many separate parts: body, wings, windows, wheels.",
+   "lego": "In small models, wings, body and cabin become a few solid shapes, with wheels or propeller kept.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole models, never cutaways. Shown alone side by side on a plain ground, with no base. Themed sets add figures and a small scene.",
+ "surface_colour": "Studs show on top faces in most; slopes and tiles cover some. Each model uses two to four bold colours chosen for fun, not for the real object; licensed models follow their source. Faces and eyes carry the character; a few print or sticker details.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Three tiny models: plane, shop and lion."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A single crab with eyes beside a loose pile of parts."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "Ten or more small models: car, house, penguin, cat, plane, with a loose rainbow arc; or four yellow underwater vehicles, one of them large.",
+   "proportions": "Heads and eyes oversized, bodies short; house and plane about equal in size. In a set of vehicles one may lead by size.",
+   "appears": "Faces on objects, or simple vehicles with wheels, tracks and propellers.",
+   "absent": "Fur, mostly interiors, fine panel lines.",
+   "direction": "Build many small models, each a clear single idea with big eyes or a face.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "Seven to eleven small models from huge piles: castle, dragon, ship, plane, octopus, with a loose rainbow arc or block pile.",
+   "proportions": "Models stay hand-sized, small against the pile; heads are large; beasts chunky.",
+   "scale": "Small figures at most; the models are mostly small.",
+   "appears": "Fantasy beasts, wings, sails, towers and eyes on star or octopus.",
+   "absent": "Fine detail, texture and large single models.",
+   "direction": "Make models no bigger than the 500 to 999 class; add range of subjects, not size.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "Three alien pod creatures with a huge eye."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "One to four small themed models: dragon, ship, plane, elephant or one panda rider; 55 to 60 parts total.",
+   "proportions": "Big heads or wings, chunky bodies; plane and ship about the size of the animals.",
+   "scale": "Mostly no figure; a panda carries one.",
+   "appears": "Wings, sail, trunk, eye and one bright colour per model.",
+   "absent": "Fur, rigging, scales, interiors.",
+   "direction": "Give each themed model a bold simple shape and one accent colour; keep to one to four models for a 50 to 149 part box.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Three robot insects; a mech, jet and car for figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A themed playset of house, stage, ramp and bike with two figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A desk vignette of brushes, paint tubes and a figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A chest, tower and pond made for three dolls."
+  }
+ ],
+ "direction": [
+  "For a creative set, build several small separate models side by side, not one large model; each should read alone.",
+  "For a creative set, pick friendly everyday subjects: animals, vehicles, houses, food, plants.",
+  "Give friendly creatures large round eyes, short bodies and thick limbs.",
+  "Use two to four bold saturated colours per model, chosen for fun, not for the real object. A licensed model follows its source.",
+  "Size every model to about the same hand-sized footprint, whatever the subject; one lead model may be larger.",
+  "In small models, merge vehicle parts into a few solid shapes; keep only wheels, wings or a propeller."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not make one large realistic model the whole of a set of small ideas.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not make creatures faceless or give them small realistic eyes.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Models are shown whole, from the front or three-quarter, on a plain ground.",
+  "Official sets use bright toy colours rather than real-world colours.",
+  "A set can theme all models to one subject and one main colour, with one large lead model and smaller companions.",
+  "A creative set may mix bricks with other material, such as punched paper wings and spinners.",
+  "A large licensed model can be a poseable character with a minifigure beside it for scale.",
+  "Licensed display builds can sit on black bases with a printed name plate."
+ ]
+}

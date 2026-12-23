@@ -1,0 +1,149 @@
+{
+ "ref": "40.20",
+ "name": "Fantasy creatures",
+ "children": [
+  "40.20.10",
+  "40.20.20",
+  "40.20.30",
+  "40.20.40"
+ ],
+ "covers": "Built made-up creatures: ghosts, werewolves, Frankenstein types, film beasts and Minecraft mobs; western and eastern dragons; unicorns, winged horses, phoenixes, hippogriffs, a qilin; cartoon and film aliens and alien craft; from tiny promo builds to playsets and display models.",
+ "shared": [
+  {
+   "text": "Under 150 parts, or when the order says cute, the head and eyes are made bigger against the body so the face reads first; a playset beast gets a clear skull or horned head; display beasts and large dragons keep a small head.",
+   "children": [
+    "40.20.10",
+    "40.20.20",
+    "40.20.30",
+    "40.20.40"
+   ]
+  },
+  {
+   "text": "The one feature that names the creature is built larger than true: horns, claws, wings, flames, a horn or antennae. A cube-built Minecraft mob oversizes nothing.",
+   "children": [
+    "40.20.10",
+    "40.20.20",
+    "40.20.30",
+    "40.20.40"
+   ]
+  },
+  {
+   "text": "Skin, fur, scales and feathers are dropped; the body becomes smooth blocks, slopes and wedges, and colour carries the surface.",
+   "children": [
+    "40.20.10",
+    "40.20.20",
+    "40.20.30",
+    "40.20.40"
+   ]
+  },
+  {
+   "text": "Instead of natural or dull colouring, one or two bold body colours tied to the creature or theme, with a bright accent on eyes, horn, claws or mane.",
+   "children": [
+    "40.20.10",
+    "40.20.20",
+    "40.20.30",
+    "40.20.40"
+   ]
+  },
+  {
+   "text": "Wings of skin over bones, or of many feathers, become a few flat plates, sheets or panels, spread wide and often longer than the body.",
+   "children": [
+    "40.20.10",
+    "40.20.20",
+    "40.20.30"
+   ]
+  },
+  {
+   "text": "Beside minifigures the creature is built larger than the figures, often several figures high or long, so they can fight or ride it.",
+   "children": [
+    "40.20.10",
+    "40.20.20",
+    "40.20.30"
+   ]
+  },
+  {
+   "text": "Real creatures move and rest; larger models are fixed in one rearing, threat or wings spread pose, the smallest stand still facing front.",
+   "children": [
+    "40.20.10",
+    "40.20.20",
+    "40.20.30",
+    "40.20.40"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What carries the read",
+   "text": "Monsters: a face plus one oversized feature. Dragons: horned toothed head, spread wings, claws. Magical animals: bright horn, wings or flames over a plain body with bright mane. Aliens: huge round eyes, lime colour, antennae or horns."
+  },
+  {
+   "axis": "Friendly or menacing",
+   "text": "Small monsters are softened with round eyes and a grin, playset beasts threaten. Dragons are bold toys that tower. Magical animals are pretty display models. Aliens are still, symmetrical cartoon symbols."
+  },
+  {
+   "axis": "Body colour",
+   "text": "Dragons: one strong theme colour, claws and spikes lighter or gold. Magical animals: white or plain body, bright mane. Aliens: lime or bright green. Monsters: one or two colours by type, bright eye accent."
+  },
+  {
+   "axis": "Odd kinds",
+   "text": "Only aliens have a vehicle kind: black craft with lime spikes. Only monsters have cube-built Minecraft mobs that copy the game shape and oversize nothing."
+  },
+  {
+   "axis": "Base or scene",
+   "text": "Magical animals usually stand on a base, perch or plinth. Dragons and monsters with figures sit in scenes with towers and side builds. Aliens stand alone on a plain surface or in a prop."
+  }
+ ],
+ "route": [
+  {
+   "if": "Ghost, werewolf, Frankenstein, undead, spider or rhino beast, film monster",
+   "go": "40.20.10"
+  },
+  {
+   "if": "Minecraft mob such as Creeper, Skeleton or Enderman",
+   "go": "40.20.10"
+  },
+  {
+   "if": "Dragon, wyvern, eastern serpent dragon or sea serpent",
+   "go": "40.20.20"
+  },
+  {
+   "if": "Unicorn, winged horse, phoenix, hippogriff, qilin or other magical animal",
+   "go": "40.20.30"
+  },
+  {
+   "if": "Alien creature or character, cartoon alien, alien spaceship or saucer",
+   "go": "40.20.40"
+  }
+ ],
+ "kinds_common": "Three kinds recur. The small stand-alone character: under about 150 parts, no figures, huge head and eyes on a block body. The creature beside minifigures: larger than the figures, jointed, in a scene with side builds. The display model of a named creature: one creature alone, posed, smoother, on a stand, base or prop.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A toy character of a few blocks: head or eye as large as the body, stubby or no limbs, one or two extras such as horns or wing plates, one main colour."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Still toy-like: a short block body under a big head, fangs or claws, one huge feature such as wings or horns, about a minifigure high; joints only if it must pose."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A jointed creature larger than the figures, wings wide, in a pose; either alone on a stand or with two to four figures and one side build."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "The creature is the tallest build: a display model on a stand or base, or a scene with several figures, towers and side builds; wings as long as the body or longer."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "Only dragon and bone monster scenes: a giant jointed creature, or several, with up to nine figures and side builds; real texture still left out."
+  }
+ ],
+ "direction": [
+  "Pick the kind first: small stand-alone character, creature beside minifigures, or display model on a stand.",
+  "Under 150 parts, or when the order says cute: big head and big eyes. Playset beast: a clear skull or horned head. Display beasts and large dragons: a small head; wings, spines, claws and pose carry it.",
+  "Oversize the one feature that names the creature: horn, wings, claws, flames or antennae, often in its own colour. A cube-built Minecraft mob copies the game shape and oversizes nothing.",
+  "Use one or two bold body colours with one bright accent (a Minecraft mob keeps the game's colour mosaic); leave out skin, fur, scale and feather texture.",
+  "Build wings as a few flat plates or sheets, spread wide, not membranes or single feathers.",
+  "Beside minifigures make a beast larger than the figures; a small creature or figure-like mob may be about one figure high. Pose larger models, keep the smallest standing still."
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "ref": "30.10.10",
+ "name": "Collectible minifigures",
+ "covers": "Single collectible minifigures from blind-bag series and licensed series: people in jobs and hobbies, costumes, creatures and robots, and screen or sports characters. One figure each, with one or two accessories; also packs of three or four figures with a small side build and loose props.",
+ "stance": "A collectible minifigure is the same short standard figure for every character, not a scaled person. The character lives in the face print, hair or headgear, torso and leg print, and one or two held items drawn larger than life.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Ordinary person in a job or hobby outfit",
+   "tell": "The order names a trade, sport, pastime or period person with no licence, such as welder, zookeeper, gamer or musketeer.",
+   "differs": "A human head and body are kept; the role is carried by print, hat or hair, and one prop. Mostly no body part is swapped for a costume part; a robe part may replace the legs."
+  },
+  {
+   "id": "k2",
+   "kind": "Creature, robot or costume figure",
+   "tell": "The order names an animal, robot, alien, monster or a person dressed as something, such as a panda costume or a firework.",
+   "differs": "The head or the whole body is replaced by a costume part, or a hood frames the printed face. The figure still stands upright on two legs."
+  },
+  {
+   "id": "k3",
+   "kind": "Named licensed character or real player",
+   "tell": "The order names a character from a film, cartoon, book or game, or a real sports person.",
+   "differs": "It must match a known design. Signature colours, head shape and one famous item decide whether it is recognised."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The head says who it is: printed face plus hair, hat, helmet, mask or animal head."
+  },
+  {
+   "id": "c2",
+   "cue": "The torso print carries the outfit: uniform, jersey, pattern or logo."
+  },
+  {
+   "id": "c3",
+   "cue": "One or two held items or a small companion say the job or story."
+  },
+  {
+   "id": "c4",
+   "cue": "The creature is a costume head or body part on the standard body.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Three to five main colours, with one dominant colour block, so the figure reads at a glance."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real adult is about seven heads tall, with varied build, height and age.",
+   "lego": "Every figure has the same short body and a big head. Build and age show through print and hair; a child has short legs, a robe part can replace the legs."
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "Real faces have fine shape, skin texture and many expressions.",
+   "lego": "The face is a small flat print: dot eyes, brows and one mouth."
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Hand-held items are small against the body.",
+   "lego": "Swords, signs, cards, instruments and bags are drawn about as big as the torso, or bigger."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Seams, pockets, folds and muscles are real cloth or body shape.",
+   "lego": "They are printed flat on torso and legs: pockets, buttons, belts, muscles and patterns."
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "People and characters move, bend and lean.",
+   "lego": "The figure mostly stands upright with arms at the sides or bent at the elbow. Mood comes from the face and the prop."
+  },
+  {
+   "id": "d6",
+   "aspect": "merged",
+   "reality": "Animals, robots and aliens have their own shapes: tails, wings, four legs.",
+   "lego": "They become an upright human body with a costume head part. Wings or tail appear only as a single add-on.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "A whole single figure, standing alone. Most hold a prop. Some also have a small companion such as an animal, baby or teddy, or a display stand.",
+ "surface_colour": "Studs are mostly covered by hair or headgear; a few bare heads show one stud. Three to five main colours, close to the real or screen colours. Print carries faces, logos, patterns and muscles.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "One standard figure, about 6 to 10 parts, in the outfit of one role, with one or two props.",
+   "proportions": "Far fewer heads tall than a real adult: big head, short legs. The prop is drawn as large as the torso.",
+   "scale": "It is the minifigure itself.",
+   "appears": "Printed face, torso and legs; mostly a hat or hair part; one big prop.",
+   "absent": "Mostly fabric folds, shoe detail, real build and age, fine hands.",
+   "direction": "Use the standard body. Say the role with head print, headgear, torso print and one oversized prop.",
+   "usual": "1 figure, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "One upright figure whose head or body is a costume part for the creature or robot, 5 to 15 parts.",
+   "proportions": "The creature gets a human body. The head or costume part is the biggest part, often wider than the shoulders.",
+   "scale": "It is the minifigure itself.",
+   "appears": "Head part, wings, rocket body or visor in place of, or around, face and hair.",
+   "absent": "Tails, fur, real animal legs and joints.",
+   "direction": "Keep two arms and two legs. Put the creature in the head or body part and keep the rest plain.",
+   "usual": "1 figure, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "One figure matched to a known screen, book or sports design, 5 to 10 parts.",
+   "proportions": "Cartoon and film designs are fitted to the same body. The signature head shape and colours are kept.",
+   "scale": "It is the minifigure itself.",
+   "appears": "Signature outfit print, hair or hat part, and the item the character is known for.",
+   "absent": "Cloth texture, scars, expression range and the setting.",
+   "direction": "Match the signature colours and head first, then add the one item the character is known for.",
+   "usual": "1 figure, no side builds, studs mostly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Build one standard figure. Carry the character in head print, hair or headgear, torso print and leg colours.",
+  "Give the figure one or two held items, drawn oversized, that say its job or story.",
+  "For animals, robots and costumes, swap the head or body for one costume part. Keep the human body under it.",
+  "Keep a simple printed face: two eyes, brows, one mouth.",
+  "Use three to five main colours with one dominant block.",
+  "Show pose with the arms and the prop; legs can sit or stride, the body does not bend.",
+  "For a named character, match the signature colours and head first."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not reshape the body to show build, age or dress. Use print, hair and headgear (short legs for a child, a robe part for a long dress)."
+  },
+  {
+   "id": "x2",
+   "text": "Do not model facial detail in parts. Keep one simple printed face; stubble, wrinkles or a scar are print."
+  }
+ ],
+ "also": [
+  "Props and handheld items are shown larger than life next to a small figure.",
+  "Detail the real thing has in cloth or skin is printed flat, not built.",
+  "Accessory packs of 50 to 149 parts: three or four figures with a small side build such as a grill, drum kit or stall.",
+  "Child figures use short legs: age is shown by a body part, not only print.",
+  "Robes and skirts: a sloped robe part replaces legs; cloth capes and skirts appear.",
+  "Figures plug onto skis, surfboards or a plate by the foot studs; side builds show studs openly.",
+  "Loose props come in multiples: food, cans, teddies and instruments around the figures."
+ ]
+}

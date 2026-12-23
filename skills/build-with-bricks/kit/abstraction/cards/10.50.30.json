@@ -1,0 +1,312 @@
+{
+ "ref": "10.50.30",
+ "name": "Sailing ships and galleons",
+ "covers": "Pirate ships, galleons and frigates, plus fantasy sailing ships (flying ships too), a longship, a polar steamship, and small cartoon and tiny ships. All have masts and sails.",
+ "stance": "The LEGO ship is a short, broad hull with tall masts and big sails that carry the look; a longship is a low open hull with one mast and one wide sail. Playsets cut the real rigging to a few lines and make the deck wide enough for minifigures. Display models keep much more.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Pirate ship playset for minifigures",
+   "tell": "Pirate or galleon theme (not a longship), minifigures on deck, sold as a play ship; usually 500 to 2,499 parts, a smaller one follows the same shape.",
+   "differs": "Realistic ship look with gun ports and rigging lines, but broad hull and few sails; has crew and sometimes a sea creature."
+  },
+  {
+   "id": "k2",
+   "kind": "Fantasy flying or invented ship",
+   "tell": "A flying ship, or a Ninjago, Lord of the Rings or other invented ship with a beast head or blades.",
+   "differs": "Bold colours, a big beast head or ram, cabins in the shape of a house, sails with a printed emblem. A flying one may have propellers; it has no envelope."
+  },
+  {
+   "id": "k3",
+   "kind": "Cartoon or block-world ship",
+   "tell": "Licensed cartoon, Minecraft or Angry Birds ship, 150 to 999 parts.",
+   "differs": "Boxy or toy-like hull, one or two sails, many play extras around it."
+  },
+  {
+   "id": "k4",
+   "kind": "Tiny ship, about 50 parts",
+   "tell": "Under 50 parts, small gift or promotional set, no minifigures.",
+   "differs": "One wedge hull, one to three masts, each sail only a flat plate or slope."
+  },
+  {
+   "id": "k5",
+   "kind": "Display ship on a stand",
+   "tell": "A ship for the shelf, for adults, no crew; mostly 2,500 parts or more.",
+   "differs": "Closest to the real ship, many lines, carefully shaped hull, no play extras."
+  },
+  {
+   "id": "k6",
+   "kind": "Longship",
+   "tell": "A Viking ship or longship.",
+   "differs": "Low open hull, both ends raised alike with a dragon head, one mast with one wide striped sail, shields and oars along the sides, no cabin, no cannons."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On a pirate ship or display ship, the hull narrows to a pointed bow and rises to a taller stern.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Masts with sails stand clearly taller than the hull."
+  },
+  {
+   "id": "c3",
+   "cue": "Sails are mostly the signboard: a skull, dragon or stripes on big cloth-like sails. A ship without sails carries its emblem on the mast.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k6"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "On a pirate ship or display warship, a row of cannons or gun ports runs along the hull side.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Often a pole, figurehead or beast head sticks out ahead of the bow."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Sailing hull is long and narrow, about four times as long as wide.",
+   "lego": "Playset hull is mostly shorter and broader, with a deck wide enough for minifigures to stand side by side.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k6"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Dozens of ropes and ladders tie each mast to the hull.",
+   "lego": "A few thread lines and ladders only; most ropes are left out. A large display ship has far more.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k5"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "Three to five tiers of square sails on each mast.",
+   "lego": "One to three sails per mast; big models use large single sails.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Figurehead or bow ornament is small against the ship.",
+   "lego": "A beast head or ram, where there is one, is large, nearly the height of the bow.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "A ship sails alone with its crew.",
+   "lego": "Set adds play extras: a boat, island, sea creature or treasure chest.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k6"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "shrunk",
+   "reality": "Several billowed cloth sails on each mast.",
+   "lego": "Each sail is one or two flat plates or slopes, no curve.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole ship, shown from the side and slightly above. Playsets sit loose beside figures and extras; display ships mostly sit on a stand. A few come with an island or dock as a side build.",
+ "surface_colour": "Hulls are mostly smooth, with studs seen on decks and sometimes on sails. Four to seven colours. Real brown wood and white sails stay, but fantasy ships go bold red, and film ships go black. Sails often carry print; on tiny and display ships they are plain.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A full pirate ship of two or three masts with sails, gun ports and ten or fewer figures.",
+   "proportions": "Hull broad against the real ship; masts about as tall as the hull is long.",
+   "scale": "Deck holds five or more figures.",
+   "appears": "Gun ports, ladders, a stern castle, and a few rope lines.",
+   "absent": "Most ropes and yards, anything below deck.",
+   "direction": "Build a broad hull, tall masts with skull or striped sails, a row of cannons and a few ropes.",
+   "usual": "7 figures, mostly side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large pirate ship, two or three masts with many sails, gun ports and a stern castle, sold with five to ten figures.",
+   "proportions": "Hull still broader than the real one; masts taller than the hull is long in some.",
+   "scale": "Deck holds many figures.",
+   "appears": "Crow nest, stern windows, rigging threads, a sea creature in a few.",
+   "absent": "Most ropes, hold and cabins inside.",
+   "direction": "Add more sails and a stern castle than the 700 part ship; ropes are still a few lines.",
+   "usual": "6 figures, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A small dragon-headed boat with a sail and a few figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A dragon ship; a dark ship with blades and a ram; both with large sails."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large invented ship with cabins and two or three big sails with print, mostly a beast head, with five to ten figures. A ship on wheels belongs here too.",
+   "proportions": "Hull broad and tall for its length; head and cabins often oversized against the real ship type.",
+   "scale": "Cabins and deck sized for figures.",
+   "appears": "Many weapon extras; often pagoda cabins, banners, hull chains.",
+   "absent": "Most rigging, below-deck space.",
+   "direction": "Make the beast head and cabin (or big wheels) the stars, put bold printed sails above, and keep rigging to a few lines.",
+   "usual": "6 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A boxy cartoon or block-world ship for figures, with one or two sails and an island or extras beside.",
+   "proportions": "Short, broad, open hull; the sail is nearly as tall as the hull is long.",
+   "scale": "Deck holds two or three figures.",
+   "appears": "One mast, a printed sail, cannons or crates on deck.",
+   "absent": "Rigging.",
+   "direction": "Keep the hull boxy, add one big printed sail and give the set play extras around the ship.",
+   "usual": "3 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A cartoon ship that is a tall tower with sails, not a hull."
+  },
+  {
+   "kind": "k4",
+   "size_class": "under 50",
+   "what_it_is": "A tiny ship with a wedge hull and one to three masts.",
+   "proportions": "Hull about twice as long as wide, masts taller than the hull length is wide.",
+   "scale": "Smaller than a minifigure deck.",
+   "appears": "Masts, sails as flat plates and a bow pole.",
+   "absent": "Rigging, cabin detail and crew.",
+   "direction": "Build a wedge hull, tall masts and one flat sail per mast.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k5",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A polar steamship; a black galleon; on stands, both with many lines."
+  },
+  {
+   "kind": "k6",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A longship with a dragon head at bow and stern, one big striped sail and shields, with four figures and a sea serpent."
+  }
+ ],
+ "direction": [
+  "Settle the kind first: pirate playset for figures, longship, fantasy ship, cartoon ship, tiny ship or display model. Their rules differ.",
+  "Make masts and sails the tallest part and the signboard: big sails, on a pirate, cartoon or fantasy ship with a skull, dragon or stripes.",
+  "Except on a longship, whose two ends rise alike, shape the hull to a pointed bow and a taller stern, on a playset shorter and broader than the real ship.",
+  "Put a pole, figurehead or beast head ahead of the bow; make it big on a fantasy ship. A longship has a dragon head at both ends instead.",
+  "On a pirate ship or display warship from 500 parts, add a row of cannons and a few rope lines; do not rig every mast.",
+  "Under 50 parts, use a wedge hull and one flat sail per mast.",
+  "For a playset, add a boat, island or sea creature beside the ship."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not rig every mast with dozens of ropes under 500 parts; a few lines are enough.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not model curved, billowed cloth sails under 50 parts; use flat plates or slopes.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not copy the real narrow hull in a playset; keep the deck wide for figures.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k6"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A sailing ship is judged first by its masts and sails; the hull is shaped second.",
+  "Sets with figures carry a few extras beside the main model.",
+  "A playset can drop sails entirely: a punk pirate ship has a mast topped with heads and drums.",
+  "A fantasy ship can be a wheeled land vehicle that keeps printed sails.",
+  "Viking longships are symmetric, with dragon or bird heads at both ends and oars as a row of bars.",
+  "A display frigate carries furled sails on three tiers of yards and dozens of figures, and can go without a stand."
+ ]
+}

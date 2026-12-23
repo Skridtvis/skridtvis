@@ -1,0 +1,291 @@
+{
+ "ref": "10.30.20",
+ "name": "Helicopters and gyrocopters",
+ "covers": "Single-rotor and twin-rotor helicopters: small bags, minifigure rescue and fire helicopters, Technic helicopters, and one gyrocopter. Mostly rescue, fire and police roles.",
+ "stance": "The LEGO helicopter is a toy: a roomy cabin under a long flat studded rotor, with a long thin tail boom that ends in a fin and a small rotor; a twin-rotor type has two main rotors and no tail rotor. Small ones stand on skids, larger ones on wheels. Real helicopters are slimmer and enclosed. Technic versions show the frame and turn the rotor.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Helicopter for minifigures",
+   "tell": "Order mentions a pilot, a rescue or fire role, or a theme such as City, Friends or a film; figures sit in the cabin.",
+   "differs": "Cabin is sized for a figure and play features are added: winch, water jets, net, cargo, side builds."
+  },
+  {
+   "id": "k2",
+   "kind": "Small brick-built helicopter, no figure",
+   "tell": "Order says small, mini or Creator, under 150 parts and no minifigure; a standalone display or pocket toy.",
+   "differs": "Smallest and most blocky; no figure, no play accessories, body of a few stacked bricks and slopes."
+  },
+  {
+   "id": "k3",
+   "kind": "Technic beam-built helicopter",
+   "tell": "Order says Technic, mechanical, moving rotor, or gears; usually no minifigure.",
+   "differs": "Body is an open frame of beams, with panels added at larger sizes; rotor turns and some have a winch."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A main rotor on top, with blades about as long as the whole body or longer."
+  },
+  {
+   "id": "c2",
+   "cue": "Except on twin-rotor types, a tail boom behind the cabin that ends in a small tail rotor or fin."
+  },
+  {
+   "id": "c3",
+   "cue": "A large clear or tinted canopy at the front, on small ones the biggest part of the cabin; larger models have a windscreen in a solid nose and side windows."
+  },
+  {
+   "id": "c4",
+   "cue": "Skids, floats or small wheels under the body to stand on."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "added",
+   "reality": "The spinning blades blur and are thin and tapered.",
+   "lego": "The rotor is a solid, flat, static bar or set of long blades, often with studs showing.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "A real cockpit is tight and mostly glass or small windows.",
+   "lego": "The cabin and canopy are made big enough to seat a minifigure, so the body is fat and deep.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A helicopter has seats, panels, doors, instruments and rotor linkage.",
+   "lego": "Under 150 parts the cabin is a bare shell; seats and doors are left out. (mostly)",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "The body is a smooth curved skin.",
+   "lego": "It is stacked bricks and slopes with steps, in two or three blocks, studs often in view.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "One working helicopter carries one set of gear.",
+   "lego": "The model gets play gear: winch, water jets, guns, net, cargo or a rescue pod, often with side builds.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "The rotor turns by an engine inside.",
+   "lego": "The rotor turns by a hand crank or gears, and some have a winch.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "aspect": "merged",
+   "reality": "The body is closed with a skin of panels.",
+   "lego": "The body is an open frame of beams and holes with panels on the sides; larger ones add more panels.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole helicopter seen from the front three-quarter. Small models stand alone; minifigure ones come with side builds, vehicles or figures, and the largest are in a scene.",
+ "surface_colour": "Studs show on rotors, tail and roof; the cabin is smooth or sloped. Three to six main colours, one strong role colour (red fire, blue police, orange coast guard). Print and stickers carry numbers, logos and text.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A tiny helicopter, one figure in a bubble or open seat, rotor as a long bar, boom behind.",
+   "proportions": "Cabin and rotor large against body; boom long and thin.",
+   "scale": "One figure fills the cabin.",
+   "appears": "Canopy, skids, tail rotor.",
+   "absent": "Doors, interior, winch, gear.",
+   "direction": "Build a bubble cabin for one figure, a long bar rotor, a long thin boom with a fin and skids; nothing else.",
+   "usual": "1 figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A fuller helicopter with a figure or two, canopy, boom, tail fin, plus one or two play parts.",
+   "proportions": "Fat cabin, long thin tail boom as long as the cabin or longer, rotor about body length.",
+   "scale": "A figure fits the cabin.",
+   "appears": "Printed numbers; by role water jets, guns or side pods.",
+   "absent": "Seats, doors and an interior.",
+   "direction": "Keep the clear canopy and rotor, add one role feature such as water jets or a cargo box, and a tail fin.",
+   "usual": "1 figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A cabin for two or three figures often with winch or cannon, plus figures and often a vehicle.",
+   "proportions": "Rotor is about as long as the body or longer; cabin deep; tail long and thin.",
+   "scale": "Two or three figures fit.",
+   "appears": "Wheels, nose shape, side builds; on many a winch, net or cage.",
+   "absent": "Real seats and instruments, door sliding.",
+   "direction": "Build a deep cabin with a role feature, a long rotor and a tail with fin, then a small side build.",
+   "usual": "3 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A large helicopter, curved nose and a role scheme, with figures and a small extra such as a vehicle.",
+   "proportions": "Nose is long and smooth, on some blunt and stepped; rotor about the body length or more; tail slim.",
+   "scale": "Several figures fit.",
+   "appears": "Printed text, often a curved nose, winch, wheels, a second rotor in some.",
+   "absent": "Full cabin interior; doors open only on some.",
+   "direction": "Shape the nose in curved slopes (stepped bricks on a blunt one), add the role colour and text, a long rotor, tail fin and wheels.",
+   "usual": "3 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Tandem two-rotor heavy lifters with cargo, vehicles, many figures and a scene."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny helicopter of 16 to 47 parts: a few stacked bricks, canopy, bar rotor, thin boom and skids or small wheels.",
+   "proportions": "Rotor about as long as the body; boom thin and long; cabin short.",
+   "scale": "No figure.",
+   "appears": "Canopy, tail rotor, skids or small wheels.",
+   "absent": "Doors, seats, interior, mostly any extras.",
+   "direction": "Use a block or two, a canopy, a bar rotor, a thin boom with tail rotor and skids or small wheels.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small helicopter with a canopy, open door or engine, rotor bars, tail and skids, still no figure.",
+   "proportions": "Rotor slightly longer than body; body short and high; tail boom long and thin.",
+   "scale": "No figure.",
+   "appears": "Engine pod, open side, stripe colours.",
+   "absent": "Interior detail and doors that move.",
+   "direction": "Add a clear canopy, an engine on top and a coloured stripe; keep the rotor long, the body short and the tail boom long and thin.",
+   "usual": "no figure, sometimes side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A twin-rotor and a cargo helicopter, each with a load or a vehicle, no figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A small beam-built helicopter of 56 to 145 parts with a frame body, a rotor and a tail, one a gyrocopter.",
+   "proportions": "Rotor wide over the frame; body narrow and open; tail boom long and thin.",
+   "scale": "No figure.",
+   "appears": "A turning rotor, open frame, one hook or chain.",
+   "absent": "Panels, canopy, skids, seats.",
+   "direction": "Build the body as an open beam frame with a turning rotor and a long thin tail boom; add one working part, no skin.",
+   "usual": "no figure, no side builds, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A beam helicopter of 150 to 325 parts, rotor, tail, an open canopy frame and some panels.",
+   "proportions": "Rotor longer than body; tail boom long; body slim.",
+   "scale": "No figure.",
+   "appears": "Panels on the body, winch, canopy frame, tail fin.",
+   "absent": "Full skin, doors, interior.",
+   "direction": "Keep frame visible, add panels around the cabin and a tail fin; make the rotor turn and add one winch or door.",
+   "usual": "no figure, no side builds, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large beam-built rescue or heavy-lift helicopter of about 1,000 to 2,000 parts with panels, a canopy and a long tail.",
+   "proportions": "Rotor longer than the body; long tail boom; slim body.",
+   "scale": "No figure.",
+   "appears": "Full panel sides, printed livery, engines, a second rotor in one.",
+   "absent": "Interior detail, seats.",
+   "direction": "Clad the sides in panels but leave the frame visible in places; add livery, a long tail and a turning rotor.",
+   "usual": "no figure, no side builds, the whole subject"
+  }
+ ],
+ "direction": [
+  "Make the main rotor long, flat and solid, about as long as the body or longer, on a mast above the cabin.",
+  "Give the front a large clear canopy (on a large model a windscreen and side windows) and make the cabin big enough for the figure when one is used.",
+  "Put a tail boom behind the cabin with a small tail rotor and fin, except on twin-rotor models.",
+  "Stand it on skids, floats or small wheels; add a play feature such as a winch or water jets in the figure kinds.",
+  "Under 150 parts leave the cabin bare (a figure may sit in it, no seats or fittings) and build the body from two or three blocks with slopes.",
+  "For a Technic helicopter show the beam frame, add panels as the size grows, and make the rotor turn."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the cabin tight to real size in a figure model; make it roomy for the figure.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not close a Technic body in smooth panels all over; leave the beam frame in view.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not hide the studs under smooth tiles on a model under 150 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A single toy vehicle shows its role by one strong colour and by printed text or stickers.",
+  "Larger sets add a scene or side builds around the main vehicle.",
+  "Recent small City helicopters use a moulded body, canopy and ringed one-part rotor, so few studs show.",
+  "From 150 parts up the figure helicopters stand on small wheels, not skids, and carry roof engine pods.",
+  "Tail booms are long and thin, often as long as the cabin or longer, ending in a tall printed fin.",
+  "Larger figure models add opening side doors and a rear loading ramp."
+ ]
+}

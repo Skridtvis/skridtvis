@@ -1,0 +1,147 @@
+{
+ "ref": "20.40",
+ "name": "Castles and fortifications",
+ "children": [
+  "20.40.10",
+  "20.40.20",
+  "20.40.30"
+ ],
+ "covers": "Towers, gates, outposts and forts; knight, fairy-tale, landmark, micro and game castles; story and film palaces of every kind, a throne room and a pet palace; for play with figures and for display.",
+ "shared": [
+  {
+   "text": "A real fort, castle or palace is wide, low and thick-walled; except on a knight's castle, the model is carried by tall, slim towers, domes or spires that rise far above the walls.",
+   "children": [
+    "20.40.10",
+    "20.40.20",
+    "20.40.30"
+   ]
+  },
+  {
+   "text": "The top gets a clear crown the real building rarely shows so strongly: battlements, pointed cone roofs, domes, spires or a lookout platform.",
+   "children": [
+    "20.40.10",
+    "20.40.20",
+    "20.40.30"
+   ]
+  },
+  {
+   "text": "An arched gate or door at the front base is kept large against the walls, big enough for a figure; real gates are small against the walls.",
+   "children": [
+    "20.40.10",
+    "20.40.20",
+    "20.40.30"
+   ]
+  },
+  {
+   "text": "Colour follows the theme or story, not the real stone: grey for knights, bright or story colours for fairy-tale, dark and film sets.",
+   "children": [
+    "20.40.10",
+    "20.40.20",
+    "20.40.30"
+   ]
+  },
+  {
+   "text": "In playsets the real closed ring of walls, courtyard and wings is dropped; doors and rooms fit figures and the front or back stands open.",
+   "children": [
+    "20.40.10",
+    "20.40.20",
+    "20.40.30"
+   ]
+  },
+  {
+   "text": "A real castle stands quietly; playsets add story extras beside it: creatures, pets, vehicles, side builds and props.",
+   "children": [
+    "20.40.10",
+    "20.40.20",
+    "20.40.30"
+   ]
+  },
+  {
+   "text": "Small display models keep the one famous form or silhouette and squeeze or drop the rest; no play parts, no rooms.",
+   "children": [
+    "20.40.10",
+    "20.40.20",
+    "20.40.30"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "How many towers",
+   "text": "Forts and outposts build one tower or one gate. Fairy-tale and screen castles build a skyline of two to five towers of unequal height, a knight's castle wide walls with two to four flat-topped towers. Story palaces build one tall tower, dome or spire over an open arched hall."
+  },
+  {
+   "axis": "What the crown looks like",
+   "text": "Forts crown with battlements, a roof, dome or lookout. Castles use pointed cones in a colour unlike the walls, flat battlements for knights. Palaces use domes and slim spires."
+  },
+  {
+   "axis": "Grey stone or story colour",
+   "text": "Castles allow grey for knight castles. Story palaces avoid grey and brown in favour of story colours. Forts follow the theme: black and red, grey and tan, or bright."
+  },
+  {
+   "axis": "The largest models",
+   "text": "Forts and castles both reach large display castles over 2,500 parts in a landscape, figures as scale. Palaces stop near 1,100 parts as playsets; their display kind is a closed micro palace."
+  },
+  {
+   "axis": "Kinds found in only one child",
+   "text": "Castles hold a game boss fortress: a low wall with a monster face, spikes and fire, no minifigures. Forts hold small landmark towers such as clock towers. Palaces hold a throne room and a pet palace."
+  }
+ ],
+ "route": [
+  {
+   "if": "Watchtower, outpost, single gate, keep or fortress tower, clock or landmark tower",
+   "go": "20.40.10"
+  },
+  {
+   "if": "Knight, fairy-tale, micro or named landmark castle with several towers",
+   "go": "20.40.20"
+  },
+  {
+   "if": "Game boss castle with monster gate and traps",
+   "go": "20.40.20"
+  },
+  {
+   "if": "Story or film palace: Arabian, undersea, ice, candy, space or villain; a real royal palace",
+   "go": "20.40.30"
+  },
+  {
+   "if": "Throne room or a small pet palace",
+   "go": "20.40.30"
+  }
+ ],
+ "kinds_common": "The playset for figures leads in every child: an open tower, castle or palace with figures, story props and a creature or vehicle beside. Every child also has a small shelf or micro display model with no play and one kept silhouette. Forts and castles add large display castles where figures are only scale.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One short tower or turret on a small base with a clear roof or crown; a playset adds one figure and one prop, a shelf model none."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Still small: a narrow playset tower with one thing to do, or a hand-sized shelf castle squeezing a keep and a few slim towers onto a base."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A gate, tower or front with one or two open rooms, two to five figures, a few props or one side build; no courtyard or outer walls."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A gate with two or three towers or one great spire, balconies and stairs, four or more figures, side builds or a landscape base; backs stay plain."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A large tower or several wings of different heights, many windows, six to ten figures, big creatures or scenery; most of the interior is left out."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "A display castle: keeps, walls and spires in a landscape, figures small. Large sets normally open, with furnished rooms. Plan rooms unless the order says outside only. A whole campus in microscale has no rooms."
+  }
+ ],
+ "direction": [
+  "Except on a knight's castle, a real palace or a lifelike copy, make the towers, domes or spires slimmer than on the real building and, against the walls, taller; let them carry the silhouette.",
+  "Give the top a clear crown: battlements, pointed roofs, domes or spires.",
+  "Put one arched gate or door at the front, large enough for a figure on a playset, large enough to read on a small model.",
+  "Take colours from the theme or story, not from real stone; a real palace keeps real stone colours.",
+  "For a playset, drop the courtyard and outer walls, open the front or back, and add story extras beside it.",
+  "For a small display model, keep the one famous form, leave out rooms and play parts."
+ ]
+}

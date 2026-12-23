@@ -1,0 +1,240 @@
+{
+ "ref": "60.30",
+ "name": "Globes, chests, compasses and curios",
+ "covers": "Single keepsake objects: lanterns, trophies, piggy banks, mug, compass, books that open or hold a scene, boxes and safes, a snow globe, a ship in a bottle, a desk globe, a famous trophy.",
+ "stance": "The model is one object, shown whole, with one recognisable outline. Curves become stepped panels, fine engraving mostly shrinks to a printed tile or flat colour, and gold trim marks what is valuable. A large ornate object can keep printed panels and built gold scrollwork. Large ones stand on a base with a name plaque.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "small single object, no figure",
+   "tell": "A keepsake, promo or seasonal item with no figure: lantern, trophy, piggy bank, mug, compass, small book. Usually under 500 parts.",
+   "differs": "One object alone, usually smaller than a minifigure scene needs. No scene, no figures, often a single colour family."
+  },
+  {
+   "id": "k2",
+   "kind": "book that opens or stages a scene",
+   "tell": "The order says book, storybook or pop-up. The cover or page block holds a small scene, room or pop-up.",
+   "differs": "The object is a stage: pages merge into a solid block and the story is the scene on or in it."
+  },
+  {
+   "id": "k3",
+   "kind": "large display model of a named object",
+   "tell": "A display model of a famous original (globe, trophy, ship in a bottle, hat), 500 parts and more, standing on a base.",
+   "differs": "Built for a shelf, with a base and name plaque, large against a minifigure, and more of the real shape kept."
+  },
+  {
+   "id": "k4",
+   "kind": "object sized for minifigures",
+   "tell": "The order says playset, safe, chest or snow globe with a figure to put inside or beside it.",
+   "differs": "Scaled so a minifigure fits or stands with it; a door, lid or dome opens or encloses a space."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One clear outline, shown whole: hexagon lantern, cup with two handles, sphere on an arc, book cover."
+  },
+  {
+   "id": "c2",
+   "cue": "Gold or brass colour on trim, caps, handles, tassels or bands marks the valued objects.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A base or stand carries the object, with room for the name.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A door, lid or cover opens to show the inside.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Mostly a printed tile, plaque or title names the object or its theme, on the base or cover.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Smooth curves: sphere, cup, bottle, round lantern body.",
+   "lego": "Stepped or faceted panels, so a round shape reads as a polygon."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Engraving, map lines, text, paper ribs, glaze and metal grain.",
+   "lego": "Reduced to a few colours and one or two large printed or flat marks; a large ornate object keeps more."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "A book has hundreds of separate pages.",
+   "lego": "One white or beige solid block for the pages.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A book holds text and pictures.",
+   "lego": "The book is a stage for a small scene: house, room or beanstalk.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly the whole object alone. Small ones float or stand free; large ones sit on a base with a name plaque. Books and tableaux add one small scene on or in them. Side builds and figures are rare.",
+ "surface_colour": "Studs are in view on flat tops of small models and often covered on curved or glass-like parts. Small ones mostly use 2 to 6 main colours; large ones 6 to 8, a trophy only gold and one more. Printed tiles carry names, dials, logos and map labels.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "Four tiny objects: a notebook with pencil, two lanterns and a trophy. Each is one outline in 3 or 4 colours.",
+   "proportions": "Flat or small shapes, about palm size; the lantern body is round in facets.",
+   "appears": "A hanging ring and tassel, or a cup with wings, appear.",
+   "absent": "Ribs, engraving and pages are left out.",
+   "direction": "Build one outline in 3 or 4 colours; add a ring, tassel or handle.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A heart book, a piggy bank and a gingerbread lantern. Each keeps one outline and 2 to 6 colours.",
+   "proportions": "The piggy is blocky with oversized eyes; the lantern is round, in panels.",
+   "appears": "Clear windows with a candle appear; sweets and eyes added.",
+   "absent": "Pages, skin detail and ribs are still left out.",
+   "direction": "Keep one outline and 2 or 3 colours; add one clear detail such as eyes or a candle.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A mug, two trophies, a compass in an open case and a mini piggy. Each has more panels, a base or a lid.",
+   "proportions": "Trophy cups are tall with thick handles; the mug is round panels; the compass is a flat octagon.",
+   "appears": "A base with a printed plate, an opening lid, a dial or hearts on the side appear.",
+   "absent": "Engraving and real metal texture are still left out.",
+   "direction": "Add one extra feature such as a base plate, lid or dial, and use gold trim.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One book with a beanstalk scene built on top."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A book opening to a room; a book with a house on top."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One large pop-up book with a titled cover and beige page block."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "Two ship-in-a-bottle models and a large Sorting Hat on a stand. Each shows one named original, whole, on a base.",
+   "proportions": "The bottle is a long clear cylinder; the hat towers over a minifigure.",
+   "scale": "A hat is larger than a minifigure.",
+   "appears": "A base with a printed plaque and gold-brown trim appear.",
+   "absent": "Fine rigging, glass and fabric texture are still left out.",
+   "direction": "Build the object whole on a base with a plaque; keep one signature feature in gold.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "One tableau of a trunk, book stack and owl with figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A desk globe; a gold trophy; both on a base."
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One safe with an open door and shelves."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A snow globe with Santa; a chest-shaped jewellery box."
+  }
+ ],
+ "direction": [
+  "Pick one clear outline of the object and build it whole, alone, with no scene around it. A book may stage a scene and a large lantern may open into rooms.",
+  "Build curves as stepped or faceted panels; accept that a sphere or cup reads as a polygon.",
+  "Cut engraving, text and map lines to one or two printed tiles or flat colour areas. A large ornate object may take more.",
+  "Use gold or brass colour for trim, caps, handles and tassels against two or three main colours. A trophy is gold all over.",
+  "For a display model, stand it on a base and add a name plaque.",
+  "For a book, build the cover and one solid page block, then stage one small scene on or in it.",
+  "When the object is a box, safe or case, make the lid or door open to show the inside."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not add minifigures or side builds to a single-object model.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build the title or inscription as built letters; use a printed tile or plaque.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Most keepsake objects use only a few main colours.",
+  "The object is shown whole and alone, with little or no scene around it.",
+  "A minifigure-scale object can be very large (over 1,000 parts): a lantern whose panels swing open into furnished rooms with figures.",
+  "Large ornate objects can keep heavy built gold scrollwork and many printed panels rather than shrinking ornament.",
+  "A single-colour trophy uses two shades of gold and angled plates to show relief figures.",
+  "A book spine is built from curved slopes in a row, beside a white page block.",
+  "A few studs left in view on a trophy's sphere top work as texture."
+ ]
+}

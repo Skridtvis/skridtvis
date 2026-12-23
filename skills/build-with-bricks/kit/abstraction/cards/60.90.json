@@ -1,0 +1,141 @@
+{
+ "ref": "60.90",
+ "name": "Clothing, shoes and accessories",
+ "covers": "Hats, sunglasses, a boot, dress forms and sneakers built as objects. Mostly small promotional hats and accessories, some large display models.",
+ "stance": "The LEGO garment is a solid, chunky object, not cloth. It keeps the silhouette and one famous trim, makes that trim big, and drops fabric, folds and fit. A small dress-up kit may hang real cloth dresses.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small wearable accessory",
+   "tell": "Hat or glasses, about 20 to 45 parts, no figure in the set.",
+   "differs": "Stands alone as a single object with no figure and one trim; no stand."
+  },
+  {
+   "id": "k2",
+   "kind": "Character boot or dress display",
+   "tell": "A named character's boot, or dresses on forms or a rack, 76 parts or more, mostly with a figure or companion.",
+   "differs": "Larger and tied to a character; adds a stand, figure or companion, and fantasy extras."
+  },
+  {
+   "id": "k3",
+   "kind": "Sneaker",
+   "tell": "A sneaker or sport shoe.",
+   "differs": "One shoe near real size, tilted toe down on a coloured base, side panels in stepped colour layers, laces as separate bars, sole clearly separate, brand mark printed."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The overall silhouette of the garment: tall crown and brim, two lenses and arms, boot, bodice and skirt."
+  },
+  {
+   "id": "c2",
+   "cue": "One contrasting trim or detail, or several on a dress, marks the item: buckle, cross, sole, dots, frame."
+  },
+  {
+   "id": "c3",
+   "cue": "A strong block colour copies the identity of the real item or character."
+  },
+  {
+   "id": "c4",
+   "cue": "Round forms built from stacked round or half-round shapes: brims, crowns, lenses.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "Cloth, stitching, folds and seams carry the look.",
+   "lego": "Smooth solid surfaces in flat colour; no weave or stitching; a built skirt may suggest folds with angled panels."
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "Hats and glasses are thin, light and flexible.",
+   "lego": "Thick, heavy, rigid shapes with stepped edges.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Garments are worn on a body.",
+   "lego": "Shown empty, alone or on a form, with no wearer."
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Trim is small against the whole garment.",
+   "lego": "The signature trim is oversized: buckle, cross, sole, lenses, dots."
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Plain garments have no extras.",
+   "lego": "A playful extra is added: shamrock, wind-up key, wings and horns. (mostly)"
+  }
+ ],
+ "frame": "Whole object, alone, no scene. Hats and glasses are single objects; the boot has a companion figure; large dresses stand on forms with figures beside them, small ones hang on a rack among furniture.",
+ "surface_colour": "Studs mostly in view or covered by smooth plates on the large hats. Two to four main colours (up to six on the dresses), copying the real item or character. Colour carries the look; print is common only at large size.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single hat or pair of sunglasses as a solid desk object.",
+   "proportions": "Hats are squat to tall cylinders with a wide brim; the sunglasses are thick, with oversized lenses.",
+   "appears": "One big trim: buckle, cross, face on lens.",
+   "absent": "Soft cloth, hinges, fit to a head.",
+   "direction": "Build the silhouette solid and give it one oversized trim in a contrasting colour.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One giant boot beside a small character figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Two dress forms with figures, dresses on stands with wings and horns."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "One sneaker as a display model, 1,093 to 1,213 parts."
+  }
+ ],
+ "direction": [
+  "Build the silhouette first as a solid object, in the real item's main colour. (Real cloth is a choice for a small dress-up kit.)",
+  "On a hat, glasses or a character item, pick one trim and make it oversized in a contrasting colour. A sneaker or a true copy keeps every trim at true size.",
+  "Use stacked round shapes for brims, crowns and lenses.",
+  "Leave out cloth texture and wearer; show the garment empty and chunky."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model cloth folds, stitching or soft edges in a small accessory."
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the item plain; always add one contrasting trim."
+  }
+ ],
+ "also": [
+  "A large dress can stand on a tall pole over a decorative music-box plinth bigger than the dress itself.",
+  "A built skirt can be two tiers of angled hinged panels, studs showing at the hem, to suggest flounces.",
+  "A small dress-up kit can hang real cloth garments on a built rack among dressing-room furniture.",
+  "Printed tiles carry the character portrait and dress motifs; print is common at large size.",
+  "A dress form has no head: a crown-like finial and brim sit on top of the bodice."
+ ]
+}

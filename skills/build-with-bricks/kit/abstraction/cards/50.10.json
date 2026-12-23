@@ -1,0 +1,251 @@
+{
+ "ref": "50.10",
+ "name": "Battles, chases and action scenes",
+ "covers": "Built stagings of a fight, chase, escape or siege: hero and foe vehicles, craft duels, jousts, monster attacks, a battle at a castle, base or house, and a siege camp.",
+ "stance": "A battle, chase or escape is shown as a small stage, not the whole event. Hero and foe each get one build or group of figures, weapons and engines are oversized, the action is frozen, and a playset is open at the back for figures. Bigger playsets add more figures and side builds, not more field.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure playset, vehicle or scene",
+   "tell": "Sold with several minifigures, a named hero and foe, and a vehicle, ship or open main build. The common case. The foe can also be one large brick-built creature.",
+   "differs": "Sized around figures, hero and foe both present, open at the back, effects on stems, mostly more figures as the model grows."
+  },
+  {
+   "id": "k2",
+   "kind": "Micro or tiny model",
+   "tell": "About 100 parts or fewer; a micro vehicle or one small build, sometimes with micro figures.",
+   "differs": "Smaller than a group of figures; one big weapon or claw, smaller than the main body, stands out; no scenery."
+  },
+  {
+   "id": "k3",
+   "kind": "Collector display battlefield",
+   "tell": "Display set over 500 parts, no figure cockpits, many separate builds spread over a wide field. (Two big characters facing each other are k4.)",
+   "differs": "Wide field of many small builds side by side, often a landscape, with figures and no single hero."
+  },
+  {
+   "id": "k4",
+   "kind": "Showdown with a brick-built fighter",
+   "tell": "Names a hero against a monster or two characters, no vehicle or castle asked.",
+   "differs": "Spend most parts on the one or two built fighters, pose them facing on a low ruin base; few or no minifigures."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Hero side and foe side are both built or shown, together."
+  },
+  {
+   "id": "c2",
+   "cue": "Weapons or firing gear are big and plainly visible: cannons, lances, swords, wands, catapults."
+  },
+  {
+   "id": "c3",
+   "cue": "Mostly one moment of action is posed: firing, charging, escaping, or an attack under way."
+  },
+  {
+   "id": "c4",
+   "cue": "Hero side and foe side mostly sit in different colour groups, often bright against dark."
+  },
+  {
+   "id": "c5",
+   "cue": "Three or more minifigures, each with its own prop, tell the story; against one brick-built giant two are enough.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "In a battlefield, many separate small builds, such as emplacements, vehicles, towers and camps, spread across the base.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A battle or chase has many fighters, a long route and a large field.",
+   "lego": "A few figures and one or two builds. Larger sets add more figures and side builds, not the whole field."
+  },
+  {
+   "id": "d2",
+   "aspect": "scale",
+   "reality": "Real vehicles and buildings are many times a person's size.",
+   "lego": "Craft and buildings are sized around figures: cockpit one figure wide, doors and rooms figure-sized, hull and tower short.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Weapons, engines and creature limbs are in proportion to the whole design.",
+   "lego": "Guns, rotors, wings, tentacles and claws are made clearly bigger than real so they read at a glance, but stay smaller than the main body."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Vehicles have closed cabins and buildings have four walls and rooms.",
+   "lego": "Cockpits, sides and rear walls are left open so figures can be placed; the back of buildings is empty.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Action is movement in a blur.",
+   "lego": "Action is frozen: figures in fixed poses, and flames, spell bolts or energy held on stems or clear parts."
+  },
+  {
+   "id": "d6",
+   "aspect": "merged",
+   "reality": "A chase or battle runs over a long route and over time.",
+   "lego": "Stages and places stand together in one small scene, side by side."
+  }
+ ],
+ "frame": "Mostly a part of the scene: a vehicle pair, or an open facade or ruin with side builds, on a small base or none. Display sets spread many builds across a wide field with figures between them.",
+ "surface_colour": "Studs mostly covered on vehicles, mixed on bases and ground. Three to eight colours; hero and foe mostly get separate colour groups, bright blue, red or orange against black, green or purple. Print and stickers carry badges, logos, faces and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A hover craft with a figure and a foe figure; a motorbike with a turret and two figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "One or two small builds, a craft, jousters or a mob base, with three to five figures.",
+   "proportions": "Vehicles short and chunky against screen versions, a cockpit one figure wide; animals built figure-sized.",
+   "scale": "Vehicles and animals sized for the figures.",
+   "appears": "One scenic extra: lamp post, fence, lava base, or flames fixed on stems.",
+   "absent": "Interiors, crew stations beyond one seat, any crowd of fighters.",
+   "direction": "Build the hero's vehicle and one foe, add one scenic extra, and keep an open seat for a figure.",
+   "usual": "3 figures, mostly side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A scene with one big build, a ruin, temple or pod, and a foe build, with three to six figures.",
+   "proportions": "Buildings open and figure-sized; monsters far larger than a figure, with long arms or tentacles.",
+   "scale": "Everything sized to minifigures.",
+   "appears": "A second enemy build with moving arms or jaws, and a small boat or side stand.",
+   "absent": "Whole building shells, crowds, and interiors.",
+   "direction": "Pair one large main build with an oversize foe, and give the hero side its own vehicle or stand.",
+   "usual": "4 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A large craft with a foe craft and four figures, or an open facade with seven to nine figures and effects.",
+   "proportions": "Craft long, with rotors, wings or cannons enlarged; the facade is a front wall or courtyard, not the whole castle.",
+   "scale": "Cabin and facade sized for figures.",
+   "appears": "Effect builds (energy, spell beams, portals) and a van or cannon as side builds.",
+   "absent": "Back and sides of the buildings, and full interiors.",
+   "direction": "Build the front open to figures, add one energy or spell effect and a side vehicle.",
+   "usual": "5 to 6 figures, mostly side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A tall facade or house with eight to ten figures and a vehicle, a castle with stands, a carrier ship with fighters, or a wide base with a ruined tower, two figures and a giant brick-built foe.",
+   "proportions": "Houses are towers, taller than wide; the carrier long and low; real ones are larger and complete. A giant foe is the tallest thing on its base.",
+   "scale": "Rooms sized for figures; a giant foe is many figures tall.",
+   "appears": "In a facade set many named villains and small animals; gates, fences, a van; fire as an effect.",
+   "absent": "Closed rear walls, and the interior of the whole castle or ship.",
+   "direction": "Build the front to full height with rooms for figures, add a vehicle and many named figures, leave the back open. A hero against a giant monster or two characters is the showdown kind instead.",
+   "usual": "8 to 9 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small gun craft with no figure; a figure beside a small black robot with claws."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Two micro cars with a micro figure each, one bright blue and one olive."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Biplanes on thin stands above a green landscape on a brown box, with loose planes beside."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A snowy base with many separate builds and about twenty figures spread in a row."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A siege camp with tower, catapult, tents and about fifteen figures spread out."
+  }
+ ],
+ "direction": [
+  "In a playset or showdown, build both sides: a hero build and a foe build, each in its own colour group.",
+  "Make weapons, rotors, claws and tentacles clearly bigger than real so they read at a glance, but keep them smaller than the main body.",
+  "Freeze one moment of action: a charge, a shot, a spell, an escape. Hold effects on stems.",
+  "For a minifigure set, size cockpits, doors and rooms for figures, and leave the back open. A brick-built giant foe is far above figure scale.",
+  "Cut the battle down to a few figures and one or two builds. In a playset, add figures and side builds as parts rise, not more field.",
+  "For a collector battlefield, spread many small builds across a wide base with figures between them."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build an army or the whole battlefield for a model under 500 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "In a playset or showdown, do not leave out the foe: a lone vehicle or gun with nobody to fight. A micro model may be one side only."
+  },
+  {
+   "id": "x3",
+   "text": "Do not close the hull or walls so that no figure can be placed inside.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Figures and loose props sit beside the model instead of being built into it.",
+  "Scenes stand on a small base or a patch of ground; the full surroundings are not built.",
+  "Large battle sets can make the foe one giant brick-built creature dwarfing the minifigures, instead of a vehicle or building.",
+  "Minifigures can be held mid-leap on clear stems, not only effects.",
+  "Spring shooters and flip targets can carry the play of the battle."
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "ref": "10.20.10",
+ "name": "Spaceships and starfighters",
+ "covers": "Fictional and real spaceships, starfighters, saucers and capital ships, from 21 to 7,541 parts, in playsets, small models and display models. Also a probe and a Technic cargo ship.",
+ "stance": "The LEGO spaceship keeps the outline of the original and one clear canopy (droid fighters and capital ships have none), then enlarges canopy, engines and guns. Small ones are solid chunks; display ones add plate panels, a stand and a plaque. Capital ships become long flat wedges.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset ship for minifigures",
+   "tell": "An order that says for minifigures, with pilots, side builds or a cockpit figures fit in; 50 to about 1,400 parts.",
+   "differs": "The cockpit and cabin are sized for figures; figures and often a side build or enemy ship come with it. A droid fighter has no cockpit; the figure stands beside it. Not made for a shelf."
+  },
+  {
+   "id": "k2",
+   "kind": "Small or micro model, no figure",
+   "tell": "An order for a small, desk or mini ship of under 150 parts, no figures; maybe a stand.",
+   "differs": "Too small for a figure. The outline and a few oversized parts do all the work."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model on stand",
+   "tell": "An order for a collector or display ship, 500 parts or more, with stand and plaque or base.",
+   "differs": "Built to be looked at: dense plate panels, a stand and a plaque. Figures are extras, not users."
+  },
+  {
+   "id": "k4",
+   "kind": "Technic beam-built ship",
+   "tell": "An order that names Technic, a mechanical or beam-built ship.",
+   "differs": "Open frame with panels hung on it; function parts show."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The ship's outline (wedge, disc, winged, ring or cylinder) is built first and kept at every size."
+  },
+  {
+   "id": "c2",
+   "cue": "One clear canopy or dome, clear or tinted, near the front or top.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Round engine nozzles or thrusters show at the back or on pods, often with a coloured or clear end."
+  },
+  {
+   "id": "c4",
+   "cue": "Three to five main colours: the original's hull colour plus one or two accents at cockpit, engines and stripes."
+  },
+  {
+   "id": "c5",
+   "cue": "The model stands on a black stand with a named plaque. (mostly)",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "Hull top is covered in layers of plates and tiles, with small panel detail.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Capital ships are huge, slim wedges with a tall bridge tower.",
+   "lego": "A long flat slab of plates a few times longer than wide, with a small tower.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Canopy, engines and guns are small against the whole ship.",
+   "lego": "They are made large: a big dome or canopy, big nozzles, long gun rods.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Ships have interiors, panel lines and landing gear.",
+   "lego": "The hull is solid; interior, panel lines and gear are left out.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "proportions",
+   "reality": "Fighter cockpits seat one pilot in a small space.",
+   "lego": "The cockpit and cabin are widened to hold a minifigure, so the hull is bulky.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole ship, mostly shown on a base or stand; small playsets stand on wings or landing gear. Playsets add figures and often side builds (small craft, asteroids, a base); display models add a plaque and a few figures; small models stand alone.",
+ "surface_colour": "Studs in view on wings and decks in small and playset models, mostly covered by tiles in the large display ones. Three to five colours: the original's hull colour with accents. Print and stickers carry symbols and plaque text. A large capital ship may leave studs over most of its hull top.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A tiny alien jet of 21 parts: a flat three-arm base, two glowing tubes and a see-through alien in a seat."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small fighter or ship with a canopy that holds one figure, built from wedges, wings and a few round engine parts. A droid fighter has no cockpit; the figure stands beside it.",
+   "proportions": "Real fighters are slim; here wings are wide flat plates or tall blades and engines or guns are oversized.",
+   "scale": "Made for one figure to sit in or stand beside.",
+   "appears": "Canopy for one figure, two engine parts, winglets. No canopy on a droid ship.",
+   "absent": "Interior, hull panels, landing gear.",
+   "direction": "Build the outline from wedges and wings, one canopy for a figure (none on a droid ship), big engine and gun parts.",
+   "usual": "1 figure, sometimes side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A figure-sized fighter, saucer or ship with two seats or a dome, wings and engines, often with a small side build.",
+   "proportions": "Wings often span wider than the real thing; cockpit is large for the hull.",
+   "scale": "Figures fit in the cockpit or stand on it.",
+   "appears": "One or two seats, wing panels, guns, a second small craft or base.",
+   "absent": "Hull skin detail, rear and underside.",
+   "direction": "Make the canopy fit figures, widen the wings, and add one small side build.",
+   "usual": "2 figures, mostly side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A full ship with a cockpit for figures, wings, guns and often an enemy ship or figures beside it.",
+   "proportions": "Hull is thick and cockpit big for a figure; fins and wings are thin plates.",
+   "scale": "Figures sit inside or beside it.",
+   "appears": "On a ship with a cabin: open cabin, ramp, many wing panels, play features, second model. On a fighter: one-seat cockpit, opening wings, landing gear.",
+   "absent": "Engine interior, hull plating beyond colour stripes.",
+   "direction": "Give a ship with a cabin an open cabin for figures, stepped wings and one extra model; a one-seat fighter can stand alone with its figures.",
+   "usual": "4 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large ship with a figure-sized cockpit, several figures, and a stand in some; one is a flat wedge Star Destroyer.",
+   "proportions": "Wedge ships are flat slabs with a small tower; others have thin long fins.",
+   "scale": "A Star Destroyer is far smaller than real beside figures.",
+   "appears": "Panels in colour, stand, three to six figures, sometimes a scene base.",
+   "absent": "Interior, most surface detail.",
+   "direction": "Keep the outline of the original; add a stand or figures, and leave the interior out.",
+   "usual": "5 figures, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny model of 32 to 48 parts: saucer, small fighter or wedge ship, with one canopy and a few rods or round parts.",
+   "proportions": "Guns, dome or wings are large against a short body.",
+   "scale": "Smaller than a minifigure; no figure fits.",
+   "appears": "Dome or canopy, one or two engines or lights, often rod guns.",
+   "absent": "Interior, gear, hull panels, rear detail.",
+   "direction": "Build the outline from 8 to 30 parts and make the canopy obvious, and guns if it has them.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small ship of 56 to 102 parts with a canopy, a few wings and engine parts; one sits on a stand.",
+   "proportions": "Guns and engines oversized, hull is a solid chunk.",
+   "scale": "Smaller than a minifigure; no figure fits.",
+   "appears": "Two or more engines, swept wings, trans-clear windows, small stand.",
+   "absent": "Interior, panel lines, turrets, gear.",
+   "direction": "Keep the outline and add wings and two engines; leave the hull solid.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Millennium Falcon with disc body, two mandibles and a round cockpit tube, 356 parts, no figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A space probe on a plaque, 236 parts, with a cylinder body, dish antenna and yellow and white panels."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "A long ship on a stand with a plaque, built from plates and slopes, no figure.",
+   "proportions": "Fighters are long slim wedges; capital ships are very long flat wedges with a small bridge tower.",
+   "scale": "No figure fits.",
+   "appears": "Plaque, stand, stepped plate hull, small escort ships.",
+   "absent": "Interior, most hull greebling.",
+   "direction": "Build a long slim wedge of plates on a black stand with a plaque.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A ship of about 1,200 parts, usually on a stand or base, with open frames or panelled hull.",
+   "proportions": "Hull is kept long and flat; cockpit and engines are large; wings are wide plate fields.",
+   "scale": "Figures often stand beside it.",
+   "appears": "Frames, trans-clear canopy, many plate panels, plaque.",
+   "absent": "Interior, small hatches, wiring.",
+   "direction": "Add frame and panel detail, show the canopy clearly, and use a stand or base.",
+   "usual": "2 figures, mostly side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "what_it_is": "A large display ship of 2,500 parts or more, many on a stand with a plaque and a few figures.",
+   "proportions": "Capital ships are very long flat wedges; others keep the original outline with thick hull plates.",
+   "scale": "Figures stand beside it as extras.",
+   "appears": "Dense plate panels, engine vents, plaque, stand, a few figures.",
+   "absent": "Interior, rivet-level detail.",
+   "direction": "Cover the hull with panel layers and small detail, keep the outline, add stand and plaque.",
+   "usual": "3 to 4 figures, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A beam-built VTOL cargo ship of 1,365 parts, with open frame, orange and white skin, rotors and a rover."
+  }
+ ],
+ "direction": [
+  "Start with the outline of the original (wedge, disc, winged, ring) and keep it at every size.",
+  "Under 150 parts, build a solid hull with one big canopy, big engine parts and long guns. Leave out interior and gear. A droid ship has no canopy.",
+  "For minifigure playsets, make the cockpit wide enough for a figure (a droid fighter has none) and, if there are parts for it, add one small side build.",
+  "For capital ships, build a long flat wedge with a small tower and plate detail on top.",
+  "For display models, cover the hull in plate layers, and mount on a stand with a plaque.",
+  "Use the original's hull colour and one or two accent colours at canopy, engines and stripes."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not add interior, cabin floors or landing gear to a ship of under 150 parts.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave a large display ship without a stand or base.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A model reads from its outline first, then from colour and one clear key feature.",
+  "A larger playset fighter can have landing gear legs.",
+  "Droid or unmanned fighters have no canopy at all; the figure stands beside the ship.",
+  "The large display capital ship keeps studs in view over its hull top, with tile panels in a pattern.",
+  "A playset of over 1,000 parts can sit on a stand above a scene base with a plaque.",
+  "The display capital ship comes with a tiny micro model of a smaller escort ship."
+ ]
+}

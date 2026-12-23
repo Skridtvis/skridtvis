@@ -1,0 +1,207 @@
+{
+ "ref": "20.100.20",
+ "name": "Pyramids, tombs and ruins",
+ "covers": "Egyptian tombs, temple gates, sphinxes and pyramids, plus one jungle temple and one film-set crypt. All are play sets with minifigures; one tiny sphinx has none.",
+ "stance": "The LEGO version is not the monument but one playable section of it: a gate, a chamber, a sphinx head or a small pyramid, opened up and filled with guardians, coffins and traps for figures.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Play set for minifigures",
+   "tell": "An order that names figures, adventurers, explorers or a film, or a part count over 50, with a tomb or temple.",
+   "differs": "Opened up, sized for figures, filled with coffins, traps and a vehicle."
+  },
+  {
+   "id": "k2",
+   "kind": "Tiny figureless sphinx",
+   "tell": "An order of about 30 parts with no figures, a single sphinx or monument alone.",
+   "differs": "One closed block shape with no people, props or setting."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A gate, columns or wall carrying carved hieroglyph panels, in sand and cream colours.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Guardian statues: a sphinx head, a jackal head or falcons, in larger models taller than the doorway."
+  },
+  {
+   "id": "c3",
+   "cue": "A sarcophagus, mummy, skeleton or snake inside, as the thing to find.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Sand and cream main colour with blue and gold accents.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "In an adventure theme, a period car or jeep parked beside the site.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A pyramid, temple or tomb is a vast site with long passages.",
+   "lego": "One gate, chamber or small pyramid, a few figures high, stands for the whole site.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Statues, obelisks and coffins are big but fit their doors.",
+   "lego": "Guardians, obelisks and sarcophagi are taller than the doorway or as big as it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real tomb holds no traps, giant creatures or flames.",
+   "lego": "Snakes, scorpions, flames, spikes and skeletons are added as play features.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Walls, roof and rock mass are solid and dark inside.",
+   "lego": "The back, front or roof is left open so figures reach the inside.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "A part of the site, not the whole: a gate, a chamber or a sphinx front, open to the player. Most sit on a base with figures and a vehicle; the largest add a stair or hill.",
+ "surface_colour": "Studs show on floors and roofs, covered on walls. Sand, cream and tan with blue and gold or black accents. Carved wall signs are stickers or prints. Jungle and crypt sets use green or grey instead.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A skeleton on a small coffin-like cart with two figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A tomb gate with a coffin, a snake, a small car and three figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "An open gate or chamber on a base, with hieroglyph panels, a coffin, a statue or obelisk, traps, often a car, and 2 to 6 figures.",
+   "proportions": "Real tomb is huge; model is one gate or room two to three figures high. Statues and obelisks are oversized.",
+   "scale": "Sized for minifigures.",
+   "appears": "Carved panel walls, a sphinx or falcon head, coffin, flames; on some snakes and a period car.",
+   "absent": "The pyramid mass, passages and the weathered look of real ruins.",
+   "direction": "Build one open gate or chamber, add a guardian head, a coffin and a trap, and leave room for figures.",
+   "usual": "3 to 4 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A bigger section: a small pyramid, a sphinx front or a tall guarded wall, open to the player, with 4 to 5 figures and often a car.",
+   "proportions": "Pyramid or sphinx only a few figures high; guardian statues or the head taller than the door.",
+   "scale": "Sized for minifigures.",
+   "appears": "Stairs, a hidden chamber, a giant creature, gold trim and a larger statue.",
+   "absent": "Solid rock mass and long inner corridors.",
+   "direction": "Build a recognisable monument shape opened up, or one carved wall, with one oversized guardian or creature as the centre of the model.",
+   "usual": "4 figures, sometimes side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small yellow sphinx, closed block body and square face, no figures."
+  }
+ ],
+ "direction": [
+  "Build one section of the site, a gate, chamber or monument front, not the whole thing.",
+  "Leave the back or front open so minifigures can stand and play inside.",
+  "Put a guardian head or statue at the entrance and make it taller than the door from about 270 parts up; on a smaller one a falcon sits above the gate.",
+  "Use sand and cream, add blue and gold accents, and carry hieroglyphs on wall panels.",
+  "Fill the inside with a coffin, mummy or skeleton and one or two traps or creatures.",
+  "At 50 parts and more, you can park a period car or jeep beside the site."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed solid pyramid or tomb with the inside hidden.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the inside bare; add a coffin, treasure or trap.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not build the whole model in one plain stone colour.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Models of ancient and religious sites are usually sized for minifigures and set on a base.",
+  "Printed or sticker panels carry fine carved or painted detail that bricks cannot.",
+  "Moving mechanisms are common: a lever, a turning wheel or a side gear opens a door, drops a trap or reveals treasure.",
+  "Mummy or jackal-headed warrior figures are the opponents, not only statues.",
+  "Treasure is shown as gold jewels, gems or a gold sarcophagus, often in a hidden compartment.",
+  "Small pointed black roofs or pyramid caps can top the gate pillars.",
+  "A very small playset can be a vehicle carrying the find, with no tomb built at all."
+ ]
+}

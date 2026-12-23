@@ -1,0 +1,249 @@
+{
+ "ref": "40.10.50",
+ "name": "Fish and sea life",
+ "covers": "Single sea animals built as models: crabs, lobsters, fish, sharks, dolphins, whales, octopus, seahorse, walrus, koi, and sets of several sea animals on a reef. Also two giant creatures for minifigures.",
+ "not_this_card": "Moulded sea animals, mascots, and shark-shaped vehicles, mechs and submarines are not this card.",
+ "stance": "The LEGO sea animal is a toy version that keeps the real outline (long for shark, dolphin and whale, short and deep for tropical fish), with one big eye and one exaggerated signature feature (claws, tusk, hammer head, tentacles). Body is smooth slopes, fins are flat panels, texture and extra legs are dropped, colour is bold.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Single small animal, no base",
+   "tell": "One animal, about 30 to 60 parts, a polybag, monthly mini build or small Creator box; no figures, no scenery.",
+   "differs": "One animal alone, nothing around it. All detail goes into the head, eye and the one signature feature."
+  },
+  {
+   "id": "k2",
+   "kind": "Animals with reef or base scene",
+   "tell": "Several animals, or an animal with a base, treasure chest or waves; often Creator 3-in-1 or a display set, 130 parts and up.",
+   "differs": "Adds seabed builds and often small companions. Animals are posed in action and sized to match each other."
+  },
+  {
+   "id": "k3",
+   "kind": "Giant creature for minifigures",
+   "tell": "Playset with divers and a huge lobster, squid or crab as the monster; mostly 200 to 400 parts, a small one about 70.",
+   "differs": "Creature is far larger than the figures and fills the set. It is a menace with many spikes, not a cute animal."
+  },
+  {
+   "id": "k4",
+   "kind": "Beam-built display koi",
+   "tell": "Display set for adults, a koi lifted on stalks over a base; about 300 parts, printed scales.",
+   "differs": "Shows scales and fanned fins in print and is lifted on a stand."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One large round eye, mostly white with a black pupil, set high on the side of the head; or a black round with a white glint.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Fins, flippers, claws and tails are flat angled panels or wedges fixed to a simple body.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "The signature colour of the animal is the main colour (red crab, orange and white clownfish, grey shark). A monster takes villain colours. (mostly)"
+  },
+  {
+   "id": "c4",
+   "cue": "On a toy, the one feature people know the animal by is exaggerated: claws, tusk, hammer head, tentacles, big fins."
+  },
+  {
+   "id": "c5",
+   "cue": "Small reef, treasure, coral or wave builds sit around or under the animals.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Real head is small against a long streamlined body.",
+   "lego": "Head and eye are large; tropical fish, angler fish and walrus are short and deep, while shark, dolphin, whale and narwhal keep a long tapering body. (often)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Scales, gills, skin folds, and many small fins.",
+   "lego": "Body is smooth slopes and plain panels; only eye, mouth and main fins show.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "Crabs and lobsters have eight to ten legs plus claws.",
+   "lego": "Legs are cut to a few sticks or plates, mostly thick; claws are oversized."
+  },
+  {
+   "id": "d4",
+   "aspect": "scale",
+   "reality": "A crab is tiny beside a shark, a turtle beside a dolphin.",
+   "lego": "Animals in one set are built close to one size so each stays readable.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Animal swims in open water with nothing under it.",
+   "lego": "Animal stands on a built base of seabed, tile plate or wave.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "pose",
+   "reality": "Animals mostly glide or rest, jaws closed.",
+   "lego": "Larger sets show action: leaping, jaws open with teeth. (often)",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "A whole animal, seen from the side or three-quarter, alone in most small models. Larger sets stand it on a base of seabed or waves with small side builds. No figures except in the giant creature playsets.",
+ "surface_colour": "Studs are in view on the back and fins of small models and mostly covered on larger ones. Three to five colours in small models, up to eight in reef sets. Colours follow the animal's best-known look, often boosted bright. Print is rare; eyes are mostly printed rounds.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "One animal, 30 to 45 parts, with a big eye and one oversized feature, no base.",
+   "proportions": "Head about a third of the length, body to the real outline; claws, tusk or fins larger than real.",
+   "scale": "Reads as a toy about palm size.",
+   "appears": "Eye, mouth, main fins and one signature feature such as claws, tusk or lure.",
+   "absent": "Scales, gills, small fins, most legs, skin texture, water.",
+   "direction": "Build the body of slopes to the real outline (long for shark, dolphin and whale), add one big eye and exaggerate the signature feature. Use two to four bright colours.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "One animal, 55 to 65 parts, a little more shaped than the smallest, still alone.",
+   "proportions": "Head and eye large against the body; fins and tusks oversized.",
+   "appears": "Two-tone patterns such as bands, and curved panels for the back and flippers.",
+   "absent": "Scales, gills, true leg count, fine skin detail, base.",
+   "direction": "Keep the real outline. Use the extra parts for a colour pattern and for curved panels on the back and fins.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A seahorse, the same single model as the 36 part version."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A dolphin and a turtle on a small base with a tiny crab, and a crab on a tile plate."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "Three to five animals with a reef or chest, 230 to 420 parts. Each animal is one simple body with a big eye.",
+   "proportions": "Animals are close to one size, so a crab nearly matches a shark; heads and claws are large.",
+   "appears": "Coral and seaweed, a stand or base under the group, an open mouth, often a treasure chest.",
+   "absent": "Scales, gills, true size relations, real water, fine skin detail.",
+   "direction": "Build each animal as a simple body with its real outline and one eye. Make them match in size and add a small reef or chest.",
+   "usual": "no figure, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Two animals leaping from a wave or arch, 540 to 740 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A giant lobster and a giant squid, each a monster beside minifigure divers."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "One koi lifted on stalks over a base, built with beams and printed scales."
+  }
+ ],
+ "direction": [
+  "Keep the real outline: long tapering body for shark, dolphin, whale and narwhal; short and deep for tropical fish, angler fish and walrus. Simplify the surface, not the shape.",
+  "Pick the one feature the animal is known by and make it oversized on a toy: claws, tusk, hammer head, tentacles or fins. A lifelike sea animal, such as a dolphin, keeps it at true size.",
+  "Add one round eye on the side of the head, big on a toy, true on a lifelike animal.",
+  "Use the animal's best-known colour as the main colour and add one contrast pattern. A monster may take villain colours.",
+  "Make fins, flippers and tails flat angled panels. Cut crab and lobster legs to a few, mostly thick ones.",
+  "For a set of several animals, build them near one size, put a small reef or chest around them and pose one in action."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model scales, gills or skin texture on small or mid models.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not give a crab, lobster or octopus its full real count of legs or arms in small models.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not add water, seabed or a base to a single small animal.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Small animal models make the head and eye larger than real.",
+  "Real animal colours are kept but made brighter and simpler.",
+  "In many sets the seal, dolphin, shark or fish is a one-part moulded figure, not a build.",
+  "A built single animal can be lifted on a transparent column over its base, leaping clear of it.",
+  "A giant-creature monster can be built below 150 parts: a 69-part crab with one diver.",
+  "Monster creatures take villain colours (black with orange spikes), not the real animal's colours.",
+  "Monster eyes can be stickers on the back rather than a round eye on the head."
+ ]
+}

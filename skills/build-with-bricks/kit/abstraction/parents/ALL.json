@@ -1,0 +1,195 @@
+{
+ "ref": "ALL",
+ "name": "All built subjects",
+ "children": [
+  "10",
+  "20",
+  "30",
+  "40",
+  "50",
+  "60",
+  "70",
+  "80",
+  "90",
+  "100"
+ ],
+ "covers": "Every built subject: vehicles, buildings and places, people and characters, creatures, scenes and landscapes, single objects, robots and constructs, logos, crafts and mosaics, flowers and plants, and sets sold as parts, bases or teaching kits rather than one subject.",
+ "shared": [
+  {
+   "text": "Real texture, fur, grain, panel lines, rigging, cables and fine detail are dropped; smooth flat colour areas and a few large shapes stand for many.",
+   "children": [
+    "10",
+    "30",
+    "40",
+    "60",
+    "70",
+    "80",
+    "90",
+    "100"
+   ]
+  },
+  {
+   "text": "The one feature that names the subject is built bigger than real, except on lifelike display models: wing, sign, head, horns, weapon, bloom, dial or letter stroke.",
+   "children": [
+    "10",
+    "20",
+    "30",
+    "40",
+    "50",
+    "60",
+    "70",
+    "80",
+    "90"
+   ]
+  },
+  {
+   "text": "On toys, playsets and invented subjects real colouring gives way to a few bold flat colours set by role, theme, story or toy appeal, fewer and brighter than life; animals, people, plants, landmarks and logos keep their own main colours, fewer and flatter.",
+   "children": [
+    "10",
+    "20",
+    "30",
+    "40",
+    "50",
+    "70",
+    "80",
+    "100"
+   ]
+  },
+  {
+   "text": "Unlike the real thing, playsets are sized to the minifigure: cabs, rooms and stages fit figures, while giants and beasts are only a few figures tall.",
+   "children": [
+    "10",
+    "20",
+    "40",
+    "50",
+    "70"
+   ]
+  },
+  {
+   "text": "A real site, event or crowd is cut to one room, front, corner or stage on a base, a few figures standing for the whole.",
+   "children": [
+    "20",
+    "50"
+   ]
+  },
+  {
+   "text": "Display models of one named original come back nearer real proportions and colours, and often stand on a base, stand or plaque.",
+   "children": [
+    "10",
+    "20",
+    "40",
+    "60",
+    "70"
+   ]
+  },
+  {
+   "text": "Where the real thing sits in a setting, small figureless models show it whole and alone, on a small base or none, with no scene.",
+   "children": [
+    "40",
+    "60",
+    "80",
+    "90",
+    "100"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Figure playset or display object",
+   "text": "Vehicles, buildings, scenes, creatures and robots are led by the minifigure playset. Objects, art, plants and characters are mostly display things shown alone. Abstract sets are supplies, bases or teaching tools with sample models."
+  },
+  {
+   "axis": "Real colours kept or chosen",
+   "text": "Plants, landmarks, logos, mosaics and most objects keep the real thing's colours. Vehicles, playset buildings, creatures, robots, characters and abstract sets swap in theme, role or toy colours."
+  },
+  {
+   "axis": "What more parts buy",
+   "text": "Vehicles, buildings and scenes add figures, side builds and props. Objects, plants and robots grow into display copies with finer surfaces. Abstract sets add more small models, never a bigger one."
+  },
+  {
+   "axis": "Real or invented subject",
+   "text": "Real vehicles, buildings, animals, objects, plants and logos copy a real type. Sci-fi vehicles, lairs, fantasy creatures, robots and many characters follow a screen, game or theme design."
+  },
+  {
+   "axis": "Closed skin or open works",
+   "text": "Most families close the subject into solid shapes. Technic vehicles, Bionicle frames, mechanism studies and teaching kits leave beams, joints, gears and wheels in view."
+  }
+ ],
+ "route": [
+  {
+   "if": "Anything that carries people or goods: car, plane, ship, train, spaceship, digger, speeder",
+   "go": "10"
+  },
+  {
+   "if": "A building, room, shop, castle, station, base, landmark or temple",
+   "go": "20"
+  },
+  {
+   "if": "A person or named character as a figure, caricature, action figure or bust",
+   "go": "30"
+  },
+  {
+   "if": "An animal, monster, dragon, alien creature or dinosaur",
+   "go": "40"
+  },
+  {
+   "if": "A moment or wide place: battle, festival, street, wilderness, diorama, garden, island",
+   "go": "50"
+  },
+  {
+   "if": "One made thing: prop, decoration, curio, food, game, furniture, device, helmet, garment, instrument",
+   "go": "60"
+  },
+  {
+   "if": "A robot, droid, piloted mech, Bionicle figure or programmable robot kit",
+   "go": "70"
+  },
+  {
+   "if": "A logo, sign, printed tile, craft kit, mosaic, portrait or sculpture",
+   "go": "80"
+  },
+  {
+   "if": "A flower, bouquet, potted plant, tree, bonsai or mushroom",
+   "go": "90"
+  },
+  {
+   "if": "Parts pack, brick box, multi-model set, education kit, mechanism study or baseplate",
+   "go": "100"
+  }
+ ],
+ "kinds_common": "The minifigure playset: the subject sized to figures, with props and side builds as it grows. The small figureless model: one subject alone, a few blocks, one oversized feature. The display model: one named original, nearer real, on a stand or base. Technic and teaching kits: open frames with working parts. Abstract sets: parts, bases, several sample models.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One small subject or feature alone: a few blocks or one plate, one oversized naming feature, two to four colours, at most one figure; no texture, interior or scene."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One whole outline, still chunky, studs often in view: one bold feature or prop, one to three figures or none, inside empty, no shading."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "Either a playset for two to five figures with one side build, vehicle or animal, or a single display model on a base or stand; texture still left out."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A large playset with several figures and side builds, interiors still plain, or a display copy of a named original on a stand or plaque."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "Display models near real proportions with printed names and finer surfaces, on a base or stand, or a large playset of many figures and units."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "Rare: a display copy of one whole named building, site or object, figures few and small or none."
+  }
+ ],
+ "direction": [
+  "Find the family and the kind first: minifigure playset, small figureless model, display model, Technic or teaching kit; each keeps different detail.",
+  "Build the one feature that names the subject first. On toys, playsets, small models and caricatures shorten the subject and make that feature bigger than real. When the order wants the real thing (a lifelike display model, a client's own thing, a named original copied true), keep proportions, feature size and colours true and simplify only what is too small to build.",
+  "On toys, playsets and small models drop texture, fine fittings and interiors; let smooth flat colour areas and a few large shapes stand for many. A large display model brings finer surfaces back.",
+  "Use few flat colours taken from the real coat, costume or original; choose bold theme or toy colours for invented subjects, playsets and vehicles that name no original.",
+  "For a playset, size spaces to the minifigure first and add props so figures have something to do.",
+  "For a single subject under 150 parts, keep it alone with only its signature parts."
+ ]
+}

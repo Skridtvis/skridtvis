@@ -1,0 +1,117 @@
+{
+ "ref": "100.60",
+ "name": "Gears, pneumatics and mechanism studies",
+ "covers": "A motor and track machine, a motorized hoist crane, small wind turbines, toy cars, and science kit scenes with a crane tower and a rover.",
+ "stance": "A LEGO mechanism model shows the working part, not the machine around it. The real thing hides its works in a casing. The model keeps the moving part large and in view, and drops the housing.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Science kit mission scene",
+   "tell": "Educational kit with minifigures, 500 to 999 parts, a themed scene of space or science with a tall working tower.",
+   "differs": "Sized for minifigures, with several side builds and flat bases; the mechanism is one tower among them."
+  },
+  {
+   "id": "k2",
+   "kind": "Small model with a turning part",
+   "tell": "A small set or a toy with wheels or a rotor, under 50 or 150 to 499 parts, no science kit label.",
+   "differs": "Single theme, no figures, the turning part is the point."
+  },
+  {
+   "id": "k3",
+   "kind": "Beam and motor machine",
+   "tell": "Educational engineering project with motors, cables and a belt track or a string hoist; named as a project or design study.",
+   "differs": "Open frame of straight beams, grey and black or blue and white, no scenery, no figures."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The moving part (rotor, arm, wheel, track) is a clear, large shape at the front."
+  },
+  {
+   "id": "c2",
+   "cue": "On cranes and wind turbines, the working part stands on a tall mast or frame."
+  },
+  {
+   "id": "c3",
+   "cue": "The frame and the moving parts differ in colour: a dark frame with light or bright moving parts, or a bright frame with a grey motor."
+  },
+  {
+   "id": "c4",
+   "cue": "Round parts, wheels or discs, are left in plain view."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "The works are hidden inside a casing or housing.",
+   "lego": "The works are left open so the structure shows."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real machines carry controls, panels and many small fittings.",
+   "lego": "Only the moving part and the frame remain; fittings are left out."
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A machine stands alone, with no scenery or people.",
+   "lego": "On a small model or a scene, a base, trees, domes or minifigures are added to show use and give scale."
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "The moving part is in proportion to the body.",
+   "lego": "On cranes and wind turbines the rotor or crane, and on toy cars the wheels, are made larger than the body they belong to."
+  }
+ ],
+ "frame": "Mostly a whole model. The science kit sets are scenes on flat bases with side builds and minifigures. The small models stand alone or on a small green base. The beam machine stands alone.",
+ "surface_colour": "Studs are in view on bases and flat plates, mostly covered on frames and cars. Colours run from three to six. In science kits colour marks the function of each build; a beam machine uses grey and black, or blue and white, with a few bright accents.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A science scene with a tall working tower, domes, bases and minifigures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "Two small wind turbines on a green base, with a house."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Three red cars with large wheels."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "An open beam machine with motors, cables and a belt track."
+  }
+ ],
+ "direction": [
+  "Make the moving part large and clear, and put it in front.",
+  "Put the moving part where it can be seen and reached: a mast for a crane or rotor, an open side for gears, a cutaway for an engine.",
+  "Leave the works open; do not hide them in a casing.",
+  "Set the moving parts off by colour: a dark frame with light or bright moving parts, or a bright frame with a grey motor.",
+  "Leave out controls and small fittings; keep the frame and the moving part.",
+  "Add a base or minifigures only if the set is a scene."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not enclose the mechanism in a body that hides it."
+  }
+ ],
+ "also": [
+  "The drive itself (motor, battery box, cable) can be mounted openly on the model as part of its look.",
+  "A string and pulley hoist lifting a weight block shows the mechanism's job.",
+  "Bright colours (blue, white, red connector pins) suit frames too, not only dark grey."
+ ]
+}

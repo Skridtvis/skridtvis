@@ -1,0 +1,237 @@
+{
+ "ref": "70.30",
+ "name": "Robots and droids",
+ "covers": "Built robots and droids: toy robots, mechs, battle droids, WALL-E, R2-D2, BB-8, C-3PO, Soundwave, Astro Bot, K-2SO. All are fictional or toy robots.",
+ "stance": "A LEGO robot is a character first. A face, mostly with big lenses, and a clear silhouette make it read, and the machine detail is mostly cut to large panels and a few clip hands. Named robots keep their screen outline.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small toy robot or mech",
+   "tell": "No figure needed, under 150 parts, a generic robot, a micro mech, or a small character robot.",
+   "differs": "Mostly a generic invented design, free-standing, stacked boxes, with thin clip arms; a tiny screen robot is possible."
+  },
+  {
+   "id": "k2",
+   "kind": "Big robot for minifigures to fight",
+   "tell": "A playset with minifigures, 150 parts or more, a giant robot or droid machine in a themed scene.",
+   "differs": "Robot is far bigger than the figures, has figures around it and nobody inside, and is bulky and posed."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model of a named robot",
+   "tell": "A named screen or game robot, 150 parts or more, shown alone, usually with a stand or plaque.",
+   "differs": "Keeps the screen outline and markings exactly, is built to be looked at, and has no figures to fight."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The face is a big round lens, two lens eyes, or a dark visor, so the robot has a gaze."
+  },
+  {
+   "id": "c2",
+   "cue": "Mostly the body is a box or stack of a few big blocks with thin arms ending in clips.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Often an aerial, antennae or a top knob sits on the head or back.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "The named robot's own outline, colours and marking stripes are kept exactly, so it is known at a glance.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The robot is far bigger than the minifigures and the figures stand around it.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "Hands have fingers, joints and wires.",
+   "lego": "Hands are clips, claws, paddles or tools; hoses and wires are dropped or reduced to one or two.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "A robot stands on its own feet with no base or label.",
+   "lego": "Display models mostly add a black stand or base and a printed plaque, often with a tiny minifigure-size copy.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "The named robot is person-sized or larger on screen.",
+   "lego": "The model is table-top size, far smaller than a person; a small figure of it often sits beside.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Real casings have many small plates, rivets and hoses.",
+   "lego": "They become a few big smooth panels in two or three colours, with stripes or tiles carrying the detail.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole robot, mostly alone. Small toy robots stand on their own or a small round base. Playsets add figures, vehicles and side builds. Display models mostly add a stand or plaque.",
+ "surface_colour": "Studs mostly in view on small toys, mostly covered on large display models and round shapes such as BB-8 (a dome may keep its studs). Three to six colours. Colours follow the screen design for named robots and are free for invented robots. Lenses and dials may be print.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A small standing robot, 20 to 40 parts: box body, lens eyes, thin clip arms; or a tiny droideka with a curved shell and claw legs.",
+   "proportions": "Mostly head and arms oversized against a very short body; legs short.",
+   "scale": "Robot is about minifigure height or smaller.",
+   "appears": "One or two coloured lenses, mostly an aerial or antennae.",
+   "absent": "Fingers, joints, hoses, and a real mechanism.",
+   "direction": "For an invented robot, build box body, lens eyes, thin arms with clips and one aerial.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A retro or micro mech robot of 50 to 121 parts with dials, lenses and big clip arms, or a blaster and a sword.",
+   "proportions": "Arms big, head mostly big; torso square; legs mostly short and thick.",
+   "scale": "About one to two minifigures tall.",
+   "appears": "Some of these: dial panels, goggles, wheels or a pedestal; on mechs wings or propellers.",
+   "absent": "Fingers, hoses, back detail.",
+   "direction": "On a toy robot, add one detail panel to the chest and keep arms long with clip hands; on a mech give the arms weapons.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A small mech robot of about 219 parts, with antennae, wings or shields."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A giant robot or droid machine of 237 to 414 parts, figures around it, and extras like vehicles.",
+   "proportions": "Torso huge, fists and feet oversized, legs short.",
+   "scale": "Several times a minifigure.",
+   "appears": "Big claws, side vehicles and figure scenes.",
+   "absent": "Fingers, hoses, back of the body.",
+   "direction": "Make the robot tall and bulky, stand figures around it and add a small side build.",
+   "usual": "4 to 5 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One red mech of 615 parts with a dome head and drill hands, with small side builds."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "Three display robots of 169 to 276 parts: a slim buildable K-2SO, a stand-mounted game robot, and a small original robot on a base.",
+   "proportions": "Slim or round heads kept large; limbs thin.",
+   "scale": "Larger than a minifigure.",
+   "appears": "Stand or base, posable joints, a tool or rifle.",
+   "absent": "Panel lines and wires mostly.",
+   "direction": "Show the character outline with a big head and a stand or base.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "A screen robot of 569 to 811 parts, mostly on a plaque or stand: WALL-E, EVE, a probe droid, BB-8 or a Droideka.",
+   "proportions": "Round or boxy bodies sized as on screen; heads and eyes kept large.",
+   "scale": "Table-top, far smaller than the screen robot.",
+   "appears": "Full outline, stripes, hands with grips, mostly a plaque or stand.",
+   "absent": "Weathering and internal wires still reduced.",
+   "direction": "Copy the screen outline and colours, add a plaque or stand if you like, keep the surface smooth.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "Six large display robots of 1,088 to 2,314 parts: R2-D2, BB-8, C-3PO, Soundwave, a battle droid; each with a plaque or stand.",
+   "proportions": "Slim or round as on screen; heads close to screen size.",
+   "scale": "Table-top, far smaller than screen size.",
+   "appears": "Panel lines, wires, joints, full surface markings, a name plaque.",
+   "absent": "Moving internals and exact weathering.",
+   "direction": "Reproduce panel lines and markings, add a plaque and stand; use smooth panels with tile detail.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Build the face first: one or two big lens eyes or a dark visor on a clear head.",
+  "For a small invented robot, stack a boxy body with thin arms, clip hands and an aerial; a mech can carry chunky weapon arms instead.",
+  "For a named robot, copy its screen silhouette and colour stripes before any detail.",
+  "For a robot that fights minifigures, make it far taller than the figures, with nobody inside. A machine with a pilot: see 70.20.",
+  "Replace fingers, hoses and rivets with clips, claws and large smooth panels; a large display model may keep a few hoses.",
+  "For a display model, add a stand or base and a name plaque if you can, and keep the size table-top."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build separate fingers or fine hoses on a small or playset robot.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not add rust, dirt or battle wear to a playset or display robot; keep clean solid colours.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A robot is a character: a gaze and a silhouette matter more than the mechanism.",
+  "Larger models keep more of the machine detail; small ones keep one idea.",
+  "A named screen robot works tiny too (a droideka in 24 parts), not only as a display model.",
+  "A small mech may have a character pilot or creature as its head instead of a lens face.",
+  "Small mechs carry big weapons (sword, blaster) and propellers as their main silhouette features.",
+  "Large display robots can keep exposed studs on curved tops such as a dome.",
+  "A display model can do without a stand or plaque."
+ ]
+}

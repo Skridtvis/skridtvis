@@ -1,0 +1,354 @@
+{
+ "ref": "90.20",
+ "name": "Plants, trees and fungi",
+ "covers": "Potted plants, cut flowers, roses, succulents, mushrooms, bonsai and other trees on a base, pumpkins, a shamrock, and cartoon plant characters, mostly built as display models.",
+ "stance": "A LEGO plant is a desk-size object. The real plant is much bigger and finer. The model keeps the outline and the colours and uses a few dozen to a few hundred separate leaf or petal parts. The largest trees are whole scenes with figures. Blooms and fruit are made larger than real.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Botanical display plant or flower",
+   "tell": "A named plant, flower, rose or succulent for display, in a pot, tray or on a stem. Often from a Botanicals line.",
+   "differs": "Built to look real. Many separate petals and leaves, several tones per colour, no figures, no animals."
+  },
+  {
+   "id": "k2",
+   "kind": "Tree on a base",
+   "tell": "A tree, bonsai or palm on a small base or pot, from a few parts to a thousand (more on wide scene ground), sometimes with an animal or small builds.",
+   "differs": "Has a trunk and mostly limbs. Small ones carry one extra such as a bird; the biggest carry whole side builds and figures."
+  },
+  {
+   "id": "k3",
+   "kind": "Cartoon plant character",
+   "tell": "A plant, mushroom or tree from a game or a cartoon, or one given a face and arms.",
+   "differs": "The plant is a character: it gets a face, arms or a game look instead of a natural shape."
+  },
+  {
+   "id": "k4",
+   "kind": "Pumpkin or shamrock block build",
+   "tell": "A pumpkin or shamrock built mostly from bricks, a seasonal or monthly small model, about 25 to 250 parts.",
+   "differs": "Made of stacked bricks and slopes in one colour, not leaf elements. Shapes are boxy."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Foliage or petals are many separate leaf or flower elements spread in layers, not a solid mass.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The outline of the species reads: spreading crown on a trunk, rosette, or long stem with one bloom.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Except for the largest trees, the plant stands on its own pot, tray or small base.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "On a broadleaf tree or bonsai, a brown trunk, wide at the foot, forking into a few limbs under the crown; a conifer has a straight trunk with tiers, a palm one slim ringed trunk.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The main colours follow the real plant: green, brown, blossom pink or red, orange for pumpkin.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "A face, eyes or a mouth sit on the plant or its pot.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A tree stands many metres high.",
+   "lego": "The tree is a desk object, from palm size up to a table element. Only the largest stand beside figures. (mostly)",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Thousands of leaves, petals and twigs.",
+   "lego": "A few dozen to a few hundred elements stand for the whole crown or bloom.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Bark texture, roots, fine twigs.",
+   "lego": "The trunk is smooth; thick with a few limbs on a broadleaf tree, straight on a conifer, slim on a palm.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Flowers, fruit and caps are small against the whole plant.",
+   "lego": "Blooms, fruit and mushroom caps are made large against the stem. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "A tree is just a tree.",
+   "lego": "A bird, animal, coins, birdhouse or small builds are added on or around the tree.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "proportions",
+   "reality": "A pumpkin is a ribbed round ball.",
+   "lego": "Small ones are boxy blocks with stepped corners.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "aspect": "added",
+   "reality": "Plants have no faces or arms.",
+   "lego": "A face or a mouth, and often arms, are added to the plant or its pot.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object, alone, mostly on a pot, tray or small base. The biggest trees stand in a scene with figures or other builds.",
+ "surface_colour": "Studs covered on pots and trunks, in view on bases and small leaves (and on a brick pumpkin). Mostly three to six main colours; larger models use several tones of each. Print is rare and small, on labels and faces.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small cactus on a round base with loose flowers; a flower card on a green board."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single cut rose on a long stem, or a flat plate of flowers.",
+   "proportions": "Stem long and thin, bloom a compact head; real roses have leafy bushes.",
+   "scale": "No figures.",
+   "appears": "Layered petals round a bud; a few leaves on the stem.",
+   "absent": "The bush, most leaves, thorns, roots.",
+   "direction": "Build one stem with a layered bloom of separate petals; keep leaves to a few.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "One potted plant or bonsai in a pot or tray: maple, pothos, poinsettias.",
+   "proportions": "Crown wider than the pot; leaves large against thin stems.",
+   "scale": "No figures.",
+   "appears": "Leaves placed one by one in two or three tones; curved stems or a twisting trunk.",
+   "absent": "Soil, roots, leaf veins, the small leaves.",
+   "direction": "Keep the pot plain and short; put the parts into wide, layered leaves in two or three tones.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A plant arrangement or a large single bloom in a pot or on trays: succulents, poinsettia, mushrooms, bonsai, herbology plants.",
+   "proportions": "Blooms and caps are large against stems; the group is denser than in nature.",
+   "scale": "No figures.",
+   "appears": "Many tones in one colour, small petals, spots, labels, several species together.",
+   "absent": "Soil, roots, insects, the full leaf count.",
+   "direction": "Group several species, or one bloom head with many layered petals; vary tones inside each colour.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A small tree on a base with one extra: a monkey, a bird and birdhouse, or none.",
+   "proportions": "Crown about as wide as the tree is tall; trunk thin for its height.",
+   "scale": "No minifigures.",
+   "appears": "Trunk of a few brown parts, crown of a few leaf elements, one animal.",
+   "absent": "Fine branches, roots, bark.",
+   "direction": "Build a short trunk, a spread crown of leaf elements and at most one small extra on a small base.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A tree on a square base with a brown trunk forking into limbs under a blossom or leaf crown; or a conifer of tiered green slopes on a round base.",
+   "proportions": "Crown taller or wider than the trunk; a broadleaf trunk is wide at the foot.",
+   "scale": "No minifigure.",
+   "appears": "Forking limbs, many small blossoms, rocks or grass on the base; on a conifer tiered layers, round baubles and a star.",
+   "absent": "Fine twigs, bark texture.",
+   "direction": "Choose by species. Broadleaf or bonsai: forked limbs under a wide crown of many small blossom or leaf elements. Conifer: a straight trunk with tiers narrowing to a point. Palm: one slim ringed trunk with long leaves at the top.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A money tree in a red pot, hung with fruit and coins."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A big tree with small builds and a figure beside it; a willow tree beside a castle and figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A big tree with side builds and figures; a red tree on a green base with loose flowers and items; a fantasy willow with hanging pink strands and a creature."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A game mushroom; a Christmas tree; each with a face."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A spring tree with eyes in the trunk and a bird."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Two potted plants given faces and arms."
+  },
+  {
+   "kind": "k4",
+   "size_class": "under 50",
+   "what_it_is": "Pumpkin or shamrock of stacked bricks with a green stalk or stem.",
+   "proportions": "Pumpkin about as wide as tall, a boxy block with stepped corners; real is a ribbed ball.",
+   "scale": "No minifigure.",
+   "appears": "A green stalk and curled leaf on top.",
+   "absent": "Ribs, vine, soil.",
+   "direction": "Stack orange bricks into a rounded box and add a green stalk and leaf on top.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A cube-shaped pumpkin with a carved face."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A ribbed round pumpkin with a carved face and a ghost."
+  }
+ ],
+ "direction": [
+  "Build one plant or tree alone on its own pot, tray or small base, with at most one small extra. Only a large scene tree carries side builds and figures.",
+  "Make foliage and petals from many separate elements in layers, not a solid mass. More parts means more tones of the same colour.",
+  "Use the natural colours: green, brown, blossom pink or red, orange for pumpkin.",
+  "Choose by species. Broadleaf or bonsai: forked limbs under a wide crown. Conifer: a straight trunk with tiers narrowing to a point. Palm: one slim ringed trunk with long leaves at the top.",
+  "On a small or toy plant, make flowers, fruit and caps larger than real against the stem; a lifelike display plant keeps them near the real size.",
+  "For a cartoon plant, give it a face, or the mouth it has in the game, and often arms.",
+  "For a small pumpkin, stack bricks into a boxy shape with a green stalk."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the crown or foliage as a solid mass of bricks or a smooth ball.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not put figures or a scene around a display plant.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not make a small pumpkin a smooth round ball.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Colours follow the real thing, with brighter blooms.",
+  "A display model stands alone on its own base.",
+  "A game plant such as the Piranha Plant works as a large display model (540 parts), with a pipe for a pot.",
+  "The largest trees, over 1,000 parts, can be figure-scale scenes on wide ground with buildings, creatures and several figures.",
+  "A Christmas tree can be a tiered conifer of green slopes with bauble studs and presents, with no face.",
+  "Fantasy foliage can be hanging tubes or strands rather than leaf elements.",
+  "A giant sequoia keeps a very tall unforked column of brown with vertical bark ridges and a flared foot."
+ ]
+}

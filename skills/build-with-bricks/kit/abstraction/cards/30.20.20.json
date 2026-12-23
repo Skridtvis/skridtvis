@@ -1,0 +1,286 @@
+{
+ "ref": "30.20.20",
+ "name": "Buildable and large-scale figures",
+ "covers": "Built character figures bigger or more jointed than a minifigure: Mixels monsters, Chima beast heroes, Super Heroes construction figures, Minecraft BigFigs, up-scaled minifigures with the brand-store associate figures among them, a stylised display character.",
+ "stance": "The LEGO figure is a character, not a body. A few big shapes carry the face or costume that identifies it; real anatomy, cloth and skin are replaced by smooth plates, jointed limbs and one signature prop.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Mixels creature",
+   "tell": "Mixels or a small invented monster of 45 to 70 parts, no minifigure scale.",
+   "differs": "Invented cartoon creature, not a person or known hero. Face with eyes and fangs is the point, with one gimmick add-on."
+  },
+  {
+   "id": "k2",
+   "kind": "Articulated hero or beast figure",
+   "tell": "Construction figure of a named hero, villain or Chima beast, jointed, standing, from about 50 to 820 parts.",
+   "differs": "Stands upright with natural hero proportions (head about one sixth to one seventh of the height, normal hands and feet) and joints, dressed in the source costume, often with a prop or companion minifigures."
+  },
+  {
+   "id": "k3",
+   "kind": "Up-scaled minifigure",
+   "tell": "A giant copy of a minifigure, 129 to 1,050 parts; brand-store opening figures in a window box with a black logo shirt are one sort.",
+   "differs": "Copies the minifigure's exact proportions, C-shaped hands and hip joint; face, hair or helmet and print are built as on the small one. The store associate figure has a blank block head and no print but the logo patch on the shirt."
+  },
+  {
+   "id": "k5",
+   "kind": "Block-style or stylised display figure",
+   "tell": "Minecraft BigFig or another block-style figure. A whole display character true to a film or cartoon, not jointed: see 30.10.20.",
+   "differs": "Head is a cube or doll-like and oversized; set adds a companion or scene."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Oversized eyes, usually with white fangs, make the face the character.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Arms and legs jointed, ending in open clip hands and wedge or block feet; an insect-like creature has clawed legs instead.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "One signature add-on per creature: wings, flames, tongue, hat, tool or drum.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Upright human frame: a natural-size head (about one sixth to one seventh of the height), wide shoulders, jointed elbows, hips and knees.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The source costume marks: cape, shield, chest emblem, helmet or beak, and its colour scheme.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "On a brand-store associate figure: black shirt with a red logo patch, tan trousers and a small yellow briefcase.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A body has a head far smaller than the torso.",
+   "lego": "Head or face block is about as big as the torso; arms are thin.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "A person's head is about one eighth of height; hands and feet are small.",
+   "lego": "Natural comic-hero proportions: head about one sixth to one seventh of the height, long legs, normal hands and feet; only a giant or beast gets big claws.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Costume and body show muscle, seams and cloth folds.",
+   "lego": "Folds merge into smooth plates and a few seam lines, muscle into rounded shells on large figures, with the emblem kept.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A face has eyes, nose, mouth and hair.",
+   "lego": "On store associate and block-style figures, the face is a blank block or a few square dots; hair is a colour block.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A creature has soft curved skin and many small features.",
+   "lego": "A few big angular wedge and slope shapes in three or four colours, no skin texture.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "The character stands alone.",
+   "lego": "Adds a signature prop, glider, bike or companion minifigures beside the figure.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole figure, alone, upright. Most Mixels stand without a base. Hero figures stand free, the large ones often in a crouch or flight pose; some add a glider, bike or minifigures beside. BigFigs stand on a small plate with a companion.",
+ "surface_colour": "Studs mostly covered by smooth plates and slopes, a few left on feet and torso. Mixels use three to five bright colours. Heroes use the costume colours; faces and emblems are printed.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A small creature: head and body block, two jointed arms, wedge feet, one add-on such as wings or flames.",
+   "proportions": "Head about as big as the torso, thin arms, feet wide.",
+   "scale": "Not made for minifigures.",
+   "appears": "Fangs, eyes, one wing or flame add-on.",
+   "absent": "Fine body detail and hands with fingers.",
+   "direction": "Make a big-eyed head with fangs, one add-on, two arms and two wedge feet.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A fuller creature with a toothy mouth, mostly clip hands and wedge feet, and one themed tool or gimmick.",
+   "proportions": "Head as large as torso or more; limbs short and thin; stands low and wide.",
+   "scale": "Not made for minifigures.",
+   "appears": "Themed gimmick, jaw with teeth, second colour family.",
+   "absent": "Skin texture, small body detail.",
+   "direction": "Give the creature fangs, a gimmick that tells its theme, and clip hands or claws.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "An eagle and a vulture hero with wings, staff and weapon."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A standing figure of a named hero or giant, jointed at limbs, in costume colours with a signature prop, glider or companion minifigures.",
+   "proportions": "Natural hero proportions: head about one sixth to one seventh of the height, broad shoulders, narrow waist, long legs, normal hands and feet; villains are built as giants beside minifigures, and only a giant or beast gets big claws.",
+   "scale": "Larger than a minifigure; giants tower over the minifigures that come with them.",
+   "appears": "Chest emblem, cape, mask, shield or wings.",
+   "absent": "Cloth folds and skin detail; muscle stays as rounded shells at most.",
+   "direction": "Build a jointed upright figure in the costume colours, with the emblem and one signature prop.",
+   "usual": "no figure, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A Batman figure standing next to his Bat-Pod bike."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A minifigure shape enlarged and built from blocks: blank head, black shirt with logo patch, tan trousers, small briefcase.",
+   "proportions": "The minifigure's own proportions, enlarged: big head, blocky limbs.",
+   "scale": "Larger than a minifigure.",
+   "appears": "Logo patch and a briefcase with the city name.",
+   "absent": "On this promotional figure with a blank head: face, hair, clothing print.",
+   "direction": "Keep the minifigure's exact proportions, C-shaped hands and hip joint, and build face, hair or helmet and print as on the small one. A brand-store associate figure has a blank head, black shirt, logo patch and small case.",
+   "usual": "no figure, side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k5",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A Minecraft skeleton BigFig on a plate, with a Magma Cube."
+  },
+  {
+   "kind": "k5",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Minecraft Alex BigFig on a plate with a chicken."
+  },
+  {
+   "kind": "k5",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A Wednesday Addams display figure with a doll-like head on a themed base with props."
+  }
+ ],
+ "direction": [
+  "Build the character, not the body: give the face or costume identity first, in a few large shapes.",
+  "For an invented creature, make a head about as big as the torso with big eyes and white fangs.",
+  "Add one signature add-on to a creature: wings, flames, tongue, hat or tool.",
+  "For a hero figure, build a jointed body in natural hero proportions: head about one sixth to one seventh of the height, broad shoulders, narrow waist, long legs, normal hands and feet. Only a giant or beast gets big claws.",
+  "Keep the source costume colours, emblem and cape or helmet; merge folds into smooth plates and muscle into smooth or rounded shells.",
+  "Add a signature prop, glider, bike or companion beside the hero when the part count allows.",
+  "For an up-scaled minifigure, copy the minifigure's exact proportions, C-shaped hands and hip joint, and build the face, hair or helmet and print as on the small one. A brand-store associate figure keeps its blank head, black shirt, logo patch and briefcase."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not give a creature a plain face; always build big eyes.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a hero as a stiff minifigure copy; use jointed limbs in natural proportions.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not put a printed face or hair on a brand-store associate figure (other up-scaled minifigures get theirs).",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A figure keeps the face or costume marks that name the character and drops fine anatomy.",
+  "A named character comes with at least one prop or companion that identifies it.",
+  "Beast heroes work at about 50 parts, with a big beast mask head and claw hands and feet.",
+  "Large hero figures are posed in crouches or flight, showing off ball joints rather than standing upright.",
+  "At 800 parts and more a matching minifigure on a printed name stand comes with the figure.",
+  "BigFig arms and hands are blocks with stud holes; the face is a mosaic of tiles, studs show on top and base.",
+  "Hero figures carry large printed or sticker wings and shields that outspan the body."
+ ]
+}

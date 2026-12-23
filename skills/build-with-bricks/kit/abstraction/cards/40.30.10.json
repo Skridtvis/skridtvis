@@ -1,0 +1,289 @@
+{
+ "ref": "40.30.10",
+ "name": "Dinosaurs and prehistoric animals",
+ "covers": "Brick-built dinosaurs and pterosaurs: T. rex types, triceratops, stegosaurus, a long-necked sauropod, ankylosaur, pteranodon and invented monster dinosaurs, as plain models, baby characters, large figure-scale models and fossil skeletons.",
+ "stance": "A toy LEGO dinosaur is not a copy (a lifelike display dinosaur from about 1,000 parts is its own kind). Its head gets the most work and is made larger than real. Legs are thick blocks, skin is dropped, colours are bright. The species is told by one feature. A fossil model is the exception: only bones.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Plain dinosaur model, no figures",
+   "tell": "One dinosaur alone, or several small ones, from about 30 to 900 parts, no minifigures; a small give-away, Creator or Brand Store model.",
+   "differs": "Smallest and most common kind. Bright, chunky, a single animal with a clear pose."
+  },
+  {
+   "id": "k2",
+   "kind": "Baby dinosaur character",
+   "tell": "Named baby or little dinosaur, about 300 to 400 parts, with a prop such as food, no figures.",
+   "differs": "Cute, not realistic: huge head and eye, short legs, a friendly open mouth."
+  },
+  {
+   "id": "k3",
+   "kind": "Big dinosaur with minifigures",
+   "tell": "Over 500 parts, a dinosaur beside several minifigures and mostly a vehicle, in a film or story theme.",
+   "differs": "Sized against figures, so very large; either a realistic roar pose or an invented robot or monster."
+  },
+  {
+   "id": "k4",
+   "kind": "Fossil skeleton display",
+   "tell": "Fossil or skeleton in the name, on a stand or base with a name plaque, above 500 parts.",
+   "differs": "Only bones, in tan or white, no colour and no skin; display model, not a toy."
+  },
+  {
+   "id": "k5",
+   "kind": "Lifelike display dinosaur",
+   "tell": "A lifelike or film-true display dinosaur, from about 1,000 parts.",
+   "differs": "Earth colours in patches, head about a fifth to a quarter of body length, jointed legs with separate toes, back textured with studs and small plates, tail as long as the body."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On a toy dinosaur the head is the largest and most detailed part, with eye, and horns or teeth; on a lifelike display one it is about a fifth to a quarter of the body length."
+  },
+  {
+   "id": "c2",
+   "cue": "One signature feature tells the species: horns and frill, tiny arms, tail club or wings."
+  },
+  {
+   "id": "c3",
+   "cue": "A long tail, built thick at the body and tapering, balances the body; small cute models have a short one."
+  },
+  {
+   "id": "c4",
+   "cue": "Meat-eaters show white or pale teeth and claws, usually with an open mouth."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Head is small against the body in most real dinosaurs.",
+   "lego": "Head is a large chunky block, clearly bigger than the real proportion, in most models under 500 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Legs have joints and three or four separate toes.",
+   "lego": "Legs are thick blocks or slopes ending in flat feet, toes dropped or only stubs.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Skin has scales, wrinkles or feathers.",
+   "lego": "Body is smooth, with plain slopes and plates; skin texture is left out; a large display one may build it from studs and small plates.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "True colours are unknown; usually imagined as earthy browns and greens.",
+   "lego": "On toy dinosaurs, two to four bright colours such as red, lime, blue, teal or orange, chosen for effect; a lifelike display one uses earth colours in patches.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Large meat-eaters held the body level, head forward, mouth mostly shut.",
+   "lego": "Meat-eaters stand upright or lunge, mouth open or head raised, tail lifted.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "dropped",
+   "reality": "A living dinosaur has flesh, skin and colour.",
+   "lego": "Only bones, in tan or white, on a stand or base with a name plaque.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "aspect": "scale",
+   "reality": "A T. rex is several times as long as a person.",
+   "lego": "The dinosaur stands about four to six minifigures tall and is taller than the cars.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Almost always the whole animal, alone on its own legs; one small model sits on a base. Big dinosaur sets add figures, a vehicle or a building. Fossil models stand on a base with a name plaque; one shows only a skull.",
+ "surface_colour": "Studs show on the back and tail in small models; slopes and curves hide them in larger toy ones. Toy dinosaurs have two to four main colours, bright and not true to life; a lifelike display one has earth colours and a studded back. Eyes, teeth and mouth are small white or printed parts. Fossil models are tan or white only.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "One chunky dinosaur of 29 to 43 parts: head, body, two or four thick legs and a short tail.",
+   "proportions": "Head large, body short and thick, tail short; arms stubs or missing. A stegosaurus has a small head and a longer spiked tail.",
+   "appears": "Eye, teeth or horns on the head; sometimes a base plate.",
+   "absent": "Skin, toes, claws and true colours; arms are mostly stubs.",
+   "direction": "Build one chunky animal: large head with eye and teeth or horns, thick legs, short tail, two or three bright colours. On a stegosaurus back plates and tail spikes carry the model.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "One dinosaur of 51 to 102 parts with a clear pose, still bright and plain.",
+   "proportions": "Head large; neck and tail longer than under 50; legs thinner, bent in the upright ones.",
+   "appears": "Open lower jaw with white teeth, arms with claws, a raised tail, bent legs.",
+   "absent": "Toes, skin detail, inner body and fine claws.",
+   "direction": "Give a meat-eater an open jaw, white teeth and a raised tail; give a plant-eater its horns or frill. Keep legs chunky.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A red dinosaur; the set offers eight, one built at a time."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A black and grey monster dinosaur with gears; a T. rex on a stand in red, green or yellow."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "One baby dinosaur character of 317 to 373 parts, with a huge round eye and a prop such as a carrot beside it.",
+   "proportions": "Head nearly as big as the trunk; legs short and thick; the pteranodon has wide wings.",
+   "appears": "Large round eye, pink tongue, jointed limbs, armour plates, a small prop.",
+   "absent": "Skin texture, fine claws, adult proportions and figures.",
+   "direction": "Build a baby: oversize head, large round eye, short thick legs, a friendly open mouth, and one small prop beside it.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A black and white Venom-style dinosaur with truck and four figures; a red robot T. rex with six figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A brown T. rex lunging at two jungle cars on a display base, with five figures."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A white skeleton on a stand; a tan T. rex skull on a rock with a plaque."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A tan Triceratops skeleton on a rocky base with a plaque and one figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A tan T. rex skeleton on a stand, with a plaque and two figures."
+  }
+ ],
+ "direction": [
+  "Put the most care into the head (large on a toy dinosaur), with an eye, and teeth for meat-eaters or horns and frill for plant-eaters.",
+  "Mark the species with one clear feature, such as horns and frill, tiny arms, a tail club or wings.",
+  "On a toy dinosaur, build thick block legs with flat feet and a long tapering tail and leave out skin texture; a lifelike display one has jointed legs with toes and a textured back.",
+  "Pose a toy or playset meat-eater upright or lunging, with mouth open or head raised, and the tail lifted; a lifelike one carries the body level, head forward and tail out behind.",
+  "On a toy dinosaur, use two to four bright colours chosen for effect, not true colours; a lifelike display one uses earth colours in patches.",
+  "For a fossil display, build bones only, in tan or white, on a stand with a name plaque.",
+  "Beside minifigures, make the dinosaur four to six figures tall, taller than any vehicles."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build fine skin texture such as scales, wrinkles or feathers in a plain or baby model.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build bare bones for a toy or character dinosaur.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not keep the real small head on a model under 500 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x4",
+   "text": "Do not leave a meat-eater's mouth closed and toothless.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Eyes are large and round, a printed or single round part, on small creature models.",
+  "Small animals stand on their own legs; only the smallest models use a base plate.",
+  "A set of about 450 parts can hold several cute dinosaurs with printed round eyes and smiles, in baby style.",
+  "A large T. rex can use exposed sideways studs and patched colours as skin texture, with jointed legs and toes.",
+  "A large display T. rex can have an information plaque with figures beside it."
+ ]
+}

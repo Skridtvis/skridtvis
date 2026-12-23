@@ -1,0 +1,187 @@
+{
+ "ref": "10.20.30",
+ "name": "Rovers and space ground vehicles",
+ "covers": "Mars and moon rovers: small real-world replicas (Perseverance, Curiosity), made-up crewed rovers for minifigures, a crewed Apollo moon rover, and Technic rovers with cranes or tracks.",
+ "stance": "The LEGO rover is a chunky vehicle on oversized wheels and, except for the crewed moon rover, has one working arm or crane. Real Mars rovers are uncrewed and full of small instruments; LEGO keeps their wheels, arm and mast and drops most instruments. The Apollo moon rover carried a crew and had no arm.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset rover for minifigures",
+   "tell": "Order mentions minifigures, a cab or canopy, a crew, or an alien or science scene. About 20 to 800 parts.",
+   "differs": "Has a cab for a figure, bright fantasy colours and mostly a scene. Studs mostly show. Not a copy of any real rover."
+  },
+  {
+   "id": "k2",
+   "kind": "Technic rover, real or made-up",
+   "tell": "Order says Technic, moving parts, Perseverance, an Apollo moon rover or a crane rover. 60 to 1,900 parts.",
+   "differs": "Open frame of beams, studs mostly hidden, no figures. Real copies add logos; made-up ones add cranes or tracks."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model of a real rover",
+   "tell": "Order names Curiosity or a real rover as a display model, studs in view, around 300 parts.",
+   "differs": "White brick-built box body with a mast and arm, true to the real rover."
+  },
+  {
+   "id": "k4",
+   "kind": "Moon rover with crew",
+   "tell": "Order says Apollo, moon buggy or lunar roving vehicle.",
+   "differs": "A low flat open frame on four wheels under fenders, two bare seats side by side, a dish on a pole in front, no cab and no arm."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Big chunky wheels, clearly visible at the sides, six on most real copies, four on the crewed moon rover."
+  },
+  {
+   "id": "c2",
+   "cue": "Except on the crewed moon rover, one arm, crane or tool at the front or back, usually raised or reaching."
+  },
+  {
+   "id": "c3",
+   "cue": "A canopy, bubble or open seat for a minifigure.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Mostly a white body with orange or dark grey accents."
+  },
+  {
+   "id": "c5",
+   "cue": "Open frame of beams and joints, the chassis in view.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Rover wheels are small beside a long body.",
+   "lego": "Wheels are large, wide and round, often as tall as half the body. A true Technic copy keeps the real wheel size."
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "Mars rovers are uncrewed and have no seat; only the Apollo moon rover carried a crew.",
+   "lego": "Playset rovers add a cab, canopy or open seat so a minifigure can sit in.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Real rovers carry dozens of cameras and instruments.",
+   "lego": "On small ones only a mast head, one arm with a tool and a few dots are kept; a large Technic copy keeps antennas, camera, console, tool rack and seats.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "Arms are often folded against the body while driving.",
+   "lego": "The arm or crane, on rovers that have one, is shown out or raised, ready to work."
+  }
+ ],
+ "frame": "Whole vehicle, never cut open. Technic and display models stand alone. Playsets, but for the smallest, stand in a small scene with figures, a sample, a solar panel, an alien or crystals beside it.",
+ "surface_colour": "Playsets show studs and use three to six colours, white with orange, red or yellow accents. Technic rovers hide studs, mostly white and grey with black and one accent colour. Print and stickers carry logos and panels.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A tiny open rover with a single minifigure seated, four big wheels and lights at the front."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A four, six or eight wheel rover with canopy, arm or crane, and scene items for two or three figures.",
+   "proportions": "Body about as long as it is wide with huge wheels, or longer with more and smaller wheels.",
+   "scale": "Cab seats one minifigure.",
+   "appears": "Canopy with printed or clear glass, an arm, side lights, extra scene builds.",
+   "absent": "Most instruments; some have an antenna mast, solar panels and wheel legs.",
+   "direction": "Build a canopy, huge wheels (or many smaller ones on legs) and a working arm. Add one or two small scene items.",
+   "usual": "2 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One with a domed cab and four huge wheels; one with six wheels and a long crane."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A Perseverance copy with six wheels, mast and drill arm; a made-up buggy with a grabber."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large Technic rover: real Perseverance or Apollo copy or made-up crane or tracked rover, open frame, many moving parts.",
+   "proportions": "Body boxy and long; wheels large; crane or arm as long as the body. A crewed moon rover: long flat chassis, wheels under fenders, no arm.",
+   "scale": "Larger than a minifigure; no figure.",
+   "appears": "Mast head, drill arm, logos, tanks, a crane, small side builds. A crewed moon rover: antennas, flags, camera, console, seats, batteries.",
+   "absent": "Cable runs, cab for figures; a crewed moon rover is rich in instruments.",
+   "direction": "Show the open frame, wheels on legs, a mast and one big arm. Add logos for real rovers. A crewed moon rover has wheels under fenders and no arm.",
+   "usual": "no figure, side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A model of Curiosity: white boxy body, six wheels, mast camera and arm with a tool."
+  }
+ ],
+ "direction": [
+  "Make the wheels big, round and clearly visible at the sides.",
+  "Give the rover, other than a crewed moon rover, one arm, crane or tool, raised or reaching out.",
+  "For a playset, add a canopy or seat for a minifigure.",
+  "On a copy of a real rover, colour the body white with orange or dark grey accents. A playset rover may take its theme's bright colours.",
+  "For a Technic or display model, leave the frame open and keep a mast and arm only (a crewed moon rover keeps its seats and dish and has no arm).",
+  "For a moon rover with crew, build, as on the real one, a low flat open frame on four wheels under fenders, two bare seats side by side and a dish on a pole in front; no cab and no arm."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not hide the wheels inside the body, or under fenders (a crewed moon rover has fenders over them)."
+  },
+  {
+   "id": "x2",
+   "text": "Do not fold the arm away on a rover that has one."
+  },
+  {
+   "id": "x3",
+   "text": "On a Mars rover, do not try to copy every real instrument.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "On a crewed moon rover (Apollo) the seats are true to the real thing.",
+  "Real-copy Technic rover keeps fenders, dish antennas, camera, console and tool rack: detail-rich, not stripped.",
+  "Playset rovers can run eight wheels on visible legs, with solar panels and an antenna mast.",
+  "Smallest playsets stand alone with figures only, no scene build.",
+  "Accent colours vary by theme: red, yellow with dark blue, orange; not one rule."
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "ref": "100.40",
+ "name": "Educational and classroom kits",
+ "covers": "Education kits from LEGO Education and FIRST LEGO League: Discover sets for ages 4 to 6, themed Explore sets, robot challenge fields, science and robotics kits, town sets, and a few small promotional models.",
+ "stance": "An education kit is not a copy of a real object. It is a teaching tool: a small built example that shows one idea, with loose parts to build more. Models are chunky and simple, bold in colour, and made to be handled, moved or pushed by a child or a robot.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Discover set for ages 4 to 6",
+   "tell": "Ordered for ages 4 to 6, 30 to 80 parts, large Duplo-style blocks, with large figures and cards.",
+   "differs": "Biggest blocks, fewest parts, one scene or a few small builds with figures and one thing a child can move."
+  },
+  {
+   "id": "k2",
+   "kind": "Explore or Inspire themed scenes",
+   "tell": "Mostly ordered for ages 7 and up (some from 5), 500 to 1,000 parts, regular bricks, a theme such as jungle, sea, park or space.",
+   "differs": "Several small separate builds of one theme, with minifigures, in regular bricks."
+  },
+  {
+   "id": "k3",
+   "kind": "Robot challenge field with missions",
+   "tell": "Called a challenge kit or set, 800 to 2,000 parts, a printed mat and black frame, models a small robot can move.",
+   "differs": "Many separate small models on a printed mat, each with a handle, hook or flap for a robot."
+  },
+  {
+   "id": "k4",
+   "kind": "Science or robotics teaching kit",
+   "tell": "Named for a subject such as science, motion, code or WeDo, 40 to 400 parts, with a tray of loose parts.",
+   "differs": "One working example, often open frame with wheels, a hub or a sensor, not a finished body."
+  },
+  {
+   "id": "k5",
+   "kind": "Town, landmark or display model",
+   "tell": "A town, airport, landmark or promo set, or a display model for adults, mostly on grey base plates.",
+   "differs": "Real buildings and objects shrunk to small, plain, blocky builds, with figures beside them."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One clear idea per model (rocket, truck, tree, robot, landmark), readable by its silhouette.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Figures stand beside the model: large figures in Discover sets, minifigures in Explore sets.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Each mission model is a separate small machine placed on a printed mat inside a black frame.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A working example shows a function: wheels, hub, sensor or colour-coded atoms, beside many loose parts.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Mostly two or three bold colours per model in large blocks, with one bright accent (orange flame, yellow truck).",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A rocket, truck or slide is large and full of fine detail.",
+   "lego": "Made from a few huge blocks, fat and rounded, small enough to hold.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Vehicles, stages and parks have interiors, windows, signs and texture.",
+   "lego": "Mostly interiors, small signs and surface texture are left out; the shape and colour carry the idea.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "Cranes, ships and trees are not made to be pushed or lifted.",
+   "lego": "Each model gets a handle, lever, hook or flap that a robot can reach, and is shrunk to hand size.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Photosynthesis, motion or code is not a visible object.",
+   "lego": "The idea becomes a physical thing: a wheeled frame, a small robot or atoms as coloured blocks.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "shrunk",
+   "reality": "A jungle, sea or theme park is a wide place with many things.",
+   "lego": "One tree, submarine or ride, or a few typical objects, stand for the whole place, with a few small accents.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "shrunk",
+   "reality": "Buildings, planes and landmarks are huge and detailed.",
+   "lego": "Each becomes a small plain blocky build on a grey base, with figures beside it. (mostly)",
+   "scope": {
+    "kinds": [
+     "k5"
+    ]
+   }
+  }
+ ],
+ "frame": "A pile of loose parts and one to six built examples. Models stand alone or on a small plate; challenge kits sit on a printed mat in a black frame. Young sets add figures and cards.",
+ "surface_colour": "Studs are mostly in view on top of models. Models mostly use two to four bold colours chosen by function (red tools, blue water) more than by the real thing; a jungle keeps natural greens and browns. Print is small: faces, stars, a few tiles. Mats carry the scene art.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A 32 part set with large figures, a rainbow block wall, a seesaw and a small burrow scene."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small built scene for ages 4 to 6: a rocket, a truck and gate, a playground or a stage, with 2 to 4 figures.",
+   "proportions": "Real rocket, truck or slide is large and detailed; the model is a few chunky blocks, fatter and shorter than the real one.",
+   "scale": "Sized for the large figures of the set.",
+   "appears": "One play feature: a slide, a tipper bed, a flame or a stage; a rainbow block for counting.",
+   "absent": "Small signs and fine detail of the vehicle or place; interiors, unless the room is the idea.",
+   "direction": "Build one chunky model of one idea, or a few, in two or three bold colours, add a figure and one part a child can move.",
+   "usual": "4 figures, mostly side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "Several small separate builds of one theme (park ride and turbine, submarine, jungle tree, rocket on a pad) in regular bricks, with minifigures.",
+   "proportions": "One tree, ride or submarine stands for the whole place; a rocket, turbine or tree tower is the tallest build.",
+   "scale": "Mostly for minifigures.",
+   "appears": "Small moving or turning parts, plants, animals and sea life as accents.",
+   "absent": "The wider landscape, crowds and fine detail of vehicles.",
+   "direction": "Choose three or four typical objects of the place, build each as a small separate model in bold colours, and add a minifigure.",
+   "usual": "2 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A challenge mat in a black frame with several small mission models on it."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A printed mat in a black frame with 8 to 12 separate mission models, each made for a robot to push, lift or carry.",
+   "proportions": "Real cranes, ships and trees become models a hand span tall or less; a few towers and cranes stand above the rest.",
+   "scale": "Not for minifigures; the mat is sized for a small robot.",
+   "appears": "Levers, hooks, hinged flaps and sliding parts; models tied to the theme art on the mat.",
+   "absent": "Realistic bodywork, interiors and figures.",
+   "direction": "Build each mission as a chunky open model with one handle, lever or flap a robot can reach, in the theme colours.",
+   "usual": "no figure, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A molecule of red, white and black blocks; a wheeled machine; with loose parts beside."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "what_it_is": "A teaching kit around one working example: an open car, a wheeled robot with sensor, or small programmable animals, with a tray of loose parts.",
+   "proportions": "Real machine becomes a chassis of beams and wheels; the small animals are one rounded block with eyes.",
+   "scale": "Mostly no figures; at most a minifigure in the car.",
+   "appears": "Wheels, axles, a hub or sensor; the working part is the point.",
+   "absent": "Bodywork, seats, windows and realistic shape.",
+   "direction": "Build an open working frame that shows how it moves, make the moving part clear, and leave the body off.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k5",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "An apple, a book and a pencil, each a few parts in plain colours with no base."
+  },
+  {
+   "kind": "k5",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Three Singapore landmarks, each a small build on a grey base."
+  },
+  {
+   "kind": "k5",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "An adult display model on a book base with a tree, a ladder, an atom, a shuttle and figures."
+  },
+  {
+   "kind": "k5",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A town of many small buildings on grey plates; an airport and space set with planes, a rocket and figures."
+  }
+ ],
+ "direction": [
+  "Build one clear idea per model: one object, readable by its silhouette, in two or three colours, mostly bold.",
+  "For ages 4 to 6, make the model big and chunky, add a figure and one part a child can move.",
+  "For a challenge field, build many separate small models, each with a handle, hook or flap a robot can use.",
+  "For a teaching kit, show the working idea: an open frame with wheels or a hub, not a finished body.",
+  "For a themed explore set, let one tree, ride or submarine, or a few typical objects, stand for the whole place.",
+  "For a town or landmark, shrink each building to a plain blocky shape on a grey base.",
+  "Leave out interiors, small signs and surface texture in children's sets, unless the room is the idea (a kitchen)."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build one large, fully detailed realistic model of the topic.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave a Discover scene without a figure.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not make mission models fragile or delicate; a robot must be able to push them.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Teach one idea; the built model serves the idea more than it copies a real object.",
+  "A set for ages 5 and up can be a themed jungle scene of about 700 parts with a printed mat book.",
+  "A set for the youngest can hold counting bricks in rainbow colours and flexible connector strings beside the builds.",
+  "Jungle builds use natural colours (greens, tans, browns) with one orange fruit accent, not functional bold colours.",
+  "Small animals (turtle, monkeys) can be built from regular bricks with printed eyes."
+ ]
+}

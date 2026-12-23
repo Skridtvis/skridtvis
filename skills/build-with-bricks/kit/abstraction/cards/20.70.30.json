@@ -1,0 +1,208 @@
+{
+ "ref": "20.70.30",
+ "name": "Fire stations",
+ "covers": "Fire station buildings: modern City playset stations with tower and truck bays, one toddler-style arch station, and two period-style brick stations, one in a winter scene. Also micro stations without figures.",
+ "stance": "The City LEGO fire station is a play building for figures: one tall tower and one or two truck bays stand for a whole real station, open at the back so hands reach in, with trucks and rescue extras beside it. An old town station is a closed brick front with a bell tower.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Modern City playset fire station",
+   "tell": "Order says City, fire station, minifigures, trucks, 150 to 999 parts. A micro one has no figures.",
+   "differs": "Red and white building with tower and big garage doors, open at the back, with trucks and extras."
+  },
+  {
+   "id": "k2",
+   "kind": "Period-style brick fire station",
+   "tell": "Order asks for an old town fire station, display or winter village, over 1,000 parts. A small station without figures takes the same closed front in microscale, on a small base.",
+   "differs": "Closed brick facade with bell tower and ornament, a vintage truck, no big modern bays."
+  },
+  {
+   "id": "k3",
+   "kind": "Toddler arch fire station",
+   "tell": "Order asks for a first fire station, about 90 parts, with big simple shapes.",
+   "differs": "Only an arch gate with a truck; no building."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Mostly a tall narrow tower beside lower garage bays, with glass floors.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Red and white walls with clear glass or blue windows.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Large garage door openings with a fire vehicle in or in front.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "An emblem on the wall, and often a radio mast, dish or flag on the roof.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "At least one red fire vehicle shown with the station."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "merged",
+   "reality": "Real stations have several bays, a drill yard, offices and dormitories.",
+   "lego": "One to three bays and one tower stand for the whole station.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real stations hold dormitories, kitchen, locker rooms and a gym on many floors.",
+   "lego": "Rooms are left empty or hold one or two furnishings, visible through glass.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real station has its engines and staff, not helicopters, drones and bikes.",
+   "lego": "At a playset, extra vehicles, flames, dogs and rescue tools sit around the station for play.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "scale",
+   "reality": "Real floors are low and doors fit engines.",
+   "lego": "In a playset, floors and doors are sized for minifigures and small trucks, so the building is small for a real one.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "A real station is a closed building.",
+   "lego": "The back or one side is left open for hands, in most sets.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "A whole building on a base plate in most, open at the back, with trucks, figures and fire scenes as side builds. The period-style kind shows its facade only, in a scene. Micro stations are whole closed blocks on a small base.",
+ "surface_colour": "Studs in view on roofs, floors and base plates; walls are mostly smooth red and white. Three to five colours: red, white, grey, with blue glass. Print on the emblem, numbers and fire badge.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A small modern station: one bay with a tower, or a low single storey with a big door.",
+   "proportions": "Tower about twice the bay height where there is one; building about as wide as one truck is long.",
+   "scale": "One truck fits the bay; floors fit one minifigure.",
+   "appears": "Emblem, antenna, glass front, sometimes a slide or pole.",
+   "absent": "Second bay, helipad, offices, yard.",
+   "direction": "Build one bay and a small tower or glass front, a mast and an emblem, with one vehicle.",
+   "usual": "3 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A headquarters of two bays and a glass tower, with several vehicles.",
+   "proportions": "Tower is two to three times the bay height, much narrower than the bays together.",
+   "scale": "Bays hold a truck; floors fit one minifigure upright.",
+   "appears": "Numbered bays, fire pole, helipad or helicopter, dish, extra vehicles.",
+   "absent": "Real size of site, interior rooms, most of the yard.",
+   "direction": "Build a glass tower beside two garage bays, add a pole or helipad, and leave the back open.",
+   "usual": "6 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A modular brick station; a winter village one; both period style."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "An arch gate and a truck; no building."
+  }
+ ],
+ "direction": [
+  "On a City station, build a tower beside one or two large garage bays and put a fire vehicle at the door.",
+  "On a City station, make walls red and white with clear or blue glass windows.",
+  "On a City station, put a mast, dish or flag on the roof and an emblem on the front.",
+  "On a City station, leave the back open and the rooms nearly empty, with one or two furnishings.",
+  "On a City station, size doors and floors for minifigures and give the station extra vehicles and play items.",
+  "On a City station, cut the station down to one tower and one to three bays.",
+  "For an old town (period) station, build a closed front of dark red brick with grey or tan stone trim, one arched red door at the centre, a small bell tower on the roof and one open vintage truck in front."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a full realistic layout with many bays, offices, dormitories and a yard.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not close the back and fill it with rooms.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not use muted brick or concrete colours instead of red and white.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A microscale station (about 60 to 175 parts, no figures) works in modern and period style.",
+  "A small station uses one round arch as the single truck bay.",
+  "A period micro station mixes red brick with grey stone trim and a dark pyramid roof on the tower.",
+  "Street details such as a hydrant, lamps and a hose rack stand in for the yard.",
+  "A large playset can add an open side shelter as a third, doorless bay."
+ ]
+}

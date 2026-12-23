@@ -1,0 +1,176 @@
+{
+ "ref": "10.10.40.30",
+ "name": "Ambulances and rescue vehicles",
+ "covers": "Ambulances (city and Friends), a small air ambulance, rescue ATVs, a beach rescue ATV with boat, a wildlife ATV and a dog rescue bike with trailer. Also a dinosaur rescue truck and large Technic fire rescue vehicles.",
+ "stance": "The LEGO version is a short, tall, brightly coloured toy vehicle that reads as rescue through one big emblem and roof lights, with a stretcher beside an ambulance and open gear on other rescue vehicles. It is a playset for figures, with a small scene around it, not a scale replica.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "City minifigure rescue vehicle",
+   "tell": "Sold as a City set for minifigures: an ambulance on the road, off-road or in the air, white with red, teal or yellow, with star emblem and minifigures included. Beach, wildlife or animal rescue: k3.",
+   "differs": "Sized for minifigures to sit in or load; sharper lines, mostly a star emblem, harder working colours than the Friends sets."
+  },
+  {
+   "id": "k2",
+   "kind": "Friends rescue vehicle for animals or people",
+   "tell": "Sold as a Friends set with mini-dolls: vet ambulance, dog van, buggy or bike, pastel colours, paw or heart emblem, an animal in the box.",
+   "differs": "Rounder, softer nose, pastel colours and a play scene beside the vehicle, from a small vet table to a tree house or park."
+  },
+  {
+   "id": "k3",
+   "kind": "Other rescue vehicle",
+   "tell": "Beach, wildlife or animal rescue for minifigures, not an ambulance. A Friends set with mini-dolls stays k2.",
+   "differs": "An ATV, pickup or van in one strong service colour (yellow and red for beach), gear carried openly (boat, board, cage or drone) and the rescued animal beside it."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A big medical or rescue emblem (star, cross, paw, heart, bone) on the side, bonnet or trailer."
+  },
+  {
+   "id": "c2",
+   "cue": "Roof light bar or beacons on the cab roof, in blue, amber or red.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A large clear windscreen, often blue-tinted, that shows the cab inside; Technic vehicles have an open frame instead."
+  },
+  {
+   "id": "c4",
+   "cue": "On ambulances, a stretcher, trolley or medical case stands loose beside the vehicle."
+  },
+  {
+   "id": "c5",
+   "cue": "On ambulances, a white body with a strong coloured lower band or stripe in red, teal or blue."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real ambulance is a long, low van.",
+   "lego": "The model is shorter and taller, with a cab and box that are close to equal in height. Beach and airport rescue vehicles and Technic trucks keep long, near real proportions."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "The patient bay holds a bed, seats and equipment behind the cab.",
+   "lego": "The box is a closed block or a shell; the stretcher and gear are loose items beside it."
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A rescue vehicle comes alone.",
+   "lego": "Friends sets add a small scene around it: ramp, tree, animal, bike, bus stop or park; others have loose figures or animals."
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Emblems and roof lights are small on the real vehicle.",
+   "lego": "Emblem and roof lights are enlarged so they read at a glance. (mostly)"
+  },
+  {
+   "id": "d5",
+   "aspect": "proportions",
+   "reality": "A real van has a flat nose and plain squared body.",
+   "lego": "Friends vehicles have a rounded nose, a tall roof and a soft shape.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole vehicle, alone or with a trailer, never a cutaway. A Technic one stands alone; the others stand on the table with loose figures, a stretcher and a small scene; Friends sets add a larger base with a tree house, park or stop.",
+ "surface_colour": "Studs are mixed: top and roof studs show, sides are smooth. Four to seven main colours, brighter than real ambulances. City ambulances keep white with red, teal or yellow; Friends add pastels; other rescue vehicles take one strong service colour. Emblems are printed or stickered.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small City rescue vehicle with one or two minifigures and a loose prop.",
+   "proportions": "Shorter and taller than real; wheels and lights oversized.",
+   "scale": "Sized for one or two minifigures to sit in or stand beside.",
+   "appears": "Emblem, roof light, windscreen, stretcher, or a cage box on an animal rescue truck; a scene prop.",
+   "absent": "Patient bay interior, rear doors, real equipment.",
+   "direction": "Build a short, tall body with a big emblem, a clear windscreen and one loose stretcher (a cage for animal rescue).",
+   "usual": "2 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A larger City ambulance or off-road rescue truck with several minifigures.",
+   "proportions": "Taller and shorter than real; off-road ones have very large tyres and can be long, like the real pickup.",
+   "scale": "Several minifigures stand beside it; the cab seats one or two.",
+   "appears": "Side windows, sometimes a number plate and more roof lights, rescue board, medical case, a second prop such as a bike or ramp.",
+   "absent": "Most of the interior of the bay and the rear detail; an open bed carries real equipment.",
+   "direction": "Add side windows and, on a road ambulance, a plate and a second roof light; keep the body one coloured shell with a stripe.",
+   "usual": "3 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small pastel Friends vehicle (vet ambulance, buggy, bike trailer) with mini-doll and animal.",
+   "proportions": "Round nose and tall roof; trailer enlarged on the bike.",
+   "scale": "Sized for mini-dolls, not minifigures.",
+   "appears": "Emblem, a rounded cab, a stretcher or animal; a small vet table, garden or park scene.",
+   "absent": "Interior beyond a simple seat, real vehicle detail.",
+   "direction": "Make it round and pastel with one paw or heart emblem and put an animal and a small scene beside it.",
+   "usual": "2 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A Friends ambulance or van with a large play scene beside it.",
+   "proportions": "Round nose, tall box; vehicle is a small part of the whole set.",
+   "scale": "Sized for mini-dolls; the scene is larger than the vehicle.",
+   "appears": "Roof light, windscreen, paw or heart emblem, trolley, tree house or bus stop.",
+   "absent": "Interior of the bay, real equipment.",
+   "direction": "Build a rounded vehicle with emblem and roof light, then spend parts on the scene beside it.",
+   "usual": "2 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "An open beach rescue ATV with a boat on a trailer; a wildlife rescue ATV with a drone on top and monkeys beside it."
+  }
+ ],
+ "direction": [
+  "Put one big emblem on the side, bonnet or trailer before adding any other detail.",
+  "Build a short, tall body, not the long low real shape; on an ambulance keep cab and box about the same height.",
+  "Give the cab a large clear windscreen and, on road vehicles, a light bar on the roof.",
+  "For an ambulance, colour the body white with one strong lower band or stripe; use brighter colours than the real vehicle.",
+  "For an ambulance, leave the bay interior out and put a stretcher, trolley or medical case beside the vehicle. Another rescue vehicle carries its gear openly: boat, board, cage or drone.",
+  "Put a ramp, animal, tree or prop for the figures next to the vehicle; a built scene belongs to the Friends kind.",
+  "For a Friends model, round the nose and raise the roof; use pastels and an animal."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not use plain white or grey bodywork with no bright accent colour."
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a fitted-out patient bay; the box is a shell with the gear beside it."
+  },
+  {
+   "id": "x3",
+   "text": "Except on a Technic model, do not show the vehicle alone with no figure, prop or stretcher."
+  }
+ ],
+ "also": [
+  "A vehicle set carries one big identifying emblem or colour band, enlarged against the real thing.",
+  "Technic rescue vehicles are large studless fire and airport trucks, 500 to 2,499 parts, no figures, with working functions and opening frames.",
+  "Fire rescue and airport crash tenders: red bodies, FIRE DEPT or AIRPORT RESCUE lettering, shield emblem.",
+  "Large rescue vehicles show seats and open roll-cage cabs instead of a closed windscreen.",
+  "Animal rescue trucks carry a cage box; the rescued animal is the main prop.",
+  "Beach rescue truck carries its gear in an open rear bed, a coloured body with a red lower band."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "ref": "20.50.50",
+ "name": "Research stations and observatories",
+ "covers": "Small observatory vignettes with a telescope, truck-drawn mobile research bases (arctic, volcano), fixed bases for sea and moon, a space lab dome, and one large display observatory building.",
+ "stance": "LEGO makes a research station a play base built round one clear sign of science: a dome, a dish or a telescope. Real stations are plain and mostly grey. The model is packed with gear and finds and sized for minifigures; arctic, volcano and sea bases are bold in colour, moon and space bases white with small accents.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Tiny observatory vignette",
+   "tell": "Under 50 parts. A telescope on a small dome and a star board, for a girl figure or no figure.",
+   "differs": "Not a station at all: one instrument and a few props on a shelf, no walk-in room, no vehicles."
+  },
+  {
+   "id": "k2",
+   "kind": "Mobile research base on wheels",
+   "tell": "Asks for an arctic or volcano expedition, a truck, a trailer lab, or a mobile base. From about 150 to 830 parts.",
+   "differs": "The lab is a trailer pulled by a truck or crawler, with side vehicles and a find to dig."
+  },
+  {
+   "id": "k3",
+   "kind": "Fixed base for minifigures",
+   "tell": "Asks for an ocean, lunar or space lab base with a dome and rooms for figures. From about 150 to 800 parts.",
+   "differs": "The lab stays in one place, built from joined modules with a dome, on a base or open ground."
+  },
+  {
+   "id": "k4",
+   "kind": "Display model of an observatory building",
+   "tell": "A named real observatory or a big building with a dome, terrace and garden. Thousands of parts.",
+   "differs": "A full building with floors, a terrace and a landscaped hill, not a play base with vehicles."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A dome, white or clear, caps the lab or observatory.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A dish, antenna or telescope sits on top or beside the main module."
+  },
+  {
+   "id": "c3",
+   "cue": "A find or specimen from the setting stands beside the base: lava, mammoth, crystal, sea animal, stars."
+  },
+  {
+   "id": "c4",
+   "cue": "A row of small windows runs along the lab module.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Work gear, mostly grey, a crane arm, drill, saw or grabber, stands beside the base; at a small outpost a toolbox.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "merged",
+   "reality": "A research station is a cluster of separate huts, labs and sheds.",
+   "lego": "Lab, living space and control are joined into one trailer or one set of linked modules.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Instruments, drills and cranes are small against the buildings that hold them.",
+   "lego": "Telescope, drill, saw, crane, finds and dishes are big and chunky against the base.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A station is a place; its vehicles are kept elsewhere.",
+   "lego": "Extra vehicles or craft stand beside the base: buggy, drone, mini-sub, rover, rocket, snowmobile.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "Arctic and volcano stations are fixed camps of cabins and tents.",
+   "lego": "The lab is a cabin on a truck trailer, with wheels or skis, ready to move.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "A lab is walk-in for adults and far larger than a figure.",
+   "lego": "The base is sized so minifigures stand at its doors and reach its gear, a few figures per base.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "proportions",
+   "reality": "Research stations are mostly white or grey metal.",
+   "lego": "Arctic, volcano and sea bases take one bold colour on the whole base: orange, green or yellow. Moon and space bases stay white with one accent colour.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Always the whole object. Play bases stand alone or on a small base plate, with figures, vehicles and finds around them. The display building stands whole on a landscaped hill with figures at its foot.",
+ "surface_colour": "Studs show on roofs, decks and base plates, and are covered on walls and domes. Four to seven colours: one bold body colour for an arctic, volcano or sea base, white with one accent for a moon or space base, white with green trim for the display building. Prints and stickers carry numbers, logos and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A telescope on a small dome with a star board, on a short shelf, with or without a figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "An arctic outpost: an orange truck pulling a trailer lab on skis, plus a small buggy and three figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A truck and trailer base with crane, drill or saw, side vehicles, a find (lava, mammoth) and four to six figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "An ocean base: joined yellow modules with clear domes on a base plate, with sea animals, a mini-sub and figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A dome lab on joined modules, with figures, a vehicle and finds: a white lunar base, a white space lab."
+  },
+  {
+   "kind": "k4",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A large observatory building with a white dome, terrace, mast and garden hill, with seven figures."
+  }
+ ],
+ "direction": [
+  "Cap the lab with a dome, or put a dish, antenna or telescope on it, so the build reads as science.",
+  "Arctic, volcano or sea base: one bold colour on the whole base (orange, green, yellow). Moon or space base and a display observatory: white, with one accent colour. Add a row of small windows.",
+  "On a playset, make instruments, drills, cranes and dishes large against the base. A display observatory keeps them at true size.",
+  "Join lab, living space and control into one trailer or one linked set of modules, not separate huts.",
+  "Put a find from the setting and one or two extra vehicles or craft beside the base.",
+  "Size doors and decks so a few minifigures stand at the base and reach the gear."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not paint a mobile base in the muted white or grey of a real station.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build the base alone, with no vehicle, craft or find beside it.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A play set comes with figures and side vehicles that real buildings do not have.",
+  "Finds and animals from the theme stand beside the main build.",
+  "An ocean base can stand raised on legs over a rock and seabed plate, not flat on the ground.",
+  "A trailer lab can have a fully studded grey roof and a boarding ladder down to the snow.",
+  "Many loose small accessories (gems, tools, flasks, bottles) are scattered round the play bases.",
+  "A display observatory carries banners, a flag, a sign board and a flowering tree, not finds."
+ ]
+}

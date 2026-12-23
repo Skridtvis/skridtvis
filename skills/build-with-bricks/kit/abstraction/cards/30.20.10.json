@@ -1,0 +1,167 @@
+{
+ "ref": "30.20.10",
+ "name": "BrickHeadz",
+ "covers": "Licensed and own-world characters built as BrickHeadz figures: superheroes, Star Wars, Disney, cartoon animals, a monument, a bride, a footballer; single figures or sets of up to six.",
+ "stance": "A BrickHeadz is a toy caricature of a character: a square head about as big as the body, two round glossy eyes and little else on the face, a narrow short body and short legs. The character is carried by hair or headgear and by colour, not by realistic shape.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Single character figure",
+   "tell": "One named character, one model on one base; mostly 90 to 160 parts, up to about 300 with a scene bit.",
+   "differs": "One head-heavy figure carries the whole set, so every part goes into one character, often with a prop or a small scene bit."
+  },
+  {
+   "id": "k2",
+   "kind": "Pair or cast of figures",
+   "tell": "The title names two or more characters, or a film cast; each figure has its own base.",
+   "differs": "Several figures, each about as detailed as a single set. More parts buy more figures, not finer figures."
+  },
+  {
+   "id": "k3",
+   "kind": "Go Brick Me personal figure",
+   "tell": "The order asks for a figure of a real person, a fan or a footballer, or a blank figure to dress with chosen accessories.",
+   "differs": "The figure stands for a real person or is left blank, with a heap of accessories or a themed scene around it."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A square head built from stacked layers, about as big as the whole body below it."
+  },
+  {
+   "id": "c2",
+   "cue": "Two round black glossy eyes with a white highlight on a flat face front."
+  },
+  {
+   "id": "c3",
+   "cue": "One signature silhouette on top: hair, hat, ears, horns, helmet or crown, in the character's colour."
+  },
+  {
+   "id": "c4",
+   "cue": "A torso in the costume colours with one or two markers: logo, belt, collar, jacket line, bandolier."
+  },
+  {
+   "id": "c5",
+   "cue": "The figure stands front facing on its own black stud base plate."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real head is about one seventh of body height.",
+   "lego": "The head cube is about as tall as the body and legs together, nearly half the height."
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "Torso, arms and legs are long and detailed, with hands and fingers.",
+   "lego": "The body is narrower than the head, the legs are short stumps, arms are small side bits with at most a clip hand."
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A face has nose, mouth, brows, cheeks and eyes of different size.",
+   "lego": "Eyes are large round discs; mouth and brows are mostly left out. A nose, snout or beak stays only where it defines the character."
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Hair, fur and cloth are strands, folds and textures.",
+   "lego": "Hair, fur and clothes become a few flat slabs and slopes in one colour each; curls appear only as rounded studs or tiles."
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Characters stand, lean and act in lively poses.",
+   "lego": "The figure stands straight, feet together, arms at the sides. Action comes only from a prop, cape or wings in a minority."
+  },
+  {
+   "id": "d6",
+   "aspect": "scale",
+   "reality": "Animals, robots and creatures are four-legged, round or very small or large.",
+   "lego": "Non-human characters get the same head-on-short-legs upright shape and mostly nearly the same height as the human ones; a four-legged animal may sit lower."
+  }
+ ],
+ "frame": "A whole figure seen from the front, no open back. Each figure has its own black base. Singles stand alone, some with one scene bit (flowers, goal, lamp post); sets line the figures up side by side.",
+ "surface_colour": "Studs show on top of the head, unless smooth hair covers it, and on the base plate; faces and bodies are mostly smooth tiles and slopes. About 3 to 6 colours per figure in the character's costume or fur colours, up to 8 in busy costumes. Print and stickers carry the chest emblem and some faces.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "One character figure: a big square head on a small body on a base, with the signature headgear and one chest marker.",
+   "proportions": "Head about as tall as body and legs together; the real head is a seventh of height. Body narrow, legs short.",
+   "scale": "Larger than a minifigure; the head top is about 4 by 4 studs.",
+   "appears": "Headgear shape, round eyes, chest marker; on over half also a prop, cape, wings or tail.",
+   "absent": "Mouth, brows, hands, fingers, fabric folds and hair strands are left out.",
+   "direction": "Build the square head first with the headgear and round eyes. Keep body and legs small. Add the chest marker and one prop.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A monument as a head-heavy figure at 153 parts; a bride at 306 parts."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "Two to four separate figures on separate bases, each at single-figure detail, often a hero and a foe, or an owner and a pet.",
+   "proportions": "Each keeps the head-heavy ratio. Real size gaps shrink; only the youngest or smallest, like nephew ducks and Minions, stand lower.",
+   "scale": "Larger than minifigures.",
+   "appears": "Pairing by contrast in colour and silhouette; a scene bit (lamp post, grass) in a few; a snake or vehicle partner.",
+   "absent": "Same as single figures: mostly the mouth, hands, texture. About 85 to 165 parts a figure, not finer detail.",
+   "direction": "Build each figure to single-figure detail on its own base. Make partners differ in colour and headgear silhouette.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "Four to six figures of one film or story lined up, each on its own base, at about 100 to 150 parts each.",
+   "proportions": "Same head-heavy ratio; heights differ little, so an Ewok, a droid and a human stand almost equal.",
+   "scale": "Larger than minifigures.",
+   "appears": "A whole cast; each keeps its signature hat, weapon or clock. Faces still two eyes.",
+   "absent": "No finer detail than the small sets: mouth, hands and texture are still left out.",
+   "direction": "Spend the parts on more figures, not finer ones. Give each one hat, hair or helmet shape and one prop to read at once.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A blank white figure with loose accessories; a footballer in a club kit with a goal frame."
+  }
+ ],
+ "direction": [
+  "Make the head a square block about as big as the body, and build it first.",
+  "Use two round glossy eyes on a flat face. Add a nose or beak only if it defines the character; skip mouth and brows.",
+  "Put the character in the head: hair, hat, ears or helmet shape, in its own colour.",
+  "Keep the body narrow and the legs short. Arms are small side bits, with no real hands.",
+  "Colour the torso like the costume and add one or two markers: logo, belt, collar.",
+  "Stand every figure straight and front facing on its own black stud base.",
+  "For a set of several characters, build each at single-figure detail and add figures, not detail."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a realistically proportioned body or a small head."
+  },
+  {
+   "id": "x2",
+   "text": "Do not model mouth, brows, hands or fingers; two eyes carry the face."
+  },
+  {
+   "id": "x3",
+   "text": "Do not build an action pose; keep arms down and the stance straight, and show motion with one prop."
+  }
+ ],
+ "also": [
+  "A character is recognised first by colour and one signature item, then by shape.",
+  "Faces of character toys are reduced to the fewest features that still read.",
+  "Non-human characters may change body plan: Eeyore sits with four legs, Donkey has a long snout and teeth.",
+  "A creature without a face (Demogorgon) gets no eyes at all; its open petal head carries it.",
+  "Cast figures hang small props on the body sides: walkie-talkie, binoculars, slingshot, bubble.",
+  "The face is often a skin-tone band framed by hair slabs on three sides, not a full face front.",
+  "Tails and ears are side add-ons in contrasting colour, like Eeyore's pink-bowed tail."
+ ]
+}

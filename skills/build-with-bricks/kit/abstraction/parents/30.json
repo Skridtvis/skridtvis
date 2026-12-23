@@ -1,0 +1,99 @@
+{
+ "ref": "30",
+ "name": "People and characters",
+ "children": [
+  "30.10",
+  "30.20"
+ ],
+ "covers": "People, creatures and named characters as figures: stock minifigures alone or in packs, brick-built mascots and display figures, BrickHeadz caricatures, jointed heroes, Mixels and BigFigs, and head-and-chest busts.",
+ "shared": [
+  {
+   "text": "A real person is known by the whole body; the model names who it is by the head alone: hair, hat, helmet, mask, ears or costume head.",
+   "children": [
+    "30.10",
+    "30.20"
+   ]
+  },
+  {
+   "text": "A real person is about seven heads tall; small figures and caricatures carry a far bigger head on a short body.",
+   "children": [
+    "30.10",
+    "30.20"
+   ]
+  },
+  {
+   "text": "The real or screen costume's many tones become a few solid colour blocks; cloth texture, folds and skin tones are printed flat or left out.",
+   "children": [
+    "30.10",
+    "30.20"
+   ]
+  },
+  {
+   "text": "One held prop, companion or vehicle says the job or story, larger against the figure than the real item would be.",
+   "children": [
+    "30.10",
+    "30.20"
+   ]
+  },
+  {
+   "text": "Real people turn and gesture; figures mostly stand upright facing the viewer, frozen in one pose.",
+   "children": [
+    "30.10",
+    "30.20"
+   ]
+  },
+  {
+   "text": "Fingers and fine anatomy of the real character are left out: hands are clips, C-shaped hands or simple built ones, and only a bust or a store associate figure loses more. A face drops to a simple print, two eyes or a blank block, except on a bust and an up-scaled minifigure.",
+   "children": [
+    "30.10",
+    "30.20"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Stock minifigure or built character",
+   "text": "30.10 mostly uses the standard minifigure body and changes print, headgear and props. 30.20 builds a character larger than a minifigure from bricks, as caricature, jointed figure or bust."
+  },
+  {
+   "axis": "What more parts buy",
+   "text": "In 30.10 more parts mean more figures, a vehicle or one big build that leads. In 30.20 they mean more figures, a bigger jointed figure, a prop or base, not finer detail."
+  },
+  {
+   "axis": "How much body is shown",
+   "text": "30.10 always shows the whole figure. 30.20 shows the whole figure except busts, which stop at the upper chest and make the face the most detailed part."
+  }
+ ],
+ "route": [
+  {
+   "if": "One or several stock minifigures: a job, costume, creature, team or battle pack",
+   "go": "30.10"
+  },
+  {
+   "if": "A small brick-built mascot or ornament, a whole display character that is not jointed, or a giant built villain beside minifigures",
+   "go": "30.10"
+  },
+  {
+   "if": "A square-headed caricature, a fan figure, Go Brick Me style",
+   "go": "30.20"
+  },
+  {
+   "if": "A jointed action figure, Mixel, Minecraft BigFig or head-and-shoulders display bust",
+   "go": "30.20"
+  }
+ ],
+ "kinds_common": "Single character: one figure takes every part, named by head, colours and one prop. Group or cast: several figures, each at single-figure detail, sometimes with a vehicle or build. Display model: a larger built figure or bust on a base or stand, made for adults.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One stock minifigure with one or two oversized props, or a short chunky built character with a big head, a few face shapes and one add-on, on a small base or wedge feet."
+  }
+ ],
+ "direction": [
+  "Name the character with the head first: hair, hat, helmet, mask, ears or costume head, then a simple face.",
+  "Give each body area one solid colour from the real or screen costume; print detail flat or leave it out.",
+  "Give the figure one prop, companion or vehicle that says its job or story, and let it be large on a minifigure, mascot or caricature.",
+  "Choose the body before building: stock minifigure, square caricature, jointed full figure, or bust.",
+  "Leave out fingers, fabric folds and fine texture; they do not name the character. A jointed hero and an up-scaled minifigure keep their hands, a lifelike bust its real face shape."
+ ]
+}

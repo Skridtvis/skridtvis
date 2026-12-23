@@ -1,0 +1,127 @@
+{
+ "ref": "10.60.20",
+ "name": "Wagons, carriages and rolling stock",
+ "covers": "Single railway cars on bogies: open freight wagon, caboose, passenger coach, named silver passenger cars, high speed train car, double-stack container car. All run on train track.",
+ "stance": "A railway car is a short, boxy body on two big chunky bogies. Its type is told by one clear shape: window row, cupola, open stakes or stacked boxes. Colour bands and a few printed labels carry the livery.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Generic car in LEGO's own colours",
+   "tell": "Wagon, caboose or coach with no real railroad named, sold alone for the train system, no figures; about 120 to 200 parts.",
+   "differs": "Invented colours and numbers. End platforms, rails or ladders are built in. Roof, if any, is stepped, with studs in view."
+  },
+  {
+   "id": "k2",
+   "kind": "Replica of a named real car",
+   "tell": "Order names a real railroad, train or builder (Santa Fe, TTX, high speed train).",
+   "differs": "Real livery and lettering in the real car's colours. Sides are smooth, studs mostly covered. Some are sold in pairs or with figures."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Two big bogies, mostly black, one near each end, with the body standing clear above them."
+  },
+  {
+   "id": "c2",
+   "cue": "One shape tells the type: window row, cupola, open bed with stakes, or stacked boxes."
+  },
+  {
+   "id": "c3",
+   "cue": "End platforms, hand rails or a ladder are built at the car ends.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A second colour runs along the side as a band, stripe or lower skirt."
+  },
+  {
+   "id": "c5",
+   "cue": "A printed number or railroad name on the side, in most models that show the side flat."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Real cars are many times longer than wide.",
+   "lego": "The models are short, roughly three to five times as long as wide, and the body mostly looks tall and boxy; a double-stack car is long and narrow."
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Real bogies and wheels are small under a long body.",
+   "lego": "Wheels and bogies are large and chunky against the body."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Real sides have panels, rivets, corrugation and many small fittings.",
+   "lego": "Sides are smooth, plain and flat; panel seams are shown as colour shades, one raised strip, or a few grille and ribbed parts."
+  },
+  {
+   "id": "d4",
+   "aspect": "shrunk",
+   "reality": "Real liveries have many colours and fine lettering.",
+   "lego": "Colours are cut to about three or four; a stripe and one label carry the livery."
+  }
+ ],
+ "frame": "Whole car, alone, seen from the side or three-quarter view. Rarely anything beside it. No base, no scene, no side builds.",
+ "surface_colour": "Studs show on the roof and open beds of generic cars, and are mostly covered on the silver and white replicas. Three to five colours. Livery is by colour blocks and bands; labels and stripes carry the rest.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "An open wagon with a chained log load, stakes and end guards."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A caboose or passenger coach, about 170 to 195 parts, no figure, with end platforms and a stepped roof.",
+   "proportions": "Short body, tall and boxy against a real car; bogies and wheels oversized.",
+   "scale": "Figure size, as all cars for LEGO track; door and windows are about a figure high. Most come without figures.",
+   "appears": "Cupola or a row of seven windows, end platforms, a stripe and a number plate.",
+   "absent": "Interior, brake gear, most lamps and door detail.",
+   "direction": "Build the one recognisable shape (cupola or window row), then add end rails and one stripe.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A named real car: grey Santa Fe cars, a double-stack car, a club car and a high speed car, 160 to 410 parts.",
+   "proportions": "Longer than the generic cars but still short against the real one; bogies stay chunky.",
+   "scale": "Figure size, as all cars for LEGO track; door and windows are about a figure high. Some come without figures.",
+   "appears": "Real lettering, real colours, door and window rows, smooth shaded sides.",
+   "absent": "Corrugated sides, small fittings, mostly interior and roof gear.",
+   "direction": "Copy the real car's colour blocks and lettering; keep sides smooth and add windows in one row (a double-stack car shows its containers instead).",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Build the body short and boxy on two oversized bogies, mostly black, one near each end. A double-stack car is long, two linked units with a bogie shared between them.",
+  "Make the car type read at once: window row, cupola, open stakes or stacked boxes.",
+  "Carry the livery with a second colour band along the side and one printed label.",
+  "For a generic car, build end platforms, rails or a ladder at both ends.",
+  "Keep sides smooth and flat; show panels by colour shadeor a grille part, not by small detail."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the real long, narrow proportion of a car; keep the body short and wide."
+  },
+  {
+   "id": "x2",
+   "text": "Do not use more than four main colours on the body."
+  }
+ ],
+ "also": [
+  "Rail vehicles run on track and share one bogie and wheel look.",
+  "Generic cars may carry hazard stripe tiles at the ends instead of a number.",
+  "An open wagon carries a load (logs held by chain) between upright stakes."
+ ]
+}

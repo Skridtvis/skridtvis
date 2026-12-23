@@ -1,0 +1,178 @@
+{
+ "ref": "10.40.40",
+ "name": "Vehicles > Machines and construction > Drills and mining machines",
+ "covers": "Drill vehicles, earth drillers, mining trucks and mining machines: a small city driller, a Technic mining dump truck (for a haul truck order use 10.40.10), a space mining mech, and fantasy drilling vehicles from Ninjago, Power Miners and space themes.",
+ "stance": "The LEGO version is a toy work vehicle sized for one minifigure, not a scaled machine. One oversized tool (drill bit, cutting wheel, blades) carries the idea; a mining dump truck reads by its tipper body instead. Big wheels replace tracks, and the pit or tunnel is left out.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Vehicle for minifigures",
+   "tell": "Sold as a playset with minifigures (City, Ninjago, Power Miners, space); the order asks for a vehicle a figure can sit in or stand by.",
+   "differs": "Cab or canopy for a figure, big wheels (a fantasy driller may walk on legs), and in fantasy themes extra spikes, crystals or creatures. Parts count grows by adding fantasy detail more than by adding realism."
+  },
+  {
+   "id": "k2",
+   "kind": "Model without figures",
+   "tell": "A Technic or Creator set with no minifigure: a set sold as a mining model with moving parts (a plain dump truck order: 10.40.10), or a mech that builds three ways.",
+   "differs": "Built for show and moving parts, not for figures. The truck is a close copy of a real mine truck, with no front tool; the mech is a robot with a mining tool."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One working tool is the biggest, most distinct part: drill bit, cutting wheels or saw blades at the front."
+  },
+  {
+   "id": "c2",
+   "cue": "Large chunky wheels carry the vehicle; the body sits high and short between them.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A cab or canopy, in front or at the rear behind the drill, is sized for one minifigure and clearly shows where the driver sits.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Fantasy themes add spikes, golden blades, crystals or a creature to a plain drilling machine.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "A drill rig's bit is a small part of a very large machine.",
+   "lego": "The bit, cutting wheel or blade set is very large, on some as long as the body, and sits at the very front.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "scale",
+   "reality": "Mining machines are many times taller than a person, and a dump truck wheel is taller than a house door.",
+   "lego": "The machine is sized for one minifigure: the wheel is about as tall as the figure's body or the cab roof.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Drill rigs and mining machines run on crawler tracks.",
+   "lego": "Four big wheels replace the tracks; a fantasy driller may walk on two legs.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Real machines have no spikes, glowing crystals or faces.",
+   "lego": "Fantasy-theme models add gold blades, spikes, crystals, a creature or an enemy figure to the machine.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "These machines work in a pit, a tunnel or on a rock face.",
+   "lego": "The model mostly stands alone on bare ground, at most with a few rocks, crystals or a sign."
+  }
+ ],
+ "frame": "Whole machine, seen from a front three-quarter side, mostly alone and on no base. Larger fantasy sets add figures, an enemy or crystals beside it; the small ones show the driver in the cab.",
+ "surface_colour": "Studs are mostly covered on the bodies, with some in view on flat tops and the truck bed. Real-looking models use yellow and black like construction machines; fantasy ones use two or three bright colours, often with gold or orange. Print and stickers add small marks only.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A driller with a seated figure, a big bit on a short arm and four big wheels."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A figure-sized mining truck or drilling vehicle with a cab or canopy, big wheels and one dominant tool (a tipper truck belongs to 10.40.10).",
+   "proportions": "Short and wide on large wheels; the tool is as long as the body or longer.",
+   "scale": "A figure stands beside it at wheel to cab height.",
+   "appears": "Cab or canopy, ladder or rocks, and in fantasy themes spikes, golden blades or crystals.",
+   "absent": "Tracks, hydraulic detail, a pit or tunnel; the tool is mostly a simple shape.",
+   "direction": "Build one cab for a figure, one oversized tool at the front and big wheels; add one loud fantasy trait only for a fantasy theme.",
+   "usual": "1 figure, mostly side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A larger fantasy drilling vehicle with several tools and extra figures, in space or Ninjago style."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Technic mining dump truck, close to a real one; a white space mining mech with a spiked wheel arm."
+  }
+ ],
+ "direction": [
+  "On a drill rig, tunnel driller, saw or cutter vehicle or mining mech, make one tool the largest part of the model and put it at the front: a big bit, cutting wheel or blade set. A mining dump truck has no front tool: build it from 10.40.10, with a tipping body over the cab, huge wheels and a ladder at the grille.",
+  "Size the machine for one minifigure: cab or canopy for a driver, wheels about as tall as the figure's body. A drilling mech stands several figures tall.",
+  "Use four big chunky wheels, not tracks; a walking driller has legs.",
+  "For a fantasy theme add one or two loud extras: gold blades, spikes, crystals or an enemy beside the machine.",
+  "Mostly leave out the pit and tunnel; stand the machine alone, with at most a few rocks or crystals."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build crawler tracks on a drilling or mining vehicle.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build the pit, tunnel or rock face around the machine; one rock face with ore beside it is enough."
+  }
+ ],
+ "also": [
+  "A model sold with minifigures is sized so a figure can sit in it or stand beside it.",
+  "The most distinctive working part of a machine is built larger than it is on the real one.",
+  "The drill cone sits in a large ring or collar housing, wider than the body.",
+  "Wheeled drillers are long, with the cab or driver at the rear behind the drill.",
+  "Headlight clusters on the roof are a repeated detail.",
+  "A drilling machine can be a walking mech with the drill on one arm (Chima).",
+  "A City set may add a second small vehicle and a lab table as side builds."
+ ]
+}

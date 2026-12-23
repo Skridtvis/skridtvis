@@ -1,0 +1,244 @@
+{
+ "ref": "60.10",
+ "name": "Weapons, siege engines, tools and props",
+ "covers": "Catapults, siege towers and cannons for minifigures, small catapults without figures, and display copies of famous film props: hammer, axe, lightsaber, gauntlet, shield, wands.",
+ "stance": "Two ideas. A siege engine is shrunk to one or three figures tall and made chunky, in fantasy colours or plain timber, so figures can use it. A hero prop is a single clear outline in its signature colours, shown on a stand.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Siege engine or launcher for minifigures",
+   "tell": "Order mentions figures, a catapult, tower or cannon, or a fantasy or film line; 20 to 500 parts.",
+   "differs": "Built so figures stand beside or on it; shrunk, figures included, with fantasy trim on fantasy and ninja engines."
+  },
+  {
+   "id": "k2",
+   "kind": "Small catapult or tower, no figure",
+   "tell": "A small free-standing catapult or tower, 25 to 110 parts, sold in a bag with no figure.",
+   "differs": "Same look as k1 but no crew, and the model alone carries the colour and trim."
+  },
+  {
+   "id": "k3",
+   "kind": "Display prop of a named hero object",
+   "tell": "Order names a famous prop: hammer, axe, gauntlet, lightsaber, shield or wand; any size, display not play.",
+   "differs": "One object, made for looking at, with its signature colours; bigger ones get a stand."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A figure stands on, beside or behind the engine, so it reads as a crewed weapon.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "One working part on a frame: a throwing arm, a gun barrel or a tower body.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "The outline of the named prop is clear from afar: head on handle, glove with stones, ringed shield.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Only the original's few signature colours and marks: banded handle, coloured stones, star, rings.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A stand or base with a name plaque carries the prop.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "pose",
+   "reality": "A hammer, glove or lightsaber is held, worn or swung.",
+   "lego": "The prop stands alone on a stand: glove upright on a bust, hilt lying, hammer tilted on a base.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A siege engine or turret is many times the height of its crew.",
+   "lego": "The engine is one to about three figures tall, so a few figures fit on it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "proportions",
+   "reality": "Wheels are small and plain against the frame.",
+   "lego": "Wheels are large, often spiked or coloured, and look big against the frame.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A siege engine is bare timber and metal.",
+   "lego": "Fantasy or ninja engines add trim: flames, spikes, tusks, horse or dragon heads, blades, crests; a historical engine keeps plain brown timber, ropes and one flag or shield.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "Handles are wrapped leather or carved wood with grain.",
+   "lego": "A straight round brown shaft with plain ring or band marks and no grain.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object, never cut open. Alone in k2 and k3; in k1 beside figures, and sometimes with a dragon or a second model. Large props stand on a base or bust stand; the wall shield is flat.",
+ "surface_colour": "Studs are mixed in k1 and k2, mostly covered in k3 except a mosaic shield. Two to six colours: k3 uses the original's two or three, k1 uses brown, grey and red with a bright trim (or blue and gold). Plaques and printed stones carry k3.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A small launcher, catapult or block cannon of 20 to 45 parts, set beside one or two figures.",
+   "proportions": "Real engines tower over crews; here each is about one figure tall or less.",
+   "scale": "About one figure tall.",
+   "appears": "One moving arm or barrel, one fantasy trim such as flame or blades.",
+   "absent": "Real frame, ropes and winch; some have no wheels.",
+   "direction": "Build one lever or barrel and put a figure beside it; a fantasy engine gets one bright trim.",
+   "usual": "2 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One siege tower of 131 parts with a king, a knight and two soldiers."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A catapult with figure and dragon; a Death Star cannon; 159 to 225 parts."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One double catapult of 505 parts with a dragon and two figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small catapult of about 25 parts, a lever arm on a base with wheels or flame trim."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One dark siege tower of 111 parts on wheels with a platform and black spikes."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "One small Stormbreaker axe of 27 parts with a stepped grey head and brown banded handle."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Three long wand shafts of 78 parts in all, brown and black with band marks."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A flat shield mosaic of 259 parts; a lightsaber hilt of 174 parts on a stand."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "Two upright gauntlets on bust stands and a tilted hammer on a base, 590 to 979 parts, all with plaques.",
+   "proportions": "The glove keeps four fingers and thumb, thickened; the hammer handle is taller than the head is wide.",
+   "scale": "A hammer head is far taller than its minifigure.",
+   "appears": "Coloured stones, plaque, stand, banded handle.",
+   "absent": "Engraving and the inner workings of the real props.",
+   "direction": "Build the whole prop upright on a stand with a plaque, keep its signature stones or bands, and leave out fine engraving.",
+   "usual": "no figure, sometimes side builds, studs mostly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "For a named hero prop, build one clear outline in the original's two or three signature colours and marks.",
+  "From about 150 parts, make the prop a display object: put it on a stand or base with a name plaque.",
+  "For a siege engine, build one working part on a frame: a throwing arm, a barrel or a tower body.",
+  "Make the engine one to three figures tall, and give figures a place to stand on or beside it.",
+  "Make the wheels large. For a fantasy or ninja order add flames, spikes, horns or heads. For a historical engine keep plain brown timber, big wheels, ropes and one flag or shield.",
+  "Make handles a straight round brown shaft with plain ring or band marks."
+ ],
+ "do_not": [
+  {
+   "id": "x2",
+   "text": "Do not build a large prop with no stand or base.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Above the largest size row (a shield of 3,128 parts) the prop still gets a black stand and name plaque.",
+  "A very large round shield can be a stud-up mosaic of wedge plates forming a dome, studs in view over the whole face.",
+  "A shield's star can be a raised relief, not flat.",
+  "A catapult set can add an enemy side build (a skeleton gate) and an enemy figure."
+ ]
+}

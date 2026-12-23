@@ -1,0 +1,300 @@
+{
+ "ref": "60.50",
+ "name": "Toys, games and arcade machines",
+ "covers": "Board games (chess, tic-tac-toe), arcade cabinets and pinball, game controllers, and a few toys (rocking horse, piñata, table football, maze game). Not fictional sports scenes or shops.",
+ "stance": "The LEGO version is not a copy of a working game but the front that reads at a glance: the board with two armies, the cabinet face with screen and stick, the pad with its buttons. Controls and men are big and bright; the hidden inside is mostly dropped. From about 1,000 parts a model can be a working machine, with parts of the inside built.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Board game sets (chess, tic-tac-toe)",
+   "tell": "The order asks for a game played on a board with men: chess, tic-tac-toe, draughts.",
+   "differs": "A flat grid with men of two sides; rank or side is told by figure, shape or colour."
+  },
+  {
+   "id": "k2",
+   "kind": "Arcade cabinets",
+   "tell": "The order asks for an arcade machine, game cabinet or arcade pod.",
+   "differs": "One standing machine seen from the front, with a screen and a control deck."
+  },
+  {
+   "id": "k3",
+   "kind": "Game controllers",
+   "tell": "The order asks for a controller, game pad or arcade stick.",
+   "differs": "Hand-held device built as a bulky slab with big buttons."
+  },
+  {
+   "id": "k4",
+   "kind": "Arcade venue playset",
+   "tell": "The order asks for an arcade hall, fairground games or a venue with figures around the machines.",
+   "differs": "A building or stall set for figures, with several games in it."
+  },
+  {
+   "id": "k5",
+   "kind": "Other toys and tabletop games",
+   "tell": "The order names a toy or tabletop game such as a rocking horse, maze game, piñata or table football.",
+   "differs": "A single toy object, not a board or machine."
+  },
+  {
+   "id": "k6",
+   "kind": "Pinball table",
+   "tell": "The order asks for a pinball table.",
+   "differs": "A low sloped box on legs, open playfield with two flippers, bumpers and ramps. A real table also has a raised picture board at the back and a plunger at the front right."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A flat grid, mostly framed, 8 by 8 for chess or 3 by 3 for tic-tac-toe, with men standing on it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "On arcade cabinets, a tall narrow cabinet profile with a sloped screen on top and a control deck sticking out in front.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "On arcade cabinets, a bright screen area and a control deck with a stick and round coloured buttons.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Direction control (cross or stick) on one side and round coloured buttons on the other, on a flat top.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Men are themed characters of the set's world (minifigures, animals, statues), not plain turned men. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Chess men are told apart by carved shape, with king and queen tallest.",
+   "lego": "Rank shows by figure type, hat, weapon or height; the king mostly stands tallest.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A cabinet is deep, with hidden electronics, coin slot, speakers and cables.",
+   "lego": "Only the profile, screen and control deck are built; the body is a plain box with print or stickers carrying the art. A large display machine adds a coin door and working parts.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real board is a plain flat sheet with squares.",
+   "lego": "Mostly a frame, case, shore or trim is built around the squares, so the game has a setting.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Sticks and buttons are small and fit a hand.",
+   "lego": "Sticks and buttons are made big and bright, round flat tiles or balls, so they read from afar.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Chess sides differ only by light and dark.",
+   "lego": "Sides are two factions of the theme (pirates against soldiers, blue against black) in different colours.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object, alone, mostly on a plain base. Board games and arcade venues are shown with figures or men set out; cabinets and controllers stand alone, sometimes with one minifigure beside them for scale.",
+ "surface_colour": "Studs are mostly covered on cabinets and controllers by smooth plates, and in view on the grid boards. Mostly two to five main colours; bright theme colours replace the real black or wood. Print carries screens, logos and side art.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A 3 by 3 tic-tac-toe game: a flat board with about nine men in two looks, mostly minifigures or small animals.",
+   "proportions": "Real game is lines on paper; the model is a thick board whose squares fit one man each, men taller than the board is thick.",
+   "scale": "The men are minifigures or small animals.",
+   "appears": "A frame, border or case around the squares, and a clearly different second colour.",
+   "absent": "Scoring, marks drawn on the board, and any setting around it.",
+   "direction": "Build a 3 by 3 grid with one man per square and make the two sides differ in colour.",
+   "usual": "9 figures, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A full 8 by 8 chess set: board and two armies, either figure men on a plain board or a tiny set in a case.",
+   "proportions": "Real men differ by height; here rank shows by figure type, weapon or hat, and the micro set keeps the king tallest.",
+   "scale": "Mostly figure-sized men on the board; micro scale is possible too.",
+   "appears": "All 16 men per side in two factions, with towers for rooks and horse heads for knights.",
+   "absent": "A landscape, walls or water around the board.",
+   "direction": "Build all 32 men as two themed armies, rank shown by shape and height, on a plain 8 by 8 board.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A full chess set with a decorated board: a shore with sea, a flame-lit frame, or a gold-trimmed wooden case.",
+   "proportions": "Squares match the man base; men stand tall on the board and rank runs from pawn to king by shape and height.",
+   "scale": "Men are minifigures, minifigure-sized statues or a taller carved style.",
+   "appears": "A themed border or setting, plus extra play parts such as checkers or cards.",
+   "absent": "Crowds, clocks and scoring around the board.",
+   "direction": "Keep the full 8 by 8 board and give it a themed border; keep each man type distinct and the two armies clearly different.",
+   "usual": "4 figures, sometimes side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A chess set with castle landscape and many minifigure armies; one with built men on a thick box-like board with a printed side."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A green arcade pod with a minifigure and loose weapons; a tower machine with a screen and joystick."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A hinged pod with a minifigure; three cabinets in a row."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "An upright red and black arcade cabinet beside a minifigure, with printed screen, two sticks, buttons, a coin door and a side picture."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A game cabinet on a base with the game's lettering above, a printed screen, a big stick and button, and loose barrels."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A black arcade stick with big round buttons; a blue pad with a direction cross and black grips."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A large black game pad with printed logo, direction cross, three round buttons, a cable stub and a stand."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A small fairground arcade with target stalls, a basketball hoop and a figure, in bright colours."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A roller disco and bowling arcade in an open-back building with a stage, figures and several game machines."
+  },
+  {
+   "kind": "k5",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small rocking horse: white body with an arched leg block on red rockers, black mane and tail on one."
+  },
+  {
+   "kind": "k5",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A tilting maze game with themed rooms and a ball; a rainbow-coloured pinata donkey."
+  },
+  {
+   "kind": "k5",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A table football game with figure players on rods, a stand with spectators and a ball drawer."
+  },
+  {
+   "kind": "k6",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small pinball table, a low open-top box with ramps and coloured bumpers, shown flat."
+  }
+ ],
+ "direction": [
+  "Build the face the player sees first: the board with its men, the cabinet front, or the pad's buttons. A large display model is built whole, with working play functions.",
+  "For a board game, make the grid the right count and make the two sides differ in colour or theme.",
+  "For chess, show rank by figure type, hat, weapon or height, mostly with the king tallest.",
+  "For an arcade cabinet (not a pinball table), build a sloped screen and a control deck with a stick and buttons; leave the inside out.",
+  "Make sticks and buttons larger than real and bright.",
+  "Mostly put a frame, case or themed setting around a board."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not leave a board without a clear edge; a thin plain rim is the least.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a deep realistic cabinet inside or back in a small or middle model; from about 1,000 parts a working inside can be the point.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Screens, logos and artwork are carried by printed or sticker parts, not built from bricks.",
+  "Small models use few bright colours instead of the real colours.",
+  "From 1,000 parts a display model can turn the game into a working mechanism: crank-moved ghosts, flippers and plunger, knob-tilted maze.",
+  "A big display cabinet may come with a minifigure-scale mini copy of itself and a figure beside it.",
+  "Characters and lettering are built in three dimensions on top or in the backbox (ghosts, SPACE letters).",
+  "Play accessories are built in: ball storage drawer, spare balls, start buttons."
+ ]
+}

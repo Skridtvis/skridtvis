@@ -1,0 +1,222 @@
+{
+ "ref": "10.40.30",
+ "name": "Cranes and lifting platforms",
+ "covers": "Mobile cranes, crawler cranes, a tower crane and truck-mounted lifts (cherry pickers) in Technic and City, from tiny to huge. Mostly shown with the boom raised; a very large one may travel with the boom lowered over the cab.",
+ "stance": "A LEGO crane keeps the long raised boom, the cable with hook or load (a lift has a basket instead) and the carrier type, and shows them on a chunky carrier. Most are Technic frames with open gears; few are figure playsets.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Technic mechanical crane or lift",
+   "tell": "Technic theme, beam built, with moving boom and gears; 40 to 4,000 parts; no figure supplied.",
+   "differs": "Open beam frame with visible gears and cables; built as working mechanics, not as a play scene."
+  },
+  {
+   "id": "k2",
+   "kind": "Minifigure-scale City crane",
+   "tell": "City theme with figures supplied; a solid box body and a load or site props.",
+   "differs": "Closed body of plain bricks, the boom often of Technic beams, sized so figures stand or sit beside or in it, set in a small site."
+  },
+  {
+   "id": "k3",
+   "kind": "Tiny solid brick crane",
+   "tell": "Small brick-built promo crane of about 60 parts, smaller than a figure.",
+   "differs": "A solid chunky toy crane with printed-size cab, no mechanism."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A long boom reaching up and out from the body, ending in a hook, grab or platform."
+  },
+  {
+   "id": "c2",
+   "cue": "The carrier matches the crane type: wheels with outrigger legs, crawler tracks, or a tower base."
+  },
+  {
+   "id": "c3",
+   "cue": "Construction yellow body with black and grey details; most others are red, blue or white."
+  },
+  {
+   "id": "c4",
+   "cue": "On a crane, not a lifting platform, a cable or chain runs from the boom tip down to a hook and a load."
+  },
+  {
+   "id": "c5",
+   "cue": "In large models the boom is an open frame or stacked sections, long and thin.",
+   "scope": {
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Real carrier is long and low against the very tall boom.",
+   "lego": "Carrier is short and chunky with oversized wheels or tracks.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real cranes carry a large ballast counterweight at the rear.",
+   "lego": "Technic and tiny models under 500 parts mostly carry no counterweight.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "pose",
+   "reality": "Real cranes travel with the boom lowered.",
+   "lego": "Models are shown with the boom raised and reaching out."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A real crane carries whatever the job needs.",
+   "lego": "A crane set adds a stand-in load such as a beam, plate, ball or panel, or a grab."
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "Real cranes have closed bodywork, hydraulic rams and winches.",
+   "lego": "Technic models leave the frame open and show rods and gears instead. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole machine, alone, on a plain ground, boom mostly raised with a load. The City cranes come with figures and a small site or a barrier; the tower crane has a site with huts.",
+ "surface_colour": "Studs are mostly covered in Technic models and often in view on flat decks of City ones. Three to four main colours, mostly yellow with black and grey; red, blue and white also occur. Stripes and logos are printed.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small Technic crane on tracks; one on six wheels; both with a boom raised."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "Compact Technic mobile crane, crawler crane or cherry picker truck with a working boom; the cranes have a cable and a simple load.",
+   "proportions": "Body short and chunky, boom about as long as the carrier or longer; real cranes carry far longer booms.",
+   "scale": "No figure fits.",
+   "appears": "On cranes, cable and hook with a stand-in beam; outrigger legs, a small cab, visible gears.",
+   "absent": "Counterweight, detailed cab, closed bodywork.",
+   "direction": "Build a chunky carrier with an open frame and a long raised boom; on a crane add cable, hook and a plain load, on a lift a folding arm with a basket.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "Larger Technic crane or lift truck, lattice, folding or telescopic boom, with cables and mostly a cab shape.",
+   "proportions": "Boom long and thin against a still stubby carrier; tall lattice booms reach well above the body.",
+   "scale": "No figure fits.",
+   "appears": "Open lattice or stacked boom sections, folding arm with platform, cab outline, cable runs. On a spider crane four folding outrigger legs.",
+   "absent": "Cab interior, detailed counterweight.",
+   "direction": "Make the boom the tallest, thinnest part, as a lattice or stacked frame; keep the carrier simple. A spider crane stands on four long folding legs.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "Large Technic mobile or crawler crane with telescopic or lattice boom, outriggers, cab and hook.",
+   "proportions": "Carrier long with four or more axles or wide tracks; boom stays long against the body.",
+   "scale": "No figure fits.",
+   "appears": "Four axles, outriggers, hook block, panelled cab, logos and warning stripes.",
+   "absent": "Cab interior, fine hydraulics.",
+   "direction": "Add outriggers, many axles or wide tracks, boom sections and a hook block; panel the cab but keep the frame open.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A huge rough terrain crane; a lattice crawler crane; both fully detailed with cables."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A tiny crane with a driver figure sitting in it."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A city mobile crane with two figures standing beside it."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A large mobile crane; a tower crane; each with figures and site props."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small solid brick crane on six wheels, smaller than a figure."
+  }
+ ],
+ "direction": [
+  "On a truck or crawler crane, build a long boom raised high from a rotating body; make it the tallest, thinnest part.",
+  "Pick the carrier by crane type: wheels with outriggers, tracks, or for a tower crane a tall mast on a base; keep a vehicle carrier chunky.",
+  "On a crane (not a lifting platform), run a cable or chain from the boom tip to a hook, with a plain load hanging from it.",
+  "Use construction yellow with black and grey details unless the real crane has another colour.",
+  "In larger models build the boom as an open frame or stacked sections.",
+  "Under 500 parts, skip the counterweight and cab interior; a City crane near that size can have both.",
+  "Decide the type first. Truck crane: telescopic box boom and outriggers. Crawler crane: lattice boom on tracks. Tower crane: tall lattice mast, long level arm and a short counter arm with a weight. Lift: folding arm with a basket, no hook."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not show the boom lowered in travel position; raise it."
+  },
+  {
+   "id": "x2",
+   "text": "Do not close the Technic body in smooth panels; leave the frame open. (From about 2,500 parts panels may cover much of it.)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Wheels are enlarged in small vehicle models.",
+  "Yellow with black and grey marks work machines.",
+  "City cranes build booms from Technic beams: a lattice of beams or telescopic sections.",
+  "A spider crawler crane spreads four long folding outrigger legs.",
+  "A large City mobile crane can have an eight-axle carrier and a striped rear counterweight.",
+  "A tiny Technic model can be a wrecking ball crane with a chain and ball, no hook."
+ ]
+}

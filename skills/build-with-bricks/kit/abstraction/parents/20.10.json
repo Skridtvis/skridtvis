@@ -1,0 +1,156 @@
+{
+ "ref": "20.10",
+ "name": "Homes",
+ "children": [
+  "20.10.10",
+  "20.10.20",
+  "20.10.30",
+  "20.10.40",
+  "20.10.50"
+ ],
+ "covers": "Places people live: houses, cottages, huts and kennels; single rooms and furniture groups; camps around a tent, tepee, igloo or camper; tree houses; row houses, town houses and small apartment blocks; mostly playsets, some display and licensed models.",
+ "shared": [
+  {
+   "text": "Unlike a real home, doors, rooms and cabins are sized for a figure, so the whole building is only a few figures tall.",
+   "children": [
+    "20.10.10",
+    "20.10.20",
+    "20.10.30",
+    "20.10.40",
+    "20.10.50"
+   ]
+  },
+  {
+   "text": "A real home is closed; the playset leaves one side, the back or the front open so hands and figures reach inside.",
+   "children": [
+    "20.10.10",
+    "20.10.20",
+    "20.10.30",
+    "20.10.40",
+    "20.10.50"
+   ]
+  },
+  {
+   "text": "The one thing that names the home is built biggest and reads first: the roof (on a mansion the wide front), the tent, the raised cabin (on a realistic display tree the tree itself), or the room's key fittings.",
+   "children": [
+    "20.10.10",
+    "20.10.20",
+    "20.10.30",
+    "20.10.40"
+   ]
+  },
+  {
+   "text": "A real home stands quietly; the model adds animals, a vehicle, camp gear or play features beside it so the set can be played.",
+   "children": [
+    "20.10.10",
+    "20.10.30",
+    "20.10.40",
+    "20.10.50"
+   ]
+  },
+  {
+   "text": "Instead of standing among neighbours and streets, the home stands alone on its own base with lawn, plants, fence, path or water.",
+   "children": [
+    "20.10.10",
+    "20.10.30",
+    "20.10.40",
+    "20.10.50"
+   ]
+  },
+  {
+   "text": "On playsets and small models plants, furniture and props are bigger and brighter than real against the building, so they read at figure size.",
+   "children": [
+    "20.10.10",
+    "20.10.20",
+    "20.10.50"
+   ]
+  },
+  {
+   "text": "Real spread is squeezed: a room becomes a corner a few figures wide, a camp sits within reach, a block keeps two to four floors.",
+   "children": [
+    "20.10.20",
+    "20.10.30",
+    "20.10.50"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Whole building, slice or scene",
+   "text": "Houses and apartments build the whole exterior, facade first. Rooms build only an inside slice with no outside. Camps and tree houses build a scene around one shelter or one trunk and cabin."
+  },
+  {
+   "axis": "Source design",
+   "text": "Rooms, camps and tree houses each hold a licensed or fantasy kind that borrows the source world's look; houses hold film and character houses. Apartments hold none."
+  },
+  {
+   "axis": "Colour against the real thing",
+   "text": "Room kits and Friends camps use bright theme colours, not real ones. Modern apartments come close to real brick, stone and glass. Tree houses keep a brown trunk and green leaves."
+  },
+  {
+   "axis": "Models without figures",
+   "text": "Houses, camps, tree houses and apartments each hold a small or display model with no figures; the large display tree house is led by a realistic tree. Rooms have none: their smallest kind is loose furniture stations instead."
+  },
+  {
+   "axis": "Roof",
+   "text": "Houses lead with a pitched roof in small models; detached houses in the apartment card use pitched roofs, town houses and modern blocks a flat top. Rooms drop the ceiling entirely."
+  }
+ ],
+ "route": [
+  {
+   "if": "Detached house, cottage, cabin, hut, kennel, mansion, film or character house",
+   "go": "20.10.10"
+  },
+  {
+   "if": "One room, kitchen, bedroom, office or a furniture set",
+   "go": "20.10.20"
+  },
+  {
+   "if": "Tent, tepee, igloo, camper trailer, glamping or campfire scene",
+   "go": "20.10.30"
+  },
+  {
+   "if": "Any house built in or on a tree",
+   "go": "20.10.40"
+  },
+  {
+   "if": "Row house, town house, street terrace or small apartment block",
+   "go": "20.10.50"
+  },
+  {
+   "if": "The rooms inside a flat, cut open",
+   "go": "20.10.50"
+  }
+ ],
+ "kinds_common": "The playset for figures dominates every child: a home open on one side with figures, props and an animal. Licensed or fantasy versions borrow the source world's shape and colours. Small no-figure models are a closed shell or tiny shelter with one detail. Display models keep a faithful facade or a landscaped base, figures as extras.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A tiny model with no figures: one roof or shelter shape on a plain block or trunk, plus one detail; for a room, two or three loose fittings."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One small unit for one or two figures or none: a closed cottage with a big roof, one room corner on a base, or loose furniture items."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A playset for two or three figures: one home shape open on one side, furnished, with props and an animal on a base with garden or ground."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Two or three floors or play zones, three to seven figures, a side build or vehicle; the inside stays open, the yard carries pets or a car."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A large detailed home or several linked towers with many figures, side builds and landscape; display versions give roof and facade rich texture."
+  }
+ ],
+ "direction": [
+  "For a playset, size doors, rooms and cabins for a figure, not for the real home.",
+  "For a playset, leave one side, the back or the front open so the inside can be reached.",
+  "Build the one shape that names the home first and biggest: roof, shelter, raised cabin or key fittings; on a mansion the wide front of windows.",
+  "Stand the home alone on a base with lawn, plants, fence or water; add an animal, vehicle or play prop.",
+  "On a playset or small model, make plants, furniture and props larger and brighter than real; a lifelike display home keeps them true.",
+  "For a licensed home, take the shape and colours from the source world."
+ ]
+}

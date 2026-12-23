@@ -1,0 +1,209 @@
+{
+ "ref": "10.50.40",
+ "name": "Submarines and underwater craft",
+ "covers": "Crewed submarines and mini subs: real-style research and rescue subs, fantasy and licensed subs shaped like animals, a Technic research sub, and two display models (Shinkai 6500, Yellow Submarine).",
+ "stance": "A LEGO submarine is a short, bright vehicle built around a big clear dome where the pilot shows. Small ones are stubby toys with claws; playsets add fans and a seabed scene, action subs weapons too; fantasy lines turn the hull into an animal.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small sub, under 150 parts, no figures needed",
+   "tell": "Order asks for a small, mini or pocket sub, about 30 to 70 parts, no minifigure set.",
+   "differs": "Stubby single hull with dome or window and a claw; no scene, at most one diver or pilot."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset sub for minifigures",
+   "tell": "Order says playset, for minifigures, from a City, Atlantis or similar line, 150 parts and up.",
+   "differs": "Sized around minifigures, with a seat under a dome. Two sorts: a research sub has two claws, lamps, ring-shaped thrusters, a yellow or orange shell and a seabed scene with a shark or wreck; an action or licensed sub has theme colours, weapons or an animal body."
+  },
+  {
+   "id": "k3",
+   "kind": "Display or Technic model of one design",
+   "tell": "Order names a real or famous sub (Shinkai, Yellow Submarine) or asks for a Technic or collector model.",
+   "differs": "Faithful to one named hull or built as a frame with moving parts; no scene play."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A large clear dome or window shows the cockpit or pilot, at the front or, on a fantasy sub, on top."
+  },
+  {
+   "id": "c2",
+   "cue": "On small subs, one or two claw arms stick out at the front."
+  },
+  {
+   "id": "c3",
+   "cue": "Rounded cigar or barrel hull, tapering at the ends; a fantasy sub may be a flat wedge, a box or a bell."
+  },
+  {
+   "id": "c4",
+   "cue": "A tail fin, mast, periscope or snorkel rises from the hull."
+  },
+  {
+   "id": "c5",
+   "cue": "A bold red, yellow or orange shell with a contrast colour, or on an action or licensed sub its theme colours."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Real crewed subs have small portholes or a modest viewport.",
+   "lego": "The dome or window is huge, often a third of the hull length, so the cockpit shows."
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "A research sub carries no weapons; only attack subs have torpedo tubes.",
+   "lego": "Action and licensed playsets add guns, launchers and gimmicks to the hull; a research sub gets none. (mostly)",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "proportions",
+   "reality": "Real subs are long and slender, several times longer than wide.",
+   "lego": "Small models are short and fat, barely longer than wide.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Real hulls carry many hatches, plates and ballast tanks.",
+   "lego": "Small hulls are one or two short, fat shapes, some smooth, some busy with bars, a lamp and propellers.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A real sub is a plain tube with a tower.",
+   "lego": "Many large fantasy and licensed subs become an animal or shell: shark, crocodile, turtle, jellyfish.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole vehicle, usually shown free in the air. Playsets often add a seabed scene with rock, coral, a shark or a wreck, side builds and several figures. Small models and display models stand alone.",
+ "surface_colour": "Studs are mostly covered on the hull and in view on the top and scene. Real subs are white, black or grey; most small LEGO subs are saturated red, yellow or orange, three to five colours. Licensed playsets keep their film colours: blue, grey, grey-green. Fantasy lines add pink or purple. Stickers carry numbers and logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A stubby toy sub: barrel or box hull, a dome or round window, a claw, sometimes a figure beside it.",
+   "proportions": "About as long as wide, real subs several times longer; window and claw oversized.",
+   "scale": "Smaller than a minifigure, which stands beside it.",
+   "appears": "Dome, claw arm and side tanks or a headlamp already appear.",
+   "absent": "Plating, hatches, propeller detail and crew space.",
+   "direction": "Build a short fat hull with one huge dome or window and one claw; skip most other real detail.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small red sub with a green canopy, mast and propeller, no figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A minifigure sub with a seat under a dome, fans or pods, claws or guns, with several figures, often a seabed scene.",
+   "proportions": "Longer than the small models, still stubby; dome and fans oversized. By design also long and flat, or tall and round.",
+   "scale": "Big enough for a minifigure to sit in the dome.",
+   "appears": "Fans, claws or guns, masts, fins, a seat and a scene with rocks and a shark.",
+   "absent": "Mostly the interior, hull plating, real hatches.",
+   "direction": "Build the hull around a seat under a big dome and add a mast. A research sub gets two claws, lamps and ring-shaped thrusters with a seabed scene; an action or licensed sub gets weapons and theme colours.",
+   "usual": "3 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A turtle-shell sub with guns; a bright sub with big claws and a wreck scene."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A sub shaped like a shark; one like a crocodile; with many figures and weapons."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A white Shinkai model; a Technic research sub with a dome and arms."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "The Yellow Submarine, a cartoon hull on a stand with four figures."
+  }
+ ],
+ "direction": [
+  "Put a large clear dome or window where the pilot shows: at the front, on a fantasy sub also on top.",
+  "Make small models short and fat, with a rounded hull and few details.",
+  "On a small or research sub add one or two claw arms at the front; an action sub carries weapons, a named design only what the original has.",
+  "Raise a mast, fin, periscope or snorkel on top.",
+  "Colour a small or research sub bold red, yellow or orange with a contrast colour; an action or licensed sub takes its theme colours.",
+  "For a playset research sub add claws, lamps, thrusters and a seabed scene with a shark or wreck, never guns; give weapons only to an action or licensed sub.",
+  "For a fantasy sub, you can shape the hull as an animal or shell."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a long slim realistic hull for a small model.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not cover a small hull in plating, rivets and hatches.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not use dull navy grey for an invented or research playset sub under 500 parts; a licensed sub keeps its own colours.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Official sets show the pilot inside a clear canopy, whatever the vehicle.",
+  "Sets pair the vehicle with minifigures, sea creatures and a base.",
+  "Several domes or canopies on one hull (three on the Gungan sub, two on Mako).",
+  "Animal-shaped fantasy subs also come under 500 parts (a jellyfish with chain tentacles).",
+  "A small Technic sub shows exposed gears and twin propellers.",
+  "The smallest sub can be a diver scooter, ridden by a figure outside it."
+ ]
+}

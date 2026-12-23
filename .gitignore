@@ -1,0 +1,16 @@
+# made by Python and by the tests
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+# made by the renderer
+rast-*-*
+# made by computers
+.DS_Store
+Thumbs.db
+# settings and keys of your own
+.env
+key.json
+# the files for the apps: they belong to a release, not into the repository
+build-with-bricks-*.zip

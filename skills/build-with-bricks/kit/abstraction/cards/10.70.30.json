@@ -1,0 +1,304 @@
+{
+ "ref": "10.70.30",
+ "name": "Walkers",
+ "covers": "Legged walking machines: mostly Star Wars AT-AT, AT-ST, AT-RT, AT-TE and AT-DP, plus invented tripod, beast and insect walkers and a few mechs from Exo-Force, Chima, Alien Conquest, Batman and Horizon sets. An order for a piloted mech with two arms goes to 70.20.",
+ "stance": "A LEGO walker is a silhouette first: a boxy head or cabin on stiff, jointed legs ending in flat feet, shrunk well below film height. Small models keep long thin legs under a head and body of a few blocks (only a chibi model that seats a figure goes squat); only large ones reach the plated hull of the real machine.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Star Wars walker for minifigures",
+   "tell": "A named Star Wars walker (AT-AT, AT-ST, AT-RT, AT-TE) sold as a playset with figures, from about 30 to 1,500 parts.",
+   "differs": "Meant to be played with: figures beside or in it, often a second small model, and sometimes a hull that opens at the large sizes."
+  },
+  {
+   "id": "k2",
+   "kind": "Small walker, no figure",
+   "tell": "A small named Star Wars walker of about 50 to 100 parts with no figure, a polybag or mini model.",
+   "differs": "Built as a compact object alone: a few big blocks on thin legs, no figures or side builds."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model on a stand",
+   "tell": "A collector or display walker of 500 parts or more, shown alone, often with a base or name plate.",
+   "differs": "Finer detail and plating than the playsets, mostly standing still for show; one with a motor walks."
+  },
+  {
+   "id": "k4",
+   "kind": "Invented walker, own world",
+   "tell": "A walker from a LEGO theme or another licence (Chima, Batman, Horizon, Exo-Force), not from Star Wars.",
+   "differs": "No fixed film shape: animal or insect bodies (a two-armed mech: 70.20), bright theme colours, one or two machines with figures."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Long separate legs with a clear gap under the body; the stilted silhouette carries the subject."
+  },
+  {
+   "id": "c2",
+   "cue": "The design's own head or cabin shape: boxy tilted AT-ST cabin or low AT-AT head, with twin guns.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Broad flat or round pads at the end of each leg.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Round caps at hips and knees mark the leg joints.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Invented walkers take an animal or insect body: tripod, beast, spider, crab with head and claws.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "Film walkers tower over people: AT-ST several times a soldier, AT-AT far more.",
+   "lego": "Playset walkers stand only a few figures high, even at over 1,000 parts. The small AT-RT is about right.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "Film walkers carry a smallish body on long legs, leg height near body height or more.",
+   "lego": "Under 150 parts the legs stay long and thin under a body and head of a few blocks; only a chibi model that seats a figure goes squat. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Film legs and hulls have cables, pistons, rivets and panel lines.",
+   "lego": "Legs are a few jointed segments and hulls plain slopes and blocks; fine cables appear only in display models.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A walker stands free on the battlefield with no stand or plate.",
+   "lego": "Display models often add a base or name plate and show the walker posed still and complete.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Walkers stride, legs moving in turn.",
+   "lego": "Models mostly stand still on all feet in a fixed pose, with legs set to hold the model up."
+  }
+ ],
+ "frame": "Mostly the whole walker, seen from a front three-quarter view and alone. Playsets stand with figures at the feet and some add a turret, speeder, creature or scenery. Display models stand alone or with figures and a name plate, a few on a base.",
+ "surface_colour": "Studs show on top faces and are covered on the sides of the larger plated hulls. Real colours are kept: grey in two or three shades with dark joints and red lamps, on Republic walkers dark red or lime accents. Invented walkers use bright theme colours. Little print.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A 31-part clone walker: a seated figure on a boxy cabin with short legs."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small playset walker with a figure beside or in it; some add a side build (a base and globe, a tree and speeder).",
+   "proportions": "The small AT-AT that seats a figure is a squat four-footed box, a chibi model; the others stand on long legs.",
+   "scale": "Figure is about as tall as the legs; walker is two or three figures high at most.",
+   "appears": "Round hip caps and separate foot pads; one to three figures.",
+   "absent": "Cables, pistons, panel detail and an interior; the cockpit is a plain seat or an open frame.",
+   "direction": "Build head and body from a few blocks on long thin legs with flat feet (short thick legs only on a chibi model); add one figure and at most one small side build.",
+   "usual": "1 figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A playset walker taller than a figure; most add a second model such as a creature, turret, speeder or droids.",
+   "proportions": "Legs are slim and angled, near film shape on the AT-ST and AT-RT; the micro AT-AT stays squat.",
+   "scale": "Walker about two to four figures high; a figure fits the cabin of an AT-ST.",
+   "appears": "Bent knee joints, angled feet, a cabin that seats a figure, thin gun barrels.",
+   "absent": "Fine cables and pistons, interiors beyond the seat; hulls are plain plates.",
+   "direction": "Make slim jointed legs and a boxy cabin for one figure; add one small companion model if there are parts for it.",
+   "usual": "2 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A big walker with one to six figures, often with open hatch or cabin: an AT-AT, a Hoth AT-ST, an AT-TE.",
+   "proportions": "Legs are about as long as the hull is deep; the AT-ST stands tallest, the gingerbread AT-AT is broad and low.",
+   "scale": "Walker about four to six figures high, figures at its feet.",
+   "appears": "Often an open hatch or cabin for figures, round hip and knee caps, hull plates in two greys.",
+   "absent": "Fine cables, a full interior and ribbed detail; legs are plain columns.",
+   "direction": "Keep the film silhouette with long leg columns (six short legs on an AT-TE), a hull, best with a hatch, and figures at the feet to show scale.",
+   "usual": "3 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large playset walker (AT-AT, First Order walker, AT-TE) with four to eight figures, an opening hull and stepped plates.",
+   "proportions": "Legs and hull follow the film closely: tall legs, long boxy hull, low head. The AT-TE is wide and low.",
+   "scale": "Walker about six to eight figures high, figures in a group at its feet.",
+   "appears": "Stepped hull plates, cables on legs, opening hatches, a second vehicle or turret.",
+   "absent": "Full interior and fine hydraulic detail; legs remain columns with round caps.",
+   "direction": "Cover the hull in stepped grey plates, keep legs long with round joints and flat feet, and open the hull for figures.",
+   "usual": "6 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "An AT-ST; an AT-AT; no figure: compact, stiff legged, a few big blocks."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "Small walkers with no figure: AT-AT (two), AT-ST Raider, AT-TE, AT-DP, First Order walker. A solid body block on thin legs.",
+   "proportions": "Legs are thin, shortest on the AT-AT; most models are about as long as tall.",
+   "scale": "No figure.",
+   "appears": "Round hip and knee caps, round foot discs on the AT-AT and AT-TE, a head with two barrels, one accent colour.",
+   "absent": "Interior, cables, small plates; the hull is a few big blocks and slopes.",
+   "direction": "Build body and head from a few big blocks on thin jointed legs with round foot discs; add barrels and one accent colour.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "An AT-AT of 525 parts on a black base with a name plate and a small craft: tall legs, a plated hull and thin cables."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A large AT-ST: tall slim legs and a finely plated cabin, standing alone, sometimes with a name plate and a figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A figure strapped into stilt legs; a gorilla chair on two legs with a figure beside."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A tripod saucer on three long thin legs and a beast walker with fangs and claws; both have figures."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "what_it_is": "A large invented machine, often two in one set (Exo-Force and Horizon), with three to six figures and side builds.",
+   "proportions": "Limbs are thick and heavily jointed; bodies low and wide on four to six limbs (tall two-armed mechs: 70.20).",
+   "scale": "Each machine is two to four figures tall or long; figures stand beside it.",
+   "appears": "Claws, snouts, drills, nets and guns, bright theme colours, extra scenery.",
+   "absent": "Fine surface detail; source designs have more small parts than the model.",
+   "direction": "Build the machine from its source design with thick jointed limbs and a head, bright colours and figures beside it.",
+   "usual": "3 figures, mostly side builds, studs partly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Start with the silhouette: a boxy head or cabin on separate stiff jointed legs, a clear gap under the body, flat feet.",
+  "Shrink the walker well below film height; in a playset keep at least one figure beside or in it to show scale.",
+  "Under 150 parts keep the legs at least as long as the body is high, each two or three thin segments on a flat foot; build body and head from a few blocks. Go squat only for a chibi model that seats a figure.",
+  "Mark hips and knees with round caps; keep legs to a few segments and skip cables until display size.",
+  "Stand the walker on all its feet in a fixed pose; do not model a stride. Only a motorised one, or a small one at your choice, strides.",
+  "For a display model add finer stepped plates, and a name plate or a base.",
+  "For an invented walker give it an animal or insect body plan with a head and claws."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not copy film cables, pistons and hydraulics onto legs under 500 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not pose the walker mid-stride or on one leg."
+  },
+  {
+   "id": "x3",
+   "text": "Do not hide the legs behind a skirt or close the gap under the body."
+  }
+ ],
+ "also": [
+  "Fictional machines are built from the screen design, cut to a few large shapes.",
+  "A figure or group of figures at the feet is how the set shows scale.",
+  "Hull sides are usually studs-out plates, even on the largest display AT-AT.",
+  "Clone-era walkers (AT-TE, AT-AP) carry dark red or lime accent colours on grey.",
+  "A display AT-AT can be motorised to walk.",
+  "An AT-AP has a third retractable leg and a top turret seat."
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "ref": "20.80.20",
+ "name": "Dungeons, caves, pits and lairs",
+ "covers": "Minecraft caves and dungeons, monster lairs and prison pits from licensed and own themes, a skull dungeon mountain, and two small character caves. All are places for figures to enter or fight in.",
+ "stance": "The model is a small stage for a story, not a cave. It is a rock frame, mostly grey, with one clear opening (more on a large one), a keeper or monster, and a few props, open on one side so figures can be played with.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minecraft cave or dungeon playset",
+   "tell": "Minecraft theme or a block-built cave with zombies, skeletons or a creeper. From about 40 parts to nearly 2,900, with figures.",
+   "differs": "Walls are square stepped blocks, tan and green or grey, with lava, water or ladders. The monsters are small figures, never a giant."
+  },
+  {
+   "id": "k2",
+   "kind": "Other lair or dungeon playset",
+   "tell": "Licensed or own-theme set (Star Wars, Ninjago, Elves, Chima, Castle) where a cave, pit or dungeon holds a creature and figures.",
+   "differs": "Rock is freer in shape, dark or sand-coloured. A large beast or a tall skull or tower often leads, and the place reads as a facade."
+  },
+  {
+   "id": "k3",
+   "kind": "Small character cave, no figures",
+   "tell": "Under about 200 parts with no minifigures: an animal in a rock hood, or characters beside a rock outcrop.",
+   "differs": "Characters or animals are the point and the rock is a backdrop only."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A rock or stone mass, mostly in greys, with one clear opening: arch, door, gap or cave mouth."
+  },
+  {
+   "id": "c2",
+   "cue": "A keeper, monster or animal lives there: spider, zombie, skeleton, dragon, bear, or a large beast built beside the place."
+  },
+  {
+   "id": "c3",
+   "cue": "In a dungeon, props: hanging cage, grated gate, chest, ladder, torch or chain."
+  },
+  {
+   "id": "c4",
+   "cue": "One bright accent against the grey: orange lava or fire, blue water, or a green or coloured glow."
+  },
+  {
+   "id": "c5",
+   "cue": "Bones, skulls or skeletons are set about to say danger.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "A cave or pit is closed, deep and dark, with a roof.",
+   "lego": "Most models are cut open on one side or the back, a facade or a cutaway, so figures can reach in.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "scale",
+   "reality": "A cave or pit is a huge hall compared with a person.",
+   "lego": "In small and middle sizes the chamber is only a few figures wide, with room for two or three figures and the keeper.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "The beast lives inside the place and is sized to fit.",
+   "lego": "The beast, where there is one, is built bigger than the room or figures and stands outside it, often the largest single build.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Rock is irregular and smooth, in many shades.",
+   "lego": "Rock is stacked flat blocks in two or three greys, stepped, with studs visible on the tops.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "Underground places are dark, wet and bare of colour.",
+   "lego": "The place is lit and shown in daylight on an open base, with bright colour accents added.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a part: a cutaway, open back or facade, of one chamber or gate. Usually on a flat base with side builds (a creature, vehicle or cage) and two to four figures beside it. A very large one is a whole mountain.",
+ "surface_colour": "Studs show on tops, floors and steps in most models. Two to three greys carry the rock, with one or two accent colours (orange, green, tan). Print and stickers carry little; the monster or flag carries the colour.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A Minecraft cave as a small tan and grey arch on a base, with a creeper and figure beside it."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "An open Minecraft cave or dungeon cutaway, about two figures wide, with two or three figures and mobs.",
+   "proportions": "Real caves are deep; this is a shallow stepped cliff or box, about as wide as tall.",
+   "scale": "Room for two or three minifigures side by side.",
+   "appears": "Lava or a waterfall, a ladder or a cage, a chest, a torch and a hostile mob, each as a few blocks.",
+   "absent": "Most of the ceiling, depth, passages, natural rock shapes.",
+   "direction": "Build a stepped grey block cutaway with lava or water, a ladder or cage and one chest, open at the front, and place two monsters.",
+   "usual": "3 figures, no side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A lair as a facade or three-sided ruin with a big beast beside it and a vehicle or figures as side builds.",
+   "proportions": "The place is wide and shallow; the beast is as tall as the walls or taller, far out of real proportion.",
+   "scale": "Chamber holds two or three figures; the beast is several figures high.",
+   "appears": "A large beast, a cage or gate, bones, and one coloured glow.",
+   "absent": "Cave depth, passages, ceiling, natural rock shapes, dark interior.",
+   "direction": "Build one arch or gate wall in grey with a cage or bones, and a beast larger than the room beside it.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A gate facade with a dragon; a skull mountain with dungeons; both with eight or so figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A bear in a rock hood on a round base, no figure, about 22 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A grey rock outcrop with two large cartoon characters beside it, no minifigures."
+  }
+ ],
+ "direction": [
+  "Build one clear opening in a rock frame, grey unless the story says otherwise: an arch, gate or cave mouth.",
+  "Cut the model open on one side or the back so figures can reach in.",
+  "Put a keeper or monster in or beside the place; at larger sizes you can make it bigger than the room (Minecraft monsters stay figure-sized).",
+  "From about 50 parts, add two or three dungeon props: a cage, a gate, a chest, a ladder or a torch.",
+  "Use two or three greys for the rock and one bright accent such as lava, water or a glow; desert rock is tan.",
+  "At larger sizes in non-Minecraft sets, scatter bones or skulls to mark danger."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not close the chamber in with a roof and four walls; leave a side open.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the place empty of a keeper, a monster or an animal."
+  }
+ ],
+ "also": [
+  "Places for figures are a part with an open side, on a flat base, not a closed whole.",
+  "A named monster or character sets the story of the place.",
+  "Water and waterfalls are a frequent accent in Minecraft caves, beside or instead of lava.",
+  "Minecraft caves carry green grass, plants and small trees on top of the rock.",
+  "A very large Minecraft cave can be a near whole mountain with mine tunnels, minecart rails and many mobs.",
+  "A desert hideout is tan sandstone with tech screens inside, not a grey dungeon.",
+  "A turning mechanism or trap can sit under the floor."
+ ]
+}

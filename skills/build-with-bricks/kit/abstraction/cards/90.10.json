@@ -1,0 +1,268 @@
+{
+ "ref": "90.10",
+ "name": "Flowers and bouquets",
+ "covers": "Cut flowers, single blooms on stems, potted flowering plants and bouquets or arrangements, from tiny gift flowers to large display bouquets.",
+ "stance": "The LEGO flower is a display model, not a toy for figures. Small ones give one chunky bloom on a stem and base. Large ones gather a few big blooms, simple smooth leaves and long stems, so the bloom leads (on a big-leaved plant the leaves may).",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small gift flower on a base or pot",
+   "tell": "Under about 150 parts, one or a few blooms, a seasonal or promotional gift, often 'Rose', 'Tulip' or 'Flower in Pot'.",
+   "differs": "Chunky single bloom, few petal shapes, visible studs, stands on a round plate or small pot. No filler, no bouquet."
+  },
+  {
+   "id": "k2",
+   "kind": "Cut flowers (stems, bouquet or arrangement)",
+   "tell": "From about 120 parts up, named as a bouquet or an arrangement of cut flowers.",
+   "differs": "Single stems under 250 parts, a bouquet above 500, or an arrangement in its own built vase: realistic blooms with curved petals, long thin stems, smooth leaves, studs mostly covered."
+  },
+  {
+   "id": "k3",
+   "kind": "Themed or novelty flower display",
+   "tell": "Tied to a theme or play idea: a watering can, a trellis, a film pot, a pop star bouquet.",
+   "differs": "The flower is stylised or fantasy coloured and sits in an added object or carries a story joke."
+  },
+  {
+   "id": "k4",
+   "kind": "Potted plant",
+   "tell": "A named potted plant, such as an orchid.",
+   "differs": "One species, a few repeated blooms on arching or branching stems, large smooth leaves, a plain pot with soil."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The bloom is mostly the largest, brightest part, built from layered petal shapes around a centre."
+  },
+  {
+   "id": "c2",
+   "cue": "A slim green stem, mostly dark green and thin against the bloom, holds each flower up."
+  },
+  {
+   "id": "c3",
+   "cue": "Large bouquets often mix several flower kinds and sizes, with small filler sprays between the big blooms.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Each bloom uses one or two petal colours and mostly a small contrasting centre, yellow, brown or dark."
+  },
+  {
+   "id": "c5",
+   "cue": "A single flower stands alone on a round plate or in a small pot.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A flower head is small beside stem and plant.",
+   "lego": "The bloom is enlarged, often a third to two thirds of the height.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A rose or daisy has dozens of petals, thorns and uneven edges.",
+   "lego": "A handful to a dozen smooth chunky petal shapes; thorns and edges are left out.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "A bouquet is dozens of stems wrapped together, blooms of every size.",
+   "lego": "About five to twelve big blooms with small fillers fill the top, packed tight on long stems.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "A pot or vase has texture, soil, glaze and water.",
+   "lego": "One plain ribbed or smooth pot mostly in a single colour; soil a flat brown top, loose brown round tiles or none."
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Blooms face every direction and droop.",
+   "lego": "Heads face the viewer, tilted up and forward, so every bloom shows its face.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "shrunk",
+   "reality": "A plant has many leaves with veins and ragged edges.",
+   "lego": "A few smooth leaf shapes in one or two greens, no veins.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object, alone. A single plant stands on its own, with no scene or side builds; small ones sit on a plate or in a pot. A bouquet has long separate stems that cross and stand in any vase, which is not included; an arrangement sits in its own built dish or vase.",
+ "surface_colour": "Studs are in view on small models and mostly covered on large ones by smooth petal and leaf shapes. Colour follows the real flower, red rose, yellow sunflower, white daisy, with two or three greens for leaves. No print or stickers on the plant.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "Eleven gift flowers: a rose, tulips, a daisy or orchid in a pot or on a plate, one to ten stems.",
+   "proportions": "Bloom about a third to two thirds of the height; stem short.",
+   "appears": "Leaf whorls or two leaves on the stem.",
+   "absent": "Thorns, petal count, soil; often the leaves.",
+   "direction": "Build one oversized bloom of a few petal shapes on a thin stem and a small base.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single flower in a pot, a daisy and a tulip pair, or a rose drawn in build steps.",
+   "proportions": "Bloom enlarged against the stem; pot plain and short.",
+   "appears": "A fan of many petal shapes, two flowers, a heart ornament on the pot.",
+   "absent": "Soil, thorns, a real petal count.",
+   "direction": "Add petal layers and one plain pot; keep the bloom large and the stem short.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A pair of long-stem roses; a daisy and lavender bouquet."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "Two or three large blooms on long stems, with a few smooth leaves.",
+   "proportions": "Heads large and flat, stems long and thin, leaves few.",
+   "appears": "Layered petals, a contrasting centre, leaf sprigs.",
+   "absent": "Veins, thorns, wrapped stems.",
+   "direction": "Show two or three big blooms on long thin stems, with a few smooth leaves.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A full bouquet of about five to eleven large blooms.",
+   "proportions": "Blooms packed tight on long stems; heads about the size of a fist.",
+   "appears": "Several flower kinds, or one, small filler sprays, spiral rose centres, small buds.",
+   "absent": "Stem wrapping, water, ribbon, fine veins.",
+   "direction": "Mix several flower kinds at different heights, add small filler sprays and face every head forward.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A flower arrangement in a white urn."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A pink flower beside a green bottle."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A flower display set in an object, a watering can, trellis, or caged pot, a themed bouquet, or a giant flower as a fairground ride.",
+   "proportions": "Flowers oversized against the container; a container is big and plain.",
+   "scale": "Mostly no figure; a flower ride is built for mini-dolls.",
+   "appears": "Fantasy colours; by theme butterflies or a bee, a guitar flower, a trellis panel.",
+   "absent": "Real flower kinds, often stems, soil.",
+   "direction": "Put stylised blooms in a bold container, or make one bloom the structure, and add one theme joke.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A peace lily in a tall pot; an orchid with six blooms on an arched stem in a round pot."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "An orchid with arching stems and seven blooms in a pot; a hibiscus with a branching trunk and six blooms in a pot."
+  }
+ ],
+ "direction": [
+  "Make the bloom the largest, brightest part, from layered petal shapes around a contrasting centre (a rose has none). On a big-leaved plant such as a bird of paradise let the leaves be large too.",
+  "Give every flower a slim green stem, thinner than the bloom is wide: long on cut flowers, short on a small gift flower.",
+  "For under 150 parts, build one chunky bloom of a handful of smooth petal shapes on a short stem and a small base or pot.",
+  "Keep leaves few, smooth and green in one or two shades; leave out veins, thorns and rough edges.",
+  "Above about 500 parts, a bouquet of cut flowers has five to twelve big blooms with small filler sprays between them; a potted plant keeps one species with a few repeated blooms, large leaves and a plain pot with soil.",
+  "Turn every head to face the viewer, tilted up and forward.",
+  "Keep the pot or vase plain, in one colour or with one band; the plant is the point."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not shrink the bloom to its real size against the stem on a small gift flower.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not make the flower a flat picture or tile mosaic; build it as a three-dimensional bloom."
+  },
+  {
+   "id": "x4",
+   "text": "Do not add water, glass, ribbon or wrapping to a large bouquet.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Plants are built whole and alone, without scenes, side builds or minifigures.",
+  "Smooth finishes cover the studs on the larger models, and small ones show them.",
+  "A small rose can stand under a clear glass bell dome on its plate.",
+  "At the largest sizes one flower kind can fill the set, or a potted foliage plant where the leaves lead.",
+  "A flower can be a play structure for mini-dolls, with bloom-shaped seats, in a scene.",
+  "Large leaves can be built from plates whose studs stay visible on the back spine.",
+  "Stems are often bright green or sand green, with hinged leaf clips at joints."
+ ]
+}

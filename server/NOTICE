@@ -1,0 +1,88 @@
+Building and checking MCP server: what it is made of
+
+Copyright 2026 David Kokai. The programs of the server, and the kit of the skill that it reads, stand under the
+Apache License 2.0 (the file LICENSE, at the top of the repository); its texts and data under CC BY 4.0 (the file
+LICENSE-DATA, there too). What follows is the work of others and stays under its own terms.
+To credit us, name Skridtvis, David Kokai, link https://github.com/Skridtvis/skridtvis, name the licence with its address, and say whether you changed anything.
+
+What is handed out here is the recipe (Dockerfile), never a built container. The recipe fetches the LDraw parts library, BrickWright and
+the other packages from their own makers when you build it. Whoever hands on a built container hands on their work too and has to keep
+their terms.
+
+
+LDraw.org Parts Library
+-----------------------
+Used for:  the shapes in the pictures (the parts library itself is not here; the recipe puts it, unchanged, into the container you build); collision meshes,
+           sizes and names of the parts (by way of BrickWright); skills/build-with-bricks/kit/known_joints/library_joints.json
+Creators:  the LDraw.org part authors, as named in the head of each part file
+Source:    https://library.ldraw.org/
+License:   each part file says it in its !LICENSE line: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), or
+           CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) and CC BY 4.0 for some older files
+Changes:   skills/build-with-bricks/kit/known_joints/library_joints.json holds only the places of parts relative to each other, taken from ready-made
+           assemblies; tests/check/cases.json holds pairs of parts with their places, read from models of the LDraw Official Model
+           Repository (https://library.ldraw.org/omr), each case names its model; known.py and assemblies.py in
+           skills/build-with-bricks/kit/known_joints/ hold measurements of parts and of their places in such models; server/lies.json holds words on how a part lies
+           (where its slope falls, where its studs point), measured on the part files. The author of each model is named in the head of
+           its file there. The pictures are drawn from
+           the part files, with plain studs.
+
+
+BrickWright (the package bricklayer-sdk 0.1.0)
+----------------------------------------------
+Used for:  joints between parts, placing, collision, part search
+Source:    https://github.com/AvaLovelace1/brickwright
+License:   MIT AND CC-BY-2.0 AND CC-BY-4.0: the program is MIT, the part data that comes with it is derived from the LDraw.org
+           Parts Library, BrickNet and Rebrickable. The package's own NOTICE, installed with it, has the details.
+Changes:   none to the package; the server adds its own rules on top
+
+MIT License
+
+Copyright (c) 2026 BrickWright Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+BrickNet (inside BrickWright's part data)
+-----------------------------------------
+Used for:  the joints of the parts and the collision meshes
+Source:    https://github.com/kulits/BrickNet
+License:   MIT License, Copyright (c) 2026 Peter Kulits; the same text as above
+Changes:   by BrickWright: connector labels re-expressed, meshes moved into the LDraw frame and compressed
+
+
+Rebrickable (inside BrickWright's part data)
+--------------------------------------------
+Used for:  the order of search results (in how many sets a part appears)
+Source:    https://rebrickable.com/downloads/
+Terms:     "Free for personal and commercial use, provided you acknowledge Rebrickable as your data source." (that page, read 2026-12-23)
+Changes:   by BrickWright: sets counted per part
+
+
+Other Python packages
+---------------------
+Installed from requirements.txt; each brings its own license text in its .dist-info folder. PACKAGES.md lists all of them with
+their licenses.
+
+
+Around the server
+-----------------
+Python and the Debian system it stands on come with the base image python:3.14-slim, each program under its own license.
+
+
+LEGO is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this work.

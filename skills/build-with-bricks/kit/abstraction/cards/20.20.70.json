@@ -1,0 +1,158 @@
+{
+ "ref": "20.20.70",
+ "name": "Banks and vaults",
+ "covers": "Street banks with a counter and a getaway scene, a bank hall for minifigures, the Gringotts wizard bank and its vaults, one corner-building bank for display.",
+ "stance": "A LEGO bank playset is a small stage, not a bank; the two large showpieces are whole buildings. One vault door, one counter or one sign stands for the whole building, and cars, robbers and cash are added so there is a story to play.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Bank or vault playset for minifigures",
+   "tell": "Under 500 parts, sold as a robbery or bank scene with police and robbers (or a guard, or wizards) and a vehicle or two, for play with minifigures.",
+   "differs": "Shows only a vault door, a counter or a small front, with action around it. Interior, rooms and street are mostly left out."
+  },
+  {
+   "id": "k2",
+   "kind": "Large detailed bank showpiece",
+   "tell": "Over 1,000 parts, sold as a collector or display model, with a full building and many figures.",
+   "differs": "Two opposite sorts. A modular bank is a closed corner building on a pavement plate: grey and cream stone, high arched windows between columns, clock over the door, heavy roof edge, hall and vault inside, floors lift off. A wizard bank is a leaning white tower with columns above a rock cave, with cart track, vault doors and a dragon."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Mostly a big round vault door, shown as the heart of the bank; else a teller cage or an entrance arch with the name.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Money in view: green notes or bars, coins, gold, in hands, on a counter or loaded on a cart",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A bank sign with the word on the front of the building (mostly)"
+  },
+  {
+   "id": "c4",
+   "cue": "Except on a modular bank, a vehicle for the heist or the guard: police car, armoured van, drill car or mine cart"
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A real bank is a large building with many rooms and floors.",
+   "lego": "A small one or two storey building, or only a front, just big enough for a few minifigures.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Vault, tellers, entrance and offices are separate parts of the building.",
+   "lego": "One vault door or one counter stands for the whole bank; the rest of the building is mostly not built.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A bank has no drill cars, bikes or dragons attached to it.",
+   "lego": "Except on a modular bank, robbery action is added: robbers, a getaway or drill vehicle, police, even a dragon."
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Notes and cash are thin and small beside a person.",
+   "lego": "Cash is shown as big green bars or oversized notes so a minifigure can carry or grab it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Most small sets are a scene: a bank front or vault with side builds, vehicles and figures on or beside a base. The big showpieces are a whole building on a base, with figures around it.",
+ "surface_colour": "Studs are in view on bases, roofs and floors; walls are mostly covered in small sets. Small sets use bright colours (blue, red, yellow, green); stone banks use grey and cream. Printing carries the bank name, notes and logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small bank front or kiosk with a vault or cash counter, plus one or two vehicles and three figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A bank hall, a vault or a Gringotts scene for minifigures, with a robber or guard vehicle and often several small side builds.",
+   "proportions": "Bank two storeys at most, about as wide as tall or wider; a vault door, where it leads, as large as the front.",
+   "scale": "Sized for minifigures, who stand at the counter, door or cart.",
+   "appears": "Cash; a sign with the word, windows, several separate small scenes on many.",
+   "absent": "Mostly the full interior, upper floors and street; side and back of the building.",
+   "direction": "Build one recognisable bank element with its sign or vault door (or a small two-storey bank with a counter), add cash and one vehicle for the story.",
+   "usual": "5 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A corner bank on a street base, grey stone with arched windows, clock and many figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A tall Gringotts tower over a cave with a track, vault doors, a dragon and many figures."
+  }
+ ],
+ "direction": [
+  "Make the vault door, the teller cage or the entrance arch the largest, clearest element of a small bank, so the model reads as a bank at once.",
+  "Put the word on the front: a bank sign, or the name for Gringotts.",
+  "Show money large and in view, on the counter, in hands or on a cart.",
+  "For a small bank set, a robbery scene or the wizard bank, add one vehicle that tells the story: police car, armoured van, drill car or mine cart.",
+  "For small sets build a front or a vault, not a whole bank with rooms.",
+  "For an adult or serious bank, build a modular bank: a closed corner building on a pavement plate, grey and cream stone, high arched windows between columns, a clock over the door, a heavy roof edge, hall and vault inside, floors that lift off.",
+  "For a wizard bank, build a leaning white tower with columns above a rock cave, with a cart track, vault doors and a dragon."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not stop at a plain building with windows; add a vault door, a counter or cash.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a full bank hall with many desks and windows in a small set.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Not every bank is a robbery: a normal working bank has a guard, cash cases and an armoured van.",
+  "Gringotts sets use a mine cart on a short track as the vehicle and the way down to the vaults.",
+  "Small street props stand beside the bank: lamp post, wanted poster wall, bin, hand truck.",
+  "The large Gringotts puts the building on top of a tall rock cavern; the vaults are underground, not inside the building."
+ ]
+}

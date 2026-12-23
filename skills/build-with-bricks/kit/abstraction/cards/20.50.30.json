@@ -1,0 +1,213 @@
+{
+ "ref": "20.50.30",
+ "name": "Construction sites",
+ "covers": "Work sites with machines, workers, barriers and a building being built or pulled down, or road works without one; one tiny work spot with barrier; two display models of a site on a base.",
+ "stance": "A LEGO site is a few toy-sized machines and a few workers, on a building or demolition site with one small building or wall, packed close so a child can play the whole job. The real site is large, fenced and mostly mud; LEGO keeps the loud yellow machines and, where there is one, the building.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure playset site",
+   "tell": "Sold for play with minifigures: ordered as a construction, demolition or road works set with workers, vehicles and about 85 to 900 parts.",
+   "differs": "Loose scene of several machines, figures and props; a larger building or demolition site has a crane or wrecking ball for action, road works have no building. Not one fixed view."
+  },
+  {
+   "id": "k2",
+   "kind": "Display model of a site",
+   "tell": "Ordered as a display or modular model, with no figure play, a base, and a building or site corner.",
+   "differs": "Fixed on a base, built to be looked at from outside. The largest adds a tall tower crane."
+  },
+  {
+   "id": "k3",
+   "kind": "Tiny worker pack with work spot",
+   "tell": "Under 50 parts, one worker, one small machine or tool and a barrier or a carry pod.",
+   "differs": "One worker and one small prop, no building, no scene."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Bright yellow working machines (loader, crane, dump truck) are the centre of the scene.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Workers in red hard hats and orange vests, holding a tool or sitting in a cab.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Small site props: cones, striped barriers, warning signs, wheelbarrow.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "On a building or demolition site, a building shown half built or half broken: bare walls, brick stacks, open window holes.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "On a building or demolition site, a crane arm or wrecking ball rising above the scene.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A site covers a large fenced area with many machines and dozens of workers.",
+   "lego": "A site is about two to four machines and one to seven figures close together, with no fenced yard.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A loader or crane cab is many times a person's height.",
+   "lego": "Machines are toy-sized: a figure fits in the cab, and the machine is only about two figures long.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Sites have site huts, fences, power, mud, many materials and noise barriers.",
+   "lego": "Almost all of it left out; one hut or a few stacks at most.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "A building has floors, rooms, pipes and structure.",
+   "lego": "The building is a few plain walls with window holes and a simple colour pattern, little inside.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Real wrecking balls and tippers work slowly and are dangerous.",
+   "lego": "Play actions are added: a swinging ball, a tipping bucket or a lifting hook that a child can move.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Playsets are a scene of loose models on open ground, no base in most. Display models stand on a base. Playsets add side builds such as barriers, a wall or a hut, and one or several figures.",
+ "surface_colour": "Studs are in view on most surfaces. Machines are yellow with black and grey, as in real life; buildings are red, grey or tan. Few colours per model, five to eight per set. Sign and warning stripes are printed or sticker detail.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small loader, a broken wall with a toilet, four figures and two cones: a demolition starter."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A small scene of two to four machines, one tower or wall, props and one to three figures.",
+   "proportions": "Machines are about two figures long, a gantry crane several figures tall. The building, if any, is a wall or a stack of brick-coloured blocks.",
+   "scale": "Sized for minifigures; figures fit in cabs.",
+   "appears": "A crane tower with a wrecking ball or grab bucket; on some a conveyor, a wheelbarrow, a hut, brick stacks.",
+   "absent": "Real building structure, fencing, many workers, ground detail.",
+   "direction": "Build two to four yellow machines, plus cones and barriers. On a building or demolition site add one wall or tower with a ball and skip the structure; on road works add none.",
+   "usual": "1 figure, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A big site scene: a crane, a building or house in work, trucks, a loader and four to seven figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A site corner on a base: a hoarding fence with warning stripes, a floor slab and stacked materials, with no figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A tall building under work with a tower crane, scaffold and small figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "One worker with a hand machine and a small barrier panel."
+  }
+ ],
+ "direction": [
+  "For a minifigure playset, build a few yellow machines and, on a building or demolition site, one small building or wall, not a whole site.",
+  "Put workers in red hard hats and orange vests beside or in the machines.",
+  "Add small props: cones, barriers, signs, a wheelbarrow, to make the place read as a site.",
+  "Building or demolition site: show one building half built or half broken. Road works: no building; a roller, loader and tipper, striped barriers, cones, hand tools and loose material to move.",
+  "At 150 parts and more, on a building or demolition site, add a crane arm or wrecking ball that rises above the scene.",
+  "Size machines so a figure fits in the cab; keep them toy-sized against the real ones."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a full fenced site yard at real extent.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the site without workers or machines.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A site can be road works or gravel handling with no building at all.",
+  "Cranes may carry a grab bucket instead of a wrecking ball or hook.",
+  "Loose coloured bricks stand in for the material being moved.",
+  "A tiny pack can come in a carry pod with a small digger instead of a barrier."
+ ]
+}

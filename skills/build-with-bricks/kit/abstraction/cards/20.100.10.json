@@ -1,0 +1,297 @@
+{
+ "ref": "20.100.10",
+ "name": "Temples, shrines and monasteries",
+ "covers": "East Asian style temples, gates and pagodas (mostly Ninjago), jungle and stone ruin temples (Indiana Jones, Minecraft, Sonic), fantasy sanctuaries, and small pagodas and pavilions without figures.",
+ "stance": "A LEGO temple is not a place of worship but a stage for figures. It keeps one bold gate, roof or stepped block, opens one side, and often adds creatures, traps or mechs that no real temple has.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "East Asian style temple playset",
+   "tell": "Ninjago or similar order; curved roofs, gate, pagoda or monastery; minifigures named; 150 parts or more in most.",
+   "differs": "Roofs with upturned corners, mostly red and black colours and tiered towers; the building is a hall or gate that figures stand in."
+  },
+  {
+   "id": "k2",
+   "kind": "Ruin, jungle or fantasy temple playset",
+   "tell": "Order names Indiana Jones, jungle, ruins, snake, dragon, Jedi, Minecraft or another fantasy temple; stone, skulls and plants rather than pagoda roofs.",
+   "differs": "Grey and tan stone, stairs, carved faces, traps and vines; shape is a mound, wall or tower, not a roofed hall."
+  },
+  {
+   "id": "k3",
+   "kind": "Small model without minifigures",
+   "tell": "Under 150 parts, no minifigures, a single gate, pavilion, pagoda or arch on a base.",
+   "differs": "No figure fits; one symbol only, built in two to six bold colours, with no walls or rooms."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Roofs with curved, upturned corners, mostly in black or dark green, over red or white walls.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "On East Asian temples, red pillars, gates and walls with black roofs are the usual colours; a large pagoda can be pastel with gold pillars.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "One gate, arch, stair or open hall front is the focus, with figures in front of it.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Grey and tan stone with green vines, carved faces or skulls marks a ruin.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A single symbol, gate, pavilion or pagoda, stands on a flat or round base.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "Real temple gates and halls are many times a person's height.",
+   "lego": "Gates and halls are only a few figures tall, built for figures to stand in.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real temples are closed buildings with walls on all sides.",
+   "lego": "One side or the back is left open so figures can be placed inside. Some are only open frames and platforms.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "A real temple site has many halls, courts, walls and gates.",
+   "lego": "One main building or gate, with at most two small side shrines.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "No real temple has a dragon, mech, boulder trap or weapon rack beside it.",
+   "lego": "A creature, mech, trap or weapon is added next to the temple for play.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "proportions",
+   "reality": "Real roofs curve smoothly and overhang deeply.",
+   "lego": "Roofs are stacked angular slopes and plates, with sharp upturned tips.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a whole building on a base with figures and play items beside it. The front is shown; the back or one side is open. Large sets often add side shrines, bridges, trees, vehicles or a creature in a scene.",
+ "surface_colour": "Studs are in view on bases, terraces and some roofs; walls are mostly smooth. Two to eight main colours, bold and saturated: red and black, sometimes pastel, for pagodas, grey and tan for ruins. Print and stickers carry symbols, banners and carved faces.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "An open pavilion with two figures, grey pillars and a curved roof on a round base, 47 parts."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A gate, shrine or small hall on a rock or base, with several figures and play items beside it.",
+   "proportions": "Real halls are wider than tall; models are about as tall as wide, with the roof or gate carrying the height.",
+   "scale": "Door or arch is a few figures high.",
+   "appears": "Curved roof tips, a red gate frame, a gong or lantern.",
+   "absent": "Inner rooms, walls on all sides, courtyards.",
+   "direction": "Build one gate or small hall with a bold curved roof and an open front, and put the play items around it.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A two-level hall or twin-tower temple with a roof tier, open on one side, and a large creature or mech beside it.",
+   "proportions": "Taller than wide, with two roof tiers; real halls are wider than tall.",
+   "scale": "Door about two figures high; upper floor holds figures.",
+   "appears": "Balconies, lanterns, a second roof tier, an inner floor with figures.",
+   "absent": "Courtyards, many halls, a wall around the site.",
+   "direction": "Build a two-level hall with an open stage inside, two roof tiers and one large creature or mech.",
+   "usual": "8 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A pagoda tower or large hall of two to five levels, with stairs and trees, often side shrines and a bridge.",
+   "proportions": "Tall towers or a wide hall under a tall roof; real towers are slimmer and real halls larger.",
+   "scale": "Floors fit figures; upper floors hold one or two.",
+   "appears": "Three or more roof tiers, stairs, trees; on many a bridge, side shrines, hidden features.",
+   "absent": "Full temple grounds, many buildings, walls.",
+   "direction": "Stack three or more roof tiers on a tall core, add a bridge and side shrines if there is room, and fill each level with figure scenes.",
+   "usual": "8 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small shrine, altar or arch with a creature, trap or card, on a grey base with leaves and one to four figures.",
+   "proportions": "The gateway is the height of about three figures; real shrines are plainer and larger.",
+   "scale": "Arch is two to three figures high.",
+   "appears": "A central idol or snake head, plants, a trap.",
+   "absent": "Rooms, walls, a real roof.",
+   "direction": "Build one gateway or altar with one clear idol or creature and plants around it.",
+   "usual": "1 figure, sometimes side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A tall cone-roofed tower on rock; a stepped rock mound with pillars and a robot."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A stepped ruin, a jungle block or a tower with traps, tunnels and several play spots.",
+   "proportions": "Mostly wider than tall, though a crystal temple may be a tall tower; real ruins are far larger and more weathered.",
+   "scale": "Several figures stand on steps.",
+   "appears": "Stairs, traps, tunnels; on a ruin skulls, carved faces and vines, on a fantasy temple crystals.",
+   "absent": "Weathered stonework, roofs, real ruin size.",
+   "direction": "Build a stepped block or tower with stairs, tunnels and traps, in grey and tan with green plants (or crystals), and give each level a figure spot.",
+   "usual": "4 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A long relief wall of carved faces, a phoenix fortress, a rock dragon, or a gate with one giant animal head, each on a base.",
+   "proportions": "Wide or sculpted shapes rather than halls; real temples are enclosed buildings.",
+   "scale": "Figures stand on the model.",
+   "appears": "Large carved faces, a waterfall, wings, a rolling boulder.",
+   "absent": "A real temple building and interior.",
+   "direction": "Pick one large sculpted subject, wall, fortress or creature, carve it with faces and ruin detail, and let figures stand on it.",
+   "usual": "6 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A single symbol on a small base: a red gate, a tiny pagoda hall or a pastel arch with an animal.",
+   "proportions": "The gate or roof is the whole model; the real thing has walls, steps and a courtyard.",
+   "scale": "No minifigure fits.",
+   "appears": "Curved roof tips, red pillars, a dome or finial.",
+   "absent": "Walls, rooms, figures, courtyard.",
+   "direction": "Build the one shape people know, the gate or the pagoda roof, in two or three bold colours on a flat base.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A four-post pavilion, a five-tier pagoda with a spire on a round base, or a red and black gate frame with lanterns.",
+   "proportions": "Pagodas and gate frames are taller than wide; the pavilion is about as wide as tall.",
+   "scale": "No minifigure fits.",
+   "appears": "On a pagoda several roof tiers with upturned corners, a gold spire, a ring of pillars; on a gate one black roof with upturned tips and hanging lanterns.",
+   "absent": "Doors, windows, interior, steps.",
+   "direction": "For a pagoda, stack four or five roof tiers on a ring of pillars, add a gold spire, and mount it on a round base. For a gate, one roof over a flat frame on a rectangular base.",
+   "usual": "no figure, sometimes side builds, studs mostly in view, the whole subject"
+  }
+ ],
+ "direction": [
+  "For a figure playset, make the gate or entrance hall the focus, open on one side, big enough for a few figures.",
+  "For East Asian style temples, use curved upturned roofs, red pillars and black or green roofs (or a pastel scheme with gold); add more roof tiers as the model grows.",
+  "Build ruin and jungle temples as grey and tan stepped blocks, walls or towers with stairs, vines and carved faces.",
+  "Keep one main building and at most two small side shrines; leave out courtyards and many halls.",
+  "Beside a temple of 150 parts or more, add a creature, mech, trap or weapon for play.",
+  "For a small model without figures, build one symbol only, a gate, pavilion or pagoda, on a base."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not copy the whole real temple site with many halls and courts; build the main building.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not fill a small model with rooms or add a door for figures; build the outer shape only.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Official models use a few bold colours rather than the muted real materials.",
+  "Models are built for display or play from the front, with the back less finished.",
+  "Big fantasy temples carry large translucent masses (pink crystal, trans-blue water) as a main colour.",
+  "A temple set can add vehicles beside it, not only creatures, mechs or traps.",
+  "A large pagoda can be pastel: pale blue roofs, tan and lavender walls, gold spikes and spire.",
+  "A small shrine can be a display frame for a trading card, with lanterns and a weapon rack."
+ ]
+}

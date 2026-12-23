@@ -1,0 +1,290 @@
+{
+ "ref": "10.30.10",
+ "name": "Aeroplanes and jets",
+ "covers": "Propeller planes, float planes, jets and fictional winged craft (Batwing, Quinjet, dragon jets), plus a few ornithopters. Built as figure playsets, small models, Technic models and display models. Airliners: 10.30.30.",
+ "stance": "A LEGO aeroplane is wide flat wings on a body with a canopy, an engine at the nose or tail and a tail fin. Under about 150 parts the body is short and thick; above that it is long, with a pointed nose on a jet. Studs stay in view. Most sets are fictional or themed craft sized for a minifigure; real types come mainly as small models and Technic.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset sized for minifigures",
+   "tell": "A minifigure sits in or stands by it. The set lists figures, has a theme (City, Ninjago, Marvel) and often side builds.",
+   "differs": "Cockpit sized to a figure and extra builds. Two sorts: a real or civil plane (airport, police, rescue) has wheels or floats, role colours, ground gear beside it and no weapons; a fictional craft (Batwing, Quinjet, Ninjago) has its known silhouette and guns, missiles or a net. Reaches well above 500 parts."
+  },
+  {
+   "id": "k2",
+   "kind": "Small model without figure",
+   "tell": "No minifigure and not Technic; a plane for the shelf or the hand, 20 to about 600 parts.",
+   "differs": "Under 150 parts short and chunky, studs in view, few colours and only the main cues. Above that long and detailed, with landing gear and intakes. Nothing but the plane sets the size."
+  },
+  {
+   "id": "k3",
+   "kind": "Technic beam-built model",
+   "tell": "Technic theme, a real type of aircraft, built from beams and panels with holes, carried by stickers.",
+   "differs": "No studs on top, smooth panels, longer slimmer body, wheels and propeller; no figure."
+  },
+  {
+   "id": "k4",
+   "kind": "Display model of a named craft",
+   "tell": "Icons or UCS style set of one named historic or film aircraft on a stand, from about 490 parts, for adults.",
+   "differs": "Very wide span, shown on a stand, shaped closely to one original rather than a type."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Wide, flat wings spread sideways from the body, clearly wider than the fuselage, swept, straight or in two layers."
+  },
+  {
+   "id": "c2",
+   "cue": "A clear or dark canopy at the front or top of the body shows where the pilot sits."
+  },
+  {
+   "id": "c3",
+   "cue": "Visible engines: a propeller at the nose or on the wings, or nozzles and thrusters at the rear."
+  },
+  {
+   "id": "c4",
+   "cue": "An upright tail fin at the rear of the body. (mostly)"
+  },
+  {
+   "id": "c5",
+   "cue": "Wheels or floats under the body, so it stands as a plane on ground or water.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "added",
+   "reality": "Wings and body have smooth skin.",
+   "lego": "Studs stay in view on wing tops and body tops, and the shape is made of stepped plates.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Aircraft carry panel lines, flaps, rows of windows, gear doors and antennas.",
+   "lego": "A few colour blocks and one or two stickers or prints stand for all of it.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "scale",
+   "reality": "Real cockpits and cabins hold adult crews and many seats.",
+   "lego": "The cockpit is sized to one minifigure, and the plane is built round it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Cockpit and cabin are full of seats and controls.",
+   "lego": "The inside is shut behind a canopy, left empty, or holds a single seat. From about 500 parts a figure plane may open and hold a few seats and a control panel.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Civil aircraft carry no weapons or gadgets.",
+   "lego": "Guns, missiles, nets or chains are added to fictional craft in larger themed sets, never to a civil plane.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole aircraft, alone on a clear background in most. Playsets add figures, accessories and a side build (truck, tower, catapult). Display models stand on a stand with a plaque; Technic models stand on their own wheels.",
+ "surface_colour": "Studs in view on wings and body tops for playsets and small models; covered on Technic. Two to five main colours, bold primaries or the theme's colours rather than metal grey. Stickers or prints carry markings, windows and logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A one-figure fan flyer; a small police float plane. Wing plates, an open seat for the figure, a propeller or fan."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A biplane or small airliner with one to three figures beside it; wings, propeller or engine, tail, wheels. Also a one-wing racer on big car wheels.",
+   "proportions": "Short, thick body; wings wide and flat; cockpit a figure wide.",
+   "scale": "Cockpit fits one minifigure.",
+   "appears": "Tail fin, wheels, on a biplane a second wing layer, a chain or small accessory.",
+   "absent": "Cabin interior, panel lines, real engine detail, most windows.",
+   "direction": "Build the cockpit round a figure, then wide wings, propeller and tail fin. Keep studs in view.",
+   "usual": "2 figures, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A themed jet, float plane or fictional craft with one to three figures; most carry a gadget such as a gun or net.",
+   "proportions": "Body longer and thicker than in smaller sets; wings wide; cockpit one figure.",
+   "scale": "Cockpit seats one figure; the craft is a few figures long.",
+   "appears": "Canopy dome, thrusters, guns or a net, a small side build.",
+   "absent": "Cabin seats, panel lines, rows of windows.",
+   "direction": "Give it a figure cockpit; a fictional craft gets the theme's silhouette and one or two gadgets, a civil plane role colours, ground gear and no weapons. Keep wings wide and studs in view.",
+   "usual": "2 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A large themed jet or airliner with three to six figures, a side build and many accessories; fictional shapes are most common.",
+   "proportions": "Long, thick body with very wide wings; cockpit still one figure wide.",
+   "scale": "Several figures stand beside it; the craft is many figures long.",
+   "appears": "Tail fins, engines, guns, vehicles, accessory trays, a few seats.",
+   "absent": "Real cabin layout, panel lines, gear detail on many.",
+   "direction": "Keep big wings and, on a fictional craft, the theme silhouette. Add side builds as the part count grows, and gadgets only to a fictional craft; leave the cabin plain: if it opens, a few seats and a control panel at most.",
+   "usual": "4 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A large Quinjet on a stand with five figures and a bike. Studded wings, canopy, thrusters, tail fins."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny plane or jet of 18 to 45 parts: wing plates, a nose, sometimes a canopy and one tail fin; no pilot place.",
+   "proportions": "Body short and thick; wings as wide as the body is long.",
+   "scale": "No figure fits.",
+   "appears": "Wing plates, a canopy block, a tail fin or two.",
+   "absent": "Engines on most, wheels, any interior, detail.",
+   "direction": "Build a thick body, two flat wing plates and one canopy or tail fin. Add nothing else; keep studs in view.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small plane or jet, about 50 parts, from a polybag or Creator set; wings, canopy, propeller or thrusters, often a tail fin.",
+   "proportions": "Chunky body; wings about as wide as the body is long; propeller oversized.",
+   "scale": "No figure fits.",
+   "appears": "Propeller, tail fin, floats or wheels, a stripe of colour.",
+   "absent": "Cabin and cockpit interior, panel lines, small details.",
+   "direction": "Make a chunky body, wide studded wings, a clear canopy and a big propeller or rear nozzles. Add a tail fin.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A longer jet or race plane with 170 to 310 parts; swept wing plates, nozzles, canopy; one set adds a biplane with cannons.",
+   "proportions": "Longer and slimmer than the smaller ones; wings wide.",
+   "scale": "No figure fits.",
+   "appears": "Swept wings, twin nozzles, better wheels, extras such as cannons.",
+   "absent": "Interior, panel lines, small fittings, a tail fin on some.",
+   "direction": "Use long swept or straight wing plates on a longer body, a canopy and visible engines. Keep studs in view.",
+   "usual": "no figure, sometimes side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A yellow display jet; a white float plane; about 80 to 110 parts, built from beams with stickers."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A red jet; a white bush biplane; about 330 to 500 parts, beams and panels, open frame in places."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A red and white fire float plane of 578 parts with panels over beams and stickers."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A blue air race jet; a yellow fire-fighting aircraft; about 1,140 parts, smooth panels over beams."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "The da Vinci flying machine, 493 parts, wide fabric-like wings and a wooden frame on a stand with a figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A royal ornithopter; a 1989 Batwing; 1,370 to 2,363 parts, very wide wings on a stand."
+  }
+ ],
+ "direction": [
+  "Build wide, flat wings spread sideways first; they say aeroplane before anything else does. Under about 150 parts keep the body short and thick; above that make it long, with a pointed nose for a jet.",
+  "Add a canopy at the front top of the body, and an engine: a propeller at the nose or thrusters at the rear.",
+  "Put an upright tail fin at the rear.",
+  "Keep studs in view on wing tops and body tops in a playset or small model; use smooth panels for Technic and display models.",
+  "For a minifigure playset, size the cockpit to one figure and build the plane round it; on a fictional craft add a gadget from about 150 parts, and give a civil plane no weapons.",
+  "For a fictional craft such as a Batwing or Quinjet, keep its known silhouette and wide wings; do not turn it into a plain plane.",
+  "Give civil and Technic planes wheels or floats under the body; a fictional craft only if its design has them. A display model may go on a stand."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not cover wings and body with smooth tiles so that no studs show on a playset or small model.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not draw a fictional aircraft as a plain plane; keep the bat, jet or dragon shape that is known.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not build a cabin interior under about 150 parts. From about 500 parts a figure plane may open and hold a few seats; give it no more than seats and a control panel.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A model without figures can reach 600 parts, with a long body and near-display detail.",
+  "Engine pods hang under the wings on the large fictional craft, not only at nose or tail.",
+  "Tiny playset planes may sit on oversized car wheels as racers in vehicle packs."
+ ]
+}

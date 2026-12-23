@@ -1,0 +1,283 @@
+{
+ "ref": "20.90.10",
+ "name": "Famous buildings and monuments",
+ "covers": "Famous buildings, towers, monuments, gates, walls, bridges, a statue and a fountain, and skylines of several landmarks. Real sites only, from 31 to 12,060 parts.",
+ "stance": "The LEGO landmark is a desk-sized portrait of one famous building. It keeps the outline, one signature feature and the stone colours. Windows, ornament and the inside become repeated bands or are left out. It stands alone on a plate made for it.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small promotional souvenir model",
+   "tell": "Order says promotional, store gift or mini landmark, about 31 to 154 parts, often in white or green, sometimes in bright colours.",
+   "differs": "Smallest and most toy-like: chunky body, one oversized feature, no name plate, plain blocks."
+  },
+  {
+   "id": "k2",
+   "kind": "Architecture-line display model",
+   "tell": "Order says Architecture, display or collector set of one landmark, 68 to 12,060 parts, mostly on a black plate with the name.",
+   "differs": "Close to true outline, windows mostly as rows, mostly a smooth covered surface, often a named plate; grows by detail, not by size of idea."
+  },
+  {
+   "id": "k3",
+   "kind": "Skyline collage of several landmarks",
+   "tell": "Order names a city or several landmarks together, about 958 to 1,465 parts, on one plate with a backdrop panel.",
+   "differs": "Several landmarks squeezed into one scene against a flat backdrop, not one building."
+  },
+  {
+   "id": "k4",
+   "kind": "Large Icons or Creator showpiece",
+   "tell": "Order says Icons, Creator Expert or showpiece of one landmark, about 3,400 to 10,000 parts.",
+   "differs": "Largest single landmarks, fine surface texture and structure shown, not just outline."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The signature outline is kept at every size: dome, spire, arch, tower pair, tiered roof or stepped mass."
+  },
+  {
+   "id": "c2",
+   "cue": "Repeated windows, columns and arches show as a regular rhythm of a few repeated parts, from about 150 parts up.",
+   "scope": {
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Colour follows the real material in few main colours: white stone, sand stone, grey, green roof or copper."
+  },
+  {
+   "id": "c4",
+   "cue": "It stands on a plate that is part of the design: lawn, water, rock or a named black base."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A building, tower or statue many metres high, with people at its foot.",
+   "lego": "A model that fits on a desk, shown whole, without a minifigure beside it."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Rooms, halls and floors inside, all in use.",
+   "lego": "The outside only; the inside is closed or empty."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Hundreds of windows, carved friezes and ornaments.",
+   "lego": "A few rows and bands of repeated parts; carving becomes a plain band or a slab.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "proportions",
+   "reality": "Slimmer, taller walls and columns against their width.",
+   "lego": "Mostly squat and chunky; columns, torch or dome are thick so the model reads.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "The famous feature is one part of a larger whole.",
+   "lego": "The feature (dome, torch, columns, head) is larger than real so it names the landmark. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "dropped",
+   "reality": "The landmark stands among streets, neighbours and crowds.",
+   "lego": "It stands alone on its own plate with no neighbours.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole exterior seen from outside, alone on its own plate. Architecture sets often carry a name on the plate. Skylines and the mini wall sets share a plate. Side builds and figures are almost absent.",
+ "surface_colour": "Studs are in view on micro models, roofs and lawns, and covered by tiles on most Architecture sets. A few main colours follow the real material: white, sand, grey, green. Names sit on the plate; little else is printed. A small souvenir may use bright primary colours.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A desk-sized souvenir of one landmark on a small plate, 31 to 39 parts, mostly in few colours.",
+   "proportions": "Most are squat against the real thing; a tall thin one such as an obelisk stays tall, and a wide gate may come out narrower than real.",
+   "scale": "No minifigure.",
+   "appears": "The silhouette and one signature feature; lawn or stone colour on a plate; or a black base with bright colours.",
+   "absent": "Windows, ornament, inside, surroundings.",
+   "direction": "Pick the one feature that names the landmark, enlarge it, and build the rest as a few plain blocks on a small plate.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small display of one landmark, 50 to 98 parts, on a plate with a lawn or base.",
+   "proportions": "Chunky; columns, torch or head are mostly thicker than real.",
+   "scale": "A Great Wall holds a minifigure about as tall as the wall.",
+   "appears": "A colonnade or stepped base, a green lawn, a second colour for roof or flame.",
+   "absent": "Windows are mostly blank; the inside is closed.",
+   "direction": "Build columns, torch or dome oversized, add a green lawn plate, and keep the body a few blocks.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A blue-roofed memorial hall with trees and benches (154 parts); four mini landmarks side by side (382 parts)."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A black stepped Sears Tower (68 parts); a sand coloured stepped Empire State Building (77 parts); both on a plate."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "One landmark on a black named plate, 208 to 471 parts.",
+   "proportions": "Outline close to the real thing; the Flatiron and Burj Khalifa are thin slabs and spires.",
+   "scale": "No minifigure; the only figures are two statues in the niches of the Arc de Triomphe.",
+   "appears": "Stepped or tapering mass, arches, ring balconies, window rows and a top ornament.",
+   "absent": "Inside, carved ornament, surroundings.",
+   "direction": "Build the outline true, show windows and arches as rows, and leave the inside closed on a black named plate.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A landmark or small group on a plate, mostly black, 550 to 811 parts, with trees, water or lawn.",
+   "proportions": "Outline close to the real thing; the Great Wall is a short stretch bent over one hill.",
+   "scale": "No minifigure.",
+   "appears": "Window rows, columns, a roof in a second colour, glass for water, balconies, trees.",
+   "absent": "The inside; carved statues are only hinted; the wider city or the rest of the wall.",
+   "direction": "Build windows, columns and roof as separate repeated bands, add water, lawn or hill, and finish on a plate, mostly black.",
+   "usual": "no figure, no side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A whole landmark or its centre, 1,197 to 2,276 parts, on a plate with garden, paving or street.",
+   "proportions": "Slender towers keep their real height against width; the Taj Mahal and Robie House stay wide and low.",
+   "scale": "No minifigure.",
+   "appears": "Rows of tiny windows, stepped setbacks, tiled floor; by subject minarets, small trees, taxis or buses.",
+   "absent": "The inside, small ornament, the wider city.",
+   "direction": "Show the stepped or tiered mass in full, give every storey a window row, and add small trees, paving or street cars at the base.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "what_it_is": "A large landmark, 3,455 to 12,060 parts, with towers, spires, rock or trees on a plate.",
+   "proportions": "Tall spires and towers kept thin; Notre-Dame and the Sagrada Familia keep their crowded spires and long body.",
+   "scale": "No minifigure.",
+   "appears": "Pinnacles, flying supports, tower clocks, rose windows, rock and tree landscape, cables.",
+   "absent": "The inside and any people.",
+   "direction": "Build every tower and spire in its place, thin and tall, add pinnacles and window rows, and a landscape of rock, trees or water.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Paris landmarks as a skyline in front of a night-sky panel, 958 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A New York skyline with Empire State, tower, bridge and statue in front of a black apple, 1,465 parts."
+  },
+  {
+   "kind": "k4",
+   "size_class": "2,500 and more",
+   "what_it_is": "A showpiece of one landmark, about 3,400 to 10,000 parts, with its own base.",
+   "proportions": "True proportions: the Eiffel Tower slender and tall, the Taj Mahal wide with four minarets, the Colosseum broken on one side as the ruin is.",
+   "scale": "No minifigure.",
+   "appears": "Lattice girders, patterned domes, minarets, arcade rows, brick-by-brick surface texture.",
+   "absent": "Furnished inside and any people.",
+   "direction": "Model the structure itself, lattice, arches and tiers, in true proportion, with surface texture as fine as the parts allow.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Keep the true outline and the one signature feature first: dome, spire, arch, tower pair. Enlarge that feature in the smallest models.",
+  "Colour by the real material in a few shades: white, sand, grey, green. Do not colour by detail.",
+  "Show windows, columns and arches as regular rows from 150 parts up; in small sets merge carving into plain bands.",
+  "Build the outside only and close the inside. No rooms, no figures to show size.",
+  "Stand the landmark alone on a plate that fits it: lawn, water, rock, or a black base with its name.",
+  "Under 150 parts make it chunky: thick columns, big dome or torch, short body, so it still reads. A tower stays tall and slender."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not add figures or furnished rooms to show size or use.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not colour the stone in a random mix of bright colours."
+  },
+  {
+   "id": "x3",
+   "text": "Do not copy every window and carved ornament in a small model.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A model of a real place uses the real colours in few shades.",
+  "The model is shown whole from outside on its own plate.",
+  "Brand store minis can be built in bright primary colours, not stone colours (Brandenburg Gate, 34 parts).",
+  "An Architecture tower under 150 parts stays tall and slender.",
+  "A landmark can also sit on a grey stud baseplate with its studs exposed and no name.",
+  "Famous houses and hotels belong here and carry their landscape: rock, stream, trees, terraces.",
+  "A large landmark may carry a small flag."
+ ]
+}

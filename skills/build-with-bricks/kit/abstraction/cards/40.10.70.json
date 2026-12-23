@@ -1,0 +1,191 @@
+{
+ "ref": "40.10.70",
+ "name": "Insects, spiders and small creatures",
+ "covers": "Built spiders, a scorpion, bees, an ant, a ladybug, a dragonfly, butterflies, a caterpillar and a snail, from tiny stand-alone models to playsets with a giant spider or bug.",
+ "not_this_card": "Minifigure costumes, hero vehicles and bases with a spider or bee name are not this card.",
+ "stance": "A small creature in LEGO is one smooth, bright body mostly with a bold face and a few stiff legs or wings. The real animal is tiny and fine; the model is hand sized or figure sized and reads by silhouette, colour and eyes.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Stand-alone animal, true-to-life look",
+   "tell": "One animal alone, no figures, under about 150 parts, plain name like Spider or Scorpion, no cute face asked for.",
+   "differs": "Keeps the animal's own shape and colours, with small eyes or none and no cartoon face. Sold as a box of one creature."
+  },
+  {
+   "id": "k2",
+   "kind": "Stand-alone animal with a cartoon face",
+   "tell": "One creature alone for young builders, a gift or seasonal pack, with big or cute eyes asked for; also a display pair for adults.",
+   "differs": "Huge round or printed eyes, bright colours, short chunky body, sometimes a flower, web or house beside it."
+  },
+  {
+   "id": "k3",
+   "kind": "Creature for use with minifigures",
+   "tell": "Ordered with minifigures as enemy, pet or vehicle; a playset in a theme such as Marvel, Minecraft or Chima.",
+   "differs": "Sized against figures, as large as one or larger. Fangs and claws, partly robot or vehicle, with trees and figures in the set."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Spiders, ants, beetles, scorpions stand on dark legs set wide, mostly thin: eight for spiders, six for insects"
+  },
+  {
+   "id": "c2",
+   "cue": "Flying insects carry large flat wing plates, as wide as the body or wider, often clear or bright."
+  },
+  {
+   "id": "c3",
+   "cue": "A face reads first: round eyes, thin antennae on insects, curved fangs on spiders."
+  },
+  {
+   "id": "c5",
+   "cue": "Mostly, spiders and scorpions show curved fangs, claws or a stinger, pointed and often in a bright accent colour."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A real spider or bee is far smaller than a human hand, let alone a person.",
+   "lego": "In a playset the creature is about as big as a minifigure or several times bigger; one pixel bee is smaller.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Eyes are small against the body.",
+   "lego": "Eyes are large round discs, often printed with a face, and the first thing seen.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A flying insect has six legs under the body.",
+   "lego": "Bees, butterflies and dragonflies show two legs or none; the wings carry the model.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Spiders and scorpions are dull brown, grey or black.",
+   "lego": "They get a bright accent: red or yellow marks, lime or red fangs, a pink stripe, orange body."
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "A resting ladybug, ant or bee folds its wings and wing cases flat.",
+   "lego": "Wings and wing cases are held open or raised so they read as wings."
+  }
+ ],
+ "frame": "Whole animal, alone, seen from above or the side; a display set may be a small scene on a log with plants. A few small models stand beside a flower, web or house; playsets add trees, a spaceship and figures around the creature.",
+ "surface_colour": "Studs show on wings and flat backs, but curved slopes cover most bodies. Mostly two to six main colours: the animal's signature colour with black legs and one accent. Eyes are printed or stuck on.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "One animal from a few dozen parts: ladybug, scorpion, butterfly, bee, ant, spider, goblin spiders.",
+   "proportions": "Body low and short; spider and ant legs thin and long; wings as large as the body or larger.",
+   "scale": "Hand sized.",
+   "appears": "Eyes, antennae, wing shapes and fangs; spiders get all eight curved legs.",
+   "absent": "Hairs, body segments, mouth parts, any ground; flying insects show few or no legs.",
+   "direction": "Build the body as one smooth shape in the animal's colour, add eyes, then legs or wings, and stop.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A large spider of about 150 parts with eight bent legs, red and yellow marks on black, green fangs and a string."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A bee, dragonfly, caterpillar and snail, each with big printed or round eyes in bright colours, some on a small flower base; or a black spider with cartoon eyes on a web.",
+   "proportions": "Eyes far larger than real; body short and chunky; wings large and thin, wider than the body.",
+   "scale": "Hand sized.",
+   "appears": "Printed eyes, antennae, stripes, two or four wings; the caterpillar is jointed.",
+   "absent": "Legs are two or hidden, except on a spider; mouth, hairs and wing veins left out.",
+   "direction": "Make it cute: huge eyes first, then stripes or segments, then big wings held open, or a snail's shell disc, or a spider's legs.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Black spiders with large cartoon eyes and fangs, one hung on a string beside a haunted house, one on a web."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A spider, spider robot or bee made for a figure to fight or meet, sold with a minifigure; blocky for Minecraft, sharp fangs elsewhere.",
+   "proportions": "Spider about as wide as the figure is tall or wider; the pixel bee is smaller than its figure.",
+   "scale": "Spiders roughly figure sized, the bee smaller.",
+   "appears": "Fangs or claws, glowing eyes, a ring of legs; pixel blocks for Minecraft.",
+   "absent": "Body is a few blocks; no hairs, body segments or web.",
+   "direction": "Make the creature at least as big as the figure it faces, with fangs or claws and eyes.",
+   "usual": "1 figure, mostly side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A beam-built walking spider with two figures; a pair of black spiders among trees with four figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A giant winged bug that fights beside a large spaceship and four figures."
+  }
+ ],
+ "direction": [
+  "Decide the kind first: a lone true-to-life animal, a lone cartoon animal, or a creature for minifigures. The rules differ.",
+  "Give every creature a face: round eyes, antennae on insects, curved fangs on spiders; make the eyes large. Only a very plain spider can go without.",
+  "Spiders: dark legs, mostly thin, spread wide, eight in all, mostly curved fangs, and one bright accent colour.",
+  "Flying insects: two big flat wings held open or raised; show two legs at most.",
+  "For a minifigure playset, make the creature as big as the figure or bigger."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the creature at real size next to a minifigure; make it as big as the figure or bigger.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave a spider all dull black or grey; add one bright colour on the back, fangs, legs or eyes."
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave out the eyes or a face; only a very plain spider reads without."
+  }
+ ],
+ "also": [
+  "Bodies are one smooth rounded shape in the animal's signature colour or stripes.",
+  "Surfaces are smooth plain colours; fur, scales, hairs and fine texture are dropped.",
+  "Real body parts are merged into a few big shapes, and fine detail is left to printed or stuck-on parts.",
+  "A display set: two snails on a log vignette with plants, mushroom and a tiny bee tile, eyes on stalks.",
+  "Snail shells are a round disc or spiral, with tan stripes painted by colour bands on the larger ones.",
+  "Spider legs can be broad flat curved slopes laid as a disc over a web part, not thin legs.",
+  "Plain spiders use hinged plates with studs on top as jointed legs; studs left in view.",
+  "A set can give two spiders of different sizes."
+ ]
+}

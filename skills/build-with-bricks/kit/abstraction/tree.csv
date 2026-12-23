@@ -1,0 +1,186 @@
+ref,name,source_path
+10,Vehicles,Vehicles
+10.10,Road,Vehicles > Road
+10.10.10,"Race cars, karts and dragsters","Vehicles > Road > Race cars, karts and dragsters"
+10.10.20,Cars and coupes,Vehicles > Road > Cars and coupes
+10.10.30,"Trucks, lorries and transporters","Vehicles > Road > Trucks, lorries and transporters"
+10.10.40,Emergency vehicles,Vehicles > Road > Emergency vehicles
+10.10.40.10,Police vehicles,Vehicles > Road > Emergency vehicles > Police vehicles
+10.10.40.20,Fire engines and fire vehicles,Vehicles > Road > Emergency vehicles > Fire engines and fire vehicles
+10.10.40.30,Ambulances and rescue vehicles,Vehicles > Road > Emergency vehicles > Ambulances and rescue vehicles
+10.10.50,"Motorcycles, quads and bicycles","Vehicles > Road > Motorcycles, quads and bicycles"
+10.10.60,Service and delivery vehicles,Vehicles > Road > Service and delivery vehicles
+10.10.70,"Off-road vehicles, buggies and monster trucks","Vehicles > Road > Off-road vehicles, buggies and monster trucks"
+10.10.80,"Carriages, carts and sleighs","Vehicles > Road > Carriages, carts and sleighs"
+10.10.90,"Vans, campers and caravans","Vehicles > Road > Vans, campers and caravans"
+10.10.100,Buses and coaches,Vehicles > Road > Buses and coaches
+10.20,Space,Vehicles > Space
+10.20.10,Spaceships and starfighters,Vehicles > Space > Spaceships and starfighters
+10.20.20,"Rockets, shuttles and landers","Vehicles > Space > Rockets, shuttles and landers"
+10.20.30,Rovers and space ground vehicles,Vehicles > Space > Rovers and space ground vehicles
+10.20.40,Space stations and satellites,Vehicles > Space > Space stations and satellites
+10.30,Air,Vehicles > Air
+10.30.10,Aeroplanes and jets,Vehicles > Air > Aeroplanes and jets
+10.30.20,Helicopters and gyrocopters,Vehicles > Air > Helicopters and gyrocopters
+10.30.30,Airliners and passenger planes,Vehicles > Air > Airliners and passenger planes
+10.30.40,"Airships, balloons and gliders","Vehicles > Air > Airships, balloons and gliders"
+10.40,Machines and construction,Vehicles > Machines and construction
+10.40.10,"Excavators, loaders and earthmovers","Vehicles > Machines and construction > Excavators, loaders and earthmovers"
+10.40.20,Tractors and farm machinery,Vehicles > Machines and construction > Tractors and farm machinery
+10.40.30,Cranes and lifting platforms,Vehicles > Machines and construction > Cranes and lifting platforms
+10.40.40,Drills and mining machines,Vehicles > Machines and construction > Drills and mining machines
+10.40.50,Forklifts and warehouse machines,Vehicles > Machines and construction > Forklifts and warehouse machines
+10.50,Water,Vehicles > Water
+10.50.10,"Boats, rafts and small craft","Vehicles > Water > Boats, rafts and small craft"
+10.50.20,"Ships, ferries and yachts","Vehicles > Water > Ships, ferries and yachts"
+10.50.30,Sailing ships and galleons,Vehicles > Water > Sailing ships and galleons
+10.50.40,Submarines and underwater craft,Vehicles > Water > Submarines and underwater craft
+10.60,Rail,Vehicles > Rail
+10.60.10,Trains and locomotives,Vehicles > Rail > Trains and locomotives
+10.60.20,"Wagons, carriages and rolling stock","Vehicles > Rail > Wagons, carriages and rolling stock"
+10.60.30,"Trams, monorails and cable cars","Vehicles > Rail > Trams, monorails and cable cars"
+10.70,Sci-fi and combat vehicles,Vehicles > Sci-fi and combat vehicles
+10.70.10,Speeders and hover craft,Vehicles > Sci-fi and combat vehicles > Speeders and hover craft
+10.70.20,"Tanks, armoured and attack vehicles","Vehicles > Sci-fi and combat vehicles > Tanks, armoured and attack vehicles"
+10.70.30,Walkers,Vehicles > Sci-fi and combat vehicles > Walkers
+10.80,Vehicles (mixed or unspecified),Vehicles > Vehicles (mixed or unspecified)
+10.80.10,Vehicles (mixed or unspecified),Vehicles > Vehicles (mixed or unspecified) > Vehicles (mixed or unspecified)
+20,Buildings and places,Buildings and places
+20.10,Homes,Buildings and places > Homes
+20.10.10,"Houses, cottages and huts","Buildings and places > Homes > Houses, cottages and huts"
+20.10.20,Rooms and interiors,Buildings and places > Homes > Rooms and interiors
+20.10.30,"Camps, tents and igloos","Buildings and places > Homes > Camps, tents and igloos"
+20.10.40,Treehouses,Buildings and places > Homes > Treehouses
+20.10.50,Apartments and townhouses,Buildings and places > Homes > Apartments and townhouses
+20.20,Commercial,Buildings and places > Commercial
+20.20.10,"Shops, stores and markets","Buildings and places > Commercial > Shops, stores and markets"
+20.20.20,"Restaurants, cafes and food stands","Buildings and places > Commercial > Restaurants, cafes and food stands"
+20.20.30,"Garages, gas stations and car washes","Buildings and places > Commercial > Garages, gas stations and car washes"
+20.20.40,"Cinemas, theatres, stages and clubs","Buildings and places > Commercial > Cinemas, theatres, stages and clubs"
+20.20.50,"Salons, spas and fashion venues","Buildings and places > Commercial > Salons, spas and fashion venues"
+20.20.60,Hotels and resorts,Buildings and places > Commercial > Hotels and resorts
+20.20.70,Banks and vaults,Buildings and places > Commercial > Banks and vaults
+20.30,Leisure and sport,Buildings and places > Leisure and sport
+20.30.10,"Amusement parks, rides and circuses","Buildings and places > Leisure and sport > Amusement parks, rides and circuses"
+20.30.20,"Stadiums, arenas, tracks and sports venues","Buildings and places > Leisure and sport > Stadiums, arenas, tracks and sports venues"
+20.30.30,"Playgrounds, pools and beach houses","Buildings and places > Leisure and sport > Playgrounds, pools and beach houses"
+20.30.40,"Zoos, aquariums and animal parks","Buildings and places > Leisure and sport > Zoos, aquariums and animal parks"
+20.30.50,"Film, TV and music studios","Buildings and places > Leisure and sport > Film, TV and music studios"
+20.40,Castles and fortifications,Buildings and places > Castles and fortifications
+20.40.10,"Forts, towers, gates and outposts","Buildings and places > Castles and fortifications > Forts, towers, gates and outposts"
+20.40.20,Castles,Buildings and places > Castles and fortifications > Castles
+20.40.30,Palaces and royal halls,Buildings and places > Castles and fortifications > Palaces and royal halls
+20.50,Work and industry,Buildings and places > Work and industry
+20.50.10,"Farms, barns and stables","Buildings and places > Work and industry > Farms, barns and stables"
+20.50.20,"Factories, workshops, labs and plants","Buildings and places > Work and industry > Factories, workshops, labs and plants"
+20.50.30,Construction sites,Buildings and places > Work and industry > Construction sites
+20.50.40,Mines and quarries,Buildings and places > Work and industry > Mines and quarries
+20.50.50,Research stations and observatories,Buildings and places > Work and industry > Research stations and observatories
+20.60,Transport places and infrastructure,Buildings and places > Transport places and infrastructure
+20.60.10,"Stations, track and railway infrastructure","Buildings and places > Transport places and infrastructure > Stations, track and railway infrastructure"
+20.60.20,"Roads, bridges and road plates","Buildings and places > Transport places and infrastructure > Roads, bridges and road plates"
+20.60.30,"Airports, hangars and helipads","Buildings and places > Transport places and infrastructure > Airports, hangars and helipads"
+20.60.40,"Harbours, docks and lighthouses","Buildings and places > Transport places and infrastructure > Harbours, docks and lighthouses"
+20.60.50,Spaceports and launch sites,Buildings and places > Transport places and infrastructure > Spaceports and launch sites
+20.70,Civic and emergency,Buildings and places > Civic and emergency
+20.70.10,Schools and academies,Buildings and places > Civic and emergency > Schools and academies
+20.70.20,Police stations and prisons,Buildings and places > Civic and emergency > Police stations and prisons
+20.70.30,Fire stations,Buildings and places > Civic and emergency > Fire stations
+20.70.40,"Hospitals, clinics and vets","Buildings and places > Civic and emergency > Hospitals, clinics and vets"
+20.70.50,"Rescue, coast guard and ranger stations","Buildings and places > Civic and emergency > Rescue, coast guard and ranger stations"
+20.70.60,"Town halls, museums, libraries and civic buildings","Buildings and places > Civic and emergency > Town halls, museums, libraries and civic buildings"
+20.80,Fictional strongholds and lairs,Buildings and places > Fictional strongholds and lairs
+20.80.10,"Bases, headquarters and hideouts","Buildings and places > Fictional strongholds and lairs > Bases, headquarters and hideouts"
+20.80.20,"Dungeons, caves, pits and lairs","Buildings and places > Fictional strongholds and lairs > Dungeons, caves, pits and lairs"
+20.80.30,Dojos and training grounds,Buildings and places > Fictional strongholds and lairs > Dojos and training grounds
+20.80.40,Haunted and spooky places,Buildings and places > Fictional strongholds and lairs > Haunted and spooky places
+20.80.50,"Space, moon and planet bases","Buildings and places > Fictional strongholds and lairs > Space, moon and planet bases"
+20.90,Landmarks and architecture,Buildings and places > Landmarks and architecture
+20.90.10,Famous buildings and monuments,Buildings and places > Landmarks and architecture > Famous buildings and monuments
+20.90.20,Skylines and cityscapes,Buildings and places > Landmarks and architecture > Skylines and cityscapes
+20.100,Religious and ancient,Buildings and places > Religious and ancient
+20.100.10,"Temples, shrines and monasteries","Buildings and places > Religious and ancient > Temples, shrines and monasteries"
+20.100.20,"Pyramids, tombs and ruins","Buildings and places > Religious and ancient > Pyramids, tombs and ruins"
+20.100.30,"Churches, mosques and cathedrals","Buildings and places > Religious and ancient > Churches, mosques and cathedrals"
+20.110,Buildings (unspecified),Buildings and places > Buildings (unspecified)
+20.110.10,Buildings and town modules (unspecified),Buildings and places > Buildings (unspecified) > Buildings and town modules (unspecified)
+30,People and characters,People and characters
+30.10,Minifigures,People and characters > Minifigures
+30.10.10,Collectible minifigures,People and characters > Minifigures > Collectible minifigures
+30.10.20,Single characters and people,People and characters > Minifigures > Single characters and people
+30.10.30,"Minifigure packs, teams and battle packs","People and characters > Minifigures > Minifigure packs, teams and battle packs"
+30.20,Character figures,People and characters > Character figures
+30.20.10,BrickHeadz,People and characters > Character figures > BrickHeadz
+30.20.20,Buildable and large-scale figures,People and characters > Character figures > Buildable and large-scale figures
+30.20.30,Busts and character sculptures,People and characters > Character figures > Busts and character sculptures
+40,Creatures,Creatures
+40.10,Animals,Creatures > Animals
+40.10.10,Wild mammals,Creatures > Animals > Wild mammals
+40.10.20,"Dogs, cats, rabbits and pets","Creatures > Animals > Dogs, cats, rabbits and pets"
+40.10.30,Farm animals,Creatures > Animals > Farm animals
+40.10.40,Birds,Creatures > Animals > Birds
+40.10.50,Fish and sea life,Creatures > Animals > Fish and sea life
+40.10.60,Animals (mixed or unspecified),Creatures > Animals > Animals (mixed or unspecified)
+40.10.70,"Insects, spiders and small creatures","Creatures > Animals > Insects, spiders and small creatures"
+40.10.80,Reptiles and amphibians,Creatures > Animals > Reptiles and amphibians
+40.10.90,Horses and ponies,Creatures > Animals > Horses and ponies
+40.20,Fantasy creatures,Creatures > Fantasy creatures
+40.20.10,"Monsters, beasts and undead","Creatures > Fantasy creatures > Monsters, beasts and undead"
+40.20.20,Dragons and serpents,Creatures > Fantasy creatures > Dragons and serpents
+40.20.30,Unicorns and magical animals,Creatures > Fantasy creatures > Unicorns and magical animals
+40.20.40,Aliens,Creatures > Fantasy creatures > Aliens
+40.30,Prehistoric,Creatures > Prehistoric
+40.30.10,Dinosaurs and prehistoric animals,Creatures > Prehistoric > Dinosaurs and prehistoric animals
+50,Landscapes and scenes,Landscapes and scenes
+50.10,"Battles, chases and action scenes","Landscapes and scenes > Battles, chases and action scenes"
+50.20,Festive and seasonal scenes,Landscapes and scenes > Festive and seasonal scenes
+50.30,"Streets, squares, towns and villages","Landscapes and scenes > Streets, squares, towns and villages"
+50.40,"Wilderness: jungle, forest, mountain, desert, polar","Landscapes and scenes > Wilderness: jungle, forest, mountain, desert, polar"
+50.50,Dioramas and story scenes,Landscapes and scenes > Dioramas and story scenes
+50.60,Parks and gardens,Landscapes and scenes > Parks and gardens
+50.70,"Islands, beaches and reefs","Landscapes and scenes > Islands, beaches and reefs"
+60,Objects and artefacts,Objects and artefacts
+60.10,"Weapons, siege engines, tools and props","Objects and artefacts > Weapons, siege engines, tools and props"
+60.20,Ornaments and decorations,Objects and artefacts > Ornaments and decorations
+60.30,"Globes, chests, compasses and curios","Objects and artefacts > Globes, chests, compasses and curios"
+60.40,"Food, sweets and drink","Objects and artefacts > Food, sweets and drink"
+60.50,"Toys, games and arcade machines","Objects and artefacts > Toys, games and arcade machines"
+60.60,Furniture and household objects,Objects and artefacts > Furniture and household objects
+60.70,"Cameras, typewriters, engines and devices","Objects and artefacts > Cameras, typewriters, engines and devices"
+60.80,Helmets and masks,Objects and artefacts > Helmets and masks
+60.90,"Clothing, shoes and accessories","Objects and artefacts > Clothing, shoes and accessories"
+60.100,Musical instruments and music players,Objects and artefacts > Musical instruments and music players
+70,"Robots, mechs and constructs","Robots, mechs and constructs"
+70.10,Biomechanical action figures,"Robots, mechs and constructs > Biomechanical action figures"
+70.20,Mechs and exosuits,"Robots, mechs and constructs > Mechs and exosuits"
+70.30,Robots and droids,"Robots, mechs and constructs > Robots and droids"
+70.40,Programmable robotics kits,"Robots, mechs and constructs > Programmable robotics kits"
+80,Art and mosaics,Art and mosaics
+80.10,"Logos, letters, tiles and signs","Art and mosaics > Logos, letters, tiles and signs"
+80.20,"Crafts, jewellery and decor (DOTS, Clikits)","Art and mosaics > Crafts, jewellery and decor (DOTS, Clikits)"
+80.30,"Mosaics, portraits and pixel art","Art and mosaics > Mosaics, portraits and pixel art"
+80.40,Sculptures and statues,Art and mosaics > Sculptures and statues
+80.50,Reproductions of artworks,Art and mosaics > Reproductions of artworks
+90,Nature and plants,Nature and plants
+90.10,Flowers and bouquets,Nature and plants > Flowers and bouquets
+90.20,"Plants, trees and fungi","Nature and plants > Plants, trees and fungi"
+100,Abstract and generic building,Abstract and generic building
+100.10,Parts packs and supplements,Abstract and generic building > Parts packs and supplements
+100.20,"Basic bricks, buckets and boxes","Abstract and generic building > Basic bricks, buckets and boxes"
+100.30,Creative and multi-model sets,Abstract and generic building > Creative and multi-model sets
+100.40,Educational and classroom kits,Abstract and generic building > Educational and classroom kits
+100.50,"Motors, lights, power and electronics","Abstract and generic building > Motors, lights, power and electronics"
+100.60,"Gears, pneumatics and mechanism studies","Abstract and generic building > Gears, pneumatics and mechanism studies"
+100.70,Baseplates,Abstract and generic building > Baseplates
+110,Not a built subject,Not a built subject
+110.10,"Clothing, bags and luggage","Not a built subject > Clothing, bags and luggage"
+110.20,"Houseware, stationery, storage and posters","Not a built subject > Houseware, stationery, storage and posters"
+110.30,Books and magazines,Not a built subject > Books and magazines
+110.40,"Keychains, magnets, tags and badges","Not a built subject > Keychains, magnets, tags and badges"
+110.50,"Collections, value packs and bundles","Not a built subject > Collections, value packs and bundles"
+110.60,Other gear and media,Not a built subject > Other gear and media
+110.70,"Plush, role play and costumes","Not a built subject > Plush, role play and costumes"
+110.80,Video games and accessories,Not a built subject > Video games and accessories
+110.90,Clocks and watches,Not a built subject > Clocks and watches
+110.100,"Board games, puzzles and cards","Not a built subject > Board games, puzzles and cards"
+110.110,"Promotional items, paper and print","Not a built subject > Promotional items, paper and print"

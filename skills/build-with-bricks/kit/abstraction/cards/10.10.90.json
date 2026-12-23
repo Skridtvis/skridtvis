@@ -1,0 +1,250 @@
+{
+ "ref": "10.10.90",
+ "name": "Vans, campers and caravans",
+ "covers": "Camper vans, motorhomes, towed caravans, horse wagons and work vans (market, news; a police van: 10.10.40.10) built for minifigures, plus a few micro and display VW T1 campers.",
+ "stance": "A van is a tall short box with a big windscreen, sized so minifigures reach the door and the props beside it. The real vehicle is long and plain; the LEGO one is shorter, brighter and often opened to show or serve.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Van or camper for minifigures",
+   "tell": "Order mentions figures, a camper, a trade van (market, news) or a theme. About 150 to 500 parts, a set with props and figures.",
+   "differs": "A powered vehicle with its own cab, shown with figures and props beside it, often opened at one side."
+  },
+  {
+   "id": "k2",
+   "kind": "Towed caravan or horse wagon",
+   "tell": "Order asks for a caravan, trailer, gypsy wagon or a van that pulls a home. About 250 to 350 parts.",
+   "differs": "The home is separate from the tow vehicle or horse, joined by a visible tow bar or harness."
+  },
+  {
+   "id": "k3",
+   "kind": "Small or micro camper, no figure",
+   "tell": "Order gives under about 80 parts or says mini, micro or small model with no minifigure.",
+   "differs": "A single tiny vehicle with no figures, props or scene; only the main shapes stay."
+  },
+  {
+   "id": "k4",
+   "kind": "Display model of a named original",
+   "tell": "Order names a real original (VW T1) and asks for a display model above 1,000 parts, no figures.",
+   "differs": "A faithful replica with real details and trim, no figure scale; roof, doors and interior may still open."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Tall flat-sided box body behind a sloping windscreen and a short cab or nose; an old VW-type camper has a nearly upright rounded front.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The roof is used: studded flat roof, vents, or gear on top (bike, boards, sign, giant prop).",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Camping or trade props stand beside the vehicle: bike, canoe, cooker, table, crates, camera.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A readable front: headlights, grille or bumper, often a number plate.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The tow link is shown: a tow bar behind a car or van, or a horse in harness in front.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A motorhome is about three times as long as wide and not much taller than wide.",
+   "lego": "The body is a short, tall box; cab and living body read as one block.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "scale",
+   "reality": "A vehicle is far larger than a person, doors well above head height.",
+   "lego": "Sized so minifigures reach the door, hatch and the props beside it.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real vehicle is a closed shell with a few doors.",
+   "lego": "A side, hatch, door or awning is mostly opened or folded out so a figure can use the inside.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A real camper inside is filled with fitted units, bed, sink and storage.",
+   "lego": "The inside holds two or three items (bed, table, cooker) or is closed and empty. From about 500 parts it can be fully fitted: stairs, shelves, fridge, toilet, upper bunk.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "Windows are modest with wide pillars and frames.",
+   "lego": "The windscreen and side windows are large, clear and framed by thin pillars.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "merged",
+   "reality": "The front has separate bumper, grille, lights, mirrors and wipers.",
+   "lego": "The front is a few colour blocks: round or square lights, a grille strip and a bumper.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole vehicle, alone on a plain ground, never a facade. Most sets add props and figures beside it, and some add a side scene such as a market stall or garden. The vehicle is the main build.",
+ "surface_colour": "Studs are mostly covered on the body, in view on flat roofs and on the small bases of props. Most models use three to six colours: white with a stripe or white over a colour for campers, pastel pink, teal and purple in Friends, bold primaries in City. Print or stickers carry stripes, logos, windows and plates.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A three-wheel market pickup with open cargo bed, a figure and crates."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A boxy van or camper with a cab, a living or serving body, mostly one side opened, with figures and props beside it.",
+   "proportions": "Short and tall against real: body about a box (a camper can be longer, like a bus), windows large; roof gear or a giant prop often oversized.",
+   "scale": "Minifigures reach the door and counter; the van is about two minifigures tall.",
+   "appears": "Front lights and grille, roof vents or studs, awning, serving window, a few interior items, print for stripes and logos.",
+   "absent": "Separate door seams, wipers, a full interior, underside and engine.",
+   "direction": "Build a tall short box with a big windscreen and a readable front. Open one side or add a hatch. Add one big roof item.",
+   "usual": "2 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A VW-style beach camper with pop-up roof and open side showing a bed."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A red monster-truck van with giant wheels and a drill, beside a house."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A caravan or wagon with a door and window, joined to a car, van or horse, with figures and small camp props.",
+   "proportions": "Caravan is a short tall box or rounded wagon; the tow car is smaller than real against it.",
+   "scale": "Minifigures reach the door; the caravan stands about two figures tall.",
+   "appears": "Door and window, awning or step, tow bar or harness, wheels with arches.",
+   "absent": "Inside fittings, gas bottles, a full chassis.",
+   "direction": "Build the home and its tow link as two parts. Give the home a door and one awning or step. Show the tow bar or horse.",
+   "usual": "2 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small turtle-shaped camper van, no figure, with a camper roof and windscreen on turtle legs."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A micro VW T1 camper with split windscreen, roof rack and a front badge, no figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A display VW T1 camper, red and white, with pop-up roof, roof rack, front badge and bumpers."
+  }
+ ],
+ "direction": [
+  "For a minifigure van, make the body a tall short box with a big windscreen (sloping, except on an old VW-type camper) and a readable front.",
+  "Size the vehicle to the minifigure: figures must reach the door, hatch and props.",
+  "Open one side, hatch or awning so a figure can use the inside; keep the inside to two or three items; above about 500 parts it can be fully fitted.",
+  "Use the roof: a studded flat roof, vents, or one large item of gear or a giant prop.",
+  "Put camping or trade props beside the vehicle: bike, cooker, table, crates or a canoe.",
+  "For a caravan or wagon, build the home and the tow vehicle or horse as two parts with a visible link.",
+  "For an old VW-type camper, build one rounded box with a nearly upright front, a split windscreen, round lamps, a V line, two colours split at the window sill and a pop-up roof or board.",
+  "For a motorhome, build a white box with a stripe, its front bulging out over the cab roof, and a short bonnet below."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a long, thin motorhome of real proportions; keep the body short and tall.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not make the vehicle too small for a minifigure to reach the door.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Wheels are round with black tyres and light hubs, and show a wheel arch.",
+  "Number plates are printed or stickered flat on the front.",
+  "Above 500 parts a minifigure camper can open into a full fitted interior with a raised pop-up upper floor.",
+  "A camper may tow a second item on a trailer (a boat), not only caravans being towed.",
+  "The display model keeps opening doors, a fabric pop-up roof, interior and props beside it.",
+  "Even the micro van carries one oversized roof item (surfboard)."
+ ]
+}

@@ -1,0 +1,11 @@
+id,name,rgb,is_trans,num_parts,num_sets,y1,y2
+-1,[Unknown],0033B2,False,1,1,2000,2000
+0,Black,05131D,False,1,1,2000,2026
+4,Red,C91A09,False,1,1,2000,2026
+14,Yellow,F2CD37,False,1,1,2000,2026
+15,White,FFFFFF,False,1,1,2000,2026
+26,Magenta,923978,False,1,1,2000,2026
+47,Trans-Clear,FCFCFC,True,1,1,2000,2026
+179,Flat Silver,898788,False,1,1,2000,2026
+1062,Vibrant Yellow,EBD800,False,1,1,2000,2026
+9999,[No Color/Any Color],05131D,False,1,1,2000,2026

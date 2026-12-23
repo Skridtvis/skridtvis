@@ -1,0 +1,296 @@
+{
+ "ref": "20.80.10",
+ "name": "Bases, headquarters and hideouts",
+ "covers": "Hero and villain bases, HQs, lairs and hideouts from films, shows and LEGO themes: caves, towers, tree houses, vehicle-shaped HQs, castle dens. Also a town house or firehouse used as HQ, or a player's base in a game world. Not real military bases.",
+ "stance": "Real hideouts are hidden, closed and huge. LEGO caves, lairs and towers are a compact, open stage for minifigures: one front or cutaway, one or two working rooms, the owner's emblem and colours, and vehicles and traps beside it. An HQ in a town building is a closed facade with its rooms reached from the back.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "fixed base for minifigure play",
+   "tell": "Named base, HQ, lair or hideout of a hero or villain, with minifigures, a plate and often vehicles; 50 parts and up.",
+   "differs": "A building or place with open rooms on a ground plate; figures stand inside and vehicles, if any, park beside it."
+  },
+  {
+   "id": "k2",
+   "kind": "base built as a vehicle",
+   "tell": "HQ described as a truck, ship, walker or crawler; mobile or mech base for minifigures.",
+   "differs": "The base is a vehicle with hull, wheels or legs, and a deck for figures, not a building on a plate."
+  },
+  {
+   "id": "k3",
+   "kind": "large display model",
+   "tell": "Display model of a named place, 2,500 parts and up, for adults; fine detail and figures posed inside.",
+   "differs": "Viewed from one side, or a whole closed building; textured and refined; shadowbox or full facade, less open for play."
+  },
+  {
+   "id": "k4",
+   "kind": "small model without figure scale",
+   "tell": "Under 300 parts, no minifigure fits: a polybag, bag-size scene, micro model or one block-figure.",
+   "differs": "A tiny stand-in: an arch, a house or a micro tower, with no usable rooms."
+  },
+  {
+   "id": "k5",
+   "kind": "HQ in a town building",
+   "tell": "A mansion, firehouse or townhouse headquarters, from about 1,000 parts.",
+   "differs": "A closed true facade with roof and pavement base, one sign or window as emblem, rooms reached by opening the back."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The owner's emblem or colour code is on the front: logo, mask, spikes, skull, theme colours.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A working space is open to figures: control screens, consoles, cell, hearth, balcony or open deck.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Often one or more vehicles, craft or beasts of the owner come with the base.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A marked entrance a minifigure can use: arch, gate, door, ramp or stairs.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Often the setting is built too: rock, trees, snow, lava or water on the plate.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "A hideout is closed: roof, walls and a hidden inside.",
+   "lego": "The roof, back or side is left off, so figures can be placed and seen inside.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A base is a large complex or a hollowed mountain.",
+   "lego": "It is a compact block a few figures high, with figure-sized doors; only the front stands for the whole.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real hideout has no built-in weapons or trap gear on show.",
+   "lego": "On many, cannons, cages, nets, chains and flames are added around the base as play features. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "A headquarters is a fixed building.",
+   "lego": "It is built as a vehicle: truck, ship, spider walker or crawler, with rooms inside the hull.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "A base has many rooms, corridors and services.",
+   "lego": "Only the rooms the story needs are kept, one or two in small models, three or more from about 150 parts: control room, cell, garage or hearth.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a facade, open back or cutaway on a ground plate, with figures, often vehicles and side builds beside it. The display kind is a shadowbox with one viewing side or a whole building.",
+ "surface_colour": "Studs show on floors, ground plates and roofs and are covered on most walls. The palette is the owner's: dark with spikes and fire for villains, bright with logos for heroes. Print and stickers carry screens, logos and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A gate or hideout front about two figures tall, often with a vehicle or two. One front stands for a whole complex.",
+   "proportions": "A few figures wide; door and arch figure-sized, masks and signs oversized.",
+   "scale": "Built for minifigures: doors and platforms fit one or two standing figures.",
+   "appears": "A marked entrance, one screen or console, and the owner's emblem.",
+   "absent": "Back wall, roof, inner rooms; no ground setting in most.",
+   "direction": "Build one open front with a figure-sized entrance and one screen, add a vehicle or a workbench, put the emblem on the front.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A compact hideout or base on a plate: one tower, cabin, cave or tree house with one or two open rooms, often plus vehicles and a weapon or trap.",
+   "proportions": "One structure, or two; the real lair is a hidden complex many times larger.",
+   "scale": "Minifigure scale; rooms and decks hold two or three standing figures.",
+   "appears": "Setting around the base (rock, snow, trees), a working room with props, a trap, a second small build.",
+   "absent": "Corridors, most further rooms, closed back walls, real materials.",
+   "direction": "Build one structure open to the front with an entrance and one working room, set it in rock, snow or trees, add a trap or a vehicle.",
+   "usual": "4 to 5 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A larger base of two or three linked parts (tower, gate, garage, ramp) on a plate, often with vehicles and a trap, and many figures; or one building set into a hill.",
+   "proportions": "Mostly wider than tall; the real site is far larger.",
+   "scale": "Minifigure scale; each floor is tall enough for a standing figure.",
+   "appears": "Rooms side by side, stairs; on many gantries, a screen wall, a gate and two or more vehicles.",
+   "absent": "Mostly the roof, back walls and the links between parts; walls are left off to show the inside.",
+   "direction": "Build two or three connected parts, each with one job (control, garage, cell), open on the viewing side, and add the owner's vehicles or animals.",
+   "usual": "5 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large lair or fortress of several levels on a plate: volcano castle, jungle temple, cave deck or village on rock, often with craft and beasts; or a town house of three floors with a shop.",
+   "proportions": "Half are taller than wide; most are a small part of a real site.",
+   "scale": "Minifigure scale; levels hold several figures.",
+   "appears": "Colour effects (lava, screens), a cliff or tower body, large craft or beasts beside it; on a town house facade detail instead: windows, fire escape, street props.",
+   "absent": "Real size, upper interiors and landscape beyond the plate.",
+   "direction": "For a lair, give the base a strong outline of cliff or tower, three or more usable levels, and a big craft or beast beside it.",
+   "usual": "7 to 8 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "The classic TV Batcave as three separate towers with cars, a helicopter and a crowd of figures laid out in front."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small mobile HQ, a wheeled truck with a launcher and one figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A villain HQ built as a large spiked crawler with a crane arm, many small craft and figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "The HQ is a vehicle: a truck that unfolds into a deck, a warship, a giant spider walker, a harbour ship. Figures stand on decks inside.",
+   "proportions": "Long and low like the real vehicle type; cabins are oversized to hold figures.",
+   "scale": "Minifigure scale; decks and cabins hold several figures.",
+   "appears": "Control rooms, decks, a crane or gun, and a dock or bay for small craft.",
+   "absent": "Engine, crew quarters, the real size of a truck or ship; the control deck is kept.",
+   "direction": "Build the base as a vehicle with hull, wheels or legs, one open deck with controls, and several small craft and figures.",
+   "usual": "9 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "what_it_is": "Display models: a cutaway shadowbox of a cave, a castle den on a rock, a street-corner mansion with a full front. Made to look at, not to play with.",
+   "proportions": "Shadowbox is wide and shallow, den is taller than wide, mansion is a full block; each is far smaller than a real site.",
+   "scale": "Minifigure scale in all three; rooms are tall enough for a figure.",
+   "appears": "Fine surface texture, windows, a roof, furniture, plants, and figures posed in the rooms or in front.",
+   "absent": "On a shadowbox the full depth of the real site.",
+   "direction": "Build a display model with one viewing side and posed figures among furniture, or a whole closed building; fine surface texture on every side shown.",
+   "usual": "5 figures, sometimes side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k4",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A hedgehog hideaway arch with a bed; a small ruin tower. No minifigure fits."
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A mushroom house with chimney and fence, built for one block-figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A micro-scale blue space control centre on a loop of track, with one tiny figure."
+  }
+ ],
+ "direction": [
+  "For caves, lairs and towers, build the base as one open structure with the front, roof or back off, so figures can stand in the working room.",
+  "Put in a marked entrance of figure size (arch, gate, door, ramp) and the owner's emblem or colours on the front.",
+  "Keep only the rooms the story needs (control room, cell, garage, hearth): one or two in a small model, three or more from about 150 parts. Drop the rest.",
+  "For caves, lairs, towers and vehicle bases, add a vehicle or craft of the owner, and one weapon or trap, from 50 parts up.",
+  "Except for an HQ in a town building, from about 150 parts build the setting too: rock, snow, trees, lava or water on the plate.",
+  "If the order says truck, ship or walker HQ, build the hull, wheels or legs and one open deck, not a building.",
+  "For caves, lairs and towers, keep it compact: a few figures wide and high with figure-sized doors, never the real size.",
+  "For an HQ in a town building, from about 1,000 parts, build a closed true facade with roof and pavement base, one sign or window as the emblem, and reach the rooms by opening the back."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "For caves, lairs and towers, do not build a closed, roofed building with the inside hidden (an HQ in a town building is the exception).",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not drop the hull, wheels or legs of a vehicle base to make it a building.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Villain bases are dark with spikes, fire or lava; hero bases are bright with logos.",
+  "Fictional lairs are copied from a film or show, so the source design decides the look.",
+  "Real city buildings serve as HQs (townhouse, firehouse), built in true architectural style with roof and street plate.",
+  "From 1,000 parts up the HQ is shown closed from the street; the open side is the back.",
+  "Game-world bases (Minecraft) carry no owner emblem; the look comes from the game's block terrain.",
+  "Story effects, weapons and a big brute figure come as loose extras, not built into the base.",
+  "A tiny base can be the owner's head or emblem itself, built as a small arch."
+ ]
+}

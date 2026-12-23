@@ -1,0 +1,294 @@
+{
+ "ref": "10.60.10",
+ "name": "Trains and locomotives",
+ "covers": "Mostly steam engines and their trains, from toy engines to Hogwarts Express, Christmas and Wild West trains; also a few modern diesel and electric locomotives, and park and city trains on track.",
+ "stance": "A LEGO train is an engine first. The real train is a long line of cars; the model keeps one engine with its round boiler, chimney and cab, adds at most a few short cars, and makes the engine chunky with big wheels. That is the steam engine; a modern train has a long smooth box or sloped nose and small wheels in bogies, no boiler and no chimney.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small steam engine toy, no figures",
+   "tell": "Asks for a small steam train or engine, a gift or holiday train, under about 300 parts, no minifigures or track mentioned.",
+   "differs": "Alone, one engine with perhaps a tender or two cars, all studs in view, bright colours, nothing sized for minifigures."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset train for minifigures",
+   "tell": "Asks for a train with track, platform, station or minifigures, or from a City, themed or park set.",
+   "differs": "One or more cars, figures beside or inside, track or station around it, themed decoration. Often a modern or fantasy train."
+  },
+  {
+   "id": "k3",
+   "kind": "Collector locomotive display model",
+   "tell": "Asks for a detailed display model of one named locomotive or holiday train, usually 500 parts or more, mostly shown on a track base.",
+   "differs": "The engine is detailed and nearer its real shape; mostly covered studs, mostly a track base; large ones may add figures and lit coaches."
+  },
+  {
+   "id": "k4",
+   "kind": "Diesel, electric or high speed train",
+   "tell": "A modern train: diesel, electric or high speed. For its size and setting read also the rows of k1 (small, no figures), k2 (playset) or k3 (display model), with the shape given here.",
+   "differs": "Long smooth box or sloped nose with a wide windscreen, a window or grille row, small wheels in bogies, roof arms on electrics, company stripe and number. No boiler, no chimney."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Steam engine: round boiler, chimney at the front, cab as a block behind, in side view.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Steam engine: large visible wheels in a row along the side, bigger than real, under the boiler.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Colour names the train: red and black for Hogwarts, red and green for holiday, green or brown for classic engines."
+  },
+  {
+   "id": "c4",
+   "cue": "An engine with a tender or one or more cars coupled behind it reads as a train.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Steam engine: a cab with roof, windows and open back sits behind the boiler as its own block.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "Track, platform, station or a base mostly grounds the train and shows it is on rails.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real steam engine is long and slim, many times longer than wide.",
+   "lego": "Steam engine: short, fat and tall: the boiler is thick and the whole engine is close to a box.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Chimney, dome and lamp are modest; wheels sit mostly under the frame.",
+   "lego": "Steam engine: chimney, domes, front lamp and wheels are oversized so the engine reads at a glance.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A real train is a long string of many cars, often a hundred metres or more.",
+   "lego": "The model keeps the engine and none to three short cars, up to four on a big track set; the rest is cut."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Engines carry rods, pipes, valves and rivets along the boiler and wheels.",
+   "lego": "Almost all fine detail is dropped; wheels are plain discs and the boiler is smooth.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "A locomotive is several times taller than a person.",
+   "lego": "The engine stands tall beside minifigures, who stand, sit in the cab or ride in carriages.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "shrunk",
+   "reality": "A railway runs for miles past big stations.",
+   "lego": "Track is a short oval or a few lengths, and the station is cut to a front or platform slice.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "A whole engine seen from the side, alone or with a few cars. Small models stand alone. Playsets add track, platform, station and figures. Display models mostly sit on a short track base and are often cut to the engine alone.",
+ "surface_colour": "Small models show most studs, with smooth slopes on the cab and boiler. Display models cover studs and use smooth plates. Colour follows the famous livery: black boiler with a bright body, a few accent colours. Print and stickers carry numbers, name plates and logos. A small high speed train is mostly smooth, in its real livery.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single small engine with chimney, round boiler, cab and three to six wheels; no cars, no figures.",
+   "proportions": "Short and fat, about as tall as long; wheels and chimney oversized.",
+   "scale": "No figure fits in or on it.",
+   "appears": "Cab block with a roof and a front lamp or plough.",
+   "absent": "Tender, rods, pipes, cars.",
+   "direction": "Build one engine: boiler, chimney, cab, big wheels, bright body colour.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "One steam engine, sometimes with a tender or one gift car, with cab windows and a bright body.",
+   "proportions": "About one and a half times longer than tall; fat boiler, big wheels.",
+   "scale": "No figure fits in or on it.",
+   "appears": "Cab windows, domes, a side rod or stripe, a front plough or lamp, a tender.",
+   "absent": "Real rods, pipes, a long train.",
+   "direction": "Build the engine with a cab, domes and large wheels; add a tender or one car at most.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A holiday engine with two short cars and gifts; a white high-speed electric train of two long units."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A party train of three small flat cars, no engine, in a Friends scene with a figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A train with an engine and one to three short cars, with figures and a platform or toy track.",
+   "proportions": "Engine short and tall; cars short, shorter than the real ones.",
+   "scale": "Minifigures stand beside and ride in the cars.",
+   "appears": "Platform, figures, a passenger car or parade car.",
+   "absent": "Long consist, real detail.",
+   "direction": "Build the engine and two or three short cars with figures beside, on a small platform or track.",
+   "usual": "4 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A themed train with engine, one or a few cars, figures and a short track or a station slice.",
+   "proportions": "Engine tall and short, cars short and wide enough for figures.",
+   "scale": "Minifigures stand beside and sit in cars.",
+   "appears": "Station hut or arches, a base or short track, themed faces or decoration, open carriage seats.",
+   "absent": "Full train, real engine detail.",
+   "direction": "Build an engine and one to three cars with figures, a short track or a station slice, and theme decoration.",
+   "usual": "4 to 5 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A train with engine and three or four cars on an oval of track or at a station front, with several figures and side builds.",
+   "proportions": "Engine and cars short against the real; track is a small oval.",
+   "scale": "Minifigures stand beside and in cars.",
+   "appears": "Oval track, crossing, crane or station building, vehicles and side builds, remote control.",
+   "absent": "Real length, long trains, fine detail.",
+   "direction": "Build engine and three or four cars on an oval or at a station front, and add side builds.",
+   "usual": "6 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A steam engine with tender and two cars, with a station front, in a Disney set."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A holiday steam train with engine, tender and three cars, with figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A detailed display engine, sometimes with tender and one coach, on a short track base; or a diesel or electric engine, alone or with two container wagons and a truck.",
+   "proportions": "Nearer the real engine in shape than small models, but still shorter, with two cars at most.",
+   "scale": "Minifigures stand beside it.",
+   "appears": "Fine detail on the engine, roof arms or grilles, bogies, nameplate, covered studs.",
+   "absent": "The rest of the train, full length, long track.",
+   "direction": "Build one detailed engine on a track base in the true livery; keep the length of one engine and at most one or two cars.",
+   "usual": "1 to 2 figures, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A western, Hogwarts or Orient Express train with engine, tender and cars on a base, many figures."
+  }
+ ],
+ "direction": [
+  "Build the engine first. On a steam engine: round boiler, chimney in front, cab block behind, in side view, with wheels in a row along the side.",
+  "Make a steam engine for a toy or playset short and stocky, with oversized wheels, chimney and lamp, so it reads at a glance. A collector model keeps the real shape.",
+  "Use the livery colour of the named train: red and black for Hogwarts, red and green for holiday, green or brown for classic.",
+  "Cut the real train down to the engine plus a tender or none to three short cars, three or four on a track set of 1,000 parts or more; ask what the cars are for.",
+  "In small models drop rods, pipes and valves; keep a smooth boiler and plain wheels.",
+  "For a playset add track, platform or station and size the engine so minifigures stand beside it and sit in cars.",
+  "For a diesel, electric or high speed train, build a long smooth box or sloped nose with a wide windscreen, a window or grille row, small wheels in bogies, roof arms on electrics, a company stripe and number; no boiler, no chimney."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the full real length of the train; stop at the engine and a few cars."
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a flat-sided box body for a steam engine; keep the round boiler and chimney.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not copy the dull real colours of a steam engine in a small model; use a bright body colour.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Official models read as a toy first: bright colours, short bodies, and one or two large recognisable features.",
+  "A small model of a modern high-speed train is long and slim, with printed numbers and logos.",
+  "A display diesel can add a road truck with a container and three workers as a side build.",
+  "Large display coaches show lit interiors through many windows and carry printed route names.",
+  "Display models come with many figures and luggage props beside the track.",
+  "A park train set pairs an open coach with a fenced platform and a park sign."
+ ]
+}

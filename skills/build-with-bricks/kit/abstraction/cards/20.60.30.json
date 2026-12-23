@@ -1,0 +1,178 @@
+{
+ "ref": "20.60.30",
+ "name": "Airports, hangars and helipads",
+ "covers": "Airport playsets with a passenger or cargo plane, a control tower, a glass terminal and ground vehicles; an air show hangar; two small display models of an airport.",
+ "stance": "The LEGO airport is a toy stage, not a site. One plane, one tower and one small terminal stand for an airport that is hundreds of metres wide. The plane is the hero and sets the scale for figures; from about 500 parts the terminal may be the bigger build.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Airport playset for minifigures",
+   "tell": "Comes with minifigures, a plane and ground vehicles; named airport, terminal, cargo or air base; about 80 to 960 parts.",
+   "differs": "Built to play with: plane, mostly a tower, and vehicles at figure scale, set in a scene with side builds and figures."
+  },
+  {
+   "id": "k2",
+   "kind": "Small airport display model, no figures",
+   "tell": "No figures; a whole airport shrunk onto one base plate; sold as a brand store or factory model.",
+   "differs": "Shows buildings, gates and tiny planes together at far smaller scale, nothing sized for figures."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A large plane, mostly with a white body, a coloured tail and a row of windows; it leads the model until, from about 500 parts, a terminal may be bigger.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A control tower with a glass cab on a tall column or on the terminal roof, often with a radar dish.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A terminal with clear or blue glass walls and a sign, AIRPORT or a plane emblem.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Small ground vehicles: a baggage tractor with cart, a loader, a fuel truck or stairs.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A terminal and apron are hundreds of metres across, with many gates.",
+   "lego": "One small terminal or hangar, a few studs deep, with one gate beside a single plane.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "An airport has long runways and many planes on the apron.",
+   "lego": "One plane, two at most; the runway is a grey plate or missing.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "Real planes wear an existing airline livery and tail logo.",
+   "lego": "Invented airline in bold colour blocks: red, green, blue or purple, with a printed tail logo.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "The control tower stands apart from the terminal.",
+   "lego": "The tower is built onto the terminal roof or right beside it, as one block.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "A scene on a base plate or loose on the table: plane, building, vehicles and figures side by side. Buildings are open at the back or on one side so figures can reach inside. Small display models are one whole on a base.",
+ "surface_colour": "Studs are in view on roofs, baseplates and wings. Planes use four or five colours, mostly white with one bold colour, plus clear blue glass. Colours follow a made-up airline, not a real one. Print carries tower and terminal signs and tail logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A plane with a few ground vehicles, sometimes a small terminal and tower; the plane is mostly the main build.",
+   "proportions": "Plane half to all as long as the terminal is wide; the real plane is far larger than a terminal.",
+   "scale": "Cabin and cockpit sized for minifigures.",
+   "appears": "Plane with tail logo, mostly a window row; baggage tractor with cart.",
+   "absent": "Runway, gates, mostly a second plane and sometimes the tower.",
+   "direction": "Build the plane first and make it the thing seen first; add one tractor and one small terminal or none.",
+   "usual": "5 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A plane, a terminal with tower and several vehicles; or a hangar or tower with themed vehicles.",
+   "proportions": "Terminal and plane about equal in length, or the terminal wider; tower about as tall as the plane tail.",
+   "scale": "All sized for minifigures or mini-dolls.",
+   "appears": "Glass terminal with tower, door with stairs or a jet bridge, cargo crates, loaders.",
+   "absent": "Runway, other planes, mostly gates and the jet bridge.",
+   "direction": "Add a glass terminal, mostly with a tower, beside the plane; keep one plane and a few vehicles, not a whole field.",
+   "usual": "5 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A whole airport on a base plate, small planes at gates; no figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Two towers joined by a bridge, a hall and a small jet; no figures."
+  }
+ ],
+ "direction": [
+  "Make one plane, with a white body, a coloured tail and a row of windows, the thing seen first. From about 500 parts the terminal may be larger.",
+  "Add a control tower with a glass cab, and put it on or beside the terminal.",
+  "Give the terminal glass walls and an AIRPORT sign; keep it small below about 500 parts, one gate at most.",
+  "Add two or three ground vehicles at figure scale, such as a baggage tractor and cart.",
+  "Invent the airline: bold colour blocks on the tail and body, not a real livery.",
+  "Build for minifigures with open sides; for a display model, shrink the whole airport onto one base."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not lay out a whole airfield with several planes and long runways.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not copy a real airline livery or logo.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Buildings are open on one side so minifigures can be placed inside.",
+  "At 500 to 999 parts the terminal, two storeys with furnished interiors, dwarfs the plane.",
+  "The plane is often posed in flight, apart from the scene.",
+  "A jet bridge suits the largest City size.",
+  "A very small set may be a helicopter and loose props with no building at all.",
+  "A Friends airport uses mini-dolls, a taxi and luggage trolleys, with a colourful shop-lined terminal."
+ ]
+}

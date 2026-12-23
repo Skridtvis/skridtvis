@@ -1,0 +1,262 @@
+{
+ "ref": "50.50",
+ "name": "Dioramas and story scenes",
+ "covers": "Small scenes of a place or a moment: beach, garden, storybook playsets, film scenes in a frame, nature dioramas, micro landscape blocks, book nooks. Figures usually tell the story.",
+ "stance": "The LEGO scene is one moment, not a place. A few big landmarks fix where we are, one to nine figures show what happens, and everything sits inside a base, frame or book. The rest of the real place is cut away.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure scene on a small base",
+   "tell": "Minifigures in a seasonal, film or story scene, often promotional; open vignette on one or two plates, no frame or plaque, at most a printed title.",
+   "differs": "Figures are mostly large against scenery and do the story; scene sits on a plain base without a frame, book or plaque; a printed title at most."
+  },
+  {
+   "id": "k2",
+   "kind": "Storybook playset",
+   "tell": "Hinged book box that opens into a scene; microdoll figures; 'storybook' in the name; around 100 parts.",
+   "differs": "The book is the frame and the case; scene is small, with smaller figures and a pocket carry shape."
+  },
+  {
+   "id": "k3",
+   "kind": "Nature diorama, no figures",
+   "tell": "Animals and plants of one habitat on a rounded base; no minifigure; 250 to 350 parts; promotional.",
+   "differs": "Plants, water and rock carry the model; animals are small accents; rounded base with no frame."
+  },
+  {
+   "id": "k4",
+   "kind": "Micro landscape block",
+   "tell": "Game world in tiny blocks: cube-shaped cutaway of terrain with tiny figures; 400 to 500 parts.",
+   "differs": "Terrain is built like the game blocks and cut away; figures are tiny, not minifigures."
+  },
+  {
+   "id": "k5",
+   "kind": "Plinth diorama",
+   "tell": "Film or story moment for a shelf on a plinth; 500 to 1,700 parts.",
+   "differs": "One film moment on a low wide black plinth with a quote plaque, walls only if the place is a room; much finer detail and display look."
+  },
+  {
+   "id": "k6",
+   "kind": "Book nook",
+   "tell": "A story street or room for a shelf, in a book cover or tall frame.",
+   "differs": "A tall narrow street or room between book covers, sized to stand on a shelf."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One bounded base or frame holds the whole scene: plate, plinth, open book or back wall."
+  },
+  {
+   "id": "c2",
+   "cue": "A few big landmark shapes fix the place: tree, castle, arch, wall, rock."
+  },
+  {
+   "id": "c3",
+   "cue": "Figures or animals, posed mid-action, tell the story.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k5",
+     "k6"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Small props show what is happening: food, books, flowers, lamps, tools."
+  },
+  {
+   "id": "c5",
+   "cue": "Terrain in layers: water, rock and plants at different heights.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A place spans a street, forest or room many metres across.",
+   "lego": "A tabletop footprint with only the few elements that tell the moment."
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Trees, rock, water and snow have fine texture and many shapes.",
+   "lego": "A few chunky shapes in one or two colours for each.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real scene carries no caption.",
+   "lego": "A name plaque, quote or title sits on the base.",
+   "scope": {
+    "kinds": [
+     "k5",
+     "k6"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "proportions",
+   "reality": "A scene is deep and open on all sides.",
+   "lego": "Shallow and open to the front, with the back and one or two side walls kept; a plinth diorama has walls only if the place is a room.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k5",
+     "k6"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "Figures are tiny against trees, buildings and landscape.",
+   "lego": "Figures are large against trees, fountains and walls, which shrink to props. In a furnished room they stand in room scale.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "dropped",
+   "reality": "Real scenes have crowds, far distance and ground clutter.",
+   "lego": "Only one to nine figures or animals; no crowd and no horizon."
+  }
+ ],
+ "frame": "The whole scene on one base or in one frame, seen from the front. A book cover, plinth with plaque, or back wall is the frame. Side builds are rare; figures sit inside, not beside.",
+ "surface_colour": "Studs mostly show on the ground in small scenes (or on a blue back wall as sky) and are covered on walls and plinths. Five to ten main colours, bright and close to real in nature scenes, grey and brown in film scenes. Print carries plaques, signs and the book cover.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A beach scene with a sand castle and a man in a deck chair on a plate."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A spring garden with tree, fountain and two figures; several small separate vignettes of one story."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A scene of one moment on one base: elves on ice, a holiday dinner, a train car fight, an open book with two park scenes. Two to five figures. Or two separate vignettes with one figure each.",
+   "proportions": "Figures mostly stand taller than the trees, table and bench; the real scene would be many times larger.",
+   "scale": "Sized for minifigures; the trees, walls and tables stand only a few figures high.",
+   "appears": "By story: animals, lights, food and snow on small props; a lamp, a sleigh, a squirrel.",
+   "absent": "Crowds, mostly the sky, far ground, and the rest of the place beyond the one corner.",
+   "direction": "Pick one moment and one landmark, build it on one base, and put two to five posed figures in it. A very small vignette takes one figure, a back wall and a title.",
+   "usual": "3 to 4 figures, sometimes side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A courtyard with a gate, a lion dragon and eight figures; four small rooms joined in a row."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A hinged book box that opens into a small castle, garden or ship scene, with four to seven microdoll figures and some animals.",
+   "proportions": "A castle or house is about as tall as the open cover is deep; the real place is many times larger than a doll.",
+   "scale": "Smaller than minifigures; microdoll figures stand about as tall as the doors.",
+   "appears": "Pond, bridge, gate, dining table, garden; one landmark for each story.",
+   "absent": "Interior rooms, village, forest, and most of the characters of the story.",
+   "direction": "Build the book box first, then one landmark and a few props for each story, and leave the middle open for play.",
+   "usual": "5 to 6 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "One habitat on a rounded base: rainforest, reef, savanna, northern lights. No minifigures; zero to two animals.",
+   "proportions": "Plants, corals and trees stand higher than the animals; the elephant is about as tall as the base is wide.",
+   "scale": "No minifigures.",
+   "appears": "Water in clear colour, flowers and layered plants at several heights; a bird, jellyfish or elephant.",
+   "absent": "Herds, fish schools, ground clutter, horizon, and weather.",
+   "direction": "Layer rock, water and plants at three heights on a rounded base, and add one or two bright animals.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "what_it_is": "A cube-shaped cut of game terrain or a floating island: hills, cave, portal, pillars, with two tiny figures.",
+   "proportions": "The terrain is stepped, wider than tall; figures stand about as tall as one block, so the game world looks vast.",
+   "scale": "Tiny figures, smaller than minifigures.",
+   "appears": "Portal, lava, cave and dragon as accents; one boss or monster on the block.",
+   "absent": "Sky, long distance, weather, and most of the game creatures.",
+   "direction": "Build the cut cube with stepped blocks, a cave or portal at one face, and two tiny figures.",
+   "usual": "2 figures, no side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k5",
+   "size_class": "500 to 999",
+   "what_it_is": "A film scene on a black plinth: trash compactor, throne room, trench. Indoors, walls kept on two sides; plaque in front. A forest scene has trees and no walls.",
+   "proportions": "The back wall and floor are shorter than the real room; the figures are large against the wall. Trees are about five figures tall.",
+   "scale": "Sized for minifigures; the arch, walls or trees stand a few figures high.",
+   "appears": "Name plaque with a quote; fine detail of pipes, grilles and machines on the wall, or dense foliage outdoors.",
+   "absent": "Rest of the room or ship, the ceiling, and far depth.",
+   "direction": "Put the scene on a plinth with a plaque, keep one landmark, with a back wall only if the place is a room, and place the key figures in action.",
+   "usual": "3 figures, no side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k5",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A swamp with a hut, a big tree and a half sunk craft on a base with a plaque, three figures."
+  },
+  {
+   "kind": "k6",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A tall nook in a book cover or frame: Baker Street, Balrog, bookstore. Walls cut away; one or two figures.",
+   "proportions": "The street or room is narrowed to one tall frame; figures are large against the books and doors.",
+   "scale": "Sized for minifigures; the rooms are a few figures wide.",
+   "appears": "Balconies, stairs, lamps and shelves; a quote plaque on some.",
+   "absent": "The rest of the street, crowds, and rooms behind the wall.",
+   "direction": "Build a tall narrow frame, fill one corner with finely detailed walls and shelves, and put one or two figures at the front.",
+   "usual": "2 figures, no side builds, studs partly covered, a part or a cutaway, not the whole"
+  }
+ ],
+ "direction": [
+  "Show one moment, not a place: pick the landmark, the action and one to nine figures, and cut the rest away. A nature diorama has no figures: one or two animals are the moment.",
+  "Put the whole scene inside one base, frame or book so it reads as a unit from the front.",
+  "Make two or three landmark shapes large and simple; fill around them with small props that show the action.",
+  "In minifigure scenes, keep figures large against the scenery (in room scale inside a room) and let them carry the story with poses.",
+  "For nature dioramas, build layers of rock, water and plants at several heights in bright colours.",
+  "For a plinth diorama, show one film moment on a low wide black plinth with a quote plaque, with walls only if the place is a room. For a book nook, build a tall narrow street or room between book covers, sized to stand on a shelf."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the full real place with several rooms or buildings; keep one corner."
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the scene scattered without one base or frame."
+  }
+ ],
+ "also": [
+  "Scenes simplify real texture to a few big shapes in strong colours.",
+  "A figure next to a landmark gives scale and story at a glance.",
+  "Small minifigure vignettes can carry printed title captions and studded blue back walls as sky.",
+  "A scene set may add a separate framing object, such as a TV, beside the vignettes.",
+  "A large minifigure scene can be a long open room with nine figures on a tiled floor."
+ ]
+}

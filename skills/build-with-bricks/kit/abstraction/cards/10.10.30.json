@@ -1,0 +1,356 @@
+{
+ "ref": "10.10.30",
+ "name": "Trucks, lorries and transporters",
+ "covers": "Cab-and-body road trucks: tippers, crane and container trucks, flatbed and race transporters, long-nose tractor units and pickups on normal tyres, in Technic, City-style playsets, small brick-built models and one large display pickup. Monster trucks: 10.10.70.",
+ "stance": "A LEGO truck is a cab at the front and a body that tells the job, shrunk under 150 parts to a short, chunky shape on oversized wheels; from 150 parts it is long, a trailer about three times the cab length, and road and playset trucks have modest wheels in pairs while Technic ones keep larger wheels. Which kind it is decides how much is shown: open working frame, figure playset, plain brick-built toy or covered display truck.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Technic mechanical truck with working parts",
+   "tell": "Ordered as Technic, or with a crane, tipper, winch or lift that moves; any size.",
+   "differs": "Frame, beams and gears stay in view, and the model does a job: lifts, tips or steers. No figures and no scene."
+  },
+  {
+   "id": "k2",
+   "kind": "playset truck for minifigures",
+   "tell": "Ordered with minifigures, a theme such as City, Friends, dinosaurs or racing, or with extra vehicles and props.",
+   "differs": "Cab and body are made to seat or serve figures, and a themed scene with extra vehicles or props comes with it."
+  },
+  {
+   "id": "k3",
+   "kind": "brick-built truck without figures",
+   "tell": "Ordered as a small model, a Creator-style truck, or a promotional give-away; no figures and no moving functions. One named or classic truck for the shelf from about 1,000 parts: k4.",
+   "differs": "Plain stacked bricks with studs in view, a simple cab and body, and sometimes a second vehicle carried on the back; a racing truck is smoother, with a canopy."
+  },
+  {
+   "id": "k4",
+   "kind": "Display truck without figures",
+   "tell": "One named or classic truck for the shelf, about 1,000 parts or more, not Technic.",
+   "differs": "Covered studs, true proportions and wheel size, door lines, handles, plate, seats, chrome front; loose props that tell its use."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A tall cab at the front with a windscreen and a grille face, set ahead of the body."
+  },
+  {
+   "id": "c2",
+   "cue": "A body behind the cab that tells the job: tipper, flatbed, box, crane or bed."
+  },
+  {
+   "id": "c3",
+   "cue": "Upright exhaust stacks beside or behind the cab on long-nose tractor units.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Big chunky wheels at the corners, tall against the body under 150 parts; larger road and playset trucks have modest wheels in pairs. (mostly)"
+  },
+  {
+   "id": "c5",
+   "cue": "A visible working function: raised tipper, crane arm, hook, lift or tilting bed.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "A minifigure or two sits in or stands beside the truck, with props that match its job.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Real work trucks are long, several times longer than wide.",
+   "lego": "Short and stubby, about twice as long as wide or less, with the cab nearly as tall as the body.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Wheels are modest against the body height.",
+   "lego": "In Technic and small models, wheels and tyres are large, often filling the height of the body; on playset trucks from 150 parts they are modest, in pairs."
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A cab has a dashboard, seats, mirrors, wipers and door detail.",
+   "lego": "Smooth windscreen with a seat or a figure behind it; mirrors and wipers are mostly left out; a car transporter keeps mirrors.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A truck does one job and carries one load.",
+   "lego": "A second vehicle or item rides on or beside the truck: an F1 car, helicopter, shuttle, jeep, dinosaur or bike.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "A real cab seats a driver tightly.",
+   "lego": "Playset cab is built wide and tall so a minifigure sits in it with its head in view. On closed cabs the figures stand beside it.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "merged",
+   "reality": "Body panels hide chassis, engine and suspension.",
+   "lego": "Technic trucks show the frame, beams and gears openly and put colour blocks on top.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "aspect": "added",
+   "reality": "Work trucks are plain and have a company mark.",
+   "lego": "Playset trucks wear a theme: colours, prints and props of Christmas, dinosaurs, racing, arctic or fantasy.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole truck, seen from the front three-quarter view, mostly alone on a plain base in Technic and small models. Playsets show the truck in a scene with figures, a second vehicle and props; a few open the box body.",
+ "surface_colour": "Studs are in view on roofs, hoods and beds in small and playset trucks; Technic shows beams and few studs. Two to five bold colours, often red, yellow, blue or white, with printed stripes, flames or logos rather than real fleet colours. The display truck covers its studs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A cement mixer truck with a big drum, gears and tyres, and no figure."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A tipper truck; a getaway pickup; both with open beam frames and huge tyres."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A rally monster truck and a race truck: open frames, giant tyres, no body. An order for a monster truck goes to 10.10.70."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A working truck with a tipper, crane or lift, an open frame and clear cab shape.",
+   "proportions": "Cab and body about balanced in length, on a dump truck the body much longer; wheels still large against the height.",
+   "scale": "Not for minifigures.",
+   "appears": "Real working functions: crane arm, lift arms, ramp, six wheels.",
+   "absent": "Cab interior detail beyond a seat and real chassis; the frame is left open.",
+   "direction": "Build one working function that shows at a glance and keep the frame open.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large working truck with a crane, winch or tilting bed, a panelled cab and open chassis.",
+   "proportions": "Longer than the smaller ones, wheels less oversized, cab larger.",
+   "scale": "Not for minifigures.",
+   "appears": "Outriggers, hook, panelled cab, more axles, roof lights.",
+   "absent": "Full interior and exact fleet detail; the chassis stays open.",
+   "direction": "Panel the cab smoothly, leave the chassis and the working arm open, and add several wheel pairs.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A real-brand crane tipper with a panelled cab, outriggers and a long arm."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small tipper with a figure sitting on an open seat, no cab."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A short truck sized for a figure, with a themed body, plus loose props and one or two figures. A monster buggy has no body on the back.",
+   "proportions": "Short, about twice as long as wide or less; wheels large.",
+   "scale": "For minifigures; the cab seats one, or it stands beside.",
+   "appears": "Themed body on the back: cage, counter, load bed; props and animals beside it.",
+   "absent": "Cab interior beyond a steering wheel, mirrors, engine.",
+   "direction": "Make one themed body on a short cab, then add two or three props beside it.",
+   "usual": "2 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A truck with a big box or flatbed body, themed colour, with props, figures and often a second vehicle.",
+   "proportions": "Wide cab, tall body; a single truck about three times longer than wide, a trailer truck much longer.",
+   "scale": "For minifigures; cab fits a figure.",
+   "appears": "Opening side, ramp, second small vehicle, tools.",
+   "absent": "Engine, interior, mostly mirrors too.",
+   "direction": "Give the truck a big body that serves its theme, and put a second small vehicle or tool beside it.",
+   "usual": "1 figure, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A long truck, trailer or box body that opens, with a carried vehicle or animal, and several figures in a scene.",
+   "proportions": "Long trailer, about three times the cab length; wheels modest against the body.",
+   "scale": "For minifigures; figures stand beside the truck.",
+   "appears": "Opening trailer, carried car, loading ramps, crew of several figures.",
+   "absent": "Cab interior and exact real fleet detail; sides often smooth.",
+   "direction": "Build a long trailer that holds a carried vehicle, and give the scene three or more figures.",
+   "usual": "5 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large themed truck, box or tow body, with a second vehicle and a full scene of figures.",
+   "proportions": "Big boxy body and modest wheels in pairs; length well beyond the cab.",
+   "scale": "For minifigures; several figures.",
+   "appears": "Interior rooms, multiple vehicles, figures in or beside the cab, props and a base.",
+   "absent": "Most real fleet detail; only sometimes mirrors and wipers.",
+   "direction": "Fill the body with one theme, add a second vehicle, and show figures in the cab or beside it.",
+   "usual": "4 figures, side builds, studs mostly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A tiny brick-built truck without figures: cab, windscreen, grille and short wheels, sometimes with a bed; or a six-wheel racer with an opening canopy and engine block.",
+   "proportions": "Short, about as long as wide to twice as long; big wheels.",
+   "scale": "Smaller than a figure.",
+   "appears": "Windscreen, grille, bed or trailer stub; on a racing truck a canopy, an engine block and twin rear axles.",
+   "absent": "Interior, mirrors, load, doors.",
+   "direction": "For a road truck build a short cab with a clear windscreen and grille, and big wheels, with a bed or trailer stub.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A small brick-built truck with a cab, a bed or stacks, roof lights and big wheels, no figures.",
+   "proportions": "Short and boxy, about twice as long as wide or less; tyres large.",
+   "scale": "Smaller than a figure.",
+   "appears": "Roof lights, stacks, a bed, a printed windscreen frame.",
+   "absent": "Interior, mirrors, load.",
+   "direction": "Make a boxy cab with roof lights, one stack or bed, and wheels that fill the height.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A tractor and trailer carrying a second vehicle: an F1 car, a shuttle or a helicopter, no figures.",
+   "proportions": "Long low trailer with a short cab; small wheels on the trailer.",
+   "scale": "Smaller than a minifigure.",
+   "appears": "Stacks, trailer, carried vehicle.",
+   "absent": "Cab interior, mirrors.",
+   "direction": "Make a tractor unit with stacks and a flat trailer, and let the carried vehicle be the star.",
+   "usual": "no figure, no side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A long-nose tractor unit; a tractor with a flatbed and a jeep."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A classic red display pickup with a wood-rail bed and accessories."
+  }
+ ],
+ "direction": [
+  "Start with the cab: a tall box with a clear windscreen and a grille face, ahead of a body that tells the job.",
+  "Under 150 parts, make wheels large and chunky at the corners, filling much of the body height, and keep the whole short and stubby.",
+  "For a Technic or working truck, leave the frame and beams visible and give it one moving function, such as a tipper, crane or hook.",
+  "For a playset, widen the cab to seat a figure, give it a themed body and props, and add a second small vehicle beside it. On a monster or superhero truck the whole vehicle's shape is the theme; it needs no body on the back.",
+  "For a tractor unit of 150 parts and more, add two upright stacks beside the cab if the original has them, and let a carried vehicle or container sit on the trailer.",
+  "Leave out mirrors, wipers and cab interior at every size under 500 parts; a smooth windscreen over a seat is enough. A car transporter keeps its mirrors, an open buggy its steering wheel."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the real long, narrow shape at small sizes; keep it short and chunky.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not hide a Technic truck under smooth panels; leave the frame and the moving arm visible.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not make a playset cab too small to seat a figure.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Windscreens are clear and large; mirrors and wipers are dropped.",
+  "Bold stripes and prints stand in for real brand liveries.",
+  "Large Technic and City trucks are long: tractor plus trailer several times the cab length.",
+  "Mirrors, roof lights and antennas appear already at 150 to 499 parts and above.",
+  "Monster trucks are open buggies with no cab roof; the figure sits exposed.",
+  "A Mack Anthem of more than 2,500 parts keeps the real brand grille, stacks and sleeper cab.",
+  "On a towing SUV the trailer, not a body on the truck, tells the job."
+ ]
+}

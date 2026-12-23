@@ -1,0 +1,230 @@
+{
+ "ref": "10.20.20",
+ "name": "Rockets, shuttles and landers",
+ "covers": "Launch rockets, space shuttles and the Apollo lunar lander, real, comic or cartoon, from keychain-size promos to display models and playsets.",
+ "stance": "LEGO makes a space craft by its outline and colour, not its engineering: a pointed nose, fins, wings or legs, the real colours and one bold accent. Small ones are short and thick; big ones copy the original's slenderness and print.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small model, no figure",
+   "tell": "Under 150 parts, a promo or small set, no minifigure mentioned; the craft stands alone or on a small plate.",
+   "differs": "Short, thick body, oversized fins or feet, one window block; little or no print and no scene."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset for minifigures",
+   "tell": "Asks for figures, a launch pad, vehicles or a scene; mostly licensed or City theme; 88 to 1,062 parts.",
+   "differs": "Craft is smaller than true figure scale and shares the set with invented figures, base and vehicles. A small one comes with only an astronaut and a satellite."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model of a named craft",
+   "tell": "Named real or comic craft, over 600 parts, for display; NASA name or a known comic rocket.",
+   "differs": "Keeps true slenderness and prints the real markings, often on a stand or base."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Main colour follows the real craft (white, or red for the comic rocket), plus one bold accent."
+  },
+  {
+   "id": "c2",
+   "cue": "A pointed nose or top and spread fins, wings or legs give the outline."
+  },
+  {
+   "id": "c3",
+   "cue": "Real markings are printed on named craft: NASA lettering, flag, emblem. An invented rocket gets an invented emblem or brick stripes.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Rockets are a tall tube of stacked colour bands, one band per stage or checker."
+  },
+  {
+   "id": "c5",
+   "cue": "A rocket or lander stands on a stand, pad or base, or beside a launch gantry; shuttles mostly stand alone."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real rocket is 10 or more times as tall as wide; a shuttle is long and narrow.",
+   "lego": "Under 150 parts the body is only 2 to 5 times as long as wide, short and thick.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "The orbiter has tiles, three engines, payload doors and many windows.",
+   "lego": "Under 150 parts shows a nose, one window block and wings; the rest is a plain body. Many small shuttles keep their engine nozzles.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Fins, tail and lander footpads are small against the body.",
+   "lego": "Fins, tail fin and footpads are drawn larger than real so the shape reads at a glance.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "scale",
+   "reality": "A shuttle is about 20 crew-heights long.",
+   "lego": "A playset craft is far below true figure scale, only a few to ten figures long or high.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "The craft is shown alone.",
+   "lego": "Playsets add crew, and larger ones a launch tower or gantry, vehicles and an invented base.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "dropped",
+   "reality": "Real craft are covered in tiles, rivets, wiring and panels.",
+   "lego": "Display models keep panel lines and a few gold or foil areas; most small detail is left out.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Almost always the whole craft. Small models stand alone or on a small plate. Playsets are mostly a scene with figures, vehicles and a launch pad. Display models mostly stand on a stand or base, often with a name plate or extras.",
+ "surface_colour": "Studs are mostly covered on tall rockets and mixed on small shuttles; one playset shuttle and the Houston model leave many in view. Two to five main colours, following the real craft with a bold accent. Print carries NASA and flag marks on display models.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A craft alone: shuttle, rocket on a tiny tower, or lander, about 24 to 48 parts.",
+   "proportions": "Short and thick against the real thing; fins, tail and footpads oversized.",
+   "scale": "Smaller than a minifigure could use.",
+   "appears": "Nose, one window block, wings, tail, accent colour.",
+   "absent": "Tiles, markings, payload bay, mostly engines.",
+   "direction": "Build the outline with a pointed nose and big fins or legs, then one accent colour; a promotional one may use bright fantasy colours.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A shuttle on a stand, 65 parts; an upright rocket, 56 parts."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A cartoon rocket with tower, boat and two figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A shuttle with an astronaut and a cabin, nose window and printed marks."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A black shuttle stack on a pad with crew, a boat and a car."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A rocket and an orbiter on a crane with trucks and many figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A Technic SLS rocket, tall and slender on a launch base with opened booster arms."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A named craft, 1,087 to 2,355 parts: Saturn V, Discovery, Apollo 11 lander, Tintin rocket.",
+   "proportions": "Real proportions kept for real craft; the comic rocket keeps its huge fins.",
+   "scale": "Rockets far taller than figures; one comic rocket stands over five figures.",
+   "appears": "Printed marks, panel lines; on some foil or gold, a stand and a name plate.",
+   "absent": "Most tiles, wiring, interior and tiny antennas.",
+   "direction": "Copy the original's slenderness and colours; print its marks; give it a stand or cradles.",
+   "usual": "1 figure, side builds, studs mostly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Start with the outline: a pointed nose and fins, wings or legs, in the real colours.",
+  "Under 150 parts keep the body short and thick, and make fins, tail and footpads larger than real.",
+  "Under 150 parts give one window block and wings; drop the tiles. Engine nozzles can stay on a shuttle.",
+  "For a rocket, stack colour bands along the tube, one per stage or checker.",
+  "For a playset, size the craft below figure scale and add crew; in a larger set add a gantry and a base.",
+  "For a display model, print the real markings and put it on a stand, unless it stands by itself."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not copy the real slenderness at under 150 parts: it becomes a thin stick.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not size a playset craft at true figure scale: it would be huge.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave a display model of a real craft plain, without its markings.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Space models use a black nose or stripe to lift a white body.",
+  "Small promo craft may use fantasy colours (pink, purple, teal) instead of the real white.",
+  "Shuttles are mostly shown in flight, alone, without tank, boosters or launch stack.",
+  "A satellite or payload is a common side build, in small and playset shuttles alike.",
+  "The display Saturn V adds micro models of the lander and capsule beside it.",
+  "Playset shuttles carry stripes in brick colours (red, blue) rather than printed marks."
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "ref": "40",
+ "name": "Creatures",
+ "children": [
+  "40.10",
+  "40.20",
+  "40.30"
+ ],
+ "covers": "Built creatures: real animals of every kind, made-up ones (monsters, dragons, magical animals, aliens) and dinosaurs with fossil skeletons; mostly small single creatures without figures, some display models, and beasts or mounts built for minifigures.",
+ "shared": [
+  {
+   "text": "Real fur, feathers, scales and wrinkled skin are dropped: the body becomes smooth slopes, blocks and plates, and flat colour carries the surface.",
+   "children": [
+    "40.10",
+    "40.20",
+    "40.30"
+   ]
+  },
+  {
+   "text": "One feature tells what the creature is, horns, ears, beak, wings, frill or tail club; toy animals and fantasy creatures build it bigger than real; a lifelike display animal keeps it at true size.",
+   "children": [
+    "40.10",
+    "40.20",
+    "40.30"
+   ]
+  },
+  {
+   "text": "Instead of the real or imagined natural colouring, a few flat colours, fewer and, on toys, brighter than life, often with one bright accent.",
+   "children": [
+    "40.10",
+    "40.20",
+    "40.30"
+   ]
+  },
+  {
+   "text": "Small models make the eye, and often the head, larger against the body than the real creature; realistic or fierce species keep them smaller.",
+   "children": [
+    "40.10",
+    "40.20",
+    "40.30"
+   ]
+  },
+  {
+   "text": "Real slim jointed legs with toes become short stubs, thick blocks or flat foot plates in small models.",
+   "children": [
+    "40.10",
+    "40.20",
+    "40.30"
+   ]
+  },
+  {
+   "text": "Beside minifigures the creature is built as big as the figures or far bigger, whatever its real size, so they can ride or fight it.",
+   "children": [
+    "40.10",
+    "40.20",
+    "40.30"
+   ]
+  },
+  {
+   "text": "A real creature moves and rests; larger models are fixed in one rearing, lunging or wings spread pose, often mouth open.",
+   "children": [
+    "40.20",
+    "40.30"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Real, made-up or extinct",
+   "text": "Animals copies living species and keeps a realistic display branch at large sizes. Fantasy creatures follow the creature's own design, bolder and friendlier or menacing. Prehistoric adds fossil displays of bones only, tan or white."
+  },
+  {
+   "axis": "Colour logic",
+   "text": "Animals follow the real coat or plumage, brightened on toys. Fantasy creatures take one or two theme colours: dragons one strong colour, magical animals white with bright mane, aliens lime. Toy dinosaurs get bright colours chosen for effect, a lifelike display one earth colours."
+  },
+  {
+   "axis": "Themed and odd kinds",
+   "text": "Animals have pixel game, screen and pull-toy versions; fantasy has cube-built Minecraft mobs and alien craft; prehistoric has named baby dinosaur characters and fossil skeletons on plaque stands."
+  },
+  {
+   "axis": "How large it grows",
+   "text": "Fantasy reaches 1,000 to 2,499 part dragon and monster scenes; animals reach large display pets and birds; prehistoric display skeletons reach the largest sizes."
+  }
+ ],
+ "route": [
+  {
+   "if": "Any living animal: mammal, pet, farm animal, bird, fish, insect, reptile, horse",
+   "go": "40.10"
+  },
+  {
+   "if": "Monster, ghost, undead, Minecraft mob, dragon, unicorn, phoenix, alien or alien craft",
+   "go": "40.20"
+  },
+  {
+   "if": "Dinosaur, pterosaur, other prehistoric animal or fossil skeleton",
+   "go": "40.30"
+  }
+ ],
+ "kinds_common": "Three kinds recur in all children. The small stand-alone creature: one creature, no figures, under about 150 parts, big eye, plain colours. The creature beside minifigures: sized against them, jointed, often in a scene. The display model: one creature alone, more shaped and posed, on a base or stand. Prehistoric adds fossil skeletons.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One creature alone, hand sized, no figure: a few colour blocks, a large eye, the one naming feature, stub legs or foot plates; no fur, feathers, scales or toes."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Still one smooth toy-like creature: rounder body of slopes, big head, angled or hinged limbs, open jaw, horns or wings, often one prop or small base."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A larger, jointed, posed creature: spread wings, open mouth, a base with plants or reef, or beside a few figures; baby characters with big heads; texture still left out."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Display models on a base or stand, or a creature towering over figures in a scene; real species may get layered fur or feathers, wings as long as the body."
+  }
+ ],
+ "direction": [
+  "Pick the kind first: small stand-alone creature, creature beside minifigures, or display model; each keeps different detail.",
+  "Choose the one feature the creature is known by and make it clear: bigger than real on a toy animal or fantasy creature, at true size on a lifelike display animal.",
+  "Under 150 parts leave out fur, feathers, scales and toes; build a smooth body in a few bright flat colours.",
+  "In small models make the eye, and often the head, large; keep stub legs or flat foot plates.",
+  "Beside minifigures make the creature as big as the figures or bigger.",
+  "Show the creature alone, at most on a small base or with one prop, unless it is a scene with figures."
+ ]
+}

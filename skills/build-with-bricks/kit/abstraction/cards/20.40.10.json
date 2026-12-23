@@ -1,0 +1,255 @@
+{
+ "ref": "20.40.10",
+ "name": "Forts, towers, gates and outposts",
+ "covers": "Towers, gates and outposts for play and for display: watchtowers, castle keeps and fortresses, fantasy and game gates, clock towers, tall office towers, a garden arch.",
+ "stance": "A playset is a toy stage for minifigures, not a scaled fort. The real thing is huge, closed and plain. The model keeps one tower or one gate, opens it for figures, crowns it, and adds the play the story needs. A display tower has no stage; a very large castle is whole.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset sized for minifigures",
+   "tell": "Comes with minifigures, from 40 parts up, in a theme such as castle, ninja, game or film; the tower is their stage.",
+   "differs": "Doors, platforms and rooms fit figures; has weapons, creatures, vehicles or story props beside; any size from under 50 parts up to 5,000."
+  },
+  {
+   "id": "k2",
+   "kind": "Small display miniature",
+   "tell": "A named landmark or gate of 60 to 330 parts, on a base, with no or few figures; a model, not a playset.",
+   "differs": "One tall form with one famous feature kept large; at most one small extra, no play parts; windows and sides plain."
+  },
+  {
+   "id": "k3",
+   "kind": "Large display castle",
+   "tell": "Over 2,500 parts, for adults, sold as a collector or designer-programme castle, with figures as scale and life.",
+   "differs": "Several keeps, walls and a gate in many greys, set in rock, trees, snow or sea; wider than tall."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One tower, or one gate between pillars or towers, is the main mass and is read first."
+  },
+  {
+   "id": "c2",
+   "cue": "The top has a distinct crown: battlements, pointed roof, dome, spire or a lookout platform."
+  },
+  {
+   "id": "c3",
+   "cue": "A door, arch or gate opening at the base is large enough for a minifigure to pass."
+  },
+  {
+   "id": "c4",
+   "cue": "A ledge, balcony, platform or room in view holds a minifigure, usually high on the tower. Figures also stand on the ground beside it.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A real tower has thick walls and small rooms, doors and windows.",
+   "lego": "Doors, rooms and platforms are sized to fit minifigures; walls are thin and one side is open.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "A real watchtower is five or more people tall.",
+   "lego": "Under 150 parts the tower is only two to four figures tall, often on legs or an open frame.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real tower holds people and plain walls.",
+   "lego": "Adds what the story needs beside it: a cannon, target, launcher, net, creature or vehicle, or peaceful props such as a table, a lantern, a tree.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A real landmark has windows, side wings and many details.",
+   "lego": "Keeps one famous feature large (clock face, saucer top, arch, sign) and leaves the rest plain.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "A real fort site is far larger: moat, village, fields.",
+   "lego": "Wraps the walls in a small landscape of rock, trees, snow or water with a ship, a bridge or a cart.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly the whole object with one open or plain face, on a base plate. Playsets add side builds: a vehicle, raft, creature or small hut. Display castles are a whole scene with ground, trees and figures on every level.",
+ "surface_colour": "Studs show on tops, bases and plates, and are covered on most walls. Colours are few, three to seven, and follow the theme, not real stone: black and red for dark forts, grey and tan for knights, bright for princess sets. Print carries logos, clocks and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A small tower, lookout or outpost on a base plate with one figure and one prop.",
+   "proportions": "Tower two to three figures tall; a real watchtower is five or more people tall. Roof or top is oversized.",
+   "scale": "Sized for one minifigure beside it.",
+   "appears": "A roof or dome, one balcony or platform, and one prop such as a target or barrel.",
+   "absent": "Stairs, rooms, most walls: one or two faces only.",
+   "direction": "Build one short tower on a plate with a clear roof and one spot for a figure; add one prop.",
+   "usual": "1 figure, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A tower with one play feature (net, launcher, target); or a small fortress.",
+   "proportions": "Mostly narrow, three to four figures tall, on legs, an open frame or solid walls; a fortress tower may be squat, as wide as tall.",
+   "scale": "About three figures tall.",
+   "appears": "Ladder, cannon or launcher on top, a net or target, battlements and a flag on a fortress, and often a vehicle or creature beside.",
+   "absent": "Interior rooms; walls are often frames or one face only.",
+   "direction": "Make a narrow tower with one thing to do on it, such as launch or shoot; you can add a creature or vehicle.",
+   "usual": "1 figure, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A gate or outpost tower on a base with three to five figures and a vehicle or creature beside.",
+   "proportions": "Towers four to eight figures tall; gates are two pillars joined by a beam or bridge.",
+   "scale": "Doors and platforms fit figures.",
+   "appears": "A door or arch, a cannon or catapult on top, flags and flames, and a second build.",
+   "absent": "Courtyard, curtain wall and inner floors; one room at most.",
+   "direction": "Build a gate or tower with an arch door and one fighting spot on top; add one side build.",
+   "usual": "3 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A castle or named tower with a gate, two or three towers, four to eleven figures, and a creature or vehicle.",
+   "proportions": "Fortresses are wider than tall with two or three towers; named towers (clock, Rapunzel, Avengers) are taller than wide.",
+   "scale": "Rooms and doors fit figures; towers about six to ten figures high.",
+   "appears": "Banners, a working gate, several rooms, spires, a clock or logo on the face, and side builds.",
+   "absent": "Thick walls and the inside of every tower; sides and back are plainer.",
+   "direction": "Choose a wide fortress with gate and two towers, or one tall tower with a side building; put a figure on several floors.",
+   "usual": "5 to 6 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large tower or fortress with many windows, two to nine figures and often several side builds.",
+   "proportions": "Towers are two to four times taller than wide; a gate can be a wide arc.",
+   "scale": "Tower about ten to twenty figures tall.",
+   "appears": "Window rows, a balcony or terrace, spires or a dome, on some side buildings, vehicles and big creatures.",
+   "absent": "Grounds and the far side of the site. A set of this size normally has furnished floors reached through an open back or opening sections.",
+   "direction": "Build the tower tall with rows of windows and a crown, and, if there is room, a wing at the foot; place figures at varied heights.",
+   "usual": "7 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A very tall glass tower of about 5,200 parts with many figures and a landing platform. A set of this size normally has furnished floors reached through an open back or opening sections."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A park gate with a sign; a slim airport control tower on a base; both under 110 parts, without figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A small display model of one tower, clock tower or arch on a base, with at most a few small figures.",
+   "proportions": "Slim and taller than wide; the real clock tower is far larger, cut to one landmark.",
+   "scale": "Mixed: one has a minifigure, one small figures, one none.",
+   "appears": "One signature feature at large size: clock face, spire, arch or roofs; plants on some bases.",
+   "absent": "Side detail, interior and windows beyond the front.",
+   "direction": "Keep one tall form with its one famous feature on a plate, with plants if they suit; add no play parts.",
+   "usual": "1 figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "what_it_is": "A display castle with several keeps, walls and a gate, in rock, trees, snow or sea, with about twelve figures.",
+   "proportions": "As wide as tall or wider; one keep rises above the walls, and bridges may join the parts.",
+   "scale": "Floors fit figures.",
+   "appears": "Stone texture in many greys, snow or moss, trees, a ship or bridge, figures on every level.",
+   "absent": "The village and fields are cut to a small base. A set of this size normally has furnished floors reached through an open back or opening sections.",
+   "direction": "Build a keep with walls, a gate and one tall tower in mixed greys, set in rock, trees or water.",
+   "usual": "12 figures, side builds, studs mostly covered, a part or a cutaway, not the whole"
+  }
+ ],
+ "direction": [
+  "Make one tower, or one gate between pillars, the main mass.",
+  "Crown the top with battlements, a pointed roof, a dome or a lookout platform.",
+  "On a playset or display castle, cut a door or arch at the base wide enough for a minifigure.",
+  "For a playset, size doors and platforms for minifigures, thin the walls, and open one face.",
+  "Under 150 parts keep a playset tower to two to four figures tall, on legs or a frame if needed.",
+  "Add the play the story needs beside the tower: cannon, target, creature or vehicle, or peaceful story props, a tree, stairs.",
+  "For a small display miniature, keep one famous feature large and leave the rest plain."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a whole walled fort with courtyard and many buildings under 500 parts; build one tower or one gate.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not make a closed thin tower with no place for a figure to stand.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not add launchers, targets or weapons to a small display miniature.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Most buildings are shown on a flat base plate with a green, grey or sand surround.",
+  "Themed buildings take their colours from the theme, not from the real material.",
+  "A display tower of 1,000 parts or more can stand on a rock base with stairs, tree and water, not a flat plate.",
+  "A small display tower may come with one minifigure far out of scale with it.",
+  "Licensed sets without battle add film props (brush, frying pan, party food) instead of weapons.",
+  "A large display castle can hang banners and chains, grow vines, and add horses and a cart."
+ ]
+}

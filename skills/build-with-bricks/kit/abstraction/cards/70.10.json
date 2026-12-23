@@ -1,0 +1,251 @@
+{
+ "ref": "70.10",
+ "name": "Biomechanical action figures",
+ "covers": "Bionicle and Hero Factory character figures: posable armoured heroes, villains and beasts, plus the creatures, flyers and walking machines that carry a rider. Also a brick-built hero pair, and large playsets with small figures.",
+ "stance": "The model is a posable armoured fighter, not a copy of a body: a thin jointed frame, a big mask or head, plates on shoulders and feet, and one oversized weapon. In ordinary bricks the frame becomes small solid blocks on ball joints. Creatures follow the same idea with wings, claws or many legs.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "posable humanoid hero, villain or beast",
+   "tell": "Order names a Toa, hero, villain or beast figure with two arms and two legs, and gives about 20 to 400 parts.",
+   "differs": "Upright frame with head, torso, arms and legs, held as a standing or striking figure, with a weapon in hand."
+  },
+  {
+   "id": "k2",
+   "kind": "creature, flyer or ridden machine",
+   "tell": "Order asks for a spider, bird, bat, scorpion, walker or vehicle with a small rider figure.",
+   "differs": "Body plan is not a standing human: wings, many legs or a long hull. Larger ones carry a small rider."
+  },
+  {
+   "id": "k3",
+   "kind": "brick-built promo figure pair",
+   "tell": "Order asks for the newer Bionicle hero in plain bricks on a display base, with a small helper.",
+   "differs": "Smooth block shapes and a base with a flame, not a loose frame of joints."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Upright frame: head, torso, two arms, two legs, with visible joints at shoulders, elbows, hips and knees.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "One signature weapon or pair of claws, held in a hand or fixed to an arm; often one item per hand.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A mask or helmet head, mostly large, the focal point, often with bright eyes.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A non-human body plan: wings, many splayed legs, or a long hull with claws. A ridden mech may still stand on two legs.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A small rider or pilot figure sits on the model.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "On one figure, one main colour with black or grey for the frame and a bright accent for eyes, weapon or orb."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A fighter's limbs are thick with muscle and hands and feet are small.",
+   "lego": "Limbs are thin joints with long reach; hands, feet, shoulders and head are chunky and oversized.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "pose",
+   "reality": "A character stands at rest or moves between poses.",
+   "lego": "Shown frozen in an action pose: arms spread or raised, legs wide, weapon out.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "A weapon, claw or wing is sized to the body.",
+   "lego": "The weapon, claws, shield or wings are much larger than the hand or body, often as long as the figure."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A body is solid: skin, muscle, feathers, fur.",
+   "lego": "No body mass. A skeleton of joints with armour plates; gaps show between them.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "An outline is mostly smooth.",
+   "lego": "Spikes, blades, spines, claws and orbs stick out from head, shoulders, back and hands."
+  }
+ ],
+ "frame": "Whole figure, alone, in a studio pose. Most are one figure; some come with a small second build, a mask or an orb beside it, and larger sets add a rider, creatures or a small base.",
+ "surface_colour": "On the figures studs are almost never in view: the frame is joints and plates. Two to four colours a figure: a main hue, black or grey joints, one bright accent. Colours are invented, not natural. Eyes and badges are printed.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A small hero or villain figure with a mask, thin limbs and one weapon.",
+   "proportions": "Arms and weapon as long as the body; feet, and mostly hands and head, oversized against thin legs.",
+   "appears": "Mask head, a weapon, bent legs in a pose, one accent colour.",
+   "absent": "Body mass, small detail, a second build.",
+   "direction": "Limbs, mask and feet were one-part special shapes, so part counts mean little. Under 50 parts, ordinary bricks do not make this figure; a brick-built one needs about 200 (an estimate).",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A fuller fighter with armour plates on chest and shoulders, a weapon or two and sometimes an orb or tail.",
+   "proportions": "Wider chest and shoulder plates, thin or lightly armoured legs; weapon half as long as the figure or as long.",
+   "appears": "Armour plates; some of these: chest badge, claws on feet, extra weapon, small extra build, a ball launcher.",
+   "absent": "Real body mass, fine surface detail.",
+   "direction": "Add shoulder and chest plates and a second item, like a blade, a tail or an orb. With the special parts, keep the limbs thin.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A tall, wide fighter or beast with spines, blades or claws, standing on thick legs.",
+   "proportions": "Taller and wider than the smaller figures; spikes and claws stick out far.",
+   "appears": "Many spikes or blades, double weapons, chains, orbs, a small extra figure in one.",
+   "absent": "Solid body mass, fine skin or armour detail.",
+   "direction": "Make it taller and broader; add many spines, claws and chains. With the special parts, keep the frame open.",
+   "usual": "no figure, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small winged creature: a black flyer; a gold falcon on a stem."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "Spiders, bird beasts, a flying machine and a mech with a small rider.",
+   "proportions": "Legs and wings very long against a small body; the machines are long and low, except an upright mech with heavy arms and legs.",
+   "appears": "By subject: eight legs or two wings, claw tips, a rider, a long hull.",
+   "absent": "Fur, feathers, fine body detail.",
+   "direction": "Build the legs or wings first and make them far longer than the body (on an upright mech, long and plated). Add a small rider only for machines.",
+   "usual": "one figure or none, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A spider-legged walker, a bladed ride and a large beast set with small hero builds; or a submarine with clawed creatures.",
+   "proportions": "Long legs or frame, wide spread; the rider is small against the machine.",
+   "appears": "A rider on top, saw or blade parts, a second and third small build in the set.",
+   "absent": "Body mass, fine detail.",
+   "direction": "Build a long wide frame with a small rider on top; add blades and claws that stick out far.",
+   "usual": "1 figure, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A large red flyer; a large red scorpion machine; each with a rider and claws."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A red hero on a flame base with a small blue helper, built in smooth blocks."
+  }
+ ],
+ "direction": [
+  "Say first that limbs, mask and feet of these figures were one-part special shapes, so part counts mean little. With those parts, build an upright jointed frame with a big mask head, thin limbs and oversized hands and feet. With ordinary bricks expect about 200 parts (an estimate): small solid blocks on ball joints, a printed or built mask and a base.",
+  "Give every figure one weapon or pair of claws much larger than the hand.",
+  "Freeze it in an action pose: arms spread or raised, legs wide, weapon out.",
+  "With the special parts, leave out body mass: show joints with armour plates over them, and gaps between.",
+  "Add spikes, blades, spines or claws that stick out from head, shoulders, back and hands.",
+  "For a creature, choose one body plan, wings, many legs or a long hull, and stretch it far beyond the body.",
+  "For each figure use one main colour, black or grey joints, and one bright accent."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "With the special parts, do not fill the body with a solid shape; keep the frame open.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not stand it in a neutral pose with arms down.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave a standing figure with empty hands and no weapon.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Fantasy robots and creatures are shown in posed action, not at rest.",
+  "A large playset (about 900 parts) can be a brick-built arena with studs and grey brickwork, many small figures and a walker.",
+  "Playsets add many small minifigure-sized biomechanical figures and loose weapons and ammunition beside the main builds.",
+  "Standing figures often hold two items, one per hand, not one signature weapon.",
+  "A set can pair a hero in a mech with a separate villain beast build.",
+  "Ball or disc launchers and spare orbs are common play features."
+ ]
+}

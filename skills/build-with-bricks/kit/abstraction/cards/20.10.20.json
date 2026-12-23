@@ -1,0 +1,244 @@
+{
+ "ref": "20.10.20",
+ "name": "Rooms and interiors",
+ "covers": "Single rooms and interior settings: kitchens, bedrooms, offices, throne rooms, living rooms and attics, from loose furniture groups to walled room scenes for figures, mostly Friends and licensed sets. A big licensed hall is a whole roofed building.",
+ "stance": "A LEGO room is a stage, not a room. It keeps the few fittings that name the room and the people in it, puts them on a small floor patch against one to three walls, and leaves the front open. The rest is dropped. A big licensed hall is the exception: a closed, roofed building.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Loose furniture groups, no room shell",
+   "tell": "Called a kit, interior or kitchen, or under about 160 parts; furniture shown as separate stations with no walls named.",
+   "differs": "No walls or floor plan: each item stands alone as a little scene, or on a shared floor plate; a figure or pet is often added."
+  },
+  {
+   "id": "k2",
+   "kind": "Doll-scale room on a base plate",
+   "tell": "A named girl's bedroom or playroom, Friends style, 85 to 300 parts, for mini-dolls.",
+   "differs": "Furniture and a partial back wall share one coloured base plate, and the room reads as one corner; a larger one may be several floor sections set at angles."
+  },
+  {
+   "id": "k3",
+   "kind": "Walled room scene for minifigures",
+   "tell": "A named room from a film, show or story (office, attic, kitchen), with figures, from about 120 parts up.",
+   "differs": "One to three walls, open front (a big hall may be a closed building), the story's signature feature built large; the largest add several zones."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The two or three fittings that name the room (bed, cooker, throne, fireplace, desk) are built first and biggest."
+  },
+  {
+   "id": "c2",
+   "cue": "Small props say who lives or works there: instrument, books, food, pet, trophy."
+  },
+  {
+   "id": "c3",
+   "cue": "The shell is cut to one to three walls with the front open, so the inside faces the viewer. A big licensed hall may be closed and roofed.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "On a doll-scale room a floor patch in a contrasting colour (round or oval base plate, rug) sets the room off from the table.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The back wall carries decoration: window, poster, pinboard, painting, shelves.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "A real room holds dozens of everyday items, doors, a ceiling and storage.",
+   "lego": "Three to eight chosen items; ceiling, most doors and most clutter are left out."
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A real room is wide enough for people to walk around in it.",
+   "lego": "The room is a slice or corner a few figures wide, sized so a hand reaches in.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "Real kitchens and bedrooms use muted, mixed colours.",
+   "lego": "Walls, furniture and floor in bright theme colours: pink, teal, purple, yellow.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "A real room is plain and ordinary.",
+   "lego": "Licensed rooms copy the screen set's signature feature and enlarge it: jaw arch, giant fireplace, stage, throne.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A real room puts furniture around one floor plan.",
+   "lego": "Small kits show furniture as separate stations with no walls or plan.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "A part, not a whole: a corner or cutaway with the front open, on a base plate. Small kits are loose items with no base. Larger sets add side builds and several figures.",
+ "surface_colour": "Studs mostly in view on floor plates, covered on walls and furniture. Four to eight colours. Friends and kits use bright theme colours; Harry Potter and Star Wars use tans, browns, greys. Print carries posters, screens, clocks and pictures.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "Two to four small furniture or appliance items plus food or tools, each a tiny station; no walls.",
+   "proportions": "Counters and appliances are chunky and mostly short; pots, cakes and jars are oversized against them.",
+   "scale": "Sized for a mini-doll or minifigure.",
+   "appears": "One appliance with a movable-looking detail, such as an oven door or whisk.",
+   "absent": "Walls, floor, windows, doors; only one corner of one room function.",
+   "direction": "Pick the room's two best-known fittings, add three props, stop.",
+   "usual": "no figure, no side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "Four to nine separate items (bed, dresser, table, clock, mirror) set loosely, often with one figure and a pet.",
+   "proportions": "Beds and wardrobes about figure sized; teapots, food and books often oversized.",
+   "scale": "For a mini-doll, minifigures or none.",
+   "appears": "Decor such as canopy, window frame, rug and clock; furniture gets a second colour.",
+   "absent": "Walls, ceiling, door, floor plan; the items do not form a room, though they may share a floor plate.",
+   "direction": "Make each item readable alone, group them, add a rug and one figure.",
+   "usual": "1 figure, no side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Rapunzel's bedroom, a domed canopy bed, shelf with books, easel and small tables as stations, with a doll and pets."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "One corner of a bedroom or playroom on a coloured base plate: bed, desk or stage, a back wall, a doll and a pet.",
+   "proportions": "Bed and desk about doll length; the back wall rises well above the doll; floor only a few dolls wide.",
+   "scale": "For mini-dolls, one or two.",
+   "appears": "A hobby object for the owner (skateboard, guitar, keyboard, toys) and wall decor.",
+   "absent": "Door, ceiling, three of four walls, wardrobe, small clutter.",
+   "direction": "Pick one hobby; build bed and hobby object on a coloured base with one back wall.",
+   "usual": "1 figure, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A fuller corner: bed, desk and a hobby corner, or dressing table, clothes rail and sofa, a frame or two walls, extra tables and loose items, with a doll and pet.",
+   "proportions": "Walls still only back and one side; furniture bigger and deeper than at 50 to 149, floor wider. Three angled wall segments work too.",
+   "scale": "For mini-dolls, one or two.",
+   "appears": "A second activity zone (easel, desk, piano), canopy or loft frame, screens, wall lights.",
+   "absent": "Ceiling, other walls, bathroom, mostly the door and real storage.",
+   "direction": "Add a second activity zone and a wall frame; keep the front open.",
+   "usual": "2 figures, sometimes side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A living room with back and side walls on a base plate, couch, TV, lamp and phone, no figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A room cut to two or three walls with the story's key fittings, two to five figures and props along the front.",
+   "proportions": "Walls and fittings taller than the figures; floor a few figures wide; signature feature larger than real.",
+   "scale": "For minifigures, two to five.",
+   "appears": "Story props and one signature feature (fireplace, throne, stage, stained window); hinged or open-book walls.",
+   "absent": "Ceiling, fourth wall, more than one door, the rest of the building.",
+   "direction": "Build the signature feature largest, open the front, fill the front with figure props.",
+   "usual": "3 figures, sometimes side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "A larger scene: a hall or loft with a throne, platform, or kitchen and living areas, or a closed hall with roof and tower; five or more figures and many props.",
+   "proportions": "Wider than tall; much floor for play; figures small against the hall.",
+   "scale": "For minifigures, five to ten.",
+   "appears": "Several zones in one set; a tower or vehicle added beside; detail on every wall.",
+   "absent": "Ceiling, fourth wall, ordinary clutter; a big closed hall has its roof and front wall.",
+   "direction": "Plan two or three zones around a central feature, keep the front open (a big hall may be closed), add a side build.",
+   "usual": "7 figures, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "An office floor with desks and many figures; an open-book study with hinged walls to both sides."
+  }
+ ],
+ "direction": [
+  "Build the two or three fittings that name the room first, and make them larger and more detailed than anything else.",
+  "Cut the room to one to three walls and leave the front open, so the inside faces the viewer. Only a big licensed hall is built as a whole roofed building.",
+  "Add small props that say who is there: a hobby, food, a pet, a trophy.",
+  "For a doll-scale bedroom, use one coloured base, best round or oval, a back wall with a window or poster, bright theme colours.",
+  "For a licensed room, copy the show's signature feature and enlarge it; of a famous hall, copy the exterior.",
+  "Under about 150 parts with no walls ordered, build separate small stations instead of one room."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed room with four walls and a ceiling, unless it is a big licensed hall shown from outside."
+  },
+  {
+   "id": "x2",
+   "text": "Do not fill the room with all the furniture a real one holds."
+  },
+  {
+   "id": "x3",
+   "text": "Do not use plain realistic colours for kitchen and bedroom kits.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A home model leaves out the ceiling and at least one outer wall so people can reach in.",
+  "Furniture and food props are chunkier than real, so they read at figure size.",
+  "Large licensed halls (500 parts up) come as whole roofed buildings with towers, shown from outside.",
+  "A very large hall can add a rock cliff base, stairs and balconies.",
+  "Minifigure scenes add a big creature or vehicle beside the room: troll, snake, boat.",
+  "Friends rooms can come as several separate floor sections set at angles, with a door.",
+  "A futuristic story room can use greys and black with transparent red lights and printed screens."
+ ]
+}

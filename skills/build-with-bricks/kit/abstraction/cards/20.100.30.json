@@ -1,0 +1,105 @@
+{
+ "ref": "20.100.30",
+ "name": "Churches, mosques and cathedrals",
+ "covers": "Small plain parish churches with one tower and one nave. A cathedral or mosque follows the last direction lines.",
+ "stance": "The LEGO church is two plain boxes: a tower beside a lower nave, each in one pale or tan colour, with a contrasting roof. Real churches have aisles, buttresses, spires and many windows; these small models keep only the tower-and-nave outline.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small church, no figures",
+   "tell": "A small church of up to about 150 parts with no minifigures.",
+   "differs": "Tower and nave as plain blocks, no interior and no figures."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A tower at one end, taller than the nave, with the nave as a lower box beside it."
+  },
+  {
+   "id": "c2",
+   "cue": "The nave roof is a contrasting colour (red or black) against pale or tan walls."
+  },
+  {
+   "id": "c3",
+   "cue": "Walls are one plain colour in horizontal courses, a second colour at most in one course under the eaves."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "The nave is far longer than the tower is tall.",
+   "lego": "The tower stands about as tall as the nave is long, or taller."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Many tall windows along nave and tower.",
+   "lego": "No windows, or a short row of small openings.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Nave, aisles, chancel and porch are separate volumes.",
+   "lego": "One plain box with one roof stands for all of them.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "shrunk",
+   "reality": "A pointed spire or steep tower roof.",
+   "lego": "A flat stepped or notched tower top, or a small cone on a stack."
+  }
+ ],
+ "frame": "Whole building, seen from the outside, with the back wall closed. On a small base plate or a bare ground, no scene, a tree at most.",
+ "surface_colour": "Wall studs are covered by the courses. Two to four colours: pale or tan walls, a red or black roof, sometimes a green base. Real stone is shown by one colour, print at most a date on the tower.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A promotional church with a tan tower and a white spire stack, black roof on the nave, on a green base."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "White walls, a red roof stepped down the nave, a row of small openings."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Cream tower with a date, red stepped roof on the nave, a few small windows."
+  }
+ ],
+ "direction": [
+  "Build a parish church or chapel as a tower beside a lower nave, the tower taller than the nave. A cathedral or mosque follows its own known outline.",
+  "Give the nave roof a contrasting colour against plain walls.",
+  "Below about 150 parts, leave windows out or keep them few and small.",
+  "Below about 150 parts, make the whole nave one box under one roof.",
+  "Above about 150 parts keep what names the building: side aisles, buttresses, rows of tall pointed windows, a round front window and a porch."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Below about 150 parts, do not add aisles, side chapels or porches as separate volumes: tower and one box, few windows."
+  }
+ ],
+ "also": [
+  "Tower tops can be battlemented with notches, like a castle.",
+  "A door can sit at the tower base and a date on the tower face."
+ ]
+}

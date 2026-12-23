@@ -1,0 +1,302 @@
+{
+ "ref": "50.30",
+ "name": "Streets, squares, towns and villages",
+ "covers": "Street corners, squares, shop rows, villages and small towns built from bricks: modular fronts, fantasy and licensed villages, micro towns, tower cities. Mostly buildings with figures, rarely road.",
+ "stance": "A street or town is told by a few buildings, never by the town. One to three buildings under 1,000 parts, two to six from 1,000, with their own roofs and signs, stand for the whole place, figures stand at the doors, and the road is dropped.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset for minifigures",
+   "tell": "Sold as a street, square or village with minifigures, vehicles and licensed or story themes; 150 parts and up.",
+   "differs": "Fronts, doors and rooms are sized for figures to play; props and story items are added; most have no real road."
+  },
+  {
+   "id": "k2",
+   "kind": "Display model of a street",
+   "tell": "Called modular, Icons, Ideas or Designer; real or named place; 1,000 parts and up; adult look.",
+   "differs": "Finer facades and a named real style; one angle; figures are small accents; base is pavement, not road."
+  },
+  {
+   "id": "k3",
+   "kind": "Micro town on one base",
+   "tell": "Called micro or tiny; 150 to 499 parts; no figures fit; one hand-sized base.",
+   "differs": "Buildings are a few studs wide and packed into one lump; nothing is sized for a figure."
+  },
+  {
+   "id": "k4",
+   "kind": "Road plates with vehicles",
+   "tell": "Racers or vehicle theme; flat road plates; cars and trucks lead; no minifigures.",
+   "differs": "Road is built; buildings are small garage or bank fronts; the cars carry the set."
+  },
+  {
+   "id": "k5",
+   "kind": "Simple houses for free building",
+   "tell": "Box of bricks for free play; basic houses, trees, one car; bright primary colours.",
+   "differs": "Houses are plain blocks, bright colours, little detail; made to be rebuilt."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Each front has its own roof, height and facade: stood apart in a playset, joined wall to wall on one base in a display street.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Street furniture sits around the buildings: lamps, signs, mailboxes, trees, benches, a stall. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Minifigures stand at doors and shopfronts, or loose in front of the builds, in small groups, to show life and size.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "One named local style runs through walls, roofs and windows: gables, mansards, arches, timber, blocky.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "In a modern street, shopfronts carry signs, awnings and window displays that say what each building is for; fantasy places carry emblems and ornaments.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "Buildings and landmarks are packed tight on one small base as one lump.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Streets run long between tall terraces of many storeys and deep plots.",
+   "lego": "A short frontage of one to three houses under 1,000 parts, two to six from 1,000, two to four storeys, shallow depth, rooms sized for figures.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A town or village holds dozens of buildings.",
+   "lego": "One to three buildings under 1,000 parts, two to six from 1,000, stand for the whole place; some sets use one building or one tower.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Streets have tarmac, kerbs, traffic and crossing roads.",
+   "lego": "The road is mostly gone; buildings sit on a flat base of pavement, grass or water.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Signs, clocks, flags and chimneys are modest next to the building.",
+   "lego": "Signs, clock faces, flags, roofs and towers are enlarged so the place reads from afar. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "shrunk",
+   "reality": "A district has streets, squares and dozens of buildings.",
+   "lego": "One hand-sized lump with buildings a few studs wide, stacked and squeezed onto one base.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a front view of a short row or corner on a flat base, with figures and vehicles in front. Some are a whole tower on a rock base, or a wall panel. Playsets have plain or open backs; modular display buildings are finished on all sides, with furnished floors that lift off. Side builds in most playsets.",
+ "surface_colour": "Studs show on the base and flat roofs; walls are smooth. Playsets use bright, clean colours; display models use muted real-style colours with many tones. Micro ones use many small colour dabs. Print and stickers carry shop names and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A small corner: one to three buildings or a stall, a vehicle and three to six figures.",
+   "proportions": "Each house is a few figures wide and two to three storeys; the real street is much longer.",
+   "scale": "Doors and windows sized for minifigures.",
+   "appears": "Signs, awnings, lamps, bus or tuk-tuk.",
+   "absent": "Road, neighbouring buildings, interiors, long pavement.",
+   "direction": "Build one to three buildings or booths, add two or three props, put figures at the doors, skip the road.",
+   "usual": "5 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "Two to four buildings with vehicles and eight to twelve figures, a few huts for a blocky village, or one temple with a gate and a craft.",
+   "proportions": "Two to four storeys; two buildings, or a temple and its gate, stand for a square, village or city.",
+   "scale": "Sized for minifigures.",
+   "appears": "By place: statue, crane, bus, lamps, shop signs, a treasure chest.",
+   "absent": "Road, side streets, further blocks.",
+   "direction": "Build one to three fronts in different colours, then fill the space between with props and figures.",
+   "usual": "8 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "Two to six buildings in a row or cluster, with a tram, tree or farm, and six to fourteen figures.",
+   "proportions": "Two to four storeys; a short frontage for a whole street; some tall joined blocks, some builds standing apart.",
+   "scale": "Sized for minifigures.",
+   "appears": "Some of these: clocks, wreaths, balconies, bridges, theme props, more rooms.",
+   "absent": "Road, side streets; a town of many blocks.",
+   "direction": "Build two to five fronts with their own roofs, mostly in one clear style; add signs and a landmark.",
+   "usual": "9 to 10 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "what_it_is": "Four to six shop fronts in a row, or one tall composite city, with ten to twenty figures.",
+   "proportions": "Three to five storeys, shallow depth; a city tower stacks many streets, or a high rock carries the levels.",
+   "scale": "Sized for minifigures.",
+   "appears": "Many props, flags, lamps, vehicles, rooms.",
+   "absent": "Road, back of buildings, ground traffic.",
+   "direction": "Build four to six fronts in strong colours, or one tower of many floors; fill with signs, props and figure groups.",
+   "usual": "16 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "One or two buildings with shop and steps, or a fantasy cluster, with three to eight figures.",
+   "proportions": "One house is a whole street; storeys are tall and detailed; plants may be giant.",
+   "scale": "Figures fit but stay small accents.",
+   "appears": "Balconies, awnings, steps, market stalls, lamps.",
+   "absent": "Neighbouring houses and the road.",
+   "direction": "Build one or two named-style buildings with rich facades; add a stall, steps and lamps at the door.",
+   "usual": "8 figures, mostly side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "what_it_is": "Three to five joined buildings on a pavement base, a quay with tower, or a wall skyline.",
+   "proportions": "Three to five frontages stand for a street; towers are tall and slim; skyline is flattened.",
+   "scale": "Figures are small accents.",
+   "appears": "Fountain, clock tower, bridge, cafe, many signs.",
+   "absent": "Neighbouring houses and the road.",
+   "direction": "Build three to five joined frontages in a real named style; give each its own roof, shop and signs.",
+   "usual": "11 figures, sometimes side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A micro village or city: a few buildings, water or hill, stacked on one base.",
+   "proportions": "A district becomes one lump a few studs wide per building.",
+   "scale": "Far smaller than a minifigure; no figure fits.",
+   "appears": "Signs, bridges, water, bright dabs of colour.",
+   "absent": "Streets, roads, most buildings.",
+   "direction": "Pack buildings and landmarks tight on one small base; use colour dabs for details; no figure scale.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Road plates with garage or bank fronts and many cars."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Three garage fronts and cars."
+  },
+  {
+   "kind": "k5",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Three simple bright houses with trees and a car."
+  },
+  {
+   "kind": "k5",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Terraces, towers, crane and diggers."
+  }
+ ],
+ "direction": [
+  "Under 1,000 parts build one to three buildings; from 1,000 two to six. Give each front its own roof, height and colour; stand them apart in a playset, join them wall to wall on one base in a display street.",
+  "Cut the street to a short frontage; give each front windows, a door and, in a modern street, a sign and an awning.",
+  "Choose one local style, such as gables, mansards, arches or timber, and keep it through all buildings.",
+  "Stand figures in small groups at doors and shopfronts, or in front of the builds, to show scale and life.",
+  "Place lamps, signs, mailboxes, trees and a stall around the buildings.",
+  "On a playset or micro town, enlarge signs, clocks, flags and towers so the place reads from afar; a true display street keeps them at real size.",
+  "For a micro town, pack buildings and landmarks tight on one small base."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a long road with lanes, kerbs and traffic; the buildings carry the street.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not try to show a whole town of dozens of buildings; keep to a few fronts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Vehicles and creatures (tram, submarine, helicopter, airship, dragon) are large side builds that carry the story.",
+  "A square can be several small vignettes on their own small bases, laid out apart, not one joined base.",
+  "Fantasy cities are told by one temple or landmark on terrain: rock, sand, bridges, water wheel.",
+  "Play functions are built in: cage gate, catapult, crane, hidden treasure."
+ ]
+}

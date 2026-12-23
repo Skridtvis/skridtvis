@@ -1,0 +1,254 @@
+{
+ "ref": "20.30.20",
+ "name": "Stadiums, arenas, tracks and sports venues",
+ "covers": "Sports and stunt venues: pitches, rinks, ramps, finish lines, courts, battle arenas and two real football stadiums, from tiny bases to figure playsets and giant displays.",
+ "stance": "The LEGO playset venue is a small play corner built for figures: one playing surface, the sport's own furniture, a few props and a bright colour. Real venues seat thousands; the model keeps the play and leaves out the crowd.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Figure playset for a sport or stunt",
+   "tell": "Comes with minifigures or Friends dolls and a goal, ramp, rink, finish line or court; from about 25 parts to 800.",
+   "differs": "Sized for figures to play on; open sides, props and extras, a story. No stands, at most a small bench for fans."
+  },
+  {
+   "id": "k2",
+   "kind": "Small stand-alone venue, no figure",
+   "tell": "No figure in the set; a hoop, bowl, podium or track patch on a base; from 17 to about 160 parts.",
+   "differs": "One venue feature shrunk to a small model, or a tabletop game; no play story, few extras."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model of a real stadium",
+   "tell": "A named real stadium, about 2,500 parts or more, an Icons display model with no figures.",
+   "differs": "Keeps tiers, roof and facade of a real building; the only kind that models the crowd area."
+  },
+  {
+   "id": "k4",
+   "kind": "Fantasy battle arena",
+   "tell": "A fight arena from a fantasy theme such as Ninjago or Minecraft, with fighter figures; about 200 to 700 parts.",
+   "differs": "Arena is a story set with gates, weapons and creatures, not a sport venue."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A clear playing surface the sport needs: field, rink, track, court, ramp lane or arena floor."
+  },
+  {
+   "id": "c2",
+   "cue": "One or two builds of sport furniture that name the venue: goal, hoop, ramp, finish gantry, podium, flags, scoreboard."
+  },
+  {
+   "id": "c3",
+   "cue": "Colour carries the theme or team: red and white for racing, pastel for Friends, team colours for stadiums."
+  },
+  {
+   "id": "c4",
+   "cue": "Props on the venue show the action: balls, cones, flames, trophies, flags, cars."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "Real venues hold thousands of people and are hundreds of times larger than a person.",
+   "lego": "The model is a small corner sized for one to fourteen figures; goals and ramps match figure height; stunt loops stand far taller.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real venues wrap the play in stands, crowd and buildings.",
+   "lego": "Below 500 parts the stands and crowd are left out; only the play area and a few set builds remain.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "Real venues hold no pets, fire rings, spider towers or surprise packs.",
+   "lego": "Playsets add animals, flames, stalls, helpers and gags that give the set a story.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "A real sports hall or finish building is closed, with a roof and walls.",
+   "lego": "The model is open on one side or the back so hands and figures can reach in; walls are thin.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "shrunk",
+   "reality": "A real stadium, circuit or court is a large site with many parts.",
+   "lego": "The model keeps one block shape that names it: a bowl, hoop, gantry or podium, on a small base.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Most models show a part of the venue: a corner, a patch of track or an open hall, on a base or loose plates, with figures and side builds beside it. Only the big stadiums are whole.",
+ "surface_colour": "Studs are mostly in view on floors, ramps and bases; roofs and some walls are smooth tiles. Four to eight main colours, bright and saturated, chosen by theme or team rather than by the real venue. Print and stickers carry logos, scoreboards and track marks. A named real stadium keeps its real colours.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small patch with a goal and hutch; a skate ramp with a bench; each with one doll and a pet."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small play corner for one to two figures: a goal, ramp, finish line or cube with a few props.",
+   "proportions": "Field or track cut to a patch a few figures wide; goals and ramps keep figure height.",
+   "scale": "Sized for minifigures or dolls.",
+   "appears": "A second small build beside the first: a bench, podium, target, or a pet.",
+   "absent": "Stands, crowd, scoreboard, walls and any roof.",
+   "direction": "Build one play object at figure height, add two props and one small side build; skip stands.",
+   "usual": "1 figure, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A venue with a hall or ring, open on one side, for two to four figures, with props and extras.",
+   "proportions": "The venue is a few figure lengths across; ramps and fire props are taller than the figures need. A sports hall of two storeys has only tiny courts.",
+   "scale": "Sized for minifigures or mini-dolls.",
+   "appears": "Interior rooms, stalls, trees, scoreboard, on stunt sets ramps with flames and a bike or vehicle, and an area beside the play.",
+   "absent": "Stands beyond a bench, crowd, full pitch length, mostly the roof.",
+   "direction": "Open the back of the venue; fit the playing surface and one furniture item, then add a vehicle or stall and a gag.",
+   "usual": "2 figures, mostly side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A larger venue or several linked builds, such as finish line with podium tower or a sports hall, for four to fourteen figures.",
+   "proportions": "Each build is a few figures wide; the track or court is a short strip. Stunt loops tower many figure heights.",
+   "scale": "Sized for minifigures.",
+   "appears": "Scoreboards or screens, extra vehicles and many figures; a podium tower or several rooms with interiors on some.",
+   "absent": "Crowd, real track length, stands beyond a small one for a few fans.",
+   "direction": "Split the venue into two or three linked builds, each with its own furniture; keep stands and crowd out.",
+   "usual": "7 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny stand-alone venue: a hoop on a court corner, a stadium bowl or a podium, with no figure.",
+   "proportions": "The venue is one block shape on a base; real size and detail are cut.",
+   "scale": "No figure.",
+   "appears": "One mark that names the sport: ball, trophy, flags, or a seat curve.",
+   "absent": "Crowd, pitch detail, floodlights, surroundings.",
+   "direction": "Reduce the venue to one recognisable block on a small base, add one sport mark, and stop.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A patch of track with a gantry and two cars; a stadium ring with a trophy sign."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A raceway on three road plates with a start gantry, podium tower and two cars."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A real football stadium: tiered bowl, roof, facade and pitch, with team colours."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Ninjago ring of gates and weapons; a Minecraft skull tower with platforms."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A Ninjago tournament arena, a stepped stage with a drum and temple statue for six figures."
+  }
+ ],
+ "direction": [
+  "Except for a real stadium, build the playing surface first, sized for the figures, with the one marking or goal the sport needs.",
+  "Except on a real stadium, add the sport's own furniture: goal, hoop, ramp, finish gantry, podium, flags.",
+  "For a playset below 500 parts leave out stands and crowd; fill the space with props and one or two figures.",
+  "For a figure playset add a gag or helper: a pet, flames, a stall. Open one side so figures reach in.",
+  "For a small stand-alone model, reduce the venue to its one block shape on a base and add one mark.",
+  "On a playset, use the bright colours of the theme or team on the main structures.",
+  "For a real stadium as a large display model, from about 2,500 parts, build the whole bowl in microscale: true plan outline, seat tiers as sloped coloured bands with the club name, roof and roof ribs, the facade that names it, a small marked pitch and streets only as a narrow base. No figures, no props."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not add stands and a crowd to a small figure playset.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave a figure playset venue bare: put at least a prop on it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not copy a named real stadium with seat rows in a model below 2,500 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Sports sets show a moment of play, with a ball, car or figure caught mid-action.",
+  "Bright, saturated colours cover surfaces and structures.",
+  "A venue can be a tabletop game (a rink with player levers): playable, no figures.",
+  "Larger playsets include a token spectator area: a bench bleacher or a fan platform with two figures.",
+  "Floodlight masts and scoreboards are a recurring marker of the sports venue in playsets.",
+  "Real stadium models add printed sponsor and stand names and a small separate statue build."
+ ]
+}

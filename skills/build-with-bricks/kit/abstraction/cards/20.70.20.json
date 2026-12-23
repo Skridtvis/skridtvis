@@ -1,0 +1,213 @@
+{
+ "ref": "20.70.20",
+ "name": "Police stations and prisons",
+ "covers": "Police stations and headquarters with a jail wing, island prisons, a haunted prison, castle and ninja dungeons, one tiny cell vignette, and the large street police station. All but the street station are playsets for minifigures.",
+ "stance": "The LEGO version is mostly a playset for minifigures, not a scaled building (a large street police station is its own kind). A few tall floors, big windows and a barred cell block are kept; the rest of the real station or prison is dropped, and chase vehicles are added.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "City police station or prison island",
+   "tell": "Order names a police station, headquarters or prison island, from about 50 to 2,000 parts, mostly 500 to 1,000, with police figures, crooks and vehicles.",
+   "differs": "Modern look, white and blue or grey rock, many floors, cell wing attached, and a helicopter, boat or car in the same set."
+  },
+  {
+   "id": "k2",
+   "kind": "Fantasy or castle prison playset",
+   "tell": "Order names a dungeon, abandoned prison or prison breakout in a castle, ninja or spooky theme, about 200 to 400 parts.",
+   "differs": "Gate and towers in themed colours, with themed figures and creatures; no police vehicles and fewer floors. A castle prison can be a tall tower."
+  },
+  {
+   "id": "k3",
+   "kind": "Tiny cell vignette",
+   "tell": "Order is under 50 parts, a single barred door or cell wall with one prisoner figure.",
+   "differs": "Only a fragment of a cell on a small base; no building, tower or vehicles."
+  },
+  {
+   "id": "k4",
+   "kind": "Street police station",
+   "tell": "A large town police station, about 2,000 parts and more.",
+   "differs": "Closed corner or row building of three floors in stone or brick, small POLICE sign over a pillared door, pavement base with lamp, cells inside only; no helicopter, no white and blue."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Except on a large street station, barred cell windows or a grid door, with room for a figure behind them.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A tower, mast or radar dish rising above the roof line.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A police helicopter, car, boat or bike stands beside the building.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A POLICE sign or badge, and blue and white colours on walls and vehicles.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "In a playset, stairs, ladders or ramps link the levels and the yard.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A station has many storeys and rooms; a prison is a large walled compound.",
+   "lego": "Two to four floors, each high enough for a figure; playset buildings stay mostly low and wide.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Station offices and the jail are often separate buildings or sites.",
+   "lego": "The cell wing sits right beside or inside the office block, with a few figures in reach of both.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A station has a few parked cars; no chases, no animals.",
+   "lego": "In a playset, a helicopter, boat, bike, quad or crook truck, plus a dog, shark or animal, are added to play the chase.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Cell windows are small slits or narrow bars.",
+   "lego": "Large barred windows and doors, so a figure shows behind them.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "shrunk",
+   "reality": "A prison has walls, yards, blocks and guard posts over a large site.",
+   "lego": "One cell block and a small yard or dock, with one tower.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "On playsets, a facade or open-back building with the rooms visible from the front, on a baseplate or rock base, in a scene with vehicles, figures and crooks. Side builds are common in the large models.",
+ "surface_colour": "Studs show on the baseplate, roofs and rock bases; walls are mostly smooth. Four to six main colours: white and blue for police, grey and black for cells, brown and green for forest or swamp. Print carries the POLICE sign.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A multi-floor police station or island prison with a cell wing, a tower, and one or more vehicles for minifigures.",
+   "proportions": "Floors tall for figures; tower and dish large against the building; cell wing a third of the width or more.",
+   "scale": "For minifigures.",
+   "appears": "Cell wing, glazed office floors, tower with dish, helipad or dock, two or three vehicles, many figures.",
+   "absent": "Fence round the site, real-size parking, many rooms.",
+   "direction": "Build office block, cell wing and tower first, then add one air or water vehicle and a car for the chase.",
+   "usual": "8 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A gate hall or watch tower with barred cells in a themed colour, with themed figures and a creature or pet.",
+   "proportions": "Gate and towers wide and short, or one tall narrow tower over a gate; cell windows large against the figures.",
+   "scale": "For minifigures.",
+   "appears": "Barred gate, one or two towers, cell windows, themed creature or weapon.",
+   "absent": "Outer walls, yard, interior cells and guard rooms.",
+   "direction": "Build one gate with barred cells and a tower in the theme colours, and give each figure a place to stand.",
+   "usual": "4 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "One barred cell door and keypad on a small base with a single prisoner figure; no building around it."
+  }
+ ],
+ "direction": [
+  "On a playset, build a block for minifigures: floors high enough for a figure, cell windows barred and large enough to see a figure behind.",
+  "For a playset police station, attach a barred cell wing to a glazed office block and add a tower with a dish.",
+  "For a playset police station, add a helicopter, boat or car beside the building for the chase.",
+  "On a playset, use white and blue for the police side and grey or black for the cells; carry a POLICE sign.",
+  "On a playset, link the levels with stairs or ladders so figures can climb.",
+  "For a castle or spooky prison, make a wide barred gate between towers, or under one tall tower, in the theme colours.",
+  "For a large street police station, about 2,000 parts and more, build a closed corner or row building of three floors in stone or brick, with a small POLICE sign over a pillared door, a pavement base with a lamp and the cells inside only; no helicopter, no white and blue."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a full perimeter wall or a real-size prison compound.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a closed block with no windows or open floors for the figures.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Official playsets keep the interior open or glazed so figures can be placed inside.",
+  "Models ship with a themed cast of figures and animals.",
+  "Under 50 parts a whole micro police station is possible: a tower, a cell and a helicopter.",
+  "At 2,500 parts and more the station can be a modular street building in tan stone with neighbouring shops, no vehicles and no cell in view.",
+  "A prison island can start with no building at all: only a dock, a rock with a loot hatch and two vehicles.",
+  "Larger city stations show interior furniture behind the glazing: desks, chairs, computers.",
+  "A gate barrier with a striped boom and a drone pad are good play features."
+ ]
+}

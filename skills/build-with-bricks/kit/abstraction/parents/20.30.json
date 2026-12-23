@@ -1,0 +1,150 @@
+{
+ "ref": "20.30",
+ "name": "Leisure and sport",
+ "children": [
+  "20.30.10",
+  "20.30.20",
+  "20.30.30",
+  "20.30.40",
+  "20.30.50"
+ ],
+ "covers": "Places people go to play, watch or make things: fairground rides and small parks, sports pitches, ramps, tracks and stadiums, playgrounds, pools and beach houses, animal sanctuaries and aquariums, photo, music and TV studios.",
+ "shared": [
+  {
+   "text": "A real venue is huge and holds crowds; the playset shrinks it to a corner a few figures tall, with seats, goals and stations sized for a figure.",
+   "children": [
+    "20.30.10",
+    "20.30.20",
+    "20.30.30",
+    "20.30.50"
+   ]
+  },
+  {
+   "text": "The one feature that names the place is built biggest and reads first: the ride, the goal or ramp, the slide or pool, the studio gear.",
+   "children": [
+    "20.30.10",
+    "20.30.20",
+    "20.30.30",
+    "20.30.50"
+   ]
+  },
+  {
+   "text": "In a playset, what surrounds the real play is dropped: queues, crowds, stands, fences, enclosures, paths and safety surfacing are left out or cut to one token.",
+   "children": [
+    "20.30.10",
+    "20.30.20",
+    "20.30.30",
+    "20.30.40"
+   ]
+  },
+  {
+   "text": "Instead of real steel, concrete or studio grey, the playset uses bright saturated colours chosen by theme or team.",
+   "children": [
+    "20.30.10",
+    "20.30.20",
+    "20.30.30",
+    "20.30.50"
+   ]
+  },
+  {
+   "text": "A real venue holds no story; the playset adds figures, pets, story characters, gags and small props so the set can be played.",
+   "children": [
+    "20.30.10",
+    "20.30.20",
+    "20.30.30",
+    "20.30.50"
+   ]
+  },
+  {
+   "text": "A real hall, house or studio is closed; the playset leaves the front, back or one side open so figures and hands reach in.",
+   "children": [
+    "20.30.20",
+    "20.30.30",
+    "20.30.50"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Display models beside playsets",
+   "text": "Rides, sports venues and aquariums each hold a large display kind: a detailed ride, a real stadium with tiers and roof, a framed tank. Playgrounds and studios hold playsets only."
+  },
+  {
+   "axis": "What leads the build",
+   "text": "Rides lead with one ride shape, sports venues with a playing surface and its furniture, playgrounds with a slide or pool, sanctuaries with a building or truck and animals, studios with one backdrop wall."
+  },
+  {
+   "axis": "Who uses the place",
+   "text": "Pet playgrounds and sanctuaries make animals the users, chunky single shapes beside the figures. Rides, sports venues and studios are for figures."
+  },
+  {
+   "axis": "Game and fantasy kinds",
+   "text": "Rides hold game-themed ride tracks and sports venues hold fantasy battle arenas, borrowing the source world. Playgrounds, sanctuaries and studios hold none."
+  },
+  {
+   "axis": "Small models without figures",
+   "text": "Rides and sports venues hold a small no-figure kind: one ride on a plinth, or one bowl, hoop or podium on a base. Pet playgrounds may use only an animal."
+  }
+ ],
+ "route": [
+  {
+   "if": "Ferris wheel, carousel, coaster, swing ride, bumper cars, fairground stall or theme park",
+   "go": "20.30.10"
+  },
+  {
+   "if": "Pitch, rink, court, race track, stunt ramp, podium, stadium or battle arena",
+   "go": "20.30.20"
+  },
+  {
+   "if": "Playground, pool, skate park, water park, indoor play area or beach house",
+   "go": "20.30.30"
+  },
+  {
+   "if": "Playground or play kit built for pets or other animals",
+   "go": "20.30.30"
+  },
+  {
+   "if": "Animal sanctuary, wildlife rescue, zoo or display aquarium",
+   "go": "20.30.40"
+  },
+  {
+   "if": "Photo, music recording or TV studio, or a stage set",
+   "go": "20.30.50"
+  }
+ ],
+ "kinds_common": "The playset for figures dominates every child: one bright feature on a small base, open where needed, with figures, pets and props. Display models keep a real or detailed shape with no play side. Small no-figure models reduce the place to one feature on a plinth or base. Game and fantasy kinds borrow a source world.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One feature alone on a small base: a single station, hoop, bowl or podium, with one figure or animal or none, plus one mark or a few extras."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One main feature at figure height, a ride, goal, ramp or slide tower, with a small side build or second station and one to three figures; no crowd or fences."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A play scene of several stations or one hall open on one side, for two to four figures, with a vehicle, kiosk or stall and many small props."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Two or three linked builds or rides, each with its own feature, and more figures, three to fourteen; queues, stands and crowds still left out."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "For a ride or tank: one display model of one subject, complete and detailed, in true colours and with no side builds: a wheel of about 1,000 parts six to eight figures tall, larger rides twelve or more, turning by crank or motor; or a framed tank. A playset park of this size joins a tall ride with several stalls. A whole stadium starts in the next step, at about 2,500 parts."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "For a ride, stadium or tank: one display model of one subject, complete and detailed, in true colours and with no side builds: a ride twelve or more figures tall that turns by crank or motor, a whole stadium in microscale with tiers and facade, or a framed tank."
+  }
+ ],
+ "direction": [
+  "For a playset, shrink the venue to a corner a few figures tall and size seats, goals and equipment for a figure. For a display model, build the whole ride, stadium or tank at one scale.",
+  "Build the one feature that names the place first and biggest.",
+  "Leave out queues, crowds, stands, fences and enclosures in playsets.",
+  "On a playset use bright theme or team colours, not real steel, concrete or grey; a display model keeps the real colours.",
+  "For a playset, add figures, a pet or character, and small props or a gag.",
+  "For a hall, house or studio playset, leave one side open so figures reach in."
+ ]
+}

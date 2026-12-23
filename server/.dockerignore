@@ -1,0 +1,15 @@
+.git
+venv
+tests
+**/__pycache__
+**/OPS.md
+# keys and settings of your own: never into an image
+**/.env
+**/key.json
+# only when a kit lies beside the server: what the server does not read of it
+kit/abstraction
+kit/techniques
+kit/modes
+kit/examples
+kit/tools
+kit/hands

@@ -1,0 +1,215 @@
+{
+ "ref": "50.70",
+ "name": "Islands, beaches and reefs",
+ "covers": "Small beach scenes, adventure islands with a rock, temple or hut, and blocky game-world islands, all built as playsets for figures.",
+ "stance": "Under 500 parts, an island or beach in LEGO is a small base the size of a table mat with sand, one patch of water and a few props. It exists so figures can play there. Real islands are large and mostly sea and plants; the model keeps only the play spots.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Beach leisure scene for small figures",
+   "tell": "Asks for a beach, holiday, surf or sunbathing scene, often with a girl, a pet or a cartoon family; no rock or tower is requested.",
+   "differs": "Flat, bright, sand and water with parasols, slides and shops. No hideout or danger. Mostly sets with figures."
+  },
+  {
+   "id": "k2",
+   "kind": "Adventure island with rock, hut or temple",
+   "tell": "Asks for a pirate, treasure, hideout, temple hero or lighthouse island, often with a licensed hero or enemies.",
+   "differs": "Built up around one raised centre: a skull rock, temple, hut or tower. The sand and water are a thin rim."
+  },
+  {
+   "id": "k3",
+   "kind": "Blocky game-world island or reef",
+   "tell": "Asks for a Minecraft island, beach or reef; shapes should be cubes.",
+   "differs": "Every shape is squared: stepped land, cube trees, stacked coral. Little rounded form."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Mostly sand-coloured ground with blue water plates at one edge or in a small pool. A lighthouse island has green grass and grey rock."
+  },
+  {
+   "id": "c2",
+   "cue": "On a warm beach or island, mostly one to three palm trees with green leaf parts rising above the figures.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A play prop: slide, parasol, surfboard, sandcastle or treasure chest."
+  },
+  {
+   "id": "c4",
+   "cue": "One raised centre: skull rock, temple, hut or tower that the whole island is built round.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A moulded sea or island animal beside the water: turtle, dolphin, crab, otter, pig or croc."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "An island is a landmass many kilometres wide, with hills, shore and sea around it.",
+   "lego": "Under 500 parts, a small base, about the size of a book or a table mat, with sand and a rim of water."
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "A palm tree is many times taller than a person.",
+   "lego": "The palm is only one to two figure heights tall, up to four on large sets; its leaves are big green parts."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Beach, shop, rock, hut and cove are far apart.",
+   "lego": "They sit side by side on one base so figures reach all of them."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Open sea all round, with depth, waves and horizon.",
+   "lego": "Water is a flat blue strip or one small pool at an edge, with no waves or depth."
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Real beaches and islands have no slides, rides, traps or giant enemies.",
+   "lego": "Fun features are often added: slides, a ride, a chest, traps, cages, a crab robot.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "proportions",
+   "reality": "An island rises slowly from the shore to hills.",
+   "lego": "A flat slab with one steep, tall rock, tower or temple stacked on it.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "aspect": "shrunk",
+   "reality": "Islands are thick with plants and trees.",
+   "lego": "Under 500 parts, only a few palms, bushes and flowers; the rest of the ground is bare sand or stone."
+  }
+ ],
+ "frame": "Under 500 parts, a scene on a small base, never a cut-out of a larger island; a large island is a main rock with small islets. Seen from the front and above, with figures standing on it and side builds beside it: a boat, a plane, a stand or an animal.",
+ "surface_colour": "Studs are in view on sand and water plates mostly; rock and buildings cover them. Three to nine main colours, brighter than reality: turquoise water, yellow sand, pink and purple in Friends sets. Prints and stickers carry signs, flags and shop fronts.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A beach patch the size of a hand: sand plates, a small pool and two or three props, with one figure.",
+   "proportions": "Base is about as wide as two figures; palm is about two figure heights, props are as big as the figure.",
+   "scale": "Sized for one figure.",
+   "appears": "Sand, water, one palm or parasol, one animal or lounger.",
+   "absent": "Shop, boat, second figure, rock, any open sea.",
+   "direction": "Build one sand plate and one blue patch with two props and, if one is allowed, one palm. Nothing more.",
+   "usual": "1 figure, mostly side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A beach with one or two small buildings or a car, a slide or a boat, and one to three figures.",
+   "proportions": "Base about three to four figure widths; stall and tower are not much taller than a figure; a palm about two figure heights.",
+   "scale": "Sized for one to three figures.",
+   "appears": "Some of these: stall or hut, slide, boat or car, lounger with parasol; and an animal at the water.",
+   "absent": "Rock, hideout, open sea, a second palm group or a proper island shape.",
+   "direction": "Make one sand base with a small pool, one hut or stall, one slide or boat, one palm or parasol and one animal. Keep all within reach.",
+   "usual": "2 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Beach scenes with a few spots merged side by side."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A pirate island on a sand slab with a skull rock, a palm, a boat and a croc."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "An island built round one raised centre: rock, temple or huts. Sand and water are a thin rim and the figures use all sides.",
+   "proportions": "Centre is two to four figure heights tall; the base is only a few figure widths wide; palm about two figure heights.",
+   "scale": "Sized for two to six figures.",
+   "appears": "A raised centre with an opening, a slide or waterfall, a chest, one or two animals and side builds.",
+   "absent": "Open sea, thick jungle, hills, a long coast, any real size.",
+   "direction": "Build one tall rock, temple or hut on a flat base, with an opening a figure can use. Add a rim of sand and a patch of water, one palm.",
+   "usual": "2 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A blocky beach with a turtle, sand and a square pool."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A blocky reef with stacked colour blocks for coral, a chest and a fish head."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A blocky island of stepped grey and brown blocks with mushroom trees and a water edge."
+  }
+ ],
+ "direction": [
+  "Under 500 parts, build a small flat base of sand-coloured ground with one patch of blue water at an edge, and keep the sea out.",
+  "Build for figures: put the play spots side by side on the base so a figure can reach each one.",
+  "Add one to three palms, taller than a figure and with large green leaves, and under 500 parts keep other plants few.",
+  "For an adventure island, stack one tall rock, temple or hut in the middle and make the sand a thin rim round it.",
+  "Give an island an animal at the water and mostly a play prop, such as a slide, a parasol, a chest, a turtle or a dolphin.",
+  "For a game-world island, make all shapes square and stepped; stack colour blocks for coral and trees.",
+  "From 1,000 parts build a main rock with stairs, bridges and vines, and two or three small islets, each with its own water rim."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build wide open sea with waves and a far horizon around the island."
+  },
+  {
+   "id": "x2",
+   "text": "Under 500 parts, do not fill the island with a dense jungle; a few palms and bushes are enough.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Under 500 parts, scenes for figures are small bases in bright colour, not true scale.",
+  "Animals are single moulded figures set beside the model, not built from bricks.",
+  "A large microscale island without figures can be cut square like a map block (about 1,300 parts).",
+  "A very large island can be modular: a main rock plus small separate islet bases, each with its own water rim.",
+  "Big islands add climbing structure: rope bridges, stairs, lookout towers and hanging vines on the rock.",
+  "A lighthouse island uses green grass and grey shore stones with water all round, not sand.",
+  "Display water uses layered transparent tiles with a waterfall channel, giving some depth."
+ ]
+}

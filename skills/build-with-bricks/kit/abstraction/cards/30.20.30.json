@@ -1,0 +1,151 @@
+{
+ "ref": "30.20.30",
+ "name": "Busts and character sculptures",
+ "covers": "Head-and-chest busts of film and comic characters: helmeted or masked villains and heroes, a creature, a mini bust. Not for full-body statues.",
+ "stance": "The real character is a whole body that moves. The LEGO version keeps only the head and upper chest, frozen on a stand, and spends almost all its detail on the face or mask and the colours that name the character.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Adult display bust on a stand",
+   "tell": "Around 300 parts and more, sold as a display model for adults. Often a stand, a nameplate and a matching minifigure.",
+   "differs": "Large, sculpted face and shoulders with curved panels. The only kind that adds character props such as chains, a sword-like blade or a tongue."
+  },
+  {
+   "id": "k2",
+   "kind": "Mini bust, under 50 parts",
+   "tell": "Under 50 parts, a small boxy head on a wedge base, no stand and no figure.",
+   "differs": "Blocky square head and flat base, with the face reduced to a few shapes and one chest logo."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The head or face is the focus and carries the signature shapes: mask, ears, eyes, teeth."
+  },
+  {
+   "id": "c2",
+   "cue": "The body stops at the upper chest, with broad shoulders that frame the head."
+  },
+  {
+   "id": "c3",
+   "cue": "The character's main colours sit in a few large blocks."
+  },
+  {
+   "id": "c4",
+   "cue": "The bust sits on a stand or base, or on its own flared chest as a foot."
+  },
+  {
+   "id": "c5",
+   "cue": "Often a minifigure of the same character and a nameplate stand in front of the stand.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "A whole body with arms, hands, waist and legs.",
+   "lego": "Everything below the upper chest and most of the arms is cut away."
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "A head is about one seventh of a body.",
+   "lego": "The head alone is about one and a half to two minifigures tall, so roughly six to eight centimetres; the whole bust with stand is three to four minifigures tall.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Fabric, armour and skin have fine texture and many small parts.",
+   "lego": "Surfaces become smooth angled and curved panels, or many stepped plates on a helmet. Detail comes as a few raised lines.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A bust is just head and shoulders.",
+   "lego": "About two thirds add one character prop: chains, a blade, spider legs, a tongue, cables.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "A living character turns, gestures and moves.",
+   "lego": "Most busts face the viewer with a symmetrical chest. A few turn the head a little."
+  }
+ ],
+ "frame": "A part of the character, head and upper chest. Always alone, on a stand, a base or its own flared chest, with no scene. Adult sets often add a nameplate and one minifigure beside the stand, which is a separate small model.",
+ "surface_colour": "Studs are mostly covered on the bust itself; some may show on a mask or shoulder tops. Two to four main colours, matched to the character's costume. Large sets may show a pattern in grey or white lines. Print carries the nameplate and eyes.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A display bust of a film or comic character: sculpted head, broad shoulders, on a column stand or its own chest. Often with a nameplate and a minifigure.",
+   "proportions": "Head large and tall against the shoulders. Chest wide and shallow. A stand, if there is one, is about as tall as the chest.",
+   "scale": "Head about one and a half to two minifigures tall, so roughly six to eight centimetres; the whole bust with stand is three to four minifigures tall.",
+   "appears": "Mostly a smooth panelled face and shoulders, the character's key colours, mostly one prop such as a chain or blade; often a stand and nameplate.",
+   "absent": "Arms and hands, texture of cloth, mostly separate armour plates.",
+   "direction": "Build the head first and largest. Shape it with panels, give it the character's main shapes and colours, then broad shoulders, one prop if the character has one, and a stand or a flared chest.",
+   "usual": "1 figure, no side builds, studs mostly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A blocky bat-eared head on a wedge base with a yellow chest logo."
+  }
+ ],
+ "direction": [
+  "Make the face or mask the most detailed part and keep the character's identifying shapes: ears, eyes, teeth, helmet lines. For a real person keep the true proportions of face and hair and their real colours; enlarge nothing.",
+  "End the model at the upper chest. Give it broad shoulders, no arms and no lower body.",
+  "Use the character's main colours in a few large blocks, two to four colours in all.",
+  "Mount the bust on a column stand or a shaped base, or flare the chest into a foot, so it can be shown.",
+  "Shape surfaces with smooth angled panels, or stepped plates and slopes on a helmet, instead of copying every texture.",
+  "Add one prop that names the character, such as a chain, a blade or a tongue, if the size allows. A real person needs none.",
+  "Place the bust facing the viewer, symmetrical, with at most a small turn of the head."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the full body, legs or arms: the bust ends at the upper chest."
+  },
+  {
+   "id": "x2",
+   "text": "Do not put the bust in a scene or setting with side builds."
+  },
+  {
+   "id": "x3",
+   "text": "On a large bust, do not leave studs in view on the face; a few on a mask or the shoulders are fine.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Faces carry the likeness; hair and clothing are reduced to a few shapes and colours.",
+  "A model of a figure holds one fixed pose rather than movement.",
+  "A helmet bust shows the helmet only, no face, and the chest flares into the foot with no stand.",
+  "Where a minifigure stands beside, the bust head is about one and a half to two times its height.",
+  "Props can reach far outside the bust outline (spider legs above the head, tongue and cables).",
+  "Venom turns the head and opens the mouth wide: an expressive, asymmetric face is possible."
+ ]
+}

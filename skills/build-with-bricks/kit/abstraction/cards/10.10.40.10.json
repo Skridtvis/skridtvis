@@ -1,0 +1,239 @@
+{
+ "ref": "10.10.40.10",
+ "name": "Police vehicles",
+ "covers": "Official police vehicles as built models: bikes, quads, buggies, patrol cars, vans, trucks and transports, plus police helicopters, a jet and a boat from City and Juniors, and a few Technic and small promotional cars.",
+ "stance": "A LEGO police vehicle is a toy sized for one minifigure, not a scale model. It keeps the colours, the roof lights and the POLICE word, and drops doors, mirrors and interior. A patrol car is long and low with wheels under arches; a van, jeep, quad or truck is short and tall on big wheels. A crook's vehicle often comes in the same box.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset police road vehicle for minifigures",
+   "tell": "Order names a minifigure, City or Juniors, a chase or patrol; it seats one or two figures and the set often adds crooks and loot.",
+   "differs": "Sized for figures to sit in; cab, lights and POLICE print; the set adds extra figures, a crook's vehicle or a small side build."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset police aircraft or boat",
+   "tell": "Helicopter, jet, drone chase or boat for minifigures, for example sky police or a boat chase. Helicopter, drone and boat also come as extras in road vehicle sets.",
+   "differs": "Cockpit is a big glass bubble, a glazed nose or a cabin for figures; same colours and badge as the cars."
+  },
+  {
+   "id": "k3",
+   "kind": "Small police car, no figure",
+   "tell": "Order says small car, promotional or about 35 parts, and no minifigure.",
+   "differs": "Shown alone with no seat for a figure; low sleek or classic car shape, roof lights, wheels at the corners."
+  },
+  {
+   "id": "k4",
+   "kind": "Technic police vehicle",
+   "tell": "Order says Technic or mechanical, an open frame of long bars, about 120 to 185 parts.",
+   "differs": "Open frame, huge wheels, stickers for the livery; no minifigure seat and no closed body."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Police colours (white with blue, or dark blue) and a POLICE word or badge on the side, roof or tail."
+  },
+  {
+   "id": "c2",
+   "cue": "Blue lights, on older models blue and red, on the roof or the nose, as a bar or single blocks."
+  },
+  {
+   "id": "c3",
+   "cue": "The vehicle type reads from one clear body shape: car cabin, van box, caged truck back, bike fairing, helicopter bubble."
+  },
+  {
+   "id": "c4",
+   "cue": "Cab, seat or cockpit is open or clear glazed, so a minifigure sits in view.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A patrol car is about three times as long as it is high.",
+   "lego": "Playset patrol cars since about 2016 are long and low with slim wheels under arches. Vans, quads, trucks and the older City look are short and tall, built round one or two figures.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Wheels are small against the body.",
+   "lego": "Tyres are chunky and tall against the body on quads, buggies, trucks and Technic cars under 150 parts. (often)",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k4"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Doors, handles, mirrors and number plates are separate details.",
+   "lego": "The side is one plain panel with a stripe or print. Doors, handles and mirrors are left out.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Headlights, grille and lamps are many small items.",
+   "lego": "Lights and grille become a few big blocks: one or two yellow or clear lamps and one flat grille panel."
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "Door lettering and badges are modest in size.",
+   "lego": "POLICE lettering or a badge is printed large across the door, roof or tail."
+  },
+  {
+   "id": "d6",
+   "aspect": "proportions",
+   "reality": "Police helicopters are long and slim with a slender tail.",
+   "lego": "Short, fat body with a big glass bubble cockpit and a thin tail; a large helicopter is longer and sleeker, with a narrow glazed nose.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly the whole vehicle alone, on no base, with minifigures, a crook's vehicle and loot placed beside it. About half add a small side build (cash machine, barrier, station front). Technic and small cars stand alone. A large set can be a whole street scene on road plates.",
+ "surface_colour": "Studs show on roofs, bonnets and truck backs; sides are mostly smooth. Three to five main colours: white with bright or dark blue, or dark blue and black. Police colours stay even where real cars vary. Stickers or print carry POLICE, the badge and stripes.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single open seat vehicle, a bike, quad, buggy or small car, with one minifigure rider, in police colours.",
+   "proportions": "Short and wide, tyres tall against the body. The real police car has a closed cabin.",
+   "scale": "Rider is the size reference.",
+   "appears": "Lights as one or two blocks, POLICE sticker or print, mostly an antenna on a bike.",
+   "absent": "No closed cab, doors, mirrors or interior; no scenery.",
+   "direction": "Build one open seat vehicle for one rider, white and blue, with lights and a POLICE print.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A closed cab car, van or truck with a clear windscreen, plus a few bikes and a quad, with one or two figures beside it.",
+   "proportions": "Short and boxy for most; the newest patrol car is longer and lower. Tyres tall on trucks and quads.",
+   "scale": "Cab fits one seated figure.",
+   "appears": "Closed cab, clear windscreen, roof lights, caged or boxed back on vans, a small side item such as a barrier or loot.",
+   "absent": "Doors, mirrors, interior and the full police kit.",
+   "direction": "Build a closed cab with a clear windscreen, a roof light and a large POLICE print, and often one small side item.",
+   "usual": "2 figures, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A patrol car, van or truck with one or two extra models (a crook's car, a bike) and often a scene item such as a station front.",
+   "proportions": "Cars short and boxy or low and sleek; trucks, up to a truck with trailer, long and near real shape.",
+   "scale": "Three to five figures in the set; each vehicle takes one or two.",
+   "appears": "Extra vehicles, an opened trailer, cages, a kiosk or building front, tools and loot.",
+   "absent": "Doors, mirrors, engine and interior mostly still left out; baseplates are small.",
+   "direction": "Build the police vehicle plus one crook vehicle and one scene item.",
+   "usual": "2 to 3 figures, mostly side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A police helicopter or jet with one or two figures, and a small side build such as a cash machine.",
+   "proportions": "Short fat body, big glass bubble, thin tail; wings and rotors flat and wide.",
+   "scale": "Pilot fits in the bubble.",
+   "appears": "Clear bubble cockpit, rotor or wings, a badge or POLICE print on the tail or door.",
+   "absent": "Cabin interior, doors, the real tail shape and engines.",
+   "direction": "Build a short fat aircraft with a clear bubble cockpit, police colours and a badge.",
+   "usual": "2 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A police helicopter with a drone and figures; a police boat with a dinghy and a shark."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A small police car or buggy alone, no figure: two sporty cars, one classic car and one buggy on a paper ramp.",
+   "proportions": "Sporty cars are low and long with wheels at the corners; the classic car is boxy.",
+   "scale": "No minifigure.",
+   "appears": "Roof lights on three; the POLICE word on one only.",
+   "absent": "No seat for a figure, no doors, no mirrors.",
+   "direction": "Build a low car in police colours (white with blue or dark blue, or black and white), with roof lights and wheels at the corners, and no seat for a figure.",
+   "usual": "no figure, sometimes side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A Technic pursuit car, blue and white open frame, rear wing, big wheels, POLICE stickers, no figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A Technic police off-roader, white open frame with green trim, roll bar, huge tyres, POLICE stickers, no figure."
+  }
+ ],
+ "direction": [
+  "Size the police vehicle for a minifigure behind a clear windscreen or in an open seat. Make a patrol car long and low with wheels under arches; make a van, jeep or Juniors truck short and tall.",
+  "Use police colours, white with blue or dark blue, and print a large POLICE word or badge on the side or the bonnet.",
+  "Put blue lights (blue and red on an older look) on the roof or nose as a few big blocks, and keep lamps and grille simple.",
+  "Pick one clear body shape for the vehicle type and keep the sides plain.",
+  "Make the tyres large on bikes, quads, buggies and trucks under 150 parts.",
+  "For a small car with no figure, go low and sleek and leave out the seat."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not size the cab or seat for real adults; size it for a minifigure.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build doors, mirrors and handles as separate details on vehicles under 150 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "The set adds a second item to the vehicle: a crook's vehicle, loot or a small scene item.",
+  "Newer patrol cars are long, low muscle-car shapes with a bonnet scoop and push bar, not short and boxy.",
+  "Newer models have blue lights only.",
+  "At 500 to 999 parts the set is a street scene on road plates: building, crook truck, drone and police helicopter.",
+  "Unit numbers (05) and a number plate appear on larger vehicles; push bars on the front are common.",
+  "A police boat can come on a trailer towed by the patrol pickup, with a crook's dinghy."
+ ]
+}

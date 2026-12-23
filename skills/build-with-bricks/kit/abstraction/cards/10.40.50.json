@@ -1,0 +1,194 @@
+{
+ "ref": "10.40.50",
+ "name": "Forklifts and warehouse machines",
+ "covers": "Forklifts from tiny 1970s playsets to a large Technic heavy-duty forklift, plus one container stacker. Pallet trucks, conveyors and warehouse shelving are not covered.",
+ "stance": "A LEGO forklift is a small chunky truck with a mast and a load on the front and a driver seat behind. Wheels are oversized and the mast is short on small models and tall on Technic ones. Small ones use blocks, Technic ones show the frame.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure-scale playset",
+   "tell": "Town or City set with a minifigure driver; under 50 parts for the plain forklift, bigger when a truck or containers come with it.",
+   "differs": "Built with ordinary bricks, a figure sits on top of the body and the lift is a plain mast with a small plate or short rods; a block on it is the load. No moving mechanism."
+  },
+  {
+   "id": "k2",
+   "kind": "Technic mechanical model",
+   "tell": "Technic theme, beams and axles, often with a working lift or steering; 78 to 729 parts.",
+   "differs": "Beam frame left open, no figure in most, a crank or gears raise the forks, and a pallet is often included."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "An upright mast at the front with forks or a carriage that carries the load.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A pallet or block sits on the forks or beside the truck, so the lifting job reads."
+  },
+  {
+   "id": "c3",
+   "cue": "Four chunky wheels, with the driver and body sitting between them and the mast."
+  },
+  {
+   "id": "c4",
+   "cue": "Yellow body colour, often with an amber or yellow beacon on top."
+  },
+  {
+   "id": "c5",
+   "cue": "An open driver seat or a light frame cab placed behind the mast."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "The mast rises far above the driver's head, in several stages.",
+   "lego": "The mast is a single stage, only a little taller than the driver or the body.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Two long flat tines on a carriage.",
+   "lego": "Two short rods, or a small plate under a block that is the load; the 1970s sets show no separate tines.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Tyres are modest next to the long body.",
+   "lego": "Wheels are large and thick against the short body, in every kind and size."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Closed steel body panels cover engine and hydraulics.",
+   "lego": "Technic models leave the beam frame, gears and axles in view instead of body panels.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "A driver sits low inside a cab with controls.",
+   "lego": "The minifigure sits on top of a bare seat; the cab is only a seat or a few bricks.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole machine, alone, on no base. The Technic ones are often shown with a pallet. Only the container stacker and the 1978 truck set add side builds and figures.",
+ "surface_colour": "Studs are in view on the small playsets and mostly covered on Technic ones. Two to four main colours: yellow body with black mast is the common pattern, red, orange and white in some. Stickers and print are rare.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A small truck on a flat base, a mast that carries a block as the load, or a pallet in the newest, and a minifigure driver on a seat.",
+   "proportions": "Body about as long as it is high; mast about as high as the driver; wheels large for the body.",
+   "scale": "Sized for one minifigure to sit on it.",
+   "appears": "Mast, a block as the load on a small plate, driver seat, a tan pallet in the newest.",
+   "absent": "Steering, cab roof, hydraulics; in the 1970s sets, separate tines.",
+   "direction": "Build a short chunky truck with a mast, two separate flat tines with a small pallet on them, and a seat behind the mast for the figure.",
+   "usual": "1 figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A forklift with a truck beside it, a figure at the seat and a block on the forks."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A container stacker with a boom and a figure standing beside it, plus containers."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Small Technic forklifts with a pallet, an exposed beam frame and big tyres, no seat or figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A full Technic forklift with a tall mast, a working lift, a seat or frame cab and large wheels.",
+   "proportions": "Mast about one and a half times the body height; wheels big; forks longer than in small models.",
+   "scale": "No figure; on some a figure fits on the seat.",
+   "appears": "A real seat or cab frame, a mast of several beams, forks moved by a crank or gears.",
+   "absent": "Body panels, doors, glass, lights.",
+   "direction": "Build a tall beam mast with moving forks, an open seat behind it, and big wheels; show the frame.",
+   "usual": "no figure, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One with a roll cage; one with a cab and panels; tall mast and a pallet."
+  }
+ ],
+ "direction": [
+  "Give the truck one upright mast at the front, only a little above the driver on small models and tall on Technic ones, with forks or a load holder that the load rides on.",
+  "Put a pallet or a block on the forks or next to the truck so the job is clear.",
+  "Use four big chunky wheels, larger than a realistic scale would give.",
+  "Make the body yellow, with a beacon on top if there are spare parts.",
+  "For a minifigure playset, seat the figure behind the mast and give the mast two separate flat tines with a small pallet on them.",
+  "For a Technic model, leave the beam frame open and make the forks move with a crank or gears."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed cab with doors and glass around the driver.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not cover a Technic frame with body panels. (Large ones may carry coloured side panels over part of it.)",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Vehicle models are sized around the driver's seat and the wheels.",
+  "The model is shown from three-quarter front, with the working end in view.",
+  "A newer minifigure forklift has a steering wheel and a low long body, unlike the blocky older ones.",
+  "A container stacker reads through a boom and hook, not a mast; it has a closed cab.",
+  "A Technic forklift can carry a large Technic figure on its seat and visible hoses.",
+  "Large modern Technic models carry stickers (warnings, model name) on side panels."
+ ]
+}

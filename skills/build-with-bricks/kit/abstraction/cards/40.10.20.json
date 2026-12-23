@@ -1,0 +1,236 @@
+{
+ "ref": "40.10.20",
+ "name": "Dogs, cats, rabbits and pets",
+ "covers": "Brick-built pet animals: rabbits, dogs, cats, a hamster, as small Easter, Creator or promotional models, cartoon and robot versions, and large display models.",
+ "not_this_card": "Moulded pets, animal-costume minifigures and pet shops are not this card; it is for the animal built from bricks.",
+ "stance": "The LEGO pet is a toy portrait, not a copy. The head and eyes are enlarged, the ears are exaggerated, and the body is one compact lump in a still pose (rabbits); a dog or cat stands on four legs with a level body, or sits. Fur, toes and fine anatomy are dropped. Only large lifelike display models move back toward real proportions.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Brick-built pet, toy portrait",
+   "tell": "An order for one named animal (bunny, puppy, cat) of up to about 500 parts, no figures; usually Easter, Creator or promotional.",
+   "differs": "The standard version: big head and eyes, a compact body (rabbit) or a level body on four legs or sitting (dog, cat), one or two colours. The animal is the whole model, often with one small prop or a seasonal item."
+  },
+  {
+   "id": "k2",
+   "kind": "Cartoon, robot or chibi character",
+   "tell": "An order that names a licensed or fantasy character, a robot bunny or a cartoon cat; may come with minifigures.",
+   "differs": "Proportions follow the cartoon, not the animal: a ball head with no body, a chibi head over a tiny block, a tall jointed robot with long limbs and printed face, or a bust with hands rising from a base."
+  },
+  {
+   "id": "k3",
+   "kind": "Large display model",
+   "tell": "An order for a large shelf model of one named animal, lifelike or caricature, 1,000 parts or more.",
+   "differs": "Two sorts. Lifelike portrait: head a third to half of the body, eyes in true place but clear and round, coat smooth or layered by breed. Caricature: head as big as the body, large eyes with lids or highlight, one strong pose, smooth skin."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Ears tell the species: two tall flat plates for rabbits, small points for cats, hanging flaps for most dogs, upright points for prick-eared breeds."
+  },
+  {
+   "id": "c2",
+   "cue": "The face reads first: two round dark eyes and a nose in a contrasting colour, pink or black.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A still pose: a rabbit sits as one compact lump; a dog or cat stands with a level body on four legs or sits; no walking or running."
+  },
+  {
+   "id": "c4",
+   "cue": "A pale or contrasting patch on chest, belly or muzzle against one or two main body colours."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Head about a quarter of the body length in rabbits, dogs and cats.",
+   "lego": "Head from a third of the body up to as big as the body; cartoon models sit near the top.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Eyes are small and set at the sides of the head.",
+   "lego": "Eyes are mostly big round discs facing forward, often the biggest part of the face; a rabbit may have small ones at the sides.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Rabbit ears about as long as the head.",
+   "lego": "Rabbit ears are long flat plates, as long as the head or longer, standing up or with one bent."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Four legs with toes and claws.",
+   "lego": "On rabbits and models under 50 parts, legs are short blocks or folded under the body; toes and claws are left out."
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "Soft fur, whiskers and fine face detail.",
+   "lego": "Surfaces are smooth plates and slopes; fur is not shown. Thin rod whiskers appear on some cats and rabbits.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "shrunk",
+   "reality": "Cat tail long; rabbit tail a small tuft; dog tails vary.",
+   "lego": "On rabbits and models under 50 parts, the tail is one flat plate, rod or curved part; the rabbit tail is a small white tuft."
+  },
+  {
+   "id": "d7",
+   "aspect": "proportions",
+   "reality": "Head about a quarter of the body length.",
+   "lego": "Lifelike display models keep a head of about a third to half of the body with eyes in true place but clear and round; caricatures keep a head as big as the body with large eyes.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d8",
+   "aspect": "enlarged",
+   "reality": "Dog ears vary by breed; many are small or lie close to the head.",
+   "lego": "Most dog ears hang as flat flaps at the sides of the head, larger than real."
+  }
+ ],
+ "frame": "The whole animal, alone on a small base or in the open in most. One prop (carrot, egg, bowl, flower) often stands beside it. A few add a small scene or second animal. Figures appear only with character versions.",
+ "surface_colour": "Studs show on head and back in most small models; display models mostly cover them with smooth and layered plates, some leave studs as texture. One to three main colours: white, grey, tan or brown for rabbits; orange, grey or black for cats; tan, brown or white for dogs. Eyes are printed or white and black rounds.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single sitting or standing animal on a small base, with one or two colours and a big head; some are only a head or a drawing.",
+   "proportions": "Head mostly about as big as the body, else about a third to a fifth. Eyes and ears oversized.",
+   "scale": "Not for minifigures.",
+   "appears": "Pink or black nose, tail tuft, a small prop such as a carrot or bone.",
+   "absent": "Fur, toes, whiskers in most; legs folded or hidden.",
+   "direction": "Build the head as large as the body, with big round eyes, the species' ears and a contrasting nose; a rabbit's body is one small lump.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single animal, sitting or standing, with more layered shaping and a prop; often an Easter rabbit.",
+   "proportions": "Head about as big as the body, or a third to half of it; rabbit ears as long as the head.",
+   "scale": "Not for minifigures.",
+   "appears": "White belly and chest patches, tongue or whiskers as rods, curved or hinged tails, sometimes a second animal or an egg.",
+   "absent": "Fur, toes and claws; legs mostly short blocks, sometimes long jointed plates.",
+   "direction": "Pick the head at half the body or more, add a pale chest or muzzle patch, and use a curved, rod or jointed tail.",
+   "usual": "no figure, mostly side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A well-shaped animal, sitting or crouching, often with a scene base, pairs or groups, and a story prop.",
+   "proportions": "Head mostly about as big as the body, else about a third to half; legs thin, posable or short and folded.",
+   "scale": "Not for minifigures.",
+   "appears": "Some of these: posable legs and tail, tongue, collar, several animals, a scene base.",
+   "absent": "Fur, toes, claws; whiskers are few.",
+   "direction": "Shape the body with some leg and tail detail, keep the head large, mostly with big eyes, and add one story prop or a second animal.",
+   "usual": "no figure, sometimes side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A cartoon bunny made as a ball head with ears, in an Easter set with a chick, tree and cart."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "Tall jointed robot bunnies with printed faces, and six chibi cats with heads bigger than their bodies.",
+   "proportions": "Robot bunnies: head about a quarter to a third of the body, long limbs. Chibi cats: head bigger than the body.",
+   "scale": "A robot bunny is bigger than a minifigure.",
+   "appears": "Printed faces, jointed limbs, accessories such as a skateboard or small props.",
+   "absent": "Fur, tail, real leg shape.",
+   "direction": "Follow the cartoon: a big printed face, ears, and a body in the cartoon's shape; add the character's accessory.",
+   "usual": "3 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large dog or cat, lifelike or caricature, sitting or crouching; many small plates make the surface of the lifelike ones.",
+   "proportions": "Lifelike: head about a third to half of the body, eyes in true place but clear and round, legs and paws shaped. Caricature: head as big as the body, large eyes with lids or highlight.",
+   "scale": "Not for minifigures.",
+   "appears": "Layered fur suggestion, shaped paws and eyes; often collar and tag, tongue.",
+   "absent": "Whiskers, claws, mostly individual toes.",
+   "direction": "Choose lifelike or caricature first. Lifelike: head a third to half of the body, eyes in true place but clear and round, coat smooth or layered by breed. Caricature: head as big as the body, large eyes with lids or highlight, one strong pose, smooth skin.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "On a toy or cartoon pet, make the head big: from a third of the body up to as big as the body, with large round eyes facing front.",
+  "Show the species with the ears first: long flat plates for rabbits, small points for cats, hanging flaps for most dogs, tall upright points for a prick-eared breed.",
+  "Rabbit: one compact sitting lump, legs folded. Dog or cat: a level body on four separate simple legs, or sitting with straight front legs; paws are single plates.",
+  "Use one or two main colours, a pale chest or muzzle patch, and a contrasting nose.",
+  "On a toy or cartoon pet, keep surfaces smooth and model no fur; give the tail as one plate, rod or curved part.",
+  "From 1,000 parts choose: lifelike or caricature. Lifelike: official models keep the head a third to half of the body, eyes in true place but clear and round, coat smooth or layered by breed; when the order says as real as it can be, take the animal's own proportions. Caricature: head as big as the body, large eyes with lids or highlight, one strong pose, smooth skin.",
+  "For a cartoon or robot version, follow the cartoon's shape and face (printed or built from round tiles), not the animal."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model fur with many small layered plates on a model under 500 parts.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not give rabbits or dogs real-size ears; keep them large.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not build a walking, running or pouncing pose; keep the pose still."
+  }
+ ],
+ "also": [
+  "Small animal models enlarge head and eyes against the real animal.",
+  "Legs are short and simple, folded under on rabbits; toes and claws are left out.",
+  "On small models and caricatures fur is dropped; surfaces are smooth plates with a pale belly or muzzle patch.",
+  "Tails are simplified into one plate, rod or curved part.",
+  "Dog ears follow the breed: a German Shepherd has tall upright pointed ears, not flaps.",
+  "A cartoon character over 500 parts can be a bust rising from a base.",
+  "A display cat can keep big round eyes and leave studs in view on haunch and side as deliberate texture.",
+  "Tails can be long multi-part limbs: hinged and raised on the dog, wrapped around the feet on the cat."
+ ]
+}

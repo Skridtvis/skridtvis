@@ -1,0 +1,142 @@
+{
+ "ref": "20.110.10",
+ "name": "Buildings and town modules (unspecified)",
+ "covers": "Shops, houses and town corner buildings: a small promotional house, a company building on a base, a Creator cake shop, a micro modular row, and a full modular corner inn.",
+ "stance": "Below the detailed town house, the LEGO building is one street face, not a whole building: a few bays of door and window, a strong roof or sign, a base plate, bright colours for character. Detail grows with size, the idea stays the same.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small standalone building on a base",
+   "tell": "About 100 to 250 parts, no figures, promotional or company set.",
+   "differs": "No figures and no interior; the whole model is a solid block with a facade on a flat base."
+  },
+  {
+   "id": "k2",
+   "kind": "Town building or modular row",
+   "tell": "Shop or inn, or a micro row; from about 150 to 2,000 parts.",
+   "differs": "Several storeys or several buildings together, roof and sign shapes, street edge, often figures or props."
+  },
+  {
+   "id": "k3",
+   "kind": "Modular town building",
+   "tell": "A detailed adult town house, about 2,000 parts or more.",
+   "differs": "Closed on all sides, 32 by 32 stud base with pavement, three removable floors, every room furnished, fine wall texture, real colours."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The front is a facade with a door and large window openings."
+  },
+  {
+   "id": "c2",
+   "cue": "The top has a distinct shape: gable, tower, chimney, awning or sign."
+  },
+  {
+   "id": "c3",
+   "cue": "The building stands on a flat base with a street, path or garden edge."
+  },
+  {
+   "id": "c4",
+   "cue": "On small or playful buildings, colours are chosen for character: wall, roof and trim each in a clear colour."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "added",
+   "reality": "A building has small fittings only when a shop or garden is lived in.",
+   "lego": "Signs, plants, flowers, lamps or food are added as small props that tell the use of the building."
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A real front is many windows wide and many storeys.",
+   "lego": "A few bays only: two to four windows across, one to four storeys."
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Roof tops, chimneys and signs are small against the whole building.",
+   "lego": "The roof shape, tower, sign or chimney is often made large, most of all at micro scale, so it reads from a distance.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Walls show brick, plaster, timber and stone in fine texture.",
+   "lego": "Except on a large display building, wall material becomes flat fields of colour, with only a few lines or stripes for texture.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "A facade or whole building on a base. Smaller models are a solid block; larger ones may open at the back, except the modular town building. Figures and props appear from about 400 parts.",
+ "surface_colour": "Studs show on the base and flat roofs, and are mostly covered on walls. About four to eight colours: bright on small or playful buildings, the real colours on a detailed town house or a client's own building. Prints and stickers carry signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A pink and yellow shop house on a green base; a large arched window and sloping black roof."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A long, low grey company building on a black base, a flat roof with a few red accents."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A two-part cake shop with glass walls, awnings, stairs and three figures, open at the back."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A row of five micro buildings on one street base: a hotel, a cafe and others, each a few bays wide."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A three-storey Tudor corner inn with timber frame, red roofs, shop front, flowers, street lamp and seven figures."
+  }
+ ],
+ "direction": [
+  "Build the street face first: a door and large windows in a few bays.",
+  "Give the top a clear shape such as a gable, tower or sign, and make it large on a small or micro model.",
+  "Set the building on a flat base with a path or garden edge.",
+  "Small or playful building: clear bright colours for wall, roof and trim. Detailed town house or a client's own building: its real colours and materials.",
+  "Add a few small props that tell the use: signs, plants, lamps.",
+  "For a modular town building, about 2,000 parts or more, close all sides on a 32 by 32 stud base with pavement; make three removable floors, furnish every room, and give the walls fine texture and real colours."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On a small or playful building, do not copy a plain real wall in grey or beige with no colour accents."
+  },
+  {
+   "id": "x2",
+   "text": "Do not stand the building without a base plate."
+  }
+ ],
+ "also": [
+  "A LEGO model shows the recognisable front of the subject and drops what is behind it. A modular town building is finished on all sides.",
+  "A corner building shows two full street faces in depth, not one facade.",
+  "At micro scale even 1,000-plus parts carry no figures; each building is a few studs wide.",
+  "Bases are mostly tiled pavement with a thin green or grey plate edge; few studs show.",
+  "The large display inn keeps real material colours and textures: brick, half-timber, dark red roof tiles.",
+  "At large size the street around holds figures, a cargo bike, a pet and bollards."
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "ref": "10.70",
+ "name": "Sci-fi and combat vehicles",
+ "children": [
+  "10.70.10",
+  "10.70.20",
+  "10.70.30"
+ ],
+ "covers": "Fictional combat and sci-fi craft, mostly Star Wars: landspeeders, snowspeeders and podracers; hover and tracked tanks and war machines from Ninjago, Monkie Kid, Exo-Force and Batman; AT-AT, AT-ST and other walkers, plus invented beast, insect and tripod walkers (a piloted mech: 70.20).",
+ "shared": [
+  {
+   "text": "There is no real machine to copy: the model follows the screen or theme design, cut to one big silhouette of a few large shapes.",
+   "children": [
+    "10.70.10",
+    "10.70.20",
+    "10.70.30"
+   ]
+  },
+  {
+   "text": "Colour comes from the film or faction, not real life: two to four main colours over most of the hull, often with one accent.",
+   "children": [
+    "10.70.10",
+    "10.70.20",
+    "10.70.30"
+   ]
+  },
+  {
+   "text": "Each has a small no-figure model: one solid chunk of a few big blocks keeping only the signature parts, too small to carry a figure.",
+   "children": [
+    "10.70.10",
+    "10.70.20",
+    "10.70.30"
+   ]
+  },
+  {
+   "text": "Playsets size the seat or cabin for minifigures before copying real proportions; from about 150 parts figures get an open seat, cockpit or top spot.",
+   "children": [
+    "10.70.10",
+    "10.70.20",
+    "10.70.30"
+   ]
+  },
+  {
+   "text": "Larger playsets add figures and a second small model or scene item beside the vehicle: a turret, speeder, creature, gate or base.",
+   "children": [
+    "10.70.10",
+    "10.70.20",
+    "10.70.30"
+   ]
+  },
+  {
+   "text": "On toys and playsets weapons are added or enlarged against the design: guns, turrets, lances, long barrels and spikes made to read at a glance. On large named screen vehicles guns stay small against the hull.",
+   "children": [
+    "10.70.10",
+    "10.70.20"
+   ]
+  },
+  {
+   "text": "Cables, armour fittings and small hull detail of the screen design are dropped below display size; hulls become plain slopes and blocks.",
+   "children": [
+    "10.70.20",
+    "10.70.30"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Size against the real machine",
+   "text": "Walkers are shrunk far below film height, a few figures tall even at 1,000 parts. Speeders are widened and made bulky to seat figures, except podracers and speeder bikes. Tanks are toy characters with oversized weapons."
+  },
+  {
+   "axis": "What carries it on the ground",
+   "text": "Walkers stand on separate jointed legs with a gap beneath and flat feet. Tanks show tracks or a few big wheels, but hover tanks with no running gear are common. Speeders have no wheels; stands often lift them."
+  },
+  {
+   "axis": "Invented worlds",
+   "text": "Tanks and walkers each hold a large invented kind (Ninjago, Exo-Force, Chima, Horizon) where a face, animal or theme shape sets the outline. Speeders are almost all Star Wars."
+  },
+  {
+   "axis": "Display models",
+   "text": "Speeders and walkers have display models on a stand or with a name plate and finer plating. Tanks have none."
+  },
+  {
+   "axis": "Colour source",
+   "text": "Walkers keep the film greys with dark joints and red lamps. Tanks take faction or theme colours; no real army tank is among them. Speeders copy the screen scheme with one accent."
+  }
+ ],
+ "route": [
+  {
+   "if": "Landspeeder, snowspeeder, podracer, speeder bike or hoverbike, flash speeder or hover jouster",
+   "go": "10.70.10"
+  },
+  {
+   "if": "Tank, armoured car, Star Wars AAT or Turbo Tank, siege wagon",
+   "go": "10.70.20"
+  },
+  {
+   "if": "Invented war machine on tracks or big wheels, Bat-Tank",
+   "go": "10.70.20"
+  },
+  {
+   "if": "Any machine that walks on legs, except a piloted mech with two arms: AT-AT, AT-ST, AT-TE, tripod",
+   "go": "10.70.30"
+  },
+  {
+   "if": "Invented beast, tripod or insect walker",
+   "go": "10.70.30"
+  },
+  {
+   "if": "Piloted mech, battle suit or giant robot with two arms",
+   "go": "70.20"
+  }
+ ],
+ "kinds_common": "The minifigure playset dominates: a named screen vehicle with figures, a seat or open spot, and a second model at larger sizes. All three have a small no-figure model, a compact chunk sold as polybag or mini. Speeders and walkers have collector display models on a stand; tanks and walkers have invented theme machines.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A tiny no-figure chunk: one body of stacked blocks with its signature parts only (two engine cones, one oversized barrel, stiff legs) in two or three colours, no seat."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Either a no-figure model of a few big blocks with a larger body and clearer engines, guns or jointed legs, or a small playset for one figure with a plain seat; no interior."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A playset with an open seat, cockpit or cabin for one to three figures, a visible weapon, and often a second small model or scene item beside it."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A large vehicle with three to nine figures, an open hatch, cockpit or top for them, plated or theme-shaped sides and usually a side build."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A large playset with an opening hull, five to nine figures and a second vehicle, or a display model alone with a name plate and finer plating."
+  }
+ ],
+ "direction": [
+  "Start from the screen or theme design and build its one big silhouette from a few large shapes.",
+  "Take two to four main colours from the film, faction or theme, not from real machines; an ordered real army tank keeps its real colour.",
+  "Below 150 parts keep only the signature parts (engines, barrel, jointed legs) and leave out interior and small fittings.",
+  "From about 150 parts size an open seat, cockpit or cabin for the figures before copying real proportions.",
+  "At larger playset sizes add figures and one second small model or scene item beside the vehicle.",
+  "For an invented machine let the theme, face or animal shape set the outline."
+ ]
+}

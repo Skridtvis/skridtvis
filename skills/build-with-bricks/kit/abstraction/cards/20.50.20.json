@@ -1,0 +1,266 @@
+{
+ "ref": "20.50.20",
+ "name": "Factories, workshops, labs and plants",
+ "covers": "Forges, labs, toy and craft workshops and a garage, built as open corners for minifigures; real factory sites as plans or one compact building on a base; a few small vignettes and two adult display sets; also single energy structures such as a wind turbine.",
+ "stance": "The LEGO workplace is a stage for figures, not a copy. One open corner holds a few big trade props, small loose props and a story creature or vehicle. Real factory sites go the other way: a modern site is a flat plan of plain boxes on a green base, a famous plant one compact building with its chimneys; no figures.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset for minifigures",
+   "tell": "Order mentions figures, a story, a franchise or a theme such as City or Ninjago; from 15 to about 1,400 parts.",
+   "differs": "An open stage for play with figures, loose props and a story creature or vehicle. The other kinds are real sites, single objects or adult display sets."
+  },
+  {
+   "id": "k2",
+   "kind": "Real site model on a base",
+   "tell": "A named real factory or plant, corporate or promotional, no figures, a flat base that often carries the site name.",
+   "differs": "Shows the whole site from outside: a modern site as a plan seen from above, a famous plant as one compact building. No stage, no story, no figures."
+  },
+  {
+   "id": "k3",
+   "kind": "Small stand-alone model, no figures",
+   "tell": "One small object asked for: a lab desk, a forge front, a statue or built characters, with no minifigures; 19 to 605 parts.",
+   "differs": "A single object or front, not a scene. No stage for figures and no site plan."
+  },
+  {
+   "id": "k4",
+   "kind": "Adult display set, cutaway or house",
+   "tell": "An Ideas-style display set, a detailed room or house shown with a figure or two; from about 200 parts up.",
+   "differs": "Built to be looked at: more real detail and surface texture than a playset. Two sorts: a display room of about 200 parts has two walls and a floor; a display building of about 2,000 parts and more is a whole closed house or factory with full facade, real roof, a street or garden base and figures outside."
+  },
+  {
+   "id": "k5",
+   "kind": "Single energy structure",
+   "tell": "Wind turbine or another single structure that makes energy.",
+   "differs": "A turbine is one tall white tower with three long blades and a small house or base at its foot."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Trade props name the work: flasks for a lab, fire and anvil for a forge, tools for a workshop. A mobile lab shows a screen and tools.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The front or one side is open, so figures can stand at the work. A lab truck is closed.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Small loose props sit beside the main build for figures to hold or carry: tools, flasks, weapons, crates.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A modern site reads as a layout: long low blocks, green lawn, tree dots and a name on the base; a famous plant reads by its own outline and chimneys. (mostly)",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Benches and floors carry many small instruments, cables and tools.",
+   "lego": "A few oversized props stand for them: one big tube, one machine, three bottles.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Walls, ceiling and a full floor plan enclose the workplace.",
+   "lego": "On figure playsets and the small display room, one or two walls and a floor remain; no ceiling; the front is open. A large display building is closed all round.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "A factory site has many buildings with windows, doors, pipes and roofs of different shapes.",
+   "lego": "On a modern site, buildings become a few long plain blocks with flat or panelled roofs and no windows; a famous plant is one compact building with its chimneys, in its own colours.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A real lab or forge holds no monster, robot, aircraft or hero.",
+   "lego": "A creature, vehicle or story machine stands beside the workplace to give play something to do.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Most models show a fragment: an open corner or front of a workplace on a base, with loose props and figures beside it. Site models show the whole plant alone on a base: a modern site from above, a famous plant as one building. A few are closed buildings.",
+ "surface_colour": "Studs show on floors and benches in most playsets; walls and roofs are smooth. Four to eight colours, set by the trade or the franchise (blue and teal labs, brown and dark grey forges), not by the real place. Screens and signs are flat tiles. Real-site models keep the plant's own colours; modern site plans are often white, grey and green.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A shelf of bottles on a bench with one figure (34 parts); a lab desk with computer, sample box and dinosaur (15 parts)."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "An open corner of a workplace with one or two stations, two or three figures, small loose props and often a vehicle or creature.",
+   "proportions": "Equipment stands taller than the figures; the room is cut to a back wall and a floor.",
+   "scale": "Built to minifigures.",
+   "appears": "A tall back wall, glass panel or tank; by trade flames, a sloped roof, a tool wall or a gantry.",
+   "absent": "Side walls, ceiling, rows of machines; the product of the work shows only as loose props.",
+   "direction": "Build one open station with two or three large trade props, a back wall and loose tools; add one creature or vehicle.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "Two or three stations on one base, or a standing front, with three to six figures, one tall centrepiece and a creature or vehicle. Or a lab truck with a separate side build.",
+   "proportions": "In a workplace on a base, towers and machines stand well above the figures; floor space is small against a real work area.",
+   "scale": "Built to minifigures.",
+   "appears": "Upper walkways, moving parts, clear tanks, a second wall or a crane arm; on a lab truck roof rack, antenna and lights.",
+   "absent": "A full enclosure and ceiling in most; long production lines; rows of instruments.",
+   "direction": "Spread over two or three stations with one tall centrepiece; keep the front open; add a story machine or creature. A lab truck is a closed vehicle with one separate side build.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "An open garage with cars, a tow truck and many figures (897 parts); a bakery-factory of pods and a rocket (609 parts)."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Fantasy: a ninja forge hall beside a dragon and a mech; a dark foundry fortress of towers with nine figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "Two factory plans on a base and an oil platform on legs, with no figures.",
+   "proportions": "Plans are long and low against height; the platform is tall and narrow, decks stacked on legs.",
+   "scale": "Far smaller than figure scale; no minifigure fits.",
+   "appears": "Roof panels, tree dots, a few small vehicles, a name on the base.",
+   "absent": "Interiors, workers, machines, doors and windows.",
+   "direction": "Build a modern site as a flat plan in its own colours: a few long blocks, green lawn and trees, a name tile. Build a famous plant as one compact building with its chimneys. No figures.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A larger factory plan with many more blocks and trees (531 parts); a robot line with a conveyor, crates and a delivery vehicle (803 parts)."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A lab desk with flask, microscope, plant and chair (19 parts), without a figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "The front of a small forge building with a dark roof, pillars and a large orange sign (81 parts), no figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Two elves built from parts, seated at a workbench of toys (238 parts); the workshop is only the bench."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A large creature statue held in a ring frame with a screen and a ball (605 parts); the lab is only the frame."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A cutaway lab room of two black and grey walls and a floor, with benches, cabinets and one figure (221 parts)."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A closed timber-frame forge house with a stair, tree, cart, horse and several figures (2,164 parts)."
+  }
+ ],
+ "direction": [
+  "For a figure-scale playset, unless it is a truck, build one open corner of the workplace: a back wall and a floor, no ceiling, an open front.",
+  "Choose two or three props that name the trade and make them large; do not fill the bench with small instruments.",
+  "Add small loose props beside the build for figures to hold: tools, flasks, weapons or crates.",
+  "Add one story element beside the workplace: a creature, vehicle or machine that gives play something to do.",
+  "For a real plant, keep its own outline and colours: a modern site as a low plan of plain blocks on a lawn with trees and a name; a famous plant as one compact building with its chimneys. No figures.",
+  "For a wind turbine, build one tall white tower with three long blades and a small house or base at its foot."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not close a figure-scale workplace with a full roof and walls on all sides; figures must reach the work. (A lab truck may be closed.)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not crowd a figure-scale bench with many small instruments or tools; use a few large ones.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not add figures or room interiors to a real-site model; keep it a plan or one compact building.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Models are built to the minifigure, not to the real building.",
+  "Colour follows the trade or the franchise, not the real place.",
+  "A workplace can be a vehicle: a lab in a closed truck body, with a separate field side build.",
+  "Tiny real plants (about 45 parts) are landmark icons: silhouette and chimneys in real colours on a round base.",
+  "Large display factories (2,000 parts and more) are whole closed buildings with full facades, windows, roof and a street base.",
+  "A storybook factory can be a scene on irregular modular bases: landscape, boat, bridge, many figures.",
+  "Real buildings keep real colours: brown and orange brick, not trade or franchise colours."
+ ]
+}

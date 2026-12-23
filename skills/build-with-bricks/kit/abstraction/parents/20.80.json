@@ -1,0 +1,147 @@
+{
+ "ref": "20.80",
+ "name": "Fictional strongholds and lairs",
+ "children": [
+  "20.80.10",
+  "20.80.20",
+  "20.80.30",
+  "20.80.40",
+  "20.80.50"
+ ],
+ "covers": "Story places of heroes, villains and monsters: hero and villain bases and hideouts, caves, dungeons and monster lairs, dojos and training grounds, haunted houses and graveyards, and domed bases on other worlds; mostly playsets for minifigures, a few display models.",
+ "shared": [
+  {
+   "text": "A real lair, cave, hall or habitat is closed; the model leaves a side, the back or the roof off, or glazes it, so hands and figures reach inside; haunted houses and headquarters in town buildings keep a complete front and roof and open at the back.",
+   "children": [
+    "20.80.10",
+    "20.80.20",
+    "20.80.30",
+    "20.80.40",
+    "20.80.50"
+   ]
+  },
+  {
+   "text": "A real stronghold is a huge complex or site; the model squeezes it to one compact front, chamber, prop group or few small builds, only a few figures wide.",
+   "children": [
+    "20.80.10",
+    "20.80.20",
+    "20.80.30",
+    "20.80.40"
+   ]
+  },
+  {
+   "text": "The real place feels its purpose; the model shows its occupant: keeper, monster, ghost, owner or space-suited crew comes with it and stands at the place.",
+   "children": [
+    "20.80.10",
+    "20.80.20",
+    "20.80.40",
+    "20.80.50"
+   ]
+  },
+  {
+   "text": "Instead of real dull, dark or dusty surfaces, the model uses theme or owner colours with bright accents such as lava, glow, ghosts or team colours.",
+   "children": [
+    "20.80.10",
+    "20.80.20",
+    "20.80.30",
+    "20.80.50"
+   ]
+  },
+  {
+   "text": "The look follows the source world, not reality: film or show design, Minecraft blocks, licence scenery, cartoon game shapes.",
+   "children": [
+    "20.80.10",
+    "20.80.20",
+    "20.80.30",
+    "20.80.40"
+   ]
+  },
+  {
+   "text": "Real places carry their purpose quietly; the model names it with a few loud props: cage, chest, dummy, weapon rack, webs, boarded windows.",
+   "children": [
+    "20.80.20",
+    "20.80.30",
+    "20.80.40"
+   ]
+  },
+  {
+   "text": "A real place has no toys; the model adds play features: spinners and swinging gear, visible ghosts, aliens or glowing crystals.",
+   "children": [
+    "20.80.30",
+    "20.80.40",
+    "20.80.50"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Building, rock frame or no place",
+   "text": "Bases, haunted places and space bases build a structure. Dungeons build a grey rock frame round one opening. Small dojo sets build no place at all: one prop, a pod or a spinner."
+  },
+  {
+   "axis": "Vehicle beside the place",
+   "text": "Space bases and most hero or villain bases add the owner's vehicle or beast; bases in town buildings and game worlds do not. Dungeons add a beast. Dojos and haunted places rarely add vehicles."
+  },
+  {
+   "axis": "Cut open or whole",
+   "text": "Cave, lair and tower hideouts, dungeons and dojos are cutaways or open stages. Haunted places and headquarters in town buildings are a whole place or facade from the front, opened at the back. Space bases stay whole, glazed instead."
+  },
+  {
+   "axis": "Palette",
+   "text": "Dungeons are two or three greys with one accent; haunted places grey, green, brown and black; space bases bright team colours; hideouts the owner's colours; dojos the theme's."
+  }
+ ],
+ "route": [
+  {
+   "if": "Hero or villain base, HQ, hideout, or an HQ built as a vehicle",
+   "go": "20.80.10"
+  },
+  {
+   "if": "Cave, dungeon, prison pit, monster lair or Minecraft cave",
+   "go": "20.80.20"
+  },
+  {
+   "if": "Dojo, training yard, obstacle course, training dummy or pod",
+   "go": "20.80.30"
+  },
+  {
+   "if": "Haunted house, haunted fairground or lighthouse, graveyard or cemetery",
+   "go": "20.80.40"
+  },
+  {
+   "if": "Base, habitat or outpost on the moon, Mars or another world",
+   "go": "20.80.50"
+  }
+ ],
+ "kinds_common": "The playset for minifigures dominates: one open place on a base with its occupants, props and a side build. Licensed and game versions take the source world's shapes and colours. Small no-figure models are a tiny stand-in or a single prop. Adult display models over 2,500 parts show fine detail from one side, figures as extras.",
+ "size_ladder": [
+  {
+   "size_class": "50 to 149",
+   "text": "One small front or prop for one to three minifigures: a gate with a screen, or a training prop with a little licence scenery. No inner rooms."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A playset for two to five figures: one tower, cave, ruin or stage open to the front (haunted places and town headquarters open at the back), with a keeper, monster or trap, a few props and one side build."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Two or three linked parts or several small builds side by side, about five figures, each part with one job; still open on the viewing side, except haunted places and town headquarters, which open at the back."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A big place of several levels, a mountain, temple, tower or mansion, with six to nine figures and a large craft, beast or vehicle beside it."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "A display model for adults: a tall den, cave shadowbox or mansion with fine texture and rooms, seen from one side, figures posed as extras."
+  }
+ ],
+ "direction": [
+  "Playsets of caves, lairs and dojos: leave one side or the roof open. Haunted houses and headquarters in town buildings: a complete front and roof, with the back open or hinged. Space bases stay whole and are glazed.",
+  "Keep the place compact: a few figures wide and high, one front or chamber standing for the whole site.",
+  "Always put the occupant at the place: owner, keeper, monster, ghost or crew.",
+  "Name the purpose with a few loud props, not a full copy of the real place.",
+  "Take shapes and colours from the source world; use theme colours with one bright accent, not real dull ones.",
+  "Grow by adding props, levels and side builds as parts grow, not by enlarging one room."
+ ]
+}

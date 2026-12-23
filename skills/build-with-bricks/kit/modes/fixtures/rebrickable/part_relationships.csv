@@ -1,0 +1,8 @@
+rel_type,child_part_num,parent_part_num
+A,30160,3001
+M,3062a,3062b
+M,3062c,3062b
+P,3626cpr0001,3626c
+R,3010,3003
+P,3062apr0001,3062a
+P,3062bpr0001,3062b

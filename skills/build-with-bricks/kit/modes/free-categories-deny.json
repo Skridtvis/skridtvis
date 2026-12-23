@@ -1,0 +1,17 @@
+{
+ "about": "Part categories that are out of the free mode: separate building systems, other scales, and printed paper or film. Matched against the LDraw part's !CATEGORY line, or the first word of its title when it has none. Written for this package.",
+ "deny": ["Duplo", "Primo", "Quatro", "Znap", "Scala", "Modulex", "Clikits", "Mursten", "Sticker", "Sticker Shortcut", "Sheet Cardboard"],
+ "why": {
+  "Duplo": "a separate system (larger scale)",
+  "Primo": "a separate system (baby toys)",
+  "Quatro": "a separate system (larger scale)",
+  "Znap": "a separate system",
+  "Scala": "a separate system (jewellery and dolls)",
+  "Modulex": "a separate system (other grid)",
+  "Clikits": "a separate system (craft)",
+  "Mursten": "pre-LEGO bricks of another make",
+  "Sticker": "a sticker, not a moulded part",
+  "Sticker Shortcut": "a part with a sticker applied: use the plain part",
+  "Sheet Cardboard": "printed paper or card, not a moulded part"
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "ref": "10.70.20",
+ "name": "Tanks, armoured and attack vehicles",
+ "covers": "Tanks and armoured combat vehicles, nearly all fictional: Star Wars AATs, Turbo Tanks and MTTs, Ninjago, Monkie Kid and Exo-Force war machines, the Bat-Tank, a siege wagon. No real army tank appears.",
+ "stance": "The LEGO tank is a toy character, not a scale copy, and LEGO makes no real army tank. It keeps one big silhouette, an oversized weapon, a few big wheels or tracks (none on a hover tank) and two or three bold colours. Real armour detail and interior are dropped. Bigger sets add an open seat for figures.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small model, no figure",
+   "tell": "A named sci-fi tank at about 150 parts or fewer, sold as a small model or promo, with no minifigure meant to ride it.",
+   "differs": "One solid chunk in two or three colours, one big barrel, sometimes two side guns, no seat. It copies the screen design, not a toy idea."
+  },
+  {
+   "id": "k2",
+   "kind": "Screen-design playset",
+   "tell": "A named Star Wars or Batman vehicle, 150 parts or more, sold with several minifigures and often a side build.",
+   "differs": "Keeps the on-screen shape closely. Panels, printed marks and a top seat or open inside for figures."
+  },
+  {
+   "id": "k3",
+   "kind": "Invented fantasy war machine",
+   "tell": "A vehicle from Ninjago, Nexo, Monkie Kid, Exo-Force, Dreamzzz or similar, with a theme name and heroes and villains as figures.",
+   "differs": "No screen original. A theme shape (horns, face, bowl, shark) sets the outline, with bold colours and big weapons."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A weapon sticks out clearly: a barrel, cannon, spike, claw or blade, never hidden in the hull."
+  },
+  {
+   "id": "c2",
+   "cue": "Where the design is not a hover tank, tracks or a few big wheels show along the sides, tall as the hull."
+  },
+  {
+   "id": "c3",
+   "cue": "The silhouette of the screen design is kept as one big shape: disc and dome, wedge nose, long hull.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A seat, cockpit or open top for minifigures, often on top of the hull.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Two to four main colours, set by the faction or theme, cover most of the hull."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Guns and spikes are small against the hull.",
+   "lego": "Barrels, spikes, horns and launchers are mostly made long and thick so they read at once."
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Many small road wheels or long tread links carry the hull.",
+   "lego": "On wheeled and tracked tanks, a few large wheels or one chunky track unit per side stand in for them; a hover tank has none."
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A tank has plain armour and no face or creature shape.",
+   "lego": "A theme shape is added: horns, teeth, bowl, shark or fins, and it sets the outline.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Armour carries many hatches, tools, fenders and small fittings.",
+   "lego": "Smooth sloped plates, plus a mast or antenna and one or two small fittings.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "The crew sits inside closed armour.",
+   "lego": "The inside is left bare or open so figures sit on top, in a cockpit, or inside an open side.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole vehicle, alone with no base in most; the small AATs sit on their own disc. Larger sets add figures and often a side build such as a speeder, gate, drone or small creature.",
+ "surface_colour": "Studs show on top and flat plates, and are covered on sloped sides, in most. Two to four main colours, set by the faction or theme, not real armour colours. Print and stickers carry marks and logos on larger sets.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A tiny copy of a named sci-fi vehicle as one solid chunk with one gun and no seat for a figure.",
+   "proportions": "About as tall as long. The gun is as long as the body, longer against the hull than on screen.",
+   "scale": "Too small to carry minifigures.",
+   "appears": "Disc or wedge body, a dome or turret, one big barrel, two or three colours.",
+   "absent": "Running gear, hatches, interior and almost all small armour detail.",
+   "direction": "Build the one big shape of the design in two or three colours, add one oversized barrel, and stop.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "The same small model with more shown: a mast and antenna, and on a design that rides on the ground a row of big wheels or a short track.",
+   "proportions": "A hover tank is a wide low disc or wedge with a raised dome or turret; a tank on the ground sits on few, oversized wheels.",
+   "scale": "No figure; a minifigure would be about as tall as the whole tank.",
+   "appears": "Mast, antenna, a second gun, light and dark panel blocks; wheels or a track only where the design has them.",
+   "absent": "Interior, seats, small hatch detail and the many small wheels of the real design.",
+   "direction": "Give the model a mast or antenna, a sloped front and the faction colour. A hover tank ends in a wide disc or flat skirt; a tank on the ground gets a visible row of oversized wheels or a track.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "An Armored Assault Tank with four to five figures: a wide hover disc, a tall domed body, twin long guns and a top spot for a figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A large vehicle of a named screen design with two to nine figures and often a side build such as a speeder or a gate.",
+   "proportions": "A long hull several figures tall, with plated sides. Guns stay small against the hull in most.",
+   "scale": "Each figure is a small fraction of the body.",
+   "appears": "Plated sides with printed marks, a figure seat on top or in a canopy, side guns, big wheels or long tracks (none on a hover tank).",
+   "absent": "A full crew space, most armour detail and the real vehicle's inner layout.",
+   "direction": "Build the named design as a long body with panels, give figures one open spot, and add a side build if there are parts for it.",
+   "usual": "8 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "An MTT; a Turbo Tank; with five to six figures, both with the inside opened up."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small medieval attack wagon with a figure: two big spoked wheels, large spikes and a flame torch."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A tall siege wagon with moulded horses and figures, and a girls' armoured car on four big wheels with a figure and a side build."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "An invented combat vehicle built open, with a figure on top or in a cockpit, and a weapon or arm.",
+   "proportions": "A tall body on big wheels or wide tracks. Weapons and arms are oversized against the hull.",
+   "scale": "Several figures long; one or two seats.",
+   "appears": "Tracks or big wheels, bold colours, a visible cockpit, a swivel arm and shooting weapons.",
+   "absent": "Interior, armour plating and the real vehicle's layout.",
+   "direction": "Build an open, tall vehicle on big wheels or tracks with one oversized weapon, a seat for a figure and two or three bold colours.",
+   "usual": "1 to 2 figures, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "An invented character vehicle with a face or a theme shape, four to six figures, and big wheels or track units.",
+   "proportions": "Taller and wider than any real tank. The theme shape (face, bowl, fin) sets the outline.",
+   "scale": "Figures sit on top or in a cockpit; the body is many figures long.",
+   "appears": "Theme shape, spikes or fins, flags, launchers, a cockpit with several seats.",
+   "absent": "Armour plating, closed crew space and realistic running gear.",
+   "direction": "Make the theme shape the outline, put figures on top in the open, and keep tracks or wheels big.",
+   "usual": "4 to 5 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A shark-shaped tank on tracks, 1,548 parts, with an open cockpit, guns and nine figures."
+  }
+ ],
+ "direction": [
+  "Keep one big recognisable shape: the screen design's silhouette, or for an invented machine a theme shape such as horns, a face or a shark.",
+  "Make the weapon big and plain to see: a long barrel, spike, claw or launcher, much larger than a real one on small and invented tanks. On a large named screen vehicle guns stay small against the hull. A real army tank keeps one long gun.",
+  "Hover tank (AAT, MTT, Republic tank): no wheels or tracks; end the hull in a wide disc or flat skirt close to the ground. Turbo Tank: five large wheels a side. Invented tank: one or two chunky track units a side or four big wheels. Real army tank: a low hull with long tracks on both sides.",
+  "Use two to four main colours from the faction or theme; only an ordered real army tank keeps its real colour.",
+  "At about 150 parts and more, leave an open seat, cockpit or open top for figures.",
+  "Under 150 parts, leave out interior and small fittings; use smooth sloped plates, a mast or antenna and one main gun."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "LEGO makes no modern army tank, so this card gives no pattern for one. If ordered, keep the real low hull, long tracks on both sides, central turret, one long gun and the real colour, and tell the customer so."
+  },
+  {
+   "id": "x2",
+   "text": "Do not seal the crew behind full armour when figures are meant to use the vehicle.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave off the weapon: no gun, spike or blade makes a plain box."
+  }
+ ],
+ "also": [
+  "Colour and decoration come from the faction or theme, not from real life.",
+  "Weapons and equipment are enlarged so they read at a glance.",
+  "A hover tank has no running gear at all; the hull or disc rides low.",
+  "Small and large Star Wars tanks mostly carry antennas or a dish.",
+  "An AAT has a transparent cockpit window in its front, a visible crew spot without a seat.",
+  "A large Republic tank uses wide flat wing-like side plates in white and dark red with printed round marks."
+ ]
+}

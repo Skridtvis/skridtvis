@@ -1,0 +1,194 @@
+{
+ "ref": "60.70",
+ "name": "Cameras, typewriters, engines and devices",
+ "covers": "Mostly hand-sized and desk-sized machines of everyday life: cameras, typewriters, telephones, radios, game consoles, a sewing machine, a microphone, a light bulb, a vending machine, a street phone box.",
+ "stance": "The LEGO version is one single object, often a named real original, shown with its most recognisable face and controls made bigger and clearer. Body surfaces become smooth panels. Small sets keep only the silhouette, mostly in two or three colours.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "tiny promotional single object",
+   "tell": "Under 150 parts, a promotional or giveaway item, one simple object, no accessories, no minifigure.",
+   "differs": "Only the silhouette mostly in two or three colours; no controls, no printed labels, no accessories."
+  },
+  {
+   "id": "k2",
+   "kind": "display model of one device",
+   "tell": "150 parts or more, a replica or retro device, no minifigure, usually with accessories beside it such as cartridges or film.",
+   "differs": "Adds enlarged controls, printed labels, panel detail and extras beside the model."
+  },
+  {
+   "id": "k3",
+   "kind": "device with minifigures or figure scene",
+   "tell": "The order mentions minifigures, a Disney or character link, or a machine that holds figures.",
+   "differs": "A figure scene or minifigure capsules join the device; the device is sized as a display model."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The one signature silhouette of the device is clear from the front."
+  },
+  {
+   "id": "c2",
+   "cue": "Signature controls are clear and readable: keys, dial, knobs, lens, buttons, pads.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Mostly one dominant body colour carries the era or brand look of the original."
+  },
+  {
+   "id": "c4",
+   "cue": "Printed labels, logos, letters or screen art mark the front face.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Controls are small against the body of the real device.",
+   "lego": "Dials, lens, keys and buttons are chunkier than real, so they read at a glance.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Casings have seams, vents, fine curves and texture.",
+   "lego": "Casing becomes large smooth panels, with seams and vents shown as a few lines or stripes.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "The device is sold or shown alone.",
+   "lego": "Extras sit beside it: cartridges, film roll, pencil, notepad, flowers, figures.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A device has many parts, buttons and a clear texture.",
+   "lego": "In a small set everything is reduced to a blocky silhouette in few colours.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "One whole device, front or three-quarter view, mostly alone, loose or on a plain base. Larger models add small side builds such as cartridges, a stand, flowers or a figure scene.",
+ "surface_colour": "Studs are mostly covered by smooth panels on the larger models; small ones show studs. Two to five main colours, following the original (mint, grey, black), or a playful palette in LEGO-own designs. Printed tiles carry brand, screen and letter detail.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A tiny sewing machine in tan; a microphone in red and black."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A bulb as stepped grey bricks."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A close copy of one device, named or generic, hand-sized, with its signature controls and often printed labels, plus one to three accessories beside it.",
+   "proportions": "Real shape kept; controls and lens or dial are larger than real.",
+   "appears": "Buttons and dials; by device lens, screen, cartridges, printed labels.",
+   "absent": "Back, inner parts, ports, fine seams and texture.",
+   "direction": "Build the front face and controls clearly in the original body colour; add one or two extras beside it.",
+   "usual": "no figure, side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A radio with handle, aerial, knobs and a striped grille."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A typewriter with keys, typebars and ribbon spools in view."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A console cut open to a small room scene, with games and a joystick beside it."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A movie camera on a tripod, with a small figure scene beside it."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A vending machine with capsules that hold minifigures."
+  }
+ ],
+ "direction": [
+  "Build the front face of the device with its signature silhouette in one dominant body colour, or the two of the original.",
+  "Make dials, keys, lens and buttons clear, chunkier than real so they read at a glance; when the order wants a true copy, keep them at true size.",
+  "Turn casing into smooth panels; show seams and vents as a few lines.",
+  "Put printed labels, logos or screen art on the front face of models of 150 parts or more.",
+  "Add one to three extras beside the device in sets of 150 parts or more: cartridges, film, pencil, flowers.",
+  "Under 150 parts, build only the silhouette in two or three colours, up to five."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not size the device for a minifigure to use in sets of 150 parts or more.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not drop the signature controls of the device in sets of 150 parts or more.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A booth-sized object (a street phone box) can be built as a display model with an opening door and interior.",
+  "A large set can pair two devices, console and TV with a working screen scene, plus controller and cartridge.",
+  "Exposed studs serve as deliberate texture: microphone grille, camera grip.",
+  "Small promotional devices may stand on a round display stand."
+ ]
+}

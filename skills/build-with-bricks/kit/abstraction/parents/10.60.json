@@ -1,0 +1,117 @@
+{
+ "ref": "10.60",
+ "name": "Rail",
+ "children": [
+  "10.60.10",
+  "10.60.20",
+  "10.60.30"
+ ],
+ "covers": "Steam engines and their trains (toy, holiday, Hogwarts, Wild West), a few diesel and electric locomotives, single railway cars on bogies (wagons, cabooses, coaches, named replicas), and city trams plus one space monorail.",
+ "shared": [
+  {
+   "text": "Far shorter than the real thing: the long real train or car is cut to one engine with none to three short cars (three or four on a big track set), or one short body. High speed trains and articulated streetcars stay long and slim.",
+   "children": [
+    "10.60.10",
+    "10.60.20",
+    "10.60.30"
+   ]
+  },
+  {
+   "text": "One clear shape tells the type at a glance, where the real vehicle shows many: boiler, chimney and cab; window row; cupola; open stakes; stacked boxes.",
+   "children": [
+    "10.60.10",
+    "10.60.20",
+    "10.60.30"
+   ]
+  },
+  {
+   "text": "The real livery is cut to three or four colours, with a contrasting band, roof or skirt; prints carry numbers, names and route signs.",
+   "children": [
+    "10.60.10",
+    "10.60.20",
+    "10.60.30"
+   ]
+  },
+  {
+   "text": "Fine real detail is dropped: rods, pipes, rivets and panels go, sides stay smooth, and underside gear and overhead wires are left out.",
+   "children": [
+    "10.60.10",
+    "10.60.20",
+    "10.60.30"
+   ]
+  },
+  {
+   "text": "Big playsets add what a real railway stretches over miles as a short track, a platform, stop or station slice, and minifigures.",
+   "children": [
+    "10.60.10",
+    "10.60.30"
+   ]
+  },
+  {
+   "text": "Small models stand alone with no figure and no base, the whole vehicle seen from the side.",
+   "children": [
+    "10.60.10",
+    "10.60.20",
+    "10.60.30"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Wheels and bogies",
+   "text": "Steam engines and railway cars make wheels and bogies big and chunky, larger than real. Diesel, electric and high speed trains have small wheels in bogies. Trams hide them: only a few small wheels or a plain skirt show."
+  },
+  {
+   "axis": "Scene around the vehicle",
+   "text": "Trains and trams grow from a lone vehicle into a scene with track, station and figures. Railway cars always stand alone: no base, no scene, no side builds."
+  },
+  {
+   "axis": "Generic or named real one",
+   "text": "Cars split into invented-colour generic cars and named replicas in real livery. Trains add a collector display engine on a track base. Trams carry no replica kind."
+  },
+  {
+   "axis": "Long modern vehicles",
+   "text": "High speed trains and articulated streetcars may stay long and slim, against the short rule of trains and trams; cars follow the short rule."
+  }
+ ],
+ "route": [
+  {
+   "if": "Steam, diesel or electric engine, or a whole train led by one",
+   "go": "10.60.10"
+  },
+  {
+   "if": "Holiday, Hogwarts, Wild West or park train with track or station",
+   "go": "10.60.10"
+  },
+  {
+   "if": "A single wagon, coach, caboose, freight or container car",
+   "go": "10.60.20"
+  },
+  {
+   "if": "Tram, streetcar, monorail or cable car",
+   "go": "10.60.30"
+  }
+ ],
+ "kinds_common": "Three kinds recur. A small model with no figures: one engine, car or tram alone in bright or body colours. A minifigure playset: the vehicle with figures, short track and a station or stop slice, from trains and trams. A replica of a named real one: real livery, studs mostly covered, from trains and cars.",
+ "size_ladder": [
+  {
+   "size_class": "50 to 149",
+   "text": "One vehicle alone, no figure, no base: a short engine with big wheels, an open wagon, or a small tram with window band and roof gear."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A short, tall body against the real one with chunky wheels: a single car, or an engine with one to three short cars; minifigure sizing begins."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A playset: an engine with a few cars, or a tram or monorail, on a short track with a station or stop slice and several minifigures."
+  }
+ ],
+ "direction": [
+  "Cut the real length: build one engine, car or tram body short, with none to three short cars behind an engine, three or four on a track set of 1,000 parts or more. A high speed train or articulated streetcar stays long and slim.",
+  "Make the one type shape read first: boiler and chimney on a steam engine, a long smooth box or sloped nose on a modern train, window row, cupola, stakes or stacked boxes.",
+  "Carry the livery in three or four colours with a contrasting band, roof or skirt, and one printed number or name.",
+  "Leave out rods, rivets, panels, underside gear and overhead wires; keep the sides smooth.",
+  "Small models stand alone; for a minifigure playset add a short track, a platform or stop, and figures."
+ ]
+}

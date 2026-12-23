@@ -1,0 +1,222 @@
+{
+ "ref": "50.20",
+ "name": "Festive and seasonal scenes",
+ "covers": "Festive and seasonal models: Christmas, gingerbread, nutcrackers, Lunar New Year, birthday, wedding, Valentine, Thanksgiving and celebration scenes, from tiny promotional objects to large festival street sets.",
+ "stance": "A festival is not built as an event but as its best-known object: a gingerbread house, a lion, a nutcracker, a cake. Small models show one object in the colours of the occasion, often on a base. Large sets add a street or stage and figures in festive dress.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Festive object model, no figures",
+   "tell": "Order names one festive object or symbol, no figures wanted; often a promotional or gift set, mostly under 500 parts.",
+   "differs": "Shows one icon, often on a small base, with a few festive extras. No figure uses it. Decorations are bigger than real."
+  },
+  {
+   "id": "k2",
+   "kind": "Festive scene with figures",
+   "tell": "Order asks for a place, stage or event with minifigures: a shop, parade, wedding, fair or family gathering.",
+   "differs": "Builds a stage or building sized for figures and fills it with several figures, stalls and props. It grows from one small vignette to a street scene."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The occasion is told by its best-known object (tree, gingerbread, lantern, lion, cake, heart), not by the setting; large sets may build the place itself."
+  },
+  {
+   "id": "c2",
+   "cue": "The palette of the occasion (red, white and green for Christmas; red and gold for Lunar New Year), one colour per surface."
+  },
+  {
+   "id": "c3",
+   "cue": "A small base plate carries the model, which has no figure. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Several figures, in festive or everyday dress, stand in front of the building or stage.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A festival is a crowd, a place and several days of activity.",
+   "lego": "One icon object stands for the whole event, with no crowd.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Sweets, bows, flowers and candles are small trims on the main object.",
+   "lego": "Candy dots, bows, flowers and candles are bigger than real, often as large as the object's main parts.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A plain house, cake or box has no festive trim.",
+   "lego": "Wreaths, snow, flags, gifts, lanterns or flowers are added around the main object."
+  },
+  {
+   "id": "d4",
+   "aspect": "shrunk",
+   "reality": "A fair, parade or family gathering holds dozens or hundreds of people.",
+   "lego": "A crowd is cut to about two to fourteen figures with a few stalls or props.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object, seen from the front. Small models sit alone, most on a small base. Larger sets are scenes, mostly on a base, with stalls or side builds, trees and figures; a few open like a box or stage.",
+ "surface_colour": "Studs are mostly in view on roofs, bases and tops; smooth tiles carry faces and displays. Three to eight colours, chosen by the symbolism of the occasion rather than the real object. Writing and dates sit on a plate or panel.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single festive object: rockets, nutcracker, cake slice, post box or gingerbread house, built chunky from a few large parts.",
+   "proportions": "Objects are cut or compressed: a cake becomes one tall slice, a nutcracker keeps a tall hat over a short body.",
+   "scale": "Hand-sized, no minifigure.",
+   "appears": "Colour blocking, one oversized decoration per side, and mostly a base plate.",
+   "absent": "Interiors, faces and fine ornament; icing and wires become round studs and slopes.",
+   "direction": "Build one object in two to four colours with one oversized decoration, on a small base.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "One object or a tiny scene: gingerbread house, Santa's workshop, a lidded lunar box, a sleigh, built as a clean small display.",
+   "proportions": "A gingerbread roof is thick and oversized and candy dots or candles are bigger than real.",
+   "scale": "Smaller than a minifigure in the micro examples.",
+   "appears": "A door, chimney or symbol, a second trim colour, and a base plate in most.",
+   "absent": "Windows, interiors and back sides; people, or tiny figures at most.",
+   "direction": "Give the object a clear roofline or symbol plus one trim colour (a cake takes more colours); add a door or chimney to a house, not rooms.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A detailed display object: mini gingerbread house row, snake and gate, lion head on a stand, flat rangoli, heart-shaped chocolate box.",
+   "proportions": "Heads and lids are the largest part; bodies are short. The lion head is huge against its body.",
+   "scale": "Table-top display, no minifigure.",
+   "appears": "Layered texture: stacked roofs, many small round tiles, ribbon, a dated plate or coin.",
+   "absent": "Backs and interiors stay plain; food and flowers are simple shapes in few colours.",
+   "direction": "Spend the parts on the most recognisable front, a head, roof or pattern, and add a dated or lucky mark.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "An advent set of 24 small festive builds; a pair of wall display panels with flowers, fish and coins."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A Thanksgiving table with two figures and food; a birthday scene with a small stand, cake slice and one figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A wedding arch with bride and groom and spare hair."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A small stage with one to four figures: fan celebration, Disney anniversary mementos, a wedding at a butterfly archway. Or an advent calendar: two dozen loose micro builds and five mini-dolls.",
+   "proportions": "A stage is low and wide; one prop (lamp post, ears, butterflies) towers over the figures.",
+   "scale": "Figures stand on the stage; the tallest prop is about two to four figures high.",
+   "appears": "Themed props, flags and flowers, a clear centre prop on a stage, figures mostly in costume.",
+   "absent": "Walls, roofs and surroundings; only one corner of the occasion is built.",
+   "direction": "Build a small stage with one tall centre prop and several figures with flags or props; leave out the surroundings. An advent calendar is a scatter of micro builds instead.",
+   "usual": "2 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A winter shop or station with tree, lamps and about six to eleven figures, or a Lunar New Year dance stage with performers.",
+   "proportions": "Buildings are cottage-sized with deep snow roofs; the tree is half as tall as the house or as tall; dragon and lions are enlarged.",
+   "scale": "Door about a figure and a half high.",
+   "appears": "Snow roofs, a tree, a lamp, a vehicle or track, a gate or stage, and costume figures.",
+   "absent": "The wider street and crowd, and most of the building's rooms.",
+   "direction": "Build one main building or stage with a tree or gate beside it, and six to eleven figures in festive dress.",
+   "usual": "8 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large festival street, house or float: gingerbread house, parade floats, temple fair, family reunion shop, Santa's post office, Halloween town, or a walled garden with pavilion, bridge and lanterns.",
+   "proportions": "Buildings are tall and narrow with deep roofs; floats and animals are enlarged; figures fill the front.",
+   "scale": "Building about three to five figures tall.",
+   "appears": "Many small stalls and props, lanterns, signs with writing, two to fourteen figures, and a tall landmark such as a balloon or rabbit.",
+   "absent": "The whole neighbourhood and crowd; only one block or float is built.",
+   "direction": "Build one landmark building or float with details on the front, add small stalls, signs, lanterns or banners, and use about eight to twelve figures.",
+   "usual": "12 figures, side builds, studs partly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Pick the best-known object of the occasion and build that, not the whole event. A large set may build one place (a workshop, a garden, a chalet) with the objects as props.",
+  "Take the palette of the occasion: red, white and green for Christmas; red and gold for Lunar New Year; white and flowers for a wedding; pastels for a birthday; black, grey and orange for Halloween. One colour per surface.",
+  "Add festive extras bigger than real: bows, flowers, candy dots, gifts, flags, lanterns, snow.",
+  "For a model with no figures, mount it on a small base and make the front the most detailed side.",
+  "For a scene with figures, build one stage or building and add several figures, in festive or everyday dress, with a few stalls or props."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build the whole event or a crowd in a small model; one icon with a few extras is enough.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the icon bare; give it at least one festive extra such as a bow, flower, flag or snow."
+  },
+  {
+   "id": "x3",
+   "text": "Do not size a small festive object for minifigures; leave figures out.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Small promotional sets repeat a few icons each year, such as a house, tree or cake.",
+  "Smaller models use fewer colours and round studs as decoration; larger sets add figures.",
+  "A figure set under 50 parts can be a wedding couple under a flower arch on a base.",
+  "An advent calendar is a kind of its own: two dozen loose micro builds plus figures.",
+  "At 2,500 parts and more: a display house with seven figures, such as a winter chalet.",
+  "Pastels or muted greens and greys can replace red, gold and green.",
+  "Figures in large scenes often wear modern everyday clothes, not festive dress."
+ ]
+}

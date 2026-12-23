@@ -1,0 +1,58 @@
+# Answers a note sent through one of the forms.
+# Two jobs on purpose: the one that reads a stranger's text has no right to write anything; the one that may write never reads it.
+# No secret is used. The only token is GitHub's own, and only the comment job gets it.
+# The title and the body are never put into a script line: the program reads them from GitHub's event file.
+name: Note check
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions: {}
+
+concurrency:
+  group: note-check-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+env:
+  # where the kit with its checks lives in this repository
+  KIT_DIR: skills/build-with-bricks/kit
+
+jobs:
+  check:
+    if: github.event.issue.user.type != 'Bot'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      answer: ${{ steps.check.outputs.answer }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - name: Install the check's own tools
+        run: python -m pip install --disable-pip-version-check bricklayer-sdk==0.1.0 numpy==2.5.5 python-fcl==0.7.0.11 pillow==13.0.0
+      - name: Read the note
+        id: check
+        run: python tools/note-check/check_note.py --event "$GITHUB_EVENT_PATH" --kit "$KIT_DIR" --github-output
+
+  comment:
+    needs: check
+    if: needs.check.outputs.answer != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write # GitHub has no right for comments alone
+    steps:
+      - name: Answer the sender
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ANSWER: ${{ needs.check.outputs.answer }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          printf '%s\n' "$ANSWER" > answer.md
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file answer.md --edit-last --create-if-none

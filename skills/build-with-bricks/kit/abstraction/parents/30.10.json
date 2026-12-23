@@ -1,0 +1,103 @@
+{
+ "ref": "30.10",
+ "name": "Minifigures",
+ "children": [
+  "30.10.10",
+  "30.10.20",
+  "30.10.30"
+ ],
+ "covers": "People and characters as figures: single collectible minifigures (jobs, costumes, creatures, licensed characters), brick-built characters from small mascots to large display figures, and packs of minifigures with props, small vehicles or one big build.",
+ "shared": [
+  {
+   "text": "The head or headwear alone says who it is: hair, hat, helmet, ears or a costume head, where a real person is known by the whole body.",
+   "children": [
+    "30.10.10",
+    "30.10.20",
+    "30.10.30"
+   ]
+  },
+  {
+   "text": "A real person is about seven heads tall; a minifigure or small built figure has a far bigger head on a short body.",
+   "children": [
+    "30.10.10",
+    "30.10.20",
+    "30.10.30"
+   ]
+  },
+  {
+   "text": "Colour follows the real or screen costume, in a few solid blocks; cloth texture, folds and skin tones are printed flat or left out.",
+   "children": [
+    "30.10.10",
+    "30.10.20",
+    "30.10.30"
+   ]
+  },
+  {
+   "text": "One held item says the job or story, drawn larger against the figure than the real item would be.",
+   "children": [
+    "30.10.10",
+    "30.10.30"
+   ]
+  },
+  {
+   "text": "Humanoid robots, droids and costumed people shrink or grow to a standard upright body at figure size with a special head or costume part; walkers, beasts and giant villains are brick-built, two or more figures tall.",
+   "children": [
+    "30.10.10",
+    "30.10.30"
+   ]
+  },
+  {
+   "text": "Real people bend and move; figures mostly stand upright facing the viewer, and action comes from the arms and the held item.",
+   "children": [
+    "30.10.10",
+    "30.10.30"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Stock minifigure or built from bricks",
+   "text": "30.10.10 and 30.10.30 use the standard minifigure body and change only print, headgear and props. 30.10.20 builds the character itself from bricks, from a 22 part mascot to a 1,251 part display figure."
+  },
+  {
+   "axis": "One figure or a cast",
+   "text": "30.10.10 is one figure with one or two items. 30.10.30 is a group of figures, often with one small vehicle or gadget at figure scale, and in big sets one large build that leads."
+  },
+  {
+   "axis": "Size range",
+   "text": "30.10.10 stays under 50 parts. 30.10.20 and 30.10.30 run from under 50 to over 1,000 parts."
+  }
+ ],
+ "route": [
+  {
+   "if": "One stock minifigure: a person in a job, a costume, creature or named character",
+   "go": "30.10.10"
+  },
+  {
+   "if": "A character built from bricks, not a minifigure: mascot, ornament or whole display figure (a bust: 30.20.30)",
+   "go": "30.10.20"
+  },
+  {
+   "if": "A giant built villain or creature beside minifigure heroes",
+   "go": "30.10.20"
+  },
+  {
+   "if": "Several minifigures: a pack, team, crowd, battle pack, or figures with a vehicle",
+   "go": "30.10.30"
+  }
+ ],
+ "kinds_common": "Three kinds recur. A plain person in a job or outfit: the role is print, headgear and one prop. A humanoid robot or costumed creature: a costume head or body part on an upright body; walkers, beasts and giant villains are brick-built. A named licensed character: signature colours, head shape and one famous item decide whether it is recognised.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One standard minifigure with one or two oversized props, a pack of two to four figures with held items, or a short chunky built character on a small base."
+  }
+ ],
+ "direction": [
+  "Say who it is with the head first: hair, hat, helmet, ears or costume head, then a simple printed face.",
+  "Give each body area one solid colour from the real or screen costume; print detail flat or leave it out.",
+  "Give each figure one held item that says its job or story, and let it be large; a film-true display figure carries it at true size.",
+  "Humanoid robots, droids and costumed people take a standard upright body at figure size. Walkers, beasts and giant villains are brick-built, two or more figures tall.",
+  "Use a stock minifigure unless a built character is asked for; most characters come as stock figures."
+ ]
+}

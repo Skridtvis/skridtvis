@@ -1,0 +1,177 @@
+{
+ "ref": "20.20",
+ "name": "Commercial",
+ "children": [
+  "20.20.10",
+  "20.20.20",
+  "20.20.30",
+  "20.20.40",
+  "20.20.50",
+  "20.20.60",
+  "20.20.70"
+ ],
+ "covers": "Places that sell or serve: stalls, kiosks and shops; food stands, cafes and restaurants; fuel stations, car washes and garages; show stages and cinemas; salons and spas; hotels and resorts; banks and vaults. Mostly playsets, some display buildings.",
+ "shared": [
+  {
+   "text": "A real business is a large building with many rooms; the playset keeps one counter, bay, stage, station or vault front and a few rooms at most.",
+   "children": [
+    "20.20.10",
+    "20.20.20",
+    "20.20.30",
+    "20.20.40",
+    "20.20.50",
+    "20.20.60",
+    "20.20.70"
+   ]
+  },
+  {
+   "text": "Instead of the whole place, the playset or stand shows the job done there: goods on a counter, a trade machine, pumps, a mic, styling props, cash.",
+   "children": [
+    "20.20.10",
+    "20.20.20",
+    "20.20.30",
+    "20.20.40",
+    "20.20.50",
+    "20.20.70"
+   ]
+  },
+  {
+   "text": "On playsets and small models, signs, emblems, goods or trade gear that are modest in reality are built oversized against the figures, so the trade reads at once.",
+   "children": [
+    "20.20.10",
+    "20.20.20",
+    "20.20.30",
+    "20.20.40",
+    "20.20.50",
+    "20.20.60"
+   ]
+  },
+  {
+   "text": "A real business stands in a street; the model brings its own side builds: vehicles, street items, plants, animals or play extras.",
+   "children": [
+    "20.20.10",
+    "20.20.20",
+    "20.20.30",
+    "20.20.40",
+    "20.20.50",
+    "20.20.60",
+    "20.20.70"
+   ]
+  },
+  {
+   "text": "A real business is closed; the playset leaves the back, a side or the front open so figures reach in.",
+   "children": [
+    "20.20.10",
+    "20.20.20",
+    "20.20.30",
+    "20.20.40",
+    "20.20.50",
+    "20.20.60"
+   ]
+  },
+  {
+   "text": "Figures are part of the model: a seller, cook, mechanic, performer or guest stands at the counter, bay or stage the place is sized for.",
+   "children": [
+    "20.20.10",
+    "20.20.20",
+    "20.20.30",
+    "20.20.40"
+   ]
+  },
+  {
+   "text": "Playset colours are bright and chosen by theme, not copied from the real place; display buildings come closer to real brick and stone.",
+   "children": [
+    "20.20.10",
+    "20.20.20",
+    "20.20.40",
+    "20.20.50",
+    "20.20.60",
+    "20.20.70"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What stands at the centre",
+   "text": "Shops and food places centre a counter with goods; garages a bay with a vehicle; stages a performer under a frame; salons a styling station; hotels a lobby and rooms; banks a vault, counter and heist."
+  },
+  {
+   "axis": "Play stage or closed display building",
+   "text": "Shops, restaurants, hotels and banks, sometimes garages and stages, also come as a closed display street building. Salons do not. From about 2,000 parts it follows the rules of the modular street building."
+  },
+  {
+   "axis": "Smallest kind",
+   "text": "Shops and food places start with a stall or cart with a figure. Stages and salons start with loose props or furniture and no figure. Shops and hotels also hold small no-figure promotional models."
+  },
+  {
+   "axis": "Story added around the place",
+   "text": "Banks add a robbery or guard run with vehicles; garages add race or show cars; hotels add leisure and weddings; stages add side builds like a dressing table. Shops and food places add street life."
+  },
+  {
+   "axis": "Colour source",
+   "text": "Salons and stages use pink, purple and teal; shops and food places theme colours; racing garages real brand colours; display hotels, banks and modular buildings muted brick, stone and cream."
+  }
+ ],
+ "route": [
+  {
+   "if": "Market stall, cart, kiosk, newsstand, any shop, brand store, mall or market",
+   "go": "20.20.10"
+  },
+  {
+   "if": "Food stand, cafe, diner, restaurant, ice cream or juice shop, cantina",
+   "go": "20.20.20"
+  },
+  {
+   "if": "Fuel station, car wash, repair or tuning garage, pit stop",
+   "go": "20.20.30"
+  },
+  {
+   "if": "Concert or talent stage, cinema, theatre, karaoke, disco or club",
+   "go": "20.20.40"
+  },
+  {
+   "if": "Hair salon, pet grooming, spa, boutique or fashion venue",
+   "go": "20.20.50"
+  },
+  {
+   "if": "Hotel, resort, boutique hotel",
+   "go": "20.20.60"
+  },
+  {
+   "if": "Bank, vault, robbery scene, wizard bank",
+   "go": "20.20.70"
+  }
+ ],
+ "kinds_common": "The playset for figures dominates every child: one open working spot with figures, props and side builds. Display models, in shops, food, hotels and banks, are closed whole street buildings with styled facades and calmer colours. Small no-figure models are a stall, props, furniture or a stylised facade. Themed or licensed versions place the trade in a source world. A modular street building, for any trade, is its own kind from about 2,000 parts: closed on four sides, every floor furnished and lifting off; direction 7 holds its rules.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A single stall, cart or counter with a roof or umbrella, a few oversized goods and usually one figure; or two or three chunky props with no figure and no building."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One kiosk, stand or arch for one figure: a counter, a sign or oversized product, a trade machine or mic, and one or two side props. Nothing behind the counter."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "One open room, bay or stage for two to five figures: a working spot with the trade's props, a big sign, and one or two side builds or a vehicle."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Two or three joined areas, shops, levels or cars for three to six figures, with several side builds; still shallow and open, without the real depth."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "Either a wide playset of several units or a hotel front with many figures and play extras, or a closed display street building with styled facade, base and vehicle."
+  }
+ ],
+ "direction": [
+  "For a playset or a stand, build the job, not the building: one counter, bay, stage or station with the props that name the trade.",
+  "On a playset or small model, make one sign, emblem or trade object oversized against the figures so the place reads at once; a display building keeps it at true size.",
+  "For a playset, leave the back or a side open and put a figure at the working spot.",
+  "Add side builds around the place: a vehicle, street items, plants, an animal or play extras.",
+  "Use bright theme colours for a playset; keep a display building close to real materials.",
+  "For a playset, show a market, mall or hotel with a few units or rooms, never the full real count.",
+  "For a modular street building of any trade, from about 2,000 parts: one square plate 32 by 32 studs with a tiled pavement strip and lamp, closed on four sides with plain side walls, shop below and two upper storeys, rich window trim and roof edge, every floor furnished and lifting off, real material colours."
+ ]
+}

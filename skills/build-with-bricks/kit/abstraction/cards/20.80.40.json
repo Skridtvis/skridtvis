@@ -1,0 +1,138 @@
+{
+ "ref": "20.80.40",
+ "name": "Haunted and spooky places",
+ "covers": "Haunted houses and mansions, a haunted lighthouse, a haunted fairground and graveyards or cemeteries, mostly with ghosts, skeletons or monsters near them.",
+ "stance": "The LEGO version is a stage for spooky play. It does not copy a rotting building. It picks a few loud spooky signs (boards, webs, ghosts, spikes, grey-green walls) and sets them on a tidy, strongly shaped place. A micro copy of a named mansion keeps only its real shape.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset place for minifigures",
+   "tell": "Sold with several minifigures including ghosts or monsters; scene or house sized for them; from about 150 parts up to 2,000.",
+   "differs": "Built to be played with: figures stand in front, doors and gates work, the place is often split into small builds."
+  },
+  {
+   "id": "k2",
+   "kind": "Display model with open back",
+   "tell": "Adult display line, over 2,500 parts, many rooms and details meant to be looked at.",
+   "differs": "Shows the inside; tower and rooms are packed with small props; fewer play features."
+  },
+  {
+   "id": "k3",
+   "kind": "Cartoon game-world mansion",
+   "tell": "Licensed game character mansion, with game characters and a huge ghost head instead of minifigure monsters.",
+   "differs": "Cartoon shapes and colours (purple roofs, giant face) rather than a grey-green gothic look."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Except on a micro copy of a real mansion, spooky signs on the place: webs, spiders, bats, skulls, boarded or dark windows, spikes."
+  },
+  {
+   "id": "c2",
+   "cue": "Mostly, ghosts, skeletons or monsters come with the place and stand in front of it."
+  },
+  {
+   "id": "c3",
+   "cue": "Often graveyard dressing: gravestones, iron fences or gates, dead trees, in front of or around the building."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A haunted house is an ordinary old house, gone to ruin.",
+   "lego": "On a gothic house, roofs and towers are steep and pointed, windows narrow, the tower much taller than the body."
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "Ghosts and monsters are not seen; the place just feels haunted.",
+   "lego": "Ghosts, skeletons and monsters are built or supplied as figures standing at the place."
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Decay is everywhere: rot, dust, collapse.",
+   "lego": "Decay is a few bold signs, such as boarded windows, vines and cracked stone; the rest stays neat."
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "A cemetery or fairground is a large site with many parts.",
+   "lego": "A few small builds stand on bare ground with open space between them, or on joined plates.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a whole place or a facade seen from the front, mostly with a gate or fence and figures in front. Large display models open the back. Small ones are loose scenes of several small builds.",
+ "surface_colour": "Studs mostly covered on walls and roofs; in view on bases and grounds. About six colours: grey, green, brown and black for the building, with bright accents on ghosts, rides and cartoon versions. Windows and signs carry prints; most decay is built. A copy of a named mansion keeps its real colours.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A small scene or tower on a base with a few figures: ruin and tombs, a lighthouse, or a fairground with a few rides.",
+   "proportions": "Landmarks are exaggerated: the tower is tall for its base; sites are shrunk to a few small builds.",
+   "scale": "Built for minifigures standing beside it.",
+   "appears": "One spooky landmark, figures, webs or vines, a monster face on a ride or rock.",
+   "absent": "Most interiors, full surroundings and crowds.",
+   "direction": "Build one strong spooky landmark with two or three ghost or monster figures and a few signs; skip the rest of the site.",
+   "usual": "5 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A graveyard of separate plots; a green mansion with porch and gate."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A tall three-floor green house with steep roofs, boarded windows and iron gate."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A tall tower house with open back showing rooms, props and a cobweb, with nine figures in front."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A wide cartoon mansion with purple roofs and a huge ghost face, game characters in front."
+  }
+ ],
+ "direction": [
+  "Pick two or three loud spooky signs and build them big: boarded windows, webs, spikes, a ghost.",
+  "Put ghosts, skeletons or monsters at the place; they carry the haunting.",
+  "For a gothic house, make roofs steep and pointed and give it a taller tower than the real thing; a named mansion keeps its own roof.",
+  "Add gravestones, an iron gate or fence and a dead tree around the place, if it is a graveyard or stands in a garden.",
+  "For a small scene, use a few small builds with space between them or on joined plates, not a full site."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a plain ruin with no ghosts, skeletons or monsters near it."
+  },
+  {
+   "id": "x2",
+   "text": "Do not model rot everywhere; keep the building neat apart from a few bold signs."
+  }
+ ],
+ "also": [
+  "A place is shown from its front, with the figures that use it standing before it.",
+  "Small place models keep the landmark and drop the surroundings.",
+  "A micro model on a plain black base is possible too.",
+  "A named theme park mansion keeps the real facade (white columns, cupola, sage green walls) rather than a gothic look.",
+  "Play functions for a graveyard: opening tomb, swinging gate, opening door, hinged base sections."
+ ]
+}

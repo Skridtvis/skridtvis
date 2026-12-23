@@ -1,0 +1,339 @@
+{
+ "ref": "10.10.50",
+ "name": "Motorcycles, quads and bicycles",
+ "covers": "Motorcycles, quads and bicycles as built models (speeder and hover bikes have no wheels: see 10.70.10): playset bikes with riders, Technic motorcycles and quads, display bikes, and small toy bikes.",
+ "stance": "The LEGO bike is its wheels, a seat, a handlebar and a colour scheme. On small and playset motorcycles and quads the wheels are made too big and the tyres too fat, and the body is simplified. A bicycle keeps thin wheels. Only large models take the real machine's shape, wheel size, fairings and fine detail.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset bike for minifigure riders",
+   "tell": "Ordered with a rider or hero name, a theme, or a minifigure; usually under 250 parts, larger with a story scene; props may come with it.",
+   "differs": "Sized so a minifigure sits on it. Wheels are fat, styling is cartoon-like, and weapons or flames are common. A speeder bike has no wheels and belongs to 10.70.10."
+  },
+  {
+   "id": "k2",
+   "kind": "Technic beam-built motorcycle or quad",
+   "tell": "Asked for Technic, moving parts, suspension, a named real motorcycle brand, or a quad or bike with an open frame.",
+   "differs": "Shows frame, springs, chain and engine openly. Larger ones add smooth panels, stickers and a stand."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model, no figure",
+   "tell": "Asked for a display, an Icons-style set, a named real bike or bicycle, or a model on a stand or base.",
+   "differs": "No rider. Stands on its own, or on a base or trainer. A bicycle is a slim frame with spoked wheels."
+  },
+  {
+   "id": "k4",
+   "kind": "Small toy or accessory bike, no figure",
+   "tell": "Asked for a small bike, quad, or pack of bicycles without a rider; about 20 to 200 parts.",
+   "differs": "Simple shapes for play or as a prop. May be fantasy, character shaped, or a drawn instruction model."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Wheels are fat, chunky and very visible on playset bikes, quads and off-road bikes, with deep tread on the last two; road motorcycles from 500 parts have near true wheels.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A slim body carries a seat and a handlebar bar across the front steering end."
+  },
+  {
+   "id": "c3",
+   "cue": "Printed or stickered panels often carry brand names, racing numbers or patterns on larger Technic models.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Frame, springs, engine block and chain or belt show between the wheels.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A single seat and handlebar sized for one minifigure rider.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Wheels are slim compared with the length of the machine.",
+   "lego": "On bikes with wheels, they are wide and tall, near half the body height or more, so the figure can sit above them.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "A road or farm machine carries no weapons or story gear.",
+   "lego": "Hero and villain bikes add flames, weapons, shields, spikes, wings or a sidecar.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Road bikes hide frame and engine under panels.",
+   "lego": "Technic models leave the frame beams, springs and engine open to view. (mostly)",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Wheels have spokes or brake discs, and bikes have mirrors and indicators.",
+   "lego": "Motorcycles and quads under 150 parts use plain tyres with a simple hub and leave out mirrors and indicators.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A sport bike has many separate fairing panels.",
+   "lego": "At 500 parts and up the fairing becomes a few large smooth curved panels. A naked bike has no fairing: small angular panels instead.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "pose",
+   "reality": "A parked bike leans on its own kickstand.",
+   "lego": "Large display models stand on a stand, kickstand or trainer, often with a display plate.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "frame": "Almost always the whole bike, alone, seen from the side or three-quarter. Playsets add riders, props and sometimes a side scene or sidecar. Display models stand on a plate, base, stand or trainer. Bicycles appear as props.",
+ "surface_colour": "Technic models have no studs in view; bodywork is smooth panels. Playsets show some studs on seats and bodies. Usually three to five main colours: the theme livery, black tyres, grey metal. Stickers and prints carry brand names, numbers and logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A rider and a small story: quad or bike with one figure.",
+   "proportions": "Wheels about as tall as the body; length about two figures.",
+   "scale": "Rider fits the seat.",
+   "appears": "Handlebar, bumper or flag.",
+   "absent": "Suspension; engine and mudguards on most.",
+   "direction": "Build a fat-wheeled body with a seat and bar for one figure.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "Hero bike with rider, wheels, fairing and a few props.",
+   "proportions": "Wheels wide, tank and fairing blocky, length about two to three figures.",
+   "scale": "Bike sized so a figure rides.",
+   "appears": "Fairing, headlight, shield or gun.",
+   "absent": "Engine, spokes, mirrors.",
+   "direction": "Build a bulky bike with a fairing, a headlight and one themed prop.",
+   "usual": "2 figures, sometimes side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "Hero bike, often two bikes or a sidecar, with a scene and several figures.",
+   "proportions": "Longer and lower than the real bike; fat wheels; theme parts oversized. A hover speeder has no wheels: long and low.",
+   "scale": "Figures ride or stand beside it.",
+   "appears": "Scene, sidecar, missiles, webs or flames.",
+   "absent": "Engine, spokes, small controls.",
+   "direction": "Add a scene or side build and themed weapons; keep the seat for a figure and, on a bike with wheels, fat wheels.",
+   "usual": "2 figures, sometimes side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A long orange chase bike with two riders and a police truck."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "Open Technic bike or quad with a frame, springs and a chain.",
+   "proportions": "Quad wheels tall and wide; body short and boxy; bike is stretched.",
+   "scale": "No rider.",
+   "appears": "Springs, chain, simple stickers.",
+   "absent": "Panels, seat, mirrors.",
+   "direction": "Leave the frame open; fat wheels on quads; a few stickers for style.",
+   "usual": "no figure, no side builds, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "Technic quad or dirt bike with an open frame, springs, chain, and stickers.",
+   "proportions": "Wheels tall and wide on quads; dirt bike near real shape with long fork.",
+   "scale": "No rider.",
+   "appears": "Fork, exhaust, number plates, stickers.",
+   "absent": "Seat detail, lights, small controls.",
+   "direction": "Build the open mechanical frame, fat tyres, a few panels with numbers or stickers.",
+   "usual": "no figure, no side builds, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "Technic motorcycle of a named brand, an unbranded street bike or the Batman bike, with fairing and a stand, often disc brakes.",
+   "proportions": "Near real shape; wheels slightly bold; fairing smoother than the real thing.",
+   "scale": "No rider.",
+   "appears": "Headlight, fairing; often disc brakes, prints, side boxes.",
+   "absent": "Cabling, small controls, mirrors.",
+   "direction": "Build the large smooth fairing, discs if the original shows them, a visible engine and a stand.",
+   "usual": "no figure, no side builds, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A Technic sport motorcycle with full fairing, gold fork and a display plate."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A micro motorcycle on a display backdrop with a logo."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A road bicycle; a Batman bike."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Bicycles beside a bus and a shelter, with figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A Vespa scooter; a road bicycle on a trainer."
+  },
+  {
+   "kind": "k4",
+   "size_class": "under 50",
+   "what_it_is": "Two bicycles with props and two drawn Batcycles: tiny bikes with no rider.",
+   "proportions": "Wheels large against a slim body; bicycles keep real slimness.",
+   "scale": "Sized for minifigures on the bicycles.",
+   "appears": "Spokes on bicycles, bat wings, headlight.",
+   "absent": "Gears, brakes, rider details.",
+   "direction": "Keep it to two wheels, a seat, a bar and one colour theme.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A red bike with flames; a Yoshi character on a bike."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A yellow quad."
+  }
+ ],
+ "direction": [
+  "Pick the kind first: rider playset, Technic mechanical, display model, or small toy bike. Do not mix the rules of different kinds.",
+  "For bikes with wheels (a speeder bike goes to 10.70.10): playset bikes and quads get fat, visible wheels. Road motorcycles from 500 parts get true wheel size and width with discs. A bicycle gets a thin frame of tubes in two triangles, two large thin spoked wheels, a dropped or straight bar and a small saddle; nothing bulky.",
+  "Give every bike a seat and a handlebar across the front; keep the body slim between the wheels.",
+  "For a Technic model, leave the frame, springs, engine and chain open to view.",
+  "Add theme styling to playset bikes: flames, weapons, emblems or a sidecar, as the hero or villain would carry.",
+  "At 500 parts and up, build the fairing as a few large smooth panels, with brand prints on a named bike, and show the model on a stand. A naked bike has no fairing: many small angular panels.",
+  "Below 150 parts, except on a bicycle, keep wheels plain: tyre and hub only, no mirrors or indicators."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not cover the engine and frame with full bodywork on Technic models under 500 parts.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not use slim, realistic wheels on a playset bike for minifigures.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Except for a bicycle's spoked wheels, do not spend parts on spokes, brake discs or mirrors on models under 150 parts.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Vehicles named for a hero or brand carry that owner's colours and emblem.",
+  "Black tyres with a lighter hub are the standard wheel in every kind.",
+  "Rider playsets of 150 to 499 parts can be wheelless hover speeder bikes; the wheel rules do not apply to them.",
+  "The 1,478-part Technic naked bike keeps mirrors, disc brakes, gold forks, radiator and a chain: near real detail.",
+  "Large Technic street bikes keep realistic, not fat, road tyres and wheel proportions.",
+  "Speeder playsets add spring shooters and side builds such as crates for play.",
+  "The small City dirt bike keeps an engine block, mudguards and knobbly tyres."
+ ]
+}

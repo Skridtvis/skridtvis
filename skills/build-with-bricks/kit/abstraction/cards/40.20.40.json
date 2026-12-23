@@ -1,0 +1,172 @@
+{
+ "ref": "40.20.40",
+ "name": "Aliens",
+ "covers": "Built alien creatures, cartoon and sci-fi, from tiny promo builds to a Toy Story display model, plus alien spacecraft in space playsets. Stock alien minifigures are not covered.",
+ "stance": "An alien is a made-up creature, so the LEGO version is a symbol: an oversized head and eyes, one or two bright colours, and mostly one or two odd extras like horns, ears or antennae. Alien craft are black with lime spikes.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small creature builds",
+   "tell": "Orders for a small alien creature or character, under about 200 parts, as a promo, a pack or a cartoon figure.",
+   "differs": "A single character with a mostly oversized head and eyes, built blocky, standing or sitting facing the viewer, often next to a minifigure."
+  },
+  {
+   "id": "k2",
+   "kind": "Alien craft in a space playset",
+   "tell": "Orders for an alien ship or saucer for minifigure play, 150 to 499 parts, with astronauts and small aliens.",
+   "differs": "The subject is the vehicle, not a face: black body, lime spikes and blades, with figures that play against it."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model of a famous alien",
+   "tell": "Orders for one named film alien as a display model, 500 parts or more, not for figures.",
+   "differs": "Bigger, smoother and more finished than k1, with a prop or base that tells the story."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Large round eyes, one to three, are the first thing seen on the face.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Lime or bright green carries the alien, on the body, ship trim or both."
+  },
+  {
+   "id": "c3",
+   "cue": "A few non-human extras: horns, pointed ears, antennae, spikes or blades."
+  },
+  {
+   "id": "c4",
+   "cue": "The head is the biggest part and the body is small and plain.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Eyes in the source designs are large but set into a head and face.",
+   "lego": "The eyes are mostly huge round discs, one, two or three, and fill most of the face.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Aliens in cartoons have soft, curved bodies and slim limbs.",
+   "lego": "Body is a plain block with stubby legs; the head is a box (smooth and round on a large display model); limbs are short.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "pose",
+   "reality": "Alien characters move and gesture.",
+   "lego": "Standing or sitting still, facing the viewer, nearly symmetrical.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "An alien on its own, or in its own world.",
+   "lego": "Many sets add a human astronaut or hero as the other side of the story."
+  }
+ ],
+ "frame": "Almost all show the whole creature or craft, alone on a plain surface. Playsets add figures and a small side build. The largest model sits in a prop on a base. A pack may show a small scene.",
+ "surface_colour": "Studs show on the ships and in the small sets, and are covered on the head and face of most creatures. Two to five colours, with one bright main colour. Faces are printed, not built.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A tiny creature or character built from a few blocks, with a printed or single big eye and one or two main colours.",
+   "proportions": "Head or eye block as large as the body; legs stubby; limbs mostly left out.",
+   "scale": "About the size of a minifigure, some smaller, some taller.",
+   "appears": "A horn, wing, ear or tail, or one big eye.",
+   "absent": "Hands, mostly the mouth, fine body shape and any realistic anatomy.",
+   "direction": "Build one big eye or face on a plain block with one or two extras. Use one or two bright main colours.",
+   "usual": "1 figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One 55 part green alien standing next to a small dog, both from plain blocks."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Six small alien creatures with one big eye each, plus a small rock and a figure on a vehicle."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Two black alien craft with lime spikes or blades, each with astronauts and small aliens as figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "The famous green alien with three eyes, seated in a large rocket prop on a base, as a display model."
+  }
+ ],
+ "direction": [
+  "Make the eyes the main feature of the face: big, round, one to three, and put them near the front.",
+  "Pick one bright main colour, lime or green, and use it on the body or the ship trim.",
+  "Make the head the largest part and the body a plain, small block with stubby legs or none.",
+  "Add one to three non-human extras such as horns, pointed ears, antennae or blades.",
+  "Build the creature standing or sitting still, facing the viewer, nearly symmetrical.",
+  "If the set has figures, add a human astronaut or hero as the second side."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a realistic, slimy or organic alien body; keep it blocky.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not colour the alien in a realistic grey or beige skin."
+  }
+ ],
+ "also": [
+  "A made-up creature becomes a symbol: bright colour and a few traits.",
+  "Faces are printed or one big element, not built from many parts.",
+  "The main colour need not be green: orange on blue and teal work too.",
+  "A large display alien has a smooth, rounded, studless head, not a box.",
+  "Aliens can be plant hybrids with flowers, leaves and horns.",
+  "A creature may have no legs at all: one eye on a box head over a plain base.",
+  "Human figures carry weapons against the alien; the craft carries red lights and hoses."
+ ]
+}

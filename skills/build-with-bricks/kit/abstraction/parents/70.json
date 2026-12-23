@@ -1,0 +1,138 @@
+{
+ "ref": "70",
+ "name": "Robots, mechs and constructs",
+ "children": [
+  "70.10",
+  "70.20",
+  "70.30",
+  "70.40"
+ ],
+ "covers": "Fictional machines and constructs: Bionicle and Hero Factory figures and creatures, piloted mechs and exo-suits, toy robots, playset giants and named screen droids, plus programmable robots built from Mindstorms and education kits with hub, motors and sensors.",
+ "shared": [
+  {
+   "text": "A real weapon, claw or tool is sized to its arm; on toys and playsets it is far larger, often as long as the arm, the leg or the whole figure.",
+   "children": [
+    "70.10",
+    "70.20"
+   ]
+  },
+  {
+   "text": "A real machine or character stands at rest; here it is frozen in a fight pose, legs wide, one arm raised, weapon out, shown alone on white.",
+   "children": [
+    "70.10",
+    "70.20"
+   ]
+  },
+  {
+   "text": "Real fingers, hoses, cables and small casing plates are dropped; hands become grips, clips or claws and the casing a few large panels.",
+   "children": [
+    "70.20",
+    "70.30"
+   ]
+  },
+  {
+   "text": "Instead of real metal and dark plastic, a short palette of three or four theme or costume colours, with black or grey for joints or base.",
+   "children": [
+    "70.10",
+    "70.20",
+    "70.40"
+   ]
+  },
+  {
+   "text": "Real machines rarely have faces; here lens eyes, a visor or a round sensor pair give the model a gaze.",
+   "children": [
+    "70.30",
+    "70.40"
+   ]
+  },
+  {
+   "text": "A real giant machine is many times human height; the playset giant is only four to seven minifigures tall, with figures standing beside it or riding it.",
+   "children": [
+    "70.20",
+    "70.30"
+   ]
+  },
+  {
+   "text": "Larger models keep more of the real machine: big display robots and suits bring back panel lines, joints and some wires that small ones drop.",
+   "children": [
+    "70.30",
+    "70.20"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Open skeleton or chunky blocks",
+   "text": "70.10 keeps an open frame of thin joints with armour plates and gaps. 70.20 builds thick block limbs and a broad chest and warns against a thin skeleton; 70.30 stacks boxes and smooth panels."
+  },
+  {
+   "axis": "Pilot, rider or none",
+   "text": "70.20 shows the pilot in the chest or head of a small mech; a giant mech has a small clear cockpit, and the pilot may sit in it or stand beside. 70.10 puts a small rider only on creatures and machines. A robot nobody sits in, also a giant one, is 70.30. 70.40 has no figures."
+  },
+  {
+   "axis": "Invented hero or named screen robot",
+   "text": "70.10 and most of 70.20 are theme heroes in invented colours. 70.30 display models copy a named robot's outline, colours and stripes exactly; licensed 70.20 suits wear the character's colours."
+  },
+  {
+   "axis": "Built model or kit of parts",
+   "text": "70.40 is for a built robot, rover or humanoid; trays of sorted parts are not models. The other three always show a built model."
+  }
+ ],
+ "route": [
+  {
+   "if": "Bionicle or Hero Factory figure, armoured beast, or creature carrying a rider",
+   "go": "70.10"
+  },
+  {
+   "if": "A pilot in a walking mech, battle suit, titan or exo-suit",
+   "go": "70.20"
+  },
+  {
+   "if": "A named screen or game robot or droid, or a small invented toy robot",
+   "go": "70.30"
+  },
+  {
+   "if": "A robot nobody sits in, also a giant one, that figures fight",
+   "go": "70.30"
+  },
+  {
+   "if": "Mindstorms, an education kit, or a robot built around a programmable hub",
+   "go": "70.40"
+  },
+  {
+   "if": "Anything with a person inside, small or giant",
+   "go": "70.20"
+  }
+ ],
+ "kinds_common": "Small standalone figure or robot: one model, no figures, one idea. Playset giant: a mech or robot several figures tall with figures and side builds. Display model: a named robot or suit on a stand or base, often with a plaque.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One small figure or robot, alone, no side build: a mask or lens face, thin limbs and one oversized weapon, claw or aerial. No body mass, fingers or fine detail."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Still one model, mostly alone: a fuller figure with shoulder and chest plates or one detail panel, a weapon about as long as the arm. A pilot mech shows its pilot in the chest."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "The fork: either a large machine with a rider or figures beside it and one or two side builds, or a single robot on a stand. Spikes and armour grow; fingers and cables stay out."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Either a playset mech several figures tall with five or more figures and side builds, or a table-top copy of a named robot keeping its screen outline, often on a plaque or stand."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "Large display robots and suits of named characters, on a base or plaque; panel lines, joints, markings and some exposed mechanics return. Playset mechs of this size pose wide with sword or wings."
+  }
+ ],
+ "direction": [
+  "Decide first whether the order is a small standalone model, a playset giant with figures, a display model or a programmable robot.",
+  "Make the weapon, claw or tool much larger than real, and pose the model in a fight stance unless it is a display copy.",
+  "Replace fingers, hoses and cables with grips, clips, claws and large plates; bring machine detail back only in large display models.",
+  "Use three or four theme, costume or screen colours, not realistic metal grey, unless the named original is grey.",
+  "Give robots a face: lens eyes, a visor or a sensor pair.",
+  "For a giant beside minifigures, make it four to seven figures tall and stand figures around it."
+ ]
+}

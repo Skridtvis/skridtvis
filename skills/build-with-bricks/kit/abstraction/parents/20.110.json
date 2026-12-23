@@ -1,0 +1,90 @@
+{
+ "ref": "20.110",
+ "name": "Buildings (unspecified)",
+ "children": [
+  "20.110.10"
+ ],
+ "covers": "Shops, houses and town corner buildings: small promotional and company buildings on a base, a Creator cake shop, a micro modular row and a full modular corner inn.",
+ "shared": [
+  {
+   "text": "A real building is a whole volume; the model shows its recognisable street front, a door and large windows, and drops much of what is behind it, except in a modular town building.",
+   "children": [
+    "20.110.10"
+   ]
+  },
+  {
+   "text": "A real building rises from the ground; every model stands on a flat base with a street, path or garden edge.",
+   "children": [
+    "20.110.10"
+   ]
+  },
+  {
+   "text": "Real shops show their use only through fittings; the model adds signs, plants, lamps or food as small props that tell what the building is.",
+   "children": [
+    "20.110.10"
+   ]
+  },
+  {
+   "text": "A real roofline is often plain; the model gives the top a clear shape: gable, tower, chimney, awning or sign.",
+   "children": [
+    "20.110.10"
+   ]
+  },
+  {
+   "text": "A real front is many windows wide; small and micro models keep a few bays, two to four windows across.",
+   "children": [
+    "20.110.10"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Small solid block or town building",
+   "text": "Inside the one child: small promotional and company buildings are solid blocks with no figures or interior; town buildings and modular rows have storeys, signs, street edge, often figures and an open back; the modular town building is closed on all sides."
+  },
+  {
+   "axis": "Bright invented colours or real materials",
+   "text": "Small and micro models use clear invented colours and flat walls; the large corner inn keeps real brick, half-timber and roof colours and fine texture."
+  }
+ ],
+ "route": [
+  {
+   "if": "A building with no stated use, or a mixed town row",
+   "go": "20.110.10"
+  },
+  {
+   "if": "A house",
+   "go": "20.10"
+  },
+  {
+   "if": "A shop, cafe, hotel, bank or cinema",
+   "go": "20.20"
+  }
+ ],
+ "kinds_common": "Three kinds, all in the one child: the small standalone building on a base, about 100 to 250 parts, no figures, a solid block with a facade; the town building or micro row, from about 400 parts, several storeys or buildings, often with figures and props; and the modular town building, about 2,000 parts or more, closed on all sides with every room furnished.",
+ "size_ladder": [
+  {
+   "size_class": "50 to 149",
+   "text": "One small shop house on a base: a large arched window, a sloping roof, bright invented colours, no figures."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "Either a long low solid company building on a base with a flat roof, or a small shop with glass walls, awnings and a few figures, open at the back."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "A row of micro buildings on one street base, each a few bays and studs wide; no figures even at this part count; signs and towers oversized."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "A full corner building with two street faces in depth, real material colours and textures, shop front, props and seven figures in the street around."
+  }
+ ],
+ "direction": [
+  "Build the street face first: a door and large windows in a few bays.",
+  "Set the building on a flat base with a path, pavement or garden edge.",
+  "Give the top a clear shape such as a gable, tower or sign; enlarge it only on small and micro models.",
+  "Add a few small props that tell the use: signs, plants, lamps.",
+  "On small models pick clear colours for wall, roof and trim; large display buildings may keep real material colours."
+ ]
+}

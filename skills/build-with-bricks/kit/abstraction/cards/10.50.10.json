@@ -1,0 +1,316 @@
+{
+ "ref": "10.50.10",
+ "name": "Boats, rafts and small craft",
+ "covers": "Motor boats, jet skis, speedboats, sailboats, catamarans, canoes, kayaks, rafts, houseboats, fishing and rescue boats, and Technic hovercraft and power boats, from tiny to large.",
+ "stance": "On small and fantasy boats the LEGO hull is short and wide with a pointed bow, and one big feature stands out: a sail, fan or flag. A working boat is long and evenly proportioned, with a cabin amidships. Both have an open deck sized for minifigures. Rigging, ropes and the underwater hull are left out.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset boat sized for minifigures",
+   "tell": "Orders that name a figure, a theme or a rescue, a chase or an adventure; the boat carries or holds one or more minifigures.",
+   "differs": "Open deck for figures, bright theme colours, and from about 50 parts mostly side builds and animals around the boat. Two sorts: a working boat (police, fire, coast guard, fishing) has a long pointed hull, a cabin or wheelhouse in the middle, a mast with lights or radar, a role colour with a printed name and small gear true to the job; a fun or fantasy boat has a short hull and one oversized sail, fan or flag."
+  },
+  {
+   "id": "k2",
+   "kind": "Technic mechanical boat or hovercraft",
+   "tell": "Orders that say Technic, working parts, pull-back or moving fans, or a racing number.",
+   "differs": "Open beam frame under decal panels, fans or sails as printed panels, no figure."
+  },
+  {
+   "id": "k3",
+   "kind": "Small boat model without a figure",
+   "tell": "Orders for a tiny or promotional boat, about 20 to 35 parts, no minifigure named.",
+   "differs": "Only a hull and one or two shapes: a sail, windscreen, propeller or paddle."
+  },
+  {
+   "id": "k4",
+   "kind": "Display model of a named boat",
+   "tell": "Orders for a display or Ideas style boat, 230 parts or more, a real boat type, often shown on a stand or small base.",
+   "differs": "Longer hull, mast and finer detail; more of the real boat is kept than in playsets."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A pointed bow and a curved hull that tapers to the stern; the hull mostly reads first; on a catamaran the sail does.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "An open deck or cockpit where a minifigure sits or stands.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Sails are one flat or curved panel on a thin mast, tall against the hull.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A cabin with windows or windscreen, plus a mast or antenna, sits on the hull.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k4"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "An open frame of beams with decal panels, with fans, rudders or pipes standing in the open.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A real boat of this type is many figure-lengths long.",
+   "lego": "Under 150 parts the boat is about two to five figures long, just big enough to hold one or two.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real boats have rope rigging, rails, rudder, keel and a hull below the waterline.",
+   "lego": "Ropes and the underwater hull are left out; a mast stands bare with its sail panel.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Sail, fan, paddle or flag are small beside the hull.",
+   "lego": "On small and fantasy boats the one active feature, such as a sail, fan, oar, handlebar or flag, is oversized against the hull.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A boat sits alone on the water.",
+   "lego": "From 50 parts the boat mostly comes with side builds: rocks, an island, a second boat, animals, a monster or a car.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Hull and deck are smooth solid surfaces; the engine is hidden.",
+   "lego": "A Technic model shows a beam frame and working parts in the open, with panels laid over it.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "merged",
+   "reality": "A real boat has hull, deck, cabin and engine as separate parts.",
+   "lego": "Under 50 parts, hull and deck are one wedge or curved shape; one extra shape tells the type.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole boat, seen from the side and above, alone. Playsets of 50 parts and more mostly come with side builds and figures around the boat. Large playsets add a scene such as an island, a helicopter or an animal.",
+ "surface_colour": "Studs show on the deck and often on the bow; the hull sides are smooth with slopes. Two to five colours under 150 parts, up to six or seven above. On fun and fantasy boats colours follow the theme, not the real boat: lime, pink, orange. A working boat has a role colour with a printed name. Technic carries printed numbers and stripes.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A tiny hull with one figure; one active part, such as a sail, fan, oar or handlebar, makes the type clear.",
+   "proportions": "Hull short and wide, about two figures long; one part oversized.",
+   "scale": "Boat about two figures long, holds one figure.",
+   "appears": "Pointed bow, one mast or handlebar, or a windscreen and outboard motor.",
+   "absent": "Cabin, rigging, rails and mostly the engine are left out.",
+   "direction": "Build a wedge hull with an open spot for one figure and one active part; make that part oversized on a fun or fantasy boat.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A boat for one to three figures, with a cabin or open deck, often with rocks, animals or a small second boat beside it. A racing speedboat comes alone, with a closed canopy.",
+   "proportions": "Hull about three to five figures long; a cabin, if any, small against the hull.",
+   "scale": "Hull holds two or three figures.",
+   "appears": "Cabin or canopy, flag, mast, oars; side builds begin.",
+   "absent": "Rigging, rails, interior and mostly the engine are left out.",
+   "direction": "Build a pointed hull with an open deck for figures and a small side build. A fun or fantasy boat gets one oversized feature, a working boat a small wheelhouse and a mast.",
+   "usual": "1 figure, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A larger boat with cabin, antennas or crane, plus side builds, figures and often a smaller boat or an animal.",
+   "proportions": "Hull longer, about five to eight figures long; cabin and mast small against the hull.",
+   "scale": "Several figures stand on deck.",
+   "appears": "Cabin with windows, antennas, crane, flags, second small boat.",
+   "absent": "Interior, most rails and rigging are left out.",
+   "direction": "Build a long hull with a cabin, a mast or crane, and give the playset side builds.",
+   "usual": "3 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A large playset boat with cabin, sails or crane, three to six figures and big side builds such as a monster or helicopter, or smaller ones such as jet skis and dolphins.",
+   "proportions": "Hull long and broad; sails and monsters are very large against it.",
+   "scale": "Many figures fit on deck.",
+   "appears": "Wheelhouse, liferaft, helicopter, catamaran twin hulls, large sails.",
+   "absent": "Mostly the interior, rigging and the underwater hull are left out.",
+   "direction": "Build a long hull with cabin or sail and a large side build; keep colours bold, or in the role colour on a working boat.",
+   "usual": "3 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A Technic boat or hovercraft with fans or twin hulls; frame and panels with decals, no figure.",
+   "proportions": "Long and low, panels over a beam frame; fans and sails stand tall.",
+   "scale": "No figure.",
+   "appears": "Fans, skirt, engine in the open, printed numbers and stripes.",
+   "absent": "Smooth hull, interior and cabin are left out.",
+   "direction": "Build an open frame with panels, show fans or pipes in the open, add printed numbers.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A large Technic hovercraft with a ramp and a small truck."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A hull and one or two shapes: a sail, windscreen, propeller, paddle or jets; no figure.",
+   "proportions": "Hull short; the sail, paddle or jets are large against it.",
+   "scale": "No figure.",
+   "appears": "One sail, windscreen, propeller or paddle.",
+   "absent": "Cabin, rigging, rudder and engine are left out.",
+   "direction": "Build a wedge or curved hull in one or two shapes and add one large feature.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A junk boat with three sail plates on a tall hull."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A sailboat; a historic lifeboat."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A large fishing boat with a deep hull, wheelhouse, masts and nets; a paddle-wheel merchant boat with a house-like superstructure, chimney and rails."
+  }
+ ],
+ "direction": [
+  "Except on a hovercraft or a beam-built boat, start from a pointed bow and a curved hull that tapers to the stern, before anything else.",
+  "For a playset boat, leave an open deck or cockpit where a minifigure sits or stands.",
+  "Give a small, fun or fantasy boat one oversized active feature: a sail, fan, oar, handlebar or flag.",
+  "Build sails as one flat or curved panel on a thin bare mast; leave out ropes.",
+  "On playset and display boats of 150 parts and more, add a cabin with windows and a mast or antenna.",
+  "On a playset from 50 parts, build a side element beside the boat, such as rocks, an animal or a second boat.",
+  "For a Technic boat, show the beam frame and fans in the open under panels."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not rig sails with ropes or cloth; use one panel on a bare mast.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not close the deck with a full cabin on a small playset; keep it open for the figure. (A racing speedboat may have a canopy.)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not cover a Technic boat with a smooth solid hull.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "On fun and fantasy craft colours follow the theme or toy line, not the real thing; working craft take a role colour.",
+  "Printed parts carry numbers, stripes and names.",
+  "Engines are built in the open as a play feature: outboard motors, a dinghy engine, a speedboat engine.",
+  "Non-Technic hulls carry printed names and numbers: POLICE, FIRE 60005, 96, BL-1998.",
+  "A small racing speedboat can be a twin-hull catamaran with long narrow hulls, not short and wide.",
+  "Large display boats may carry a house-like superstructure with realistic brown and tan colours, rails, anchor and chain."
+ ]
+}

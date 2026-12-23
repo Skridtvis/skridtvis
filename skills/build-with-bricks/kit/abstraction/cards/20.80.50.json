@@ -1,0 +1,99 @@
+{
+ "ref": "20.80.50",
+ "name": "Space, moon and planet bases",
+ "covers": "Playsets of a base on another world: a domed habitat or tower with a landing craft, rover and dish, run by figures in space suits. About 440 to 1,420 parts.",
+ "stance": "The LEGO base is a playset for figures: a few bright modules in one scene, with glass and open sides so hands reach in. The real thing is a sealed, grey, windowless outpost.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Space base playset for minifigures",
+   "tell": "Asks for a base, station or outpost on the moon, Mars or an alien world, with astronauts, a rocket or a rover.",
+   "differs": "A figure-scale scene with a habitat, a craft and side builds."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A domed or glazed habitat module, clear or tinted, that shows the inside."
+  },
+  {
+   "id": "c2",
+   "cue": "A rocket, lander or rover stands beside the base as a separate build."
+  },
+  {
+   "id": "c3",
+   "cue": "A dish, antenna or radar on a mast or on the roof."
+  },
+  {
+   "id": "c4",
+   "cue": "Figures in space suits stand, ride or work around the base."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Habitats are sealed with few small windows.",
+   "lego": "Large clear domes and glass panels, or open sides, show the interior."
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "No creatures or fantasy technology.",
+   "lego": "Aliens, glowing crystals or insect-like machines are added as play features."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "A base is many modules spread over a wide area.",
+   "lego": "A few modules sit close together on one compact ground plate, or the base is one block on legs."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Bases are dull grey or white, often covered in dust.",
+   "lego": "Bright colour groups: blue and green, white and purple, white and orange."
+  }
+ ],
+ "frame": "A scene, on a ground plate or raised on legs, not a lone building. The base is whole, usually open or glazed, with a craft, a rover and several figures as side builds.",
+ "surface_colour": "Studs show on roofs and ground plates, covered on walls and domes. Three or four main colours, chosen as team colours, not real colours. Prints carry screens and planet logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A fortress on legs with a green glass dome, a flyer and a tower."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A long double-dome base with an interior, a dish mast, a rocket and a rover, with four figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A tall tower with a glass control room on a box base, a crane arm, a rocket, a rover and nine figures."
+  }
+ ],
+ "direction": [
+  "Build the base as a figure-scale scene: one habitat, one craft, one rover, a dish and some figures.",
+  "Make the habitat module glazed or open so the inside shows.",
+  "Use two to four bright colours as team colours, not the real grey.",
+  "Add one alien or glowing play feature."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not make the habitat a sealed, windowless block."
+  }
+ ],
+ "also": [
+  "A base can stand raised on legs or landing struts, not flat on the ground.",
+  "A base can be built for mini-dolls instead of minifigures.",
+  "Interiors are furnished as rooms: beds, screens, a greenhouse with plants, a control room.",
+  "A crane arm on the tower and small robots beside the figures suit a large base.",
+  "The rover is a large wheeled truck or a small buggy."
+ ]
+}

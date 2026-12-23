@@ -1,0 +1,290 @@
+{
+ "ref": "20.20.10",
+ "name": "Shops, stores and markets",
+ "covers": "Market stalls, carts, kiosks, newsstands, single shops (bakery, deli, toy, book, grocery, antique), brand stores, small shopping malls and market squares, from tiny stalls to street buildings.",
+ "stance": "The model is the shopfront and its goods, not the real shop. A real shop is a deep room with shelves and storerooms; the LEGO version keeps the front, an awning, a big sign and a few oversize goods, and leaves the inside shallow or open; only a large display shop furnishes its floors.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "playset for minifigures",
+   "tell": "Sets for play, with figures, mostly bright colours and side builds; themes like Friends, City, Creator, Disney; sizes from 30 to 1,800 parts.",
+   "differs": "Open at the back or front for play, with figures, animals, vehicles and street items around; shops, stalls or markets merged into a few units."
+  },
+  {
+   "id": "k2",
+   "kind": "display model of a shop",
+   "tell": "Adult display or ideas sets; kiosks, stalls and detached shop houses (a modular street block is its own kind), 150 to 2,500 parts, named like Corner Kiosk.",
+   "differs": "Closed on all sides with fine detail; fewer play extras, though figures and a tree or truck stand outside."
+  },
+  {
+   "id": "k3",
+   "kind": "small shop with no figure",
+   "tell": "Small promotional or brand-store model, no figure, under 50 to 400 parts; Bricktober, brand store, bakery.",
+   "differs": "A tiny facade or stall, no figure scale, sign or logo much larger than the shop; microscale at 150 and up."
+  },
+  {
+   "id": "k4",
+   "kind": "Modular street building",
+   "tell": "Modular, street block, shop with flats above, for adults.",
+   "differs": "Closed on four sides on a full square base plate with pavement and lamp; three storeys, plain side walls to join neighbours, each floor furnished and lifting off."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "An open or glazed front with the goods in view: a counter, display or window with food, books or toys."
+  },
+  {
+   "id": "c2",
+   "cue": "A striped or coloured awning or canopy over the counter or door.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A big sign, logo or one oversize product that names the trade (giant sandwich, croissant, TOYS letters)."
+  },
+  {
+   "id": "c4",
+   "cue": "A seller or customer at the counter, a figure the shop is sized for.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Trade props around the counter: till, crates, flowers, a bench or cart."
+  },
+  {
+   "id": "c6",
+   "cue": "A decorated roof or upper storey above the shopfront.",
+   "scope": {
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A shop is a deep room with shelves, stock room and several rooms behind the front.",
+   "lego": "On playsets and small models, one shallow room or just a counter, often open at back or front; a large display shop has furnished rooms on each floor."
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Signs and goods are modest against a person.",
+   "lego": "Often one sign, emblem or product is much bigger than a figure: giant sandwich, cup, letters, croissant, oversize goods."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "A market is dozens of stalls; a mall has many units and corridors.",
+   "lego": "Two to four stalls or small shops stand for the whole market or mall, with one focal build. A microscale display can show a whole street of a dozen facades."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A shop stands in a street among other buildings and traffic.",
+   "lego": "Hydrant, bike, car, tree, animals, stalls or garden are built around the shop as side builds."
+  },
+  {
+   "id": "d5",
+   "aspect": "proportions",
+   "reality": "A brand store or bakery is a wide building with many bays.",
+   "lego": "A narrow two-storey facade a few studs wide, with one big sign.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "dropped",
+   "reality": "A shop is a closed building with a back wall and sides.",
+   "lego": "The back or side is open or bare so figures can reach in; only the front is detailed.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly the shopfront alone, on a small base or in a scene. Stalls and carts stand whole; houses are open at the back for play. Display models are closed and whole. Playsets bring side builds and figures.",
+ "surface_colour": "Studs are in view on bases, counters and roofs of playsets; display models cover most studs. Colours are bright and few per part: three to six in small sets, ten and more in large ones, chosen for cheer, not for the real shop; a dark or historic theme takes its own dark or brown tones. Printed signs carry names and goods.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single stall, cart or counter with one or two goods and a figure beside it; no building.",
+   "proportions": "Real stalls are waist high to a person; the model is a small cart with oversize goods.",
+   "scale": "Sized for one minifigure to stand beside.",
+   "appears": "Striped canopy and a few goods.",
+   "absent": "Walls, shelves, any shop room.",
+   "direction": "Build one stall with a canopy and two or three goods, a figure beside it.",
+   "usual": "1 figure, mostly side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A kiosk, food counter or small shopfront with awning and props, often with street items and one or two figures.",
+   "proportions": "Kiosk or shopfront about as wide as two figures; goods, signs and one prop are oversize.",
+   "scale": "Sized for minifigures.",
+   "appears": "A sign or oversize emblem, a side build such as a hydrant, bike or mailbox.",
+   "absent": "Interior, shelves, back wall.",
+   "direction": "Give a counter, an awning and one oversize sign or product; add one or two street items.",
+   "usual": "1 to 2 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A shopfront or open workshop of one house, with a counter, goods, a roof and two figures; or a few separate open stalls with many figures.",
+   "proportions": "Facade wide and low, one room deep, or narrow tall free stalls; signs and goods oversize against the figures.",
+   "scale": "Sized for minifigures.",
+   "appears": "A real roof or upper storey, a large sign, often a few side builds.",
+   "absent": "Interior depth, shelves, back room.",
+   "direction": "Build the shopfront with awning, goods and a big sign; add a roof and leave the back open. A market is two or three separate stalls instead.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A house or a few small shops or stalls with awnings, signs and several figures; a market is shown as a few buildings.",
+   "proportions": "One or two buildings stand for a street or market; signs and goods mostly oversize.",
+   "scale": "Sized for minifigures.",
+   "appears": "Several figures, animals, vehicles, a second shop or stall.",
+   "absent": "Back rooms, real market crowd.",
+   "direction": "Build one or two shops with a sign and mostly an awning, open at the back; add stalls and a vehicle for a market.",
+   "usual": "3 to 4 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A shop house or a market of several buildings or stalls, open at the back, with up to seven figures and street items.",
+   "proportions": "Few units stand for a mall or market; roofs and signs are large.",
+   "scale": "Sized for minifigures.",
+   "appears": "Scene extras: carousel, stage, snow, bike, car; many figures.",
+   "absent": "Back rooms, real mall or market size.",
+   "direction": "Cover the market with three or four units and one focal build; fill the front with goods and figures.",
+   "usual": "5 to 6 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A closed display kiosk, stalls or newsstand, often with a seller, finished on all sides with detail.",
+   "proportions": "Tiny building, one room; goods and papers oversize against the seller.",
+   "scale": "Sized for one minifigure.",
+   "appears": "Detailed awning, sign and roof; goods piled in view.",
+   "absent": "Interior beyond the counter, walls of neighbours.",
+   "direction": "Make the kiosk or stalls detailed on all sides; pile goods in view and let the sign lead.",
+   "usual": "1 figure, sometimes side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A closed display house with a shop at street level and rooms or a tower above, detailed on all sides.",
+   "proportions": "Narrow, tall house with a steep roof and the shop only on the ground floor; or a wide, low western store with false front, porch and shallow roof.",
+   "scale": "Sized for minifigures.",
+   "appears": "Signs, window boxes, trees, a cart or truck outside.",
+   "absent": "Neighbours.",
+   "direction": "For a detached shop house (a modular street block is its own kind), put the shop at street level, add storeys and roof, detail every side, add a tree and a vehicle. On a large display shop, furnish the sales room and each floor above, and let floors or roof lift off.",
+   "usual": "6 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A harbour market below a castle, with many figures (2,560 parts)."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small stall with glass case and awning, no figure; goods and props oversize."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small arch-front gift shop with shutters and oversize gifts, no figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A small display building with no figure, shrunk to a short two-storey front with a big sign or emblem.",
+   "proportions": "Real shop reduced to a narrow facade; logo, sign or croissant oversize.",
+   "scale": "Too small for figures.",
+   "appears": "Glass fronts, awnings, sign, small vehicles or street items.",
+   "absent": "Interior, sides, all depth.",
+   "direction": "Build a narrow two-storey front with glass, one big sign and an awning; skip the inside.",
+   "usual": "no figure, sometimes side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A green grocer in a closed corner house of three storeys on a full square plate with pavement (2,358 parts)."
+  },
+  {
+   "kind": "k4",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A bookshop in a closed street house of three storeys on a full square plate with pavement (2,504 parts)."
+  }
+ ],
+ "direction": [
+  "Build the front and the goods first: a counter or glazed front with goods in view.",
+  "On a playset or small model, add one big sign, emblem or product that names the trade, oversize against the figures; a lifelike display shop keeps a sign of true size.",
+  "For playsets, add an awning (not in a dark fantasy alley) and a figure at the counter or door; leave the back open.",
+  "At figure scale, show a market or mall with two to four stalls or units and one focal build, not many.",
+  "Add side builds around the shop: street items, an animal, a vehicle or a tree.",
+  "From 150 parts give the shop a decorated roof or an upper storey.",
+  "For a small model with no figure, build a narrow two-storey front and keep the sign large."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On a playset or a model under about 1,000 parts, do not build a deep interior with shelves and a back room; keep the shop to the front and counter. A large display shop gets a furnished sales room and floors above that lift off."
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the front bare; put goods or an awning where the customer looks."
+  },
+  {
+   "id": "x3",
+   "text": "Do not build a whole market of many stalls in a model under 150 parts; build one stall.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A building gets a roof and a plain chimney or small decorations on top.",
+  "Playsets bring cheerful colours and a few figures; display models fit more detail into the same size.",
+  "Licensed and fantasy themes (Harry Potter, Ninjago, Monkie Kid) colour shops by theme mood, dark and gloomy too.",
+  "A 2,750-part microscale display gives a whole shopping street of a dozen facades with microfigures.",
+  "A western general store: one storey, false front, porch with goods, horses and covered wagon.",
+  "A game-world market splits into separate freestanding booths, with many more figures than stalls.",
+  "A very small marketplace is one stall plus a figure carrying goods on a pole."
+ ]
+}

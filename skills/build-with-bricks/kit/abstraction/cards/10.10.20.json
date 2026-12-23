@@ -1,0 +1,355 @@
+{
+ "ref": "10.10.20",
+ "name": "Cars and coupes",
+ "covers": "Road cars, sports cars and screen cars (Batmobiles, Ecto-1, a DeLorean, Sonic and Mario cars), from 30-part toys to 3,900-part Technic supercars. Race cars: 10.10.10, but one named real car with one driver is k5 here. Off-road trucks on raised tyres, Jeeps and SUVs: 10.10.70.",
+ "stance": "The LEGO car is a toy-scale body on four wheels, bigger than real on small models. Small models squeeze the car into a short, wide block with a canopy and one loud feature. Technic cars are near true shape but open: frame, seats, no glass. Display models copy the original's stance and trim. A small named real car for one driver is low and long like the original.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Technic car with open frame",
+   "tell": "Ordered as Technic, mechanical or supercar, usually 500 parts or more; or a small racer on a beam chassis.",
+   "differs": "Frame, seats and engine stay in view and there is no glass. Body panels are curved sheets over a beam skeleton. Wheels are near true size above 1,000 parts."
+  },
+  {
+   "id": "k2",
+   "kind": "Car for minifigures",
+   "tell": "Ordered with figures, a scene or a character, or as a playset; the car has a seat for a figure. A real make or model for one driver: k5.",
+   "differs": "Cabin is sized for a seated figure. The car is stubby and wide, with print or stickers, and a prop or side build beside it."
+  },
+  {
+   "id": "k3",
+   "kind": "Large display car, no figures",
+   "tell": "One car of 200 parts or more, no figures; a named original or a bold fantasy car; may stand on a base.",
+   "differs": "Built for looking at, not for play. The body is smooth and close to the original; trim such as mirrors and plates appears from about 1,000 parts, but not on screen cars."
+  },
+  {
+   "id": "k4",
+   "kind": "Tiny brick-built car, no figures",
+   "tell": "Ordered as a small, mini or promotional car, under 150 parts, a toy shape with one canopy and one wing.",
+   "differs": "A short block body on oversized wheels with one windscreen and one loud feature. No doors, no interior beyond a seat and steering wheel. Colour stays to two or three."
+  },
+  {
+   "id": "k5",
+   "kind": "Named real car, one driver",
+   "tell": "A real make or model, small, for the shelf or a figure, 180 to 400 parts a car. With a rival car, a crew or a scene: 10.10.10 k2.",
+   "differs": "About 8 studs wide and 19 to 20 long, low, the original's outline, lights and livery by print, wheels near true; no side build."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Four large round wheels at the corners, clearly visible from the side."
+  },
+  {
+   "id": "c2",
+   "cue": "A clear or dark windscreen and canopy over a visible seat or driver space.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3",
+     "k4",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "The car's face: headlights, grille and bumper shaped like the original."
+  },
+  {
+   "id": "c4",
+   "cue": "Open frame: seats, engine and struts left visible, with no glass.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Real-car trim: mirrors, door seams, badge, number plate or sponsor print. Screen cars carry logos and a name plate instead.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ],
+    "sizes": [
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A car is long and low, with wheels about a third of its height.",
+   "lego": "Short, tall and wide body on oversized wheels, about the width of a figure. (mostly)",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Separate doors, handles, side windows, pillars and mirrors.",
+   "lego": "One canopy or windscreen on a smooth block; no door seams, handles or mirrors.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Sealed painted body with glass all round.",
+   "lego": "No glass; the frame, seats and engine show through an open cabin and gaps between panels.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Lights, grille, wing and scoop are small against the body.",
+   "lego": "The identifying feature is oversized: big round lights, a large wing, a scoop or a wide grille.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ],
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "scale",
+   "reality": "A car holds adults and is about 2.5 adults long.",
+   "lego": "Built around the figure: about 2 to 3 figures long, the cabin only just fits one or two figures.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k5"
+    ]
+   }
+  }
+ ],
+ "frame": "Almost always the whole car, alone, from a high front three-quarter view. Playsets add figures, props or a second vehicle beside it; display models add a stand or plate; a few Technic cars add a bag or name plate.",
+ "surface_colour": "Studs show on small and playset cars (roof, bonnet) and are mostly covered on large and Technic cars. Two to four colours: the real body colour, black tyres, grey trim. Livery is print or stickers. Screen cars of plated armour (a Tumbler, a Batmobile) keep many studs on top; a display Batmobile is almost all black.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small Technic or Racers car on a beam chassis, open and mechanical, 54 to 83 parts.",
+   "proportions": "Short and wide with huge tyres; a real sports car is low and long.",
+   "scale": "No figure.",
+   "appears": "Engine block, exhaust pipes, a big rear wing or a roll frame.",
+   "absent": "Body shell, glass, doors and interior.",
+   "direction": "Build an open beam chassis on big tyres, then add one engine or wing detail that names the car.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Two Technic cars: an off-road SUV and a Batmobile Tumbler, both with black frames and chunky tyres."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A 1,300 to 1,550 part Technic car on a beam frame; three have an open body, the F1 car is covered.",
+   "proportions": "Long, low and wide like the real car, with wheels near true size.",
+   "scale": "No figure.",
+   "appears": "Door lines, mirrors, badges, spoked wheels and a seat row.",
+   "absent": "Glass and smooth panels; beam edges still show.",
+   "direction": "Make the stance true: low, long, wide, real-size wheels; cover the outside with panels but leave seats and frame in view.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "2,500 and more",
+   "what_it_is": "A 2,570 to 3,890 part Technic car with a full panelled body, an open cabin and no glass; supercars and 4x4s.",
+   "proportions": "Close to the real car: wide and low supercars, a tall boxy 4x4; true-size wheels with brand-like rims.",
+   "scale": "No figure.",
+   "appears": "Curved panels, light units, mirrors, door seams, seats and dashboard, badges, a roof rack on the 4x4.",
+   "absent": "Glass and mesh; panel gaps show and the roof is open or a frame.",
+   "direction": "Cover most of the body with smooth panels in the real colour, keep the cabin open, copy the lights, grille and wheel rims.",
+   "usual": "no figure, mostly side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "Two playset cars (a fire jeep, a ninja buggy), about 30 to 40 parts, with huge wheels and an open cab for one figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Two playset cars, a doctor's car and a blue Sonic racer, each with a windscreen and a seat for one figure."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A car for one or two figures, 240 to 390 parts: a vintage convertible, a Batmobile with van, and two Sonic cars.",
+   "proportions": "The convertible has an enlarged grille and wings; fantasy cars are tall, with oversized wheels and wings.",
+   "scale": "Cabin holds one or two figures; car about 2 to 3 figures long.",
+   "appears": "Print or stickers, windscreen and seat, separate headlights, wheel arches.",
+   "absent": "Interior detail, opening doors, wipers; engine mostly closed.",
+   "direction": "Build a cabin for one seated figure under a clear windscreen; add one prop beside the car that tells the story.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A car for figures, 510 to 870 parts: Ecto-1, a Batmobile and a Ford Anglia; most come with a scene.",
+   "proportions": "Anglia and Ecto-1 near true shape; the Batmobile is longer, with huge wings.",
+   "scale": "Figures sit inside or stand beside; car about 3 figures long.",
+   "appears": "Door lines, mirrors, plates, a seat row.",
+   "absent": "Engine bay and full interior; side builds carry the story instead.",
+   "direction": "Build a body wide enough for seated figures with door seams and mirrors; add one side build.",
+   "usual": "3 figures, mostly side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "One large playset Batmobile of 1,456 parts with a crowd of hero and villain figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A single car without figures, 200 to 480 parts: a DeLorean, an Enzo, Bowser's car, a 3-in-1 car.",
+   "proportions": "Enzo and DeLorean near true length to width; Bowser's car tall and boxy; the 3-in-1 cars short.",
+   "scale": "No figure beside it; Bowser sits inside his car.",
+   "appears": "Windscreen or glass roof, headlights, side vents, wheel arches, a printed badge.",
+   "absent": "Opening doors, mirrors, most of the interior.",
+   "direction": "Get the wedge or box profile right first, then add lights and grille, and one named detail such as pipes or horns.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "Two cars: a red F1 car on a stand with a figure, and a white convertible with stripes."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A display car of 1,000 to 2,300 parts, alone or on a base: two Batmobiles, a vintage racer, the Mini Cooper twice.",
+   "proportions": "Mini and racer near true shape; the 1989 Batmobile longer and lower than any road car; the Tumbler short, wide and high, a squat armoured shape.",
+   "scale": "No figure, but a Batman may stand beside a Batmobile.",
+   "appears": "Mirrors, door lines, plates, seats, exhausts, spoked wheels, badges, a name plate or base. A screen car shows seats and gadgets instead of mirrors and plates.",
+   "absent": "Engine and moving parts; some studs still show on the Batmobiles.",
+   "direction": "Fix stance and colour first; add badge, mirrors, door lines and a plate (not on a screen car); for a model shown on a base add a base and name plate.",
+   "usual": "no figure, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "under 50",
+   "what_it_is": "A toy-like car of 31 to 49 parts: a body, four wheels, one canopy and one dominant colour.",
+   "proportions": "Short, tall and wide, with oversized wheels and a short bonnet; real cars are long and low.",
+   "scale": "No figure.",
+   "appears": "One pair of lights, a canopy or windscreen, one wing or scoop, print or a sticker.",
+   "absent": "Doors, handles, interior, mirrors, number plate.",
+   "direction": "Build a wide base on four big wheels, one canopy, a pair of lights and one wing or scoop; stop there.",
+   "usual": "no figure, no side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "what_it_is": "A small car of 54 to 70 parts: sloped bonnet, windscreen canopy, rear wing, lights and wheel arches.",
+   "proportions": "Longer and lower than the under-50 cars but still short and wide; wheels still oversized.",
+   "scale": "No figure.",
+   "appears": "Sloped bonnet, wheel arches, tail lights, a stripe or livery.",
+   "absent": "Doors, mirrors, plate; interior beyond a seat and steering wheel.",
+   "direction": "Round the nose with slopes, show the wheels under arches, add a rear wing and lights.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k5",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A BMW M3 race car with a driver: boxy shape, round lamps, gold wheels and printed livery."
+  },
+  {
+   "kind": "k5",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A set of two Lamborghini race cars with two drivers: low wedges with a big wing, side vents and door lines, no side build."
+  }
+ ],
+ "direction": [
+  "Work out the kind first: toy block under 150 parts, car for figures, named real car for one driver, display car, or open Technic frame.",
+  "Under 150 parts, use big wheels, one canopy, a pair of lights and one loud feature; leave doors and mirrors out.",
+  "For a Technic car, leave frame, seats and engine open and fit no glass.",
+  "For a car for figures, size the cabin for one seated figure and add one prop beside it. A named real car for one driver gets no prop: build it low and long, with the original's outline, wheels near true, and lights and livery by print.",
+  "Copy the original's face: headlights, grille and bumper; make its signature feature bigger on small models, but not on a named real car for one driver.",
+  "From about 1,000 parts add real-car trim: mirrors, door seams, badge, plate. On a screen car use logos and a name plate instead."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not close a Technic body with panels and glass; keep the frame, seats and engine in view.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "500 to 999",
+     "1,000 to 2,499",
+     "2,500 and more"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not add separate doors, handles or side windows on cars under 150 parts.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Body colour copies the real vehicle in one or two main colours, with black tyres and grey trim.",
+  "A named licensed vehicle is recognised by a few exaggerated features, not by accurate proportions.",
+  "Display models of screen cars (Tumbler, 1989 Batmobile) leave studs and exposed plates on top; faceted plating stands in for smooth panels.",
+  "Display Batmobiles sit on a mid-body stand with a printed spec plate; figures go on a separate small stand.",
+  "Small and mid cars add play extras not on the original, such as exhaust flames or a raised engine block.",
+  "The Technic hypercar uses flexible tubes to draw body curves and a printed badge for the grille."
+ ]
+}

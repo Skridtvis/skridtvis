@@ -1,0 +1,230 @@
+{
+ "ref": "80.10",
+ "name": "Logos, letters, tiles and signs",
+ "covers": "Printed event and store tiles, small name and letter signs, number figures, and display models of brand logos and emblems such as film titles, a football emblem and a school crest.",
+ "stance": "The model is the mark itself, not the thing it stands for. A logo becomes a raised, thick, solid-colour relief that reads from the front at once. Small sizes drop to a printed tile or a few letters on a plate.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Printed tile with text or logo",
+   "tell": "One part, order says tile, event or store name, or promotional tile.",
+   "differs": "Not for design use: a printed giveaway. Nothing is built; one printed tile carries the logo and a line of text."
+  },
+  {
+   "id": "k2",
+   "kind": "Small built sign or letter set",
+   "tell": "Name sign, letters, plaque or word on a plate, under 200 parts, often a seasonal or store set.",
+   "differs": "A few letters or a name strip on a plate or board, with print or stickers for small text."
+  },
+  {
+   "id": "k3",
+   "kind": "Display logo or emblem model",
+   "tell": "A named brand, film, team or house logo, mostly 150 parts or more, made to stand or hang.",
+   "differs": "A large relief of the logo in brick colours with raised depth, built alone unless the order or the brand's own story gives an object, figure or motion."
+  },
+  {
+   "id": "k4",
+   "kind": "Letters or numbers turned into characters",
+   "tell": "Numbers or letters as animal or character figures.",
+   "differs": "The letter shape is the body of a character; it is not a sign."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The word, mark or emblem fills the model, faces front and reads at once."
+  },
+  {
+   "id": "c2",
+   "cue": "Brick colours follow the logo colours: one solid colour for each area of the real mark. A mascot takes its own colours.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Letters or emblem sit on a contrasting plate or backing, so the word stands out.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Letter strokes are thick, about two studs or more, and the holes in letters stay open.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Small text, dates and names are printed on a tile or on stickers, not built."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "added",
+   "reality": "A logo is a flat graphic with no depth.",
+   "lego": "A logo model is built as a raised slab or relief several studs thick.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A store or event sign is a large artwork.",
+   "lego": "It shrinks to one printed tile with a logo and a line of text.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Real emblems have gradients, outlines, fine linework and glitter.",
+   "lego": "These are flattened into solid blocks of colour and simplified shapes; print on a tile can keep the fine lines.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A flat logo has no extra objects on it.",
+   "lego": "Some licensed marks carry a sculpted extra from the brand's own story (a trophy, animals, figures, a turning stand); a plain mark has none. Add one only when the order names it or the brand's own story gives it.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "The whole mark, seen from the front. Tiles and small signs lie flat or sit on a plate. Display models stand on a small stand or base, or hang. Figures are added in a few.",
+ "surface_colour": "Studs are in view on small signs and plates, and mixed or covered on display models. Tiles are smooth. Colours: two to three on tiles, three to ten on displays, following the real logo. Print or stickers carry small text and dates.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single printed tile, with a logo and a line of text.",
+   "proportions": "A small flat rectangle; the real sign is far bigger.",
+   "scale": "Smaller than a minifigure.",
+   "appears": "Event or store name and a heart or flag logo, all printed.",
+   "absent": "Any building, car or figure; anything built.",
+   "direction": "For a printed giveaway use one printed tile. For a design order under 50 parts, build one short word, one letter or a very simple mark on a small plate in two colours; if the mark does not fit, print it.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A few letters, a short word or a plaque on a small plate or board.",
+   "proportions": "Wide and flat, a few studs high; each letter is a few studs.",
+   "scale": "Smaller than a minifigure; one has a figure beside the board.",
+   "appears": "Curved letters in one dark colour on a bright plate; printed writing area; a mosaic of blocks.",
+   "absent": "Full alphabets; any depth or relief in the lettering.",
+   "direction": "Build one short word in one dark colour on a bright plate; print small text.",
+   "usual": "no figure, sometimes side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One name sign with a decorated frame and a sticker sheet for letters."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "One long white plate carrying a name in dark curved letters."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A logo or emblem built as a relief or panel, on a base or stand, with one extra feature.",
+   "proportions": "Wide, with depth; letters and shapes much thicker than in the real flat logo.",
+   "scale": "Mostly no figures.",
+   "appears": "Solid logo colours, a stand or base, a turning or sculpted extra.",
+   "absent": "Gradients, fine outlines, the original surroundings.",
+   "direction": "Build the logo in its colours as a relief, alone; add an object, figure or motion only when the order names one or the brand's own story gives it, and keep scenery out.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "A large logo or crest with real depth, on a stand or box.",
+   "proportions": "Wide, with deep thick strokes; thicker than the flat real logo.",
+   "scale": "Figures, where present, are tiny against it.",
+   "appears": "Sculpted animals or greeble, figures peeking from behind, a backing box.",
+   "absent": "Gradients, fine edge lines and outlines.",
+   "direction": "Build deep, thick solid-colour letters or shapes on a backing; add an object, figure or motion only when the order names one or the brand's own story gives it.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Ten numbers, each turned into an animal figure on a small plate."
+  }
+ ],
+ "direction": [
+  "Make the mark itself the whole model: front facing, filling the frame, readable at once.",
+  "Use one solid brick colour for each colour area of the real logo.",
+  "Build large logos as thick raised relief several studs deep, not as a flat picture.",
+  "Make letter strokes about two studs wide and keep the holes in letters open.",
+  "Put letters or emblem on a contrasting plate or backing so the word stands out.",
+  "Under 50 parts, build one short word, one letter or a very simple mark on a small plate in two colours; if it does not fit, print it.",
+  "Put small text, dates and names on a printed tile or stickers. Build the mark alone; add an object, figure or motion only when the order names one or the brand's own story gives it."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not draw letters as a thin outline; build solid letters.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a street, buildings or vehicles around a logo.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not build a printed giveaway tile out of several parts; keep it one printed part.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Promotional and anniversary sets carry the occasion, such as a date, year or name, as printed text.",
+  "A large display model comes with its own stand or is made to hang.",
+  "A brand mascot can be the model: a sculpted figure standing on a plinth that carries the printed logo tile.",
+  "Large letters can stand on clear supports in front of a dark backing inside a gold frame.",
+  "A large display puts the place name or slogan as a printed strip along the front of its base."
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "ref": "20.20.40",
+ "name": "Cinemas, theatres, stages and clubs",
+ "covers": "Show stages for pop stars and talent shows, a karaoke room, a cinema facade, a disco floor, a concert stage and small theatre props. Most are for figures; a few are display models. Also cinema and jazz club buildings and a fashion catwalk.",
+ "stance": "The LEGO version of a concert, talent or karaoke stage is a stage, not a venue. It keeps the performer, the frame behind them, lights and loudspeakers, and drops the audience hall, seats and ceiling. The stage is small, bright, open at the back, built for figures. A cinema or theatre building is led by its front instead.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Stage or venue playset for figures",
+   "tell": "A set with minifigures or dolls, a named performer or show, and play features. Usually 30 to 700 parts.",
+   "differs": "Sized for figures to stand on, mostly open at the back, with side props and figures included."
+  },
+  {
+   "id": "k2",
+   "kind": "Small stage props, no figure",
+   "tell": "Under 50 parts, no figure, a few stage items such as lights, a mic, an instrument or a dance floor.",
+   "differs": "Shows props or a tiny stage, not a venue, and has no figure to set the scale."
+  },
+  {
+   "id": "k3",
+   "kind": "Display or character model",
+   "tell": "Asks for a music keepsake: a display object or a character that is the stage (a cinema, theatre or club building is its own kind, in microscale or modular form). Not played with by figures.",
+   "differs": "A music keepsake: one enlarged object such as a record player or a character."
+  },
+  {
+   "id": "k4",
+   "kind": "Cinema, theatre or club building",
+   "tell": "Cinema, theatre, jazz club or opera.",
+   "differs": "The front leads: a marquee over the doors, a tall vertical sign above the roof line, poster frames, red carpet, ticket window; no microphone or speakers outside. A microscale form is a tiny front with a lit sign and a street; a modular form has three storeys, closed, on a pavement plate, floors lift off."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A back wall, arch or screen frames the performer at stage centre.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Lights and loudspeakers show as round discs, dishes and spotlights on or beside the stage.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A microphone on a stand, plus a keyboard, guitar or drum kit, marks the performance.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Stars, notes or sparkle trim mark the stage as showbiz.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A real stage holds a band and is many metres wide.",
+   "lego": "Under 500 parts the stage holds one to three figures and is only a few figures wide; larger sets hold three or four.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A venue has an audience hall with rows of seats, a ceiling and wings.",
+   "lego": "Of a stage playset only the stage or facade is built: no hall, no ceiling, seats only at a catwalk. A cinema, theatre or club building is whole, with a roof.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Speakers, lights and signs are small beside a performer or hang high above.",
+   "lego": "Speaker discs, light beams and marquee signs are made big and bright, taller than the figure. (often)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A stage is one platform, and a dressing room or snack stand is elsewhere in the building.",
+   "lego": "Small side builds (dressing table, camera, snack stand, instrument) sit beside the stage as play extras. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Performers are far from the viewer and the crowd faces them.",
+   "lego": "One figure stands mid-stage close to the front edge, holding a mic or instrument, facing the viewer.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly an open-back stage, a part of a venue, on a base; a cinema or theatre is a front or a whole small building. The larger playsets add side builds and figures around it. The display models are whole single objects.",
+ "surface_colour": "Studs are in view on the stage floor and base in most sets; walls and arches are smoother. Many colours, usually pink, purple, teal and yellow, chosen for toy appeal not real stage black. Print on tiles and stickers carry screens, posters and signs. A cinema or club building uses realistic brick colours instead.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "One figure with a red carpet podium and camera; a disco dance floor in a pod."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single arch stage for one figure, with one or two small props. Or an arch with a runway, a few audience seats, cameras and lights.",
+   "proportions": "Arch is tall against a floor one figure wide (a catwalk is wider); instruments are small.",
+   "scale": "Holds one figure standing.",
+   "appears": "Arch with sign or notes, mic, mostly one instrument, small side prop.",
+   "absent": "Backstage, ceiling; mostly lights and audience.",
+   "direction": "Build one tall arch over a one-figure floor, add a mic and one instrument, or a runway with lights.",
+   "usual": "1 figure, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A stage with frame, lights and speakers, plus a side build and two or three figures.",
+   "proportions": "Floor still shallow; speakers, screens and signs grow tall beside the figure.",
+   "scale": "Holds two or three figures.",
+   "appears": "Light bars, speakers, drum kit, screens, side props, two or three figures.",
+   "absent": "Seats, ceiling, backstage rooms, full hall.",
+   "direction": "Give the stage a frame, lights and speakers, and one side build, with no hall behind.",
+   "usual": "2 figures, mostly side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A wide stage or scene, or a venue on several levels, with towers, speakers and several side builds, for three to six figures.",
+   "proportions": "Towers and speakers rise high over a shallow floor; scene extras fill the sides.",
+   "scale": "Holds three to six figures across the set.",
+   "appears": "Large speaker discs, truss towers or side tiers, side stages, vehicle or cafe extras.",
+   "absent": "Audience, seats, ceiling, hall interior.",
+   "direction": "Make the stage wide with tall towers and speakers, and fill the sides with extras.",
+   "usual": "4 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "Stage props with no figure: a dance floor, instruments or a small round stage.",
+   "proportions": "No figure to compare; props are chunky.",
+   "scale": "No figure.",
+   "appears": "Speaker, light, mic, instrument or round stage.",
+   "absent": "Audience, hall, building, figures.",
+   "direction": "Pick two or three stage props, build them chunky, skip the venue.",
+   "usual": "no figure, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A pink character whose body is the stage, with two speakers and a mic."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A cinema facade with marquee, posters, red carpet and a kiosk for three figures; a tiny theatre building with lit sign and street, small enough to need no figure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A stage moon over a giant record player, with one figure."
+  }
+ ],
+ "direction": [
+  "For a concert, talent or karaoke stage, build a stage, not a venue: performer, frame behind, lights and speakers. Leave out seats, hall and ceiling.",
+  "On a concert, talent or karaoke stage, from about 50 parts, frame the performer with an arch, back wall or screen, open at the back.",
+  "On a concert, talent or karaoke stage, show lights and speakers as big round discs and spotlights, larger as the set grows.",
+  "On a concert, talent or karaoke stage, put a mic on a stand and at least one instrument at stage centre.",
+  "For a stage from about 150 parts, add one side build such as a dressing table or snack stand.",
+  "Trim a stage with stars or notes and bright colours, not real stage black.",
+  "For a cinema, theatre or club building, let the front lead: a marquee over the doors, a tall vertical sign above the roof line, poster frames, a red carpet and a ticket window; no microphone or speakers outside."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build rows of seats or an audience hall; a catwalk may have a few seats.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not enclose the stage in a full building with a roof.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A cinema or club of more than 1,000 parts is best built as a whole minifigure-scale modular building: roof, marquee sign, posters, street, figures, a car.",
+  "Marquee and vertical lit signs carry the cinema and club identity on display buildings.",
+  "Some stage playsets add audience seats or a catwalk runway in front of the stage.",
+  "Figures may stand in front of the stage, not on it.",
+  "A large playset can become a multi-level venue with slides and tubes, not one stage."
+ ]
+}

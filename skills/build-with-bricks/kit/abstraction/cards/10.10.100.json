@@ -1,0 +1,186 @@
+{
+ "ref": "10.10.100",
+ "name": "Buses and coaches",
+ "covers": "Buses and coaches: red double-deckers, school buses, the purple Knight Bus, tour and sightseeing buses, a camper-style tour bus, party and music buses with stages. Real vehicles built as small models, playsets or one display model.",
+ "stance": "A LEGO bus is a short, tall, chunky box on big wheels. Windows in a row, one strong colour and a flat front say bus. Small models drop the inside; playsets open the inside or add scenery for figures. A party bus may be long and low, or domed.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small model without figures",
+   "tell": "Under about 250 parts, sold as a small model or promo, no figures, one bus on its own.",
+   "differs": "Solid body, no interior; chunky and short; wheels and lights are large for the size."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset for minifigures",
+   "tell": "Figures are included or named; theme such as City, Friends, Harry Potter. From about 280 parts.",
+   "differs": "Mostly opened or cut away so figures can sit or stand in it; comes with side builds and extras. A closed one shows them behind the windows."
+  },
+  {
+   "id": "k3",
+   "kind": "Large display model",
+   "tell": "Adult display set, over 1,000 parts, no figures, a named original bus.",
+   "differs": "Closest to real proportions, inside seen through the windows, more printed detail."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A row of windows runs along the side of the body, in every kind."
+  },
+  {
+   "id": "c2",
+   "cue": "Big black wheels stand at the corners and show clearly. A fantasy party bus may hide small wheels under the body."
+  },
+  {
+   "id": "c3",
+   "cue": "One strong colour or livery names the bus: red double-decker, yellow school bus, purple Knight Bus. A fantasy playset mixes three to five colours."
+  },
+  {
+   "id": "c4",
+   "cue": "Windows, open side or open roof give figures a place to sit or stand.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "A flat upright front with windscreen, round headlights and a grille or route sign."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real bus is very long against its height and width.",
+   "lego": "Small models are short and tall, about the shape of a box or van.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A bus has seats, an aisle, doors and a stairs.",
+   "lego": "Small models have solid bodies with clear or coloured window panes and no inside.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Wheels and headlights are small against the body.",
+   "lego": "Wheels and lights are large and chunky in most small models.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "scale",
+   "reality": "A bus carries dozens of people in long seat rows.",
+   "lego": "A playset bus fits a few figures; windows and the inside are sized for them.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "A bus is a vehicle alone on the road.",
+   "lego": "Playsets add a stop, a stage, luggage, gadgets or armour and several figures around the bus.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole bus seen from the front three-quarter view. Small models stand alone. Playsets are often cut away or opened and stand in a scene with figures and side builds.",
+ "surface_colour": "Studs are mostly covered on the sides and mixed on the roof. Three or four colours, following the real livery, five or more on a fantasy playset; print and stickers carry signs, flags and route boards.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A solid small bus, box body on four wheels, one livery colour, a few lights and a grille.",
+   "proportions": "Shorter and taller than the real bus; wheels and lights oversized.",
+   "scale": "No figure fits.",
+   "appears": "Windows as clear panes, a grille, round lights, a coloured band.",
+   "absent": "Seats, stairs, mostly doors and rear detail.",
+   "direction": "Build a short tall box with a window row, big wheels, a grille and one strong colour. Leave the inside solid.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A red double-decker with print; a camper-style tour bus with big wheels. Same solid body."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A bus with room for figures, opened or with big windows, with figures and often a side build.",
+   "proportions": "Tall and narrow for double-deckers, short and chunky for city buses. A party bus is long and low with tall stage walls.",
+   "scale": "Sized for minifigures; windows fit one head each.",
+   "appears": "Seats for figures, a ramp or open roof, signs, luggage or a stop. A party bus: DJ deck, speakers, instruments.",
+   "absent": "Real seat rows, stairs, a full rear.",
+   "direction": "Make the body big enough for figures, open one side or the roof, and add one or two small extras. A triple-decker can stay closed, with figures behind the window rows.",
+   "usual": "3 figures, mostly side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A bigger playset bus, often longer, with themed fittings: stage, gadgets, armour, balloon.",
+   "proportions": "Longer and wider; themed parts change the shape.",
+   "scale": "Sized for minifigures, with room for several.",
+   "appears": "A fold-out stage or lounge, roof gadgets, six wheels or large tyres.",
+   "absent": "Real seats and engine detail.",
+   "direction": "Keep the bus body readable, then add the theme: a stage, gadgets or armour, with figures placed around it.",
+   "usual": "5 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A red Routemaster display model with print, route sign and inside seen through the windows."
+  }
+ ],
+ "direction": [
+  "Build a box body with a row of windows along the side and large black wheels at the corners. A party bus is a long domed body with small wheels set in.",
+  "Pick one strong livery colour that names the bus type, and keep it across the body. Only a fantasy bus takes several.",
+  "Give the bus a flat upright front: windscreen, round headlights, grille or route sign.",
+  "In small models make the body short and tall with chunky wheels and lights. Keep the inside solid.",
+  "For a playset, open a side or the roof (or show the figures behind full window rows) and size windows for figures. Add a few extras beside the bus."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build seats or an aisle in a small bus without figures; use plain window panes and a solid body.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A vehicle model reads best with its wheels large and clearly shown.",
+  "Print or stickers carry names, signs and flags, not extra parts.",
+  "A party bus playset can reach 1,000 parts and more.",
+  "Party and music buses with stages, speakers, DJ decks and transforming bodies are a common playset theme.",
+  "A model under 50 parts works too: a 36-part Knight Bus has three decks and wheels nearly half the height.",
+  "Fantasy playsets swap the flat front for a curved dome or rounded cab.",
+  "Large playsets may add a roof deck, slide or pool and rear bogie wheels."
+ ]
+}

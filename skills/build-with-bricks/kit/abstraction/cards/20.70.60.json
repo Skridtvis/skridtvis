@@ -1,0 +1,165 @@
+{
+ "ref": "20.70.60",
+ "name": "Town halls, museums, libraries and civic buildings",
+ "covers": "A town hall, a court, two museums, a library tower and a community centre, a village post office: public buildings seen from the front, from a tiny promo to a large display model.",
+ "stance": "A civic building is read from its front: a columned or clocked entrance, a raised roof feature and steps. The LEGO version keeps that front, mostly makes it taller and narrower than the real one, and adds play or display extras around it.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset for minifigures",
+   "tell": "The order names figures, a theme (police, knights, Friends) or a story. Often comes with vehicles or props.",
+   "differs": "Stretches the building into a stage for a story, often open on one side, with extras and fantasy colours in some themes."
+  },
+  {
+   "id": "k2",
+   "kind": "Small model without figures",
+   "tell": "The order says tiny, promotional or about 50 to 250 parts, with no figures.",
+   "differs": "The whole building is closed and compact, with the entrance feature enlarged to carry the look."
+  },
+  {
+   "id": "k3",
+   "kind": "Large display model",
+   "tell": "The order says display, modular, or thousands of parts. Figures stand around it for scale.",
+   "differs": "Realistic stone, brick and window detail on a closed front, with a clock, dome or tower on top."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A columned or pillared entrance in the middle of the front. A cottage post office has a plain door under a clock gable.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "One raised roof feature: tower, clock, dome, pediment or pointed tops."
+  },
+  {
+   "id": "c3",
+   "cue": "Steps or a raised entrance floor leading up to the door."
+  },
+  {
+   "id": "c4",
+   "cue": "Something that tells the use: a clock face, a sign, banners, or an exhibit on show, a statue."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A civic building is wide, with many windows and rooms behind a long front.",
+   "lego": "Only a few floors and a short front are built, with a few windows and flat or ribbed walls."
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "Civic buildings are wide and low, with a long front.",
+   "lego": "Many models are narrower and taller than the real one, a stacked tower or a tall block with a roof feature; a court with wings and a small post office keep their real, low shape."
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real building stands in a street, with no props of its own.",
+   "lego": "Most models add things around it: vehicles, lamps, trees, figures, a skeleton or play parts such as a swing or slide."
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Columns, clock and entrance are a small part of the whole front.",
+   "lego": "The columns, dome, clock or central exhibit are mostly made large against the body, so the building reads at a glance."
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "A real building is closed, with rooms inside.",
+   "lego": "The playsets open one side or show only part of a room, so figures can reach in.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly the whole front of a building on a base. Playsets show an open side or stacked floors. Most sit in a scene with vehicles, figures or garden extras.",
+ "surface_colour": "Studs show on the base and the roof tops, and are covered on the walls in most. Small models use three to five colours, light grey, tan and white for stone. Playsets in themes use strong colours. Print carries signs, clocks and banners.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A museum hall with columns and a pyramid top, a sarcophagus at the centre, three figures in front."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A library as a tall blue tower with low side walls, open at the back, two figures and a vehicle."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A museum with a clock and gable roof on a small base, with a van, helicopter and police bus beside it."
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A community centre stacked four floors high, bright colours, open sides, play parts and several figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A court in light grey with two big columns and a ribbed front, on a green base."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A small town hall with a clock tower, columns and steps, beside two tiny buses."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A brick town hall with a clock tower; a museum with a pillared portico and dome; both closed fronts with figures."
+  }
+ ],
+ "direction": [
+  "Build the front first: a central entrance with columns or a clock, and a raised roof feature above it.",
+  "Put steps or a raised floor at the door.",
+  "Make the entrance feature large against the walls so the building reads at a glance.",
+  "Add one thing that says what the building is for: a clock, a sign, banners or an exhibit.",
+  "Keep the building to a few floors and a short front, and add props or figures around it.",
+  "For a playset, leave one side open so figures can reach in."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a flat front wall with no raised roof feature, tower or pediment."
+  },
+  {
+   "id": "x2",
+   "text": "Do not seal a minifigure playset on all sides.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Models show the front in detail and keep the rest plain.",
+  "Figures stand outside the door to show scale.",
+  "Small display models may keep the real wide, low footprint, with wings either side of a central portico.",
+  "A small model can set the building in a landscaped plaza: tiled ground, pools, trees and benches on a black framed base.",
+  "Snow and seasonal dressing (white roof tops, wreaths, a gazebo) can carry a seasonal civic playset.",
+  "A post office reads through mailboxes, a post horn print and a mail van rather than columns."
+ ]
+}

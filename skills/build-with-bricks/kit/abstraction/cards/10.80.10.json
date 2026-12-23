@@ -1,0 +1,204 @@
+{
+ "ref": "10.80.10",
+ "name": "Vehicles (mixed or unspecified)",
+ "covers": "Invented and themed toy vehicles: buggies, hot rods, bikes, flyers, tracked and creature-shaped machines, plus a few licensed vans and cars and one city scene of buses and trams.",
+ "stance": "Most models are toy vehicles for play, not copies of a real one. On an invented machine wheels and the theme feature grow, the body shrinks to a few bold blocks, and detail is dropped or printed; a real or licensed vehicle keeps its own shape, colours and wheel size. The vehicle serves the figure that drives it.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset vehicle for minifigures",
+   "tell": "Comes with figures, or says minifigure, or is a themed line (Ninjago, Chima, City, Star Wars). Seat or cockpit sized for a figure.",
+   "differs": "Built around the figure: open seat, weapons, side builds. On invented machines a stronger theme look, more added features, and a scene of extras around it."
+  },
+  {
+   "id": "k2",
+   "kind": "Small stand-alone model, no figure",
+   "tell": "No figure mentioned, a race car, hot rod, bike, helicopter or jet, often Racers or Creator, 4 to 270 parts, or a Technic model.",
+   "differs": "Shown alone as a display or racing toy. A small one may have a figure-sized seat and steering wheel; shape and colour carry the whole look."
+  },
+  {
+   "id": "k3",
+   "kind": "Real or licensed vehicle",
+   "tell": "A real subject or a film craft with a known shape.",
+   "differs": "Its own shape, colours and wheel size, seats inside; not the huge wheels, theme colours and weapons of an invented machine."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Wheels or tracks sit at the corners and are clearly visible on any ground vehicle, oversized on invented machines."
+  },
+  {
+   "id": "c2",
+   "cue": "On invented machines, two or three bold colour blocks with a contrasting accent, chosen by theme; a real or licensed vehicle keeps its own colours."
+  },
+  {
+   "id": "c3",
+   "cue": "On invented machines, one theme feature at the front or top: weapon, claws, flames, rotor, wings or dish."
+  },
+  {
+   "id": "c4",
+   "cue": "Open or glazed seat or cockpit so the driver or pilot shows. A troop transport may be closed and dark-glazed.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Wheels are about a third to half the height of the body.",
+   "lego": "Wheels are nearly as tall as the body, in about three quarters of ground models; real and licensed vehicles keep nearer the true size. (mostly)"
+  },
+  {
+   "id": "d2",
+   "aspect": "scale",
+   "reality": "A real vehicle carries many people and cargo.",
+   "lego": "Seats one or two figures, up to four in a transport; the rest of the body is cargo or weapon.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Doors, mirrors, lights, panel lines and a full interior.",
+   "lego": "Left out, or printed as stickers. A canopy or windscreen stands in for the interior; real and licensed vehicles keep seats inside."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A normal vehicle has no weapons, flames or claws.",
+   "lego": "Shooters, claws, flames, dishes and spikes are added to most playset vehicles.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "Many separate body panels and curves.",
+   "lego": "A few large smooth blocks and slopes stand for the whole body on small models; larger ones use many small plates. (often)"
+  }
+ ],
+ "frame": "Whole vehicle, alone, mostly from a three-quarter view. Playsets add figures, weapons, small side builds and a scenic extra (tree, safe, tower). A few show an open bay or are a scene of several vehicles.",
+ "surface_colour": "Studs show on tops and sides in most, covered by smooth tiles and slopes on sleek cars and bikes. Two to four main colours: on invented machines set by theme, bright and saturated; real and licensed vehicles keep their own. Stickers or print carry flames, numbers and logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single small themed vehicle for one figure: a rover, trike, bike or hover craft.",
+   "proportions": "Wheels are as tall as the body; the body is a short, narrow tub.",
+   "scale": "One figure sits in it or beside it.",
+   "appears": "Open seat, one big feature such as a dish or shooters.",
+   "absent": "Body, cabin, doors, interior.",
+   "direction": "Build a short tub with one seat, big wheels and one theme feature.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A themed vehicle for one to four figures: buggy, monster truck, bat flyer, scorpion craft or troop transport.",
+   "proportions": "Wheels very large, as tall as the cab; the front and rear are short.",
+   "scale": "One to two figures; a troop bay seats four.",
+   "appears": "Cockpit, shooters, wings or claws, and a small extra.",
+   "absent": "Interior, doors, body panels.",
+   "direction": "Make wheels and the theme feature oversized, put the driver in an open seat.",
+   "usual": "2 figures, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A larger themed vehicle with a scene: battle machine, bike with side craft, van, truck with load, car.",
+   "proportions": "Wheels still large on fantasy ones, nearer real size on licensed vans and cars.",
+   "scale": "Seats two to four figures, often with side builds.",
+   "appears": "Glazed cabin or open roll cage, interior in vans, extra gadgets, a load or trailer.",
+   "absent": "Fine body detail, full interior in fantasy ones.",
+   "direction": "Match the theme: fantasy gets huge wheels and weapons, a licensed van keeps its real shape.",
+   "usual": "3 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A big set: tracked transport, mech or dragon that carries figures, and a scene of city vehicles; or one licensed flying transport.",
+   "proportions": "Mech and dragon shapes replace the vehicle; city vehicles are shortened. A licensed ship keeps its film shape and proportions.",
+   "scale": "Four to six figures and mostly several models.",
+   "appears": "Several models, arms and legs, many weapons, stops and a road scene; on a licensed ship built panels, engines and printed numbers.",
+   "absent": "Full interior, mostly fine bodywork.",
+   "direction": "Build the creature or machine large with the figures riding on it, and add side builds. A licensed craft is built true to its shape, with the figures beside it.",
+   "usual": "4 to 5 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny race car, hot rod, micro van or fire buggy, 29 to 48 parts.",
+   "proportions": "Wheels, and often the engine, are oversized; body is low and short.",
+   "scale": "No figure; the model is about the size of a few figures.",
+   "appears": "Engine, wing or grille, printed or built.",
+   "absent": "Interior, doors, lights.",
+   "direction": "Make a low chunky body with big wheels and one printed detail.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small stand-alone car, bike, tow truck, helicopter or jet, shown alone.",
+   "proportions": "Wheels and engine oversized; wings and rotors enlarged; the body is a smooth wedge or, on a plane, studded plates.",
+   "scale": "No figure.",
+   "appears": "Mostly sleek smooth bodies, rotors, wings, number and stickers, a launcher.",
+   "absent": "Interior, small details, landing gear.",
+   "direction": "For a car, make a smooth wedge body with big wheels and bold stripes, one standout feature.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A sport motorbike with fairing and big wheels."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A tracked Technic transformable vehicle."
+  }
+ ],
+ "direction": [
+  "On an invented machine, exaggerate wheels or tracks until they are nearly as tall as the body.",
+  "On an invented machine, pick two or three bold colours and one contrasting accent by theme, not real paint. A real or licensed vehicle keeps its own colours.",
+  "On an invented machine, add one standout theme feature at the front or top and make it larger than real.",
+  "For a playset, make an open or glazed seat so the driver figure shows. On a closed transport the figures stand beside it.",
+  "On a small model, merge the body into a few smooth blocks and slopes; print or sticker the small detail.",
+  "For a small stand-alone car, make one smooth wedge body and one standout feature, no interior."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On an invented machine, do not copy muted real colours of grey or black; use bold colours."
+  },
+  {
+   "id": "x2",
+   "text": "On an invented machine, do not build a full interior or opening doors; the seat is enough."
+  },
+  {
+   "id": "x3",
+   "text": "On an invented ground machine, do not shrink the wheels to real proportions."
+  }
+ ],
+ "also": [
+  "Toy vehicles in bold colours with printed or sticker detail rather than built detail.",
+  "The model is built around the figure that drives it.",
+  "Off-roaders without figures keep built headlights, an opening door, seats, a roll cage and a winch hook.",
+  "Licensed craft follow the film shape and colours closely, grey with a blue accent, with built greebles.",
+  "Small stand-alone models without figures often still have a figure-sized seat and steering wheel.",
+  "Studs stay in view on wings and roofs of small Creator models, not covered by tiles.",
+  "Playset vehicles can be pairs that combine, a buggy and a bike, each with one rider."
+ ]
+}

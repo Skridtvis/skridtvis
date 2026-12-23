@@ -1,0 +1,72 @@
+name: "A nickname"
+description: "What builders call a part, in any language."
+title: "A nickname: "
+labels:
+  - "nickname"
+body:
+  - type: "markdown"
+    attributes:
+      value: "**An issue on GitHub is public. It shows your GitHub name to everyone, also if you ask us not to name you.** Do not put anything private in it."
+  - type: "input"
+    id: "nickname"
+    attributes:
+      label: "The nickname"
+      description: "The word as it is said."
+    validations:
+      required: true
+  - type: "input"
+    id: "language"
+    attributes:
+      label: "Language"
+      description: "For example: English, Hungarian, Danish."
+    validations:
+      required: true
+  - type: "input"
+    id: "part"
+    attributes:
+      label: "The part it names"
+      description: "Its number, or say what it looks like."
+    validations:
+      required: true
+  - type: "upload"
+    id: "picture"
+    attributes:
+      label: "A picture"
+      description: "A photo of the part helps. Only your own picture."
+    validations:
+      accept: ".png,.jpg,.jpeg,.gif,.webp"
+  - type: "textarea"
+    id: "origin"
+    attributes:
+      label: "Where it comes from"
+      description: "Your own, or whose? Where did you learn or see it?"
+    validations:
+      required: true
+  - type: "input"
+    id: "link"
+    attributes:
+      label: "Link to where it comes from"
+      description: "If there is one."
+  - type: "dropdown"
+    id: "named"
+    attributes:
+      label: "Your name in the credits"
+      description: "Only what we write. This issue shows your GitHub name either way."
+      options:
+        - "With my name"
+        - "Without my name"
+    validations:
+      required: true
+  - type: "input"
+    id: "name"
+    attributes:
+      label: "The name to print"
+      description: "Only if you chose With my name."
+  - type: "checkboxes"
+    id: "own"
+    attributes:
+      label: "Your own work"
+      description: "Text or pictures copied from somebody else, and data from a source that does not allow it, cannot be taken."
+      options:
+        - label: "What I send here is in my own words, with my own pictures. If somebody else showed me the idea, I name them. I agree that it goes out under CC BY 4.0, with my name if I wish."
+          required: true

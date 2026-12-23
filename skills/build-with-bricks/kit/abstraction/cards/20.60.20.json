@@ -1,0 +1,203 @@
+{
+ "ref": "20.60.20",
+ "name": "Roads, bridges and road plates",
+ "covers": "Printed road base plates (straight, crossing, curve, junction), kerbed street sections beside a building, and bridges: a rope bridge, a castle bridge, a jungle rope bridge and a steel suspension bridge.",
+ "stance": "A LEGO road is a flat printed strip: lines and crossings stand for the road, and kerbs and drains are mostly left out, though signs, barriers or a toll booth may stand on it. A LEGO bridge is a short span between two oversized ends, dressed in its theme and crowded with figures and vehicles.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Road plates and street sections",
+   "tell": "Order asks for road plates, a crossing, curve, junction or kerb section; no figure needed; two to about 150 parts.",
+   "differs": "A flat strip with printed lines, joined to others. Little stands on it: a sign, a barrier, a toll booth at most. No span or height."
+  },
+  {
+   "id": "k2",
+   "kind": "Bridge playset for minifigures",
+   "tell": "Order asks for a bridge with figures, vehicles or a theme (castle, jungle, hero battle), from about 40 to over 1,000 parts.",
+   "differs": "A raised span between two tall ends, with figures and play features around it. Height and theme carry it."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A flat grey road surface with white lane lines.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A junction, crossing or curve laid out as a section that joins on to the next.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A narrow span running between two end supports such as towers, rocks or arches.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Theme dressing on the supports: stone and gargoyles, jungle plants, steel towers.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "On a rope or suspension bridge, rope, chain or cable detail on the span or the tower.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "Real roads have kerbs, camber, drains and pavements.",
+   "lego": "The small plate is flat, with printed lines and a studded edge strip only.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "A junction or curve covers a long stretch of land.",
+   "lego": "One or two plates show a short slice of road with one feature or a few.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "A bridge spans a wide river or valley, many car lengths.",
+   "lego": "The span is short, a few figure heights, so figures cross it at once.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A bridge stands alone in the landscape.",
+   "lego": "Figures, vehicles, a net, a catapult or a helicopter come with it as play features.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "Towers and end rocks are slim next to a long deck.",
+   "lego": "Towers, gates and rocks at the ends are mostly tall and heavy against a thin deck; a blocky bridge has a thick deck and low ends.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Plates are shown whole, flat and alone, or as a strip beside a building. Bridges are shown whole, from the front three-quarter, with figures and vehicles in front; some with vehicles and side builds.",
+ "surface_colour": "Plate roads are grey with white, sometimes also yellow, print and a studded edge in darker grey; kerb sections are smooth grey with a green strip. Bridges show studs on decks and towers. Colour follows the theme: grey stone, brown rope bridge, steel grey with red.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "Two or three flat road plates, printed with lines, a crossing, a curve or a T-junction, that join into a longer road.",
+   "proportions": "Long strips with a studded edge on both sides; road is wide against any car.",
+   "scale": "No figure.",
+   "appears": "Dashed centre line, zebra crossing stripes, a curve, and a studded verge.",
+   "absent": "Kerbs, drains, signs, lights, buildings and trees.",
+   "direction": "Build a flat strip with printed lines. Give it one feature (crossing, curve or T) and a studded verge so it joins on.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A street section with a kerb and a green strip beside a corner building."
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A small rope bridge between two brown rock ends over a blue stream on a small base, with one figure and a map."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A grey castle bridge with a gate tower and ramp; a jungle rope bridge with a rescue helicopter and jeep."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A steel suspension bridge with two tall towers, red cables and a road deck, with a taxi, a net and many figures."
+  }
+ ],
+ "direction": [
+  "For a road plate, build a flat strip and put the road in print: dashed centre line, one crossing or curve.",
+  "Give road plates a studded verge or edge so that they join to the next plate.",
+  "For a bridge, build two supports first, tall ones for a rope or suspension bridge, and join them with a short narrow span.",
+  "Dress the supports in the theme: stone, plants or steel. Add a rope, chain or cable where the type has one.",
+  "Put figures, a vehicle or one play feature beside the bridge."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build kerbs, drains or a raised camber into a small road plate.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave a bridge empty and alone; add figures or a vehicle.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Road plates can be moulded clip-together plates with raised rims and stud clusters at the joins.",
+  "Road print carries words and markings: NO ENTRY, STOP, yellow hatching, a turn arrow.",
+  "Road furniture is built on the plates: toll booth, lifting barrier, road sign, no-entry barricade.",
+  "A bridge can be a solid themed building span with play rooms beneath.",
+  "A car-chase bridge works as a ramp or jump between towers, with vehicles as the play."
+ ]
+}

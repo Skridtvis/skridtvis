@@ -1,0 +1,268 @@
+{
+ "ref": "40.20.20",
+ "name": "Dragons and serpents",
+ "covers": "Built dragons: tiny promo dragons, single display and Creator dragons, and large Ninjago, Elves and film playset dragons. Mostly winged western dragons; a few eastern serpent dragons and a wingless sea serpent. Not for snakes or lizards.",
+ "stance": "The LEGO dragon is a bold toy creature, not a natural animal. It keeps a horned, toothed head, spread wings and claws in one strong theme colour. Small ones enlarge head and eyes; big ones become posed, jointed show models that tower over minifigures.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Tiny stand-alone dragon",
+   "tell": "Under 150 parts, one dragon alone or with one figure, studs in view: promo bag, Creator mini or monthly mini build.",
+   "differs": "Cartoon toy look: huge head and eyes, short upright body, wings as plates, no setting."
+  },
+  {
+   "id": "k2",
+   "kind": "Single dragon to display or pose",
+   "tell": "One dragon, from about 150 parts, built to be looked at on a stand or base; Creator, Icons or a lone Ninjago dragon.",
+   "differs": "The dragon is the whole set. Jointed, posed, with wing sheets and often a small base or treasure."
+  },
+  {
+   "id": "k3",
+   "kind": "Dragon playset for minifigures",
+   "tell": "A dragon with several minifigures, a building, vehicle or side builds; Ninjago, Elves, Harry Potter, Disney, Marvel.",
+   "differs": "The dragon towers over the figures and is part of a story scene with extras, chains, flags or towers."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A horned or fanged head with a visible eye is the focal point under 150 parts and on a cute dragon; from 150 parts other dragons have a small head, and wings and tail lead."
+  },
+  {
+   "id": "c2",
+   "cue": "Wings spread wide, large against the body, with a clear wing shape. A sea serpent has none.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Pointed claws, horns and back spikes in a lighter, gold or black colour against the body."
+  },
+  {
+   "id": "c4",
+   "cue": "One dominant body colour tied to the theme, with a second colour on wings or belly."
+  },
+  {
+   "id": "c5",
+   "cue": "Legs, neck, wings and tail are jointed so the dragon stands or flies in a pose.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Myth dragon: long neck, long body, head modest against it.",
+   "lego": "Head and eyes enlarged, body short and upright, like a toy animal. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "scale",
+   "reality": "A dragon is many times the size of a person.",
+   "lego": "The dragon is several times a minifigure's length or wingspan, towering over the figures.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Scaly hide, muscle and skin folds.",
+   "lego": "Smooth blocks and slopes in plain colour; scale texture is dropped or only a few tiles on the largest."
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Dragon eyes are small slits.",
+   "lego": "A big round eye with a pupil, in most tiny dragons.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A wing is a membrane over long finger bones.",
+   "lego": "The wing is one flat plate, moulded sheet, or frame with a sheet; fine bones are dropped."
+  },
+  {
+   "id": "d6",
+   "aspect": "pose",
+   "reality": "A dragon flies, rears or crouches, changing shape.",
+   "lego": "Mostly standing or rearing on legs, head raised, wings spread, fixed in one pose; a large one may also hang in flight.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole dragon. Tiny and display ones stand alone, sometimes on a small base. Playsets put the dragon in a scene with figures, a building or vehicle, and many side builds.",
+ "surface_colour": "Studs show on tiny dragons and are covered by slopes and plates on large ones. Three to six main colours, mostly a strong theme colour for the body, gold or cream for claws. Prints often carry eyes, wing patterns and scale marks on large sets.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A tiny dragon, a toy creature of a few blocks, with a head, wings and tail.",
+   "proportions": "Head about a third to half of the whole; body short, tail short or long.",
+   "scale": "Sits at or below a minifigure's height.",
+   "appears": "Eye, horns, wing plates and often a flame part.",
+   "absent": "Scales, leg detail, mostly mouth detail and a separate neck.",
+   "direction": "Build a big eyed head with horns on a short body, two plate wings, and one flame if you like.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A small dragon with a bigger head, fangs, claws and wings, still toy-like.",
+   "proportions": "Head still about a third of the body; body upright; tail longer.",
+   "scale": "About a minifigure's height or less.",
+   "appears": "Fangs, clawed feet, flame breath and a two-colour body.",
+   "absent": "Fine scales, jointed limbs and any base.",
+   "direction": "Add fangs, clawed feet and a flame to the tiny recipe; use a second colour on wings and belly.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A single dragon with a wide wingspan, a fanged head and claws, in a posed shape.",
+   "proportions": "Wingspan wider than the body is long; slim neck and tail.",
+   "scale": "Larger than a minifigure.",
+   "appears": "Spread wings on frames, jointed legs, a flame and a treasure extra.",
+   "absent": "Scales, skin texture, a base.",
+   "direction": "Build a standing body with a raised neck, two wide plate or sheet wings and clawed feet.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A large single dragon, either a chubby display model or a tall western dragon on a base.",
+   "proportions": "Wingspan about equal to height or wider; tail and neck long, or head huge and body chubby.",
+   "scale": "Much taller than a minifigure.",
+   "appears": "Feathered or sheet wings, spikes, horns, a stand or base.",
+   "absent": "Scale texture, skin folds.",
+   "direction": "Pose it in flight or rearing, mount it on a stand, and give the wings a large separate shape.",
+   "usual": "no figure, side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A coiled eastern dragon on a rock with scale tiles; a tall green dragon with big wing sheets."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small wyvern next to a viking boat, with four figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A dragon with a few figures and a tower, house or gate; the dragon is the main build.",
+   "proportions": "Long as a few figures lie end to end; wings wide; head modest.",
+   "scale": "Several times a minifigure's length.",
+   "appears": "Saddle, chain, flags, a tower or house as side build.",
+   "absent": "Scales and skin texture; some have no wings.",
+   "direction": "Build the dragon big enough to carry figures, with wide wings, and add one side build.",
+   "usual": "3 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "what_it_is": "A larger dragon with figures, a building and several side builds, in a story scene; or a sea serpent facing a Viking ship.",
+   "proportions": "Dragon about as long as the whole scene; wings and tail long. A sea serpent is about half its ship's length and has no wings.",
+   "scale": "Many times a minifigure.",
+   "appears": "By story: printed wings, jointed limbs, towers, vehicles, small extras.",
+   "absent": "Scale texture, skin folds.",
+   "direction": "Make the dragon the biggest build, jointed, with printed or sheet wings, and add a set part and extras. Against a sea serpent the ship may be the biggest build.",
+   "usual": "3 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A very large dragon, sometimes a mech or multi-headed form, with up to nine figures and side builds.",
+   "proportions": "Wingspan wider than the body is long; extra heads or a tower on the back are possible.",
+   "scale": "Towers over many figures.",
+   "appears": "Some of these: extra heads, big leaf, flame or membrane wings, a rider tower, a fortress, a base.",
+   "absent": "Real skin texture, fine scales.",
+   "direction": "Build a jointed giant with big sheet wings in a single metallic or theme colour, and add extra heads, a tower or a fortress beside it.",
+   "usual": "6 to 7 figures, side builds, studs mostly covered, the whole subject"
+  }
+ ],
+ "direction": [
+  "Under 150 parts, and at any size when the order says cute: head a third to half of the model, big round eye. Otherwise from 150 parts: a small horned head on a long raised neck, open jaw with teeth, small bright eye; wings and tail are the large shapes.",
+  "Give a western dragon two wide wings, one flat plate or sheet each; do not model finger bones.",
+  "Pick one strong body colour that matches the dragon's theme, with a second on wings and belly.",
+  "Add pointed claws, horns and back spikes in a lighter, gold or black colour.",
+  "From about 150 parts, make legs, neck, wings and tail pose-able and set the dragon rearing or standing with head raised, or lunging forward.",
+  "For a minifigure set, make the dragon several times a figure's length, and add side builds and extras.",
+  "Use smooth blocks and slopes for skin; leave scale texture out on small models."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build realistic scales or skin on a small dragon; use plain colour blocks.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not drop the wings of a western dragon; even tiny ones keep two plates."
+  },
+  {
+   "id": "x3",
+   "text": "Do not make a playset dragon pet-sized; it must tower over the figures.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x4",
+   "text": "Do not colour the dragon in realistic dull browns; use a bold theme colour."
+  }
+ ],
+ "also": [
+  "Small models of creatures enlarge the head and eyes against the body.",
+  "Wings of fantasy creatures are flat plates or moulded sheets, not built membranes.",
+  "A Norse sea serpent has no wings or legs: a segmented coiling body rising beside a ship.",
+  "Large playsets add a second small dragon beside the main one.",
+  "A very large dragon can perch on a bridge, head lunging forward with a flame part at the mouth.",
+  "Back spikes and claws in black on a red dragon, horns in cream."
+ ]
+}

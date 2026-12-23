@@ -1,0 +1,236 @@
+{
+ "ref": "100.10",
+ "name": "Parts packs and supplements",
+ "covers": "Not for design use. If an order lands here, go to the card of the subject. What follows only tells what such sets are: official accessory sets of minifigures and props, bags of loose windows, roof tiles, plates and garden parts, replacement packs, and sets of tiny separate builds such as ornaments. Also brick boxes with sample models.",
+ "stance": "Not for design use: if an order lands here, go to the card of the subject. A parts pack is a supply, not a model of a real thing. LEGO shows what you get: figures with gear and a few props, many copies of one part family, or tiny symbolic builds. Real objects shrink to one signature shape at minifigure size.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Themed minifigure accessory set",
+   "tell": "Called accessory set or pack of a theme world; under about 75 parts; figures with weapons plus a few props.",
+   "differs": "Not for design use. The figures are the product. Props are small and stand beside them; there is no main model."
+  },
+  {
+   "id": "k2",
+   "kind": "Loose parts pack of one family",
+   "tell": "Named for parts: windows, roof tiles, plates, replacement or supplemental pack; no model named.",
+   "differs": "Not for design use. No model at all. Many copies of a few part families, shown as a heap, spread, list or bag."
+  },
+  {
+   "id": "k3",
+   "kind": "Set of tiny separate builds",
+   "tell": "Several tiny models in one set, such as ornaments or Heartlake scenes; 50 to 150 parts, few or no figures.",
+   "differs": "Not for design use. Each build is one small symbolic object, often flat on a plate."
+  },
+  {
+   "id": "k4",
+   "kind": "Brick box with sample models",
+   "tell": "Classic brick box of 450 parts or more, shown as loose bricks beside several example builds.",
+   "differs": "Not for design use. Loose bricks are the product; the sample builds only show what is possible."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Minifigures in theme costume, each with a weapon, tool or hat, are the main content.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "One to three small props name the theme: a bench, cauldron, grave, tent or a car front.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Parts often come from one family: windows and doors, roof tiles, plates, garden parts or one mechanism.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "The pack is shown as a heap, spread, bag or drawing of parts, never as a finished model.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Each tiny build is one object with one bright signature feature: a blossom, a carrot, a beard.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Gear and props come in many sizes against a person; weapons and hats are plainer.",
+   "lego": "Every prop is sized to a minifigure; weapons, shields, hats and plumes are oversized and stand out.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "Cars, tents, graves and creatures are large, detailed and have an inside.",
+   "lego": "Each is cut to a handful of parts with one signature shape: a car front, a flat-sided tent, a drone of two wings.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "proportions",
+   "reality": "A swan, a table, a tree or a Santa face has depth and many details.",
+   "lego": "Squeezed into a low, blocky chunk, often flat on a round or square plate, with one coloured feature.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "Characters act together in one scene.",
+   "lego": "Figures stand in a row or loose group with props beside them, not joined into one scene.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "A house has one or two windows, one door, one roof.",
+   "lego": "A pack of one family gathers dozens of copies of a few part families, so a builder can make many houses.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Each item stands alone: figures in a row with props beside them, heaps and spreads of loose parts, tiny builds on small round or square plates. A gravestone on a base is the only scene.",
+ "surface_colour": "Studs are in view on heaps, plates and tiny builds. Figures carry printed torsos and faces. Heaps come in a few bright colours (red roofs, green plates) or as a mixed rainbow; tiny builds use three to eight bright colours. Print carries faces and signs; stickers are rare.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "One to five minifigures with weapons or tools, plus one or two small props.",
+   "proportions": "Props are figure height or smaller. Weapons, hats and shields are enlarged against real ones.",
+   "scale": "Made for minifigures.",
+   "appears": "Hats, helmets, capes, shields; simple furniture such as a bench or a cauldron.",
+   "absent": "Any large main model, base scenery, interiors, a whole vehicle.",
+   "direction": "Not for design use: go to the card of the subject.",
+   "usual": "3 figures, no side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "Three to six figures with more gear, a small creature or drone, or a small base scene such as a grave.",
+   "proportions": "Creatures and robots stay small against the figures. Weapons stay oversized.",
+   "scale": "Made for minifigures.",
+   "appears": "Creatures, drones, a gravestone with plants, a ghost, more weapons per figure.",
+   "absent": "Buildings, vehicles with interiors, large scenery.",
+   "direction": "Not for design use: go to the card of the subject.",
+   "usual": "4 figures, no side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A handful of named parts: a technic actuator with joints, ten replacement parts, or a spread of trees, flowers and a fence.",
+   "proportions": "Parts shown at their own size. Garden plants are small stand-ins for real ones.",
+   "scale": "Garden parts suit minifigures.",
+   "appears": "Few kinds, each in one to four copies.",
+   "absent": "Any finished model or base.",
+   "direction": "Not for design use: go to the card of the subject.",
+   "usual": "no figure, no side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A mass of windows and doors in several colours; a bag of mixed bricks."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Heaps of red roof slopes, sometimes with windows and shutters."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A heap of bricks with stacks of plates."
+  },
+  {
+   "kind": "k2",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A small spread of mixed bricks on white."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "Small separate builds: tiny movie vehicles; eight Friends objects and animals; a cherry tree garden in a black box.",
+   "proportions": "Each real object is squeezed into a small chunk: the swan is a low block, the table a slab with legs.",
+   "scale": "Minifigure height or smaller.",
+   "appears": "Several builds in one set; one colour accent such as pink blossom or a carrot; plates as bases.",
+   "absent": "Interiors, backs, fine detail; figures are mostly absent.",
+   "direction": "Not for design use: go to the card of the subject.",
+   "usual": "no figure, no side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Four ornaments, a Santa, a reindeer, a gift and a snowman, each flat on a round or domed plate."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Loose bricks beside nine small sample builds, a house, rocket, bee and snail among them."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Sorted bricks in rainbow order beside ten sample builds and baseplates."
+  }
+ ],
+ "direction": [
+  "Not for design use. If an order lands here, go to the card of the subject."
+ ],
+ "do_not": [],
+ "also": [
+  "Colours are bright and plain, not weathered like real things.",
+  "Many packs are mixed assortments of many families in one or two copies each, not one family.",
+  "Brick box sample builds are animals and figures with printed eyes, each a few parts with one signature shape."
+ ]
+}

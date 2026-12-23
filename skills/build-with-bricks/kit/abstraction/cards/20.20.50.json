@@ -1,0 +1,164 @@
+{
+ "ref": "20.20.50",
+ "name": "Salons, spas and fashion venues",
+ "covers": "Hair salons, pet grooming salons, spas and fashion venues, mostly from the Friends theme, plus a few fantasy or licensed spas and a mobile boutique cart.",
+ "stance": "A salon is a bright doll-world play set, not a place. Show one or two styling stations, in a building behind a glass front, with an oversized sign, in pink and purple with other bright colours, and leave out everything a real salon needs to run.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Friends salon or venue building",
+   "tell": "For minifigures, about 150 to 500 parts, a named salon, shop or fashion venue with a front and an open back.",
+   "differs": "A whole building with a glass front and sign, open at the back for play, unlike the small items or themed spas."
+  },
+  {
+   "id": "k2",
+   "kind": "Tiny salon furniture with an animal",
+   "tell": "Under 50 parts, a small bag or box of furniture and often one animal, no figure, no building.",
+   "differs": "Only the furniture is built: a chair, a table, a brush. No walls and no room."
+  },
+  {
+   "id": "k3",
+   "kind": "Themed or small spa playset",
+   "tell": "A spa, cart or boat from a fantasy, licensed or other theme, 50 to 700 parts, not a plain shop.",
+   "differs": "The salon is placed in a theme: a boat, a cave, a crystal palace or a cart, with figures and toys."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Styling props show what the place is: brush, scissors, mirror, chair, wig heads or bath."
+  },
+  {
+   "id": "c2",
+   "cue": "Bright colours dominate, pink and purple first, with teal, white, yellow or blue, and few neutral colours."
+  },
+  {
+   "id": "c3",
+   "cue": "A big sign or emblem on the front, such as scissors, a comb or a round shop sign.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A glass or transparent front lets the viewer see the interior stations.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A salon has rows of chairs, basins, dryers and a reception.",
+   "lego": "One or two stations stand for the whole room, each with only a few props."
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Scissors, combs and brushes are hand tools, much smaller than a chair.",
+   "lego": "Brush, comb or scissors are as big as the chair or the whole roof, used as sign or prop."
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A salon is a closed building with back room, ceiling and fourth wall.",
+   "lego": "The back is open for play, with no ceiling or back room.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A salon has no garden or flower pots at its entrance.",
+   "lego": "Flowers and plants sit at the front or on the roof.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Most models are a front-facing building on a base, mostly with the back open, with side builds and two or three figures. The small ones are loose furniture, and the themed ones are scenes.",
+ "surface_colour": "Studs show on the base plate and on the roof, and are covered on the walls. Five to seven colours or more, pink, purple, teal and white, often with yellow, blue and gold, chosen for the theme, not real salon colours. Printed signs and mirrors carry the detail.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A one or two storey salon or venue with glass front, open back and one or two stations.",
+   "proportions": "Wider than deep, low, a small floor with a tall sign or roof.",
+   "scale": "Door and stations fit mini-doll figures.",
+   "appears": "Glass front, awning, big sign, a few props, flowers, side builds.",
+   "absent": "Basin rows, back room, mostly the ceiling, plumbing.",
+   "direction": "Build a glass-fronted shop with a sign bigger than any prop and one or two stations visible. Open the back.",
+   "usual": "2 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "Loose furniture: a grooming chair, table, brush and a dog or cat, no walls."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A fashion cart with a scooter; a boat with a spa deck; both with figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A fantasy spa in a cave and tree with a waterfall."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A crystal ice spa palace with pools and a mirror arch."
+  }
+ ],
+ "direction": [
+  "Put one or two clear stations in view with styling props: brush, mirror, chair, scissors.",
+  "Use bright pink and purple, with teal, white, yellow or blue, not real salon neutrals.",
+  "For a building, give it a big sign or emblem on the front, larger than the props.",
+  "For a building, make the front glass or transparent and leave the back open for play, or put a clear roof on it.",
+  "Add flowers or plants at the entrance of a building to soften it."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a closed box with solid walls that hides the stations inside.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not use neutral grey, beige or brown for the main colours of a salon building.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Commercial buildings are shown as open play sets with one storey of detail and a sign on the front.",
+  "A salon can have a transparent domed roof, so the top is closed while the stations stay visible.",
+  "Wig heads on stands, a hair dryer and a spray bottle are standard props beside chair and brush.",
+  "Side builds are street furniture: bench, lamp post, scooter, an A-frame sign with opening hours.",
+  "A pet salon can be an arched pavilion with no walls, a printed mirror and a shell-shaped bath.",
+  "Food and drink side props (cookies, cup) appear in the small themed set."
+ ]
+}

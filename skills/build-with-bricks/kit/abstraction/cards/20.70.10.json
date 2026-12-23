@@ -1,0 +1,235 @@
+{
+ "ref": "20.70.10",
+ "name": "Schools and academies",
+ "covers": "Schools and school-like places: Hogwarts classrooms, Friends school buildings, a city school day, a driving school, a fire academy, a theatre school, a miniature Nevermore Academy, and large schools or universities.",
+ "stance": "A school is rarely built whole below 500 parts: the LEGO version is one room, one facade, or a small scene of school life, with figures doing a lesson. From about 500 parts it is the front or the whole building. A named story school takes its world's look, an ordinary school stays plain; a clock, sign or board says school.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Open classroom room set",
+   "tell": "A Hogwarts classroom or greenhouse for minifigures, 150 to 499 parts, sold as one room, often a folding book.",
+   "differs": "Only a room, open on one side, filled with lesson props. No exterior and no street."
+  },
+  {
+   "id": "k2",
+   "kind": "Doll or minifigure school building",
+   "tell": "A named school building for mini-dolls (usually Friends) or minifigures, 500 parts or more, with a sign, clock or tower.",
+   "differs": "The building itself is the model, front and entrance first, with a few rooms showing."
+  },
+  {
+   "id": "k3",
+   "kind": "Small school scene or activity set",
+   "tell": "Under 500 parts, a scene with a school-related place, figures, often a base, and small side builds, not a full building.",
+   "differs": "The set is a scene of school life: a tree hall, a car road, a house for training, a bus."
+  },
+  {
+   "id": "k4",
+   "kind": "Miniature display of a named school",
+   "tell": "A display model of a named academy from a show, shrunk to fit on a base with one figure.",
+   "differs": "The only kind that shows a whole school building small, outside only."
+  },
+  {
+   "id": "k5",
+   "kind": "Large school or university",
+   "tell": "A large school or university, over 1,000 parts.",
+   "differs": "A whole closed building: symmetrical long front, central clock or bell tower over the entrance, brick and stone colours, street base with trees, many figures outside."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Lesson props name the subject: blackboard, desks or benches, and class tools such as cauldrons, plants, easels or a stage. A closed building is read by its front instead."
+  },
+  {
+   "id": "c2",
+   "cue": "The room has a detailed back wall with windows, banners, shelves or a fireplace, and is open at the front.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A sign, clock, flag or bus says school: lettering, a clock face, a school bus or a bell tower.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Teachers and pupils appear as figures, mostly three to five, more at a large building, placed at the door or inside, mid-lesson."
+  },
+  {
+   "id": "c5",
+   "cue": "Friends school buildings are tall, windowed, brightly coloured blocks often with flower boxes, balconies and a small garden.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "merged",
+   "reality": "A school has many classrooms, halls and corridors, and a large site.",
+   "lego": "One room, or a facade with a few room fronts. The rest is left out.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "A classroom holds rows of desks for twenty or more pupils.",
+   "lego": "The room is shallow and about two or three panels wide, with two to six desks or benches for a few figures.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real school teaches ordinary lessons, with no story.",
+   "lego": "On a named story school, the theme adds its story: potions, spells, plants, dragons, a space shuttle, a super villain, a gothic castle.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Signs, clocks and school emblems are small against the building.",
+   "lego": "The sign, clock or emblem is large on the front or tower so the school reads from far.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "shrunk",
+   "reality": "A school has playing fields, car parks and a large site.",
+   "lego": "The grounds shrink to a small base with a few items: a hoop, a bike, a tree, a bus stop.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a part: one room open at the front, or a facade with some rooms open. A few are whole buildings. Always figures, often a small base and side builds such as a board, a bike or a hoop.",
+ "surface_colour": "Studs are mixed: smooth walls, studded bases and floors in view. Five to nine main colours, taken from the theme palette more than from real schools. Windows and wall art are printed or stickered; plain school colours are rare.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A single classroom or greenhouse for minifigures, often a folding book of two or three panels, with three to four figures.",
+   "proportions": "Two or three panels wide, shallow, one storey. Back wall tall, furniture small.",
+   "scale": "Sized for minifigures; the figures stand in front of the desks.",
+   "appears": "Lesson props, a detailed back wall, printed windows, banners, a chest, books, a board.",
+   "absent": "Ceiling, side walls, corridor, other rooms, the castle outside.",
+   "direction": "Build one open room with a detailed back wall and lesson props. Add three or four figures at desks.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A whole school building front for mini-dolls, with a sign or clock, entrance, windows, and a small garden or yard.",
+   "proportions": "Two to three storeys, wider than a figure by many times. Doors and windows are large.",
+   "scale": "Sized for mini-dolls; door about two figures high.",
+   "appears": "Sign, a few rooms behind glass; on some a clock, columns or tower, flower boxes, a bike, hoop or school bus.",
+   "absent": "Corridors, many rooms, halls, a full roof structure.",
+   "direction": "Build a brightly coloured front with a sign, and a clock if there is room, large windows, and a small yard with a bike or hoop.",
+   "usual": "4 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A theatre school hall, open at the front, with stage, seats, curtains and five mini-dolls."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small home-like house front as the school, with a kitchen and two figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A school scene: a small hall, a school building front with a bus, a driving road, or a training house, with two to seven figures.",
+   "proportions": "Small buildings, one or two storeys. Vehicles and signs are close to figure size.",
+   "scale": "Sized for minifigures or mini-dolls.",
+   "appears": "A bus or cars, signs, a board, a tree, often a base with a path.",
+   "absent": "Classrooms, inside rooms, school grounds beyond the base.",
+   "direction": "Build a small scene, on a base or laid out loose, with figures and two or three school props, a bus, a board or a sign.",
+   "usual": "4 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A miniature gothic academy with black roofs and clock towers on a base, with one figure."
+  }
+ ],
+ "direction": [
+  "Below 500 parts, build one room or one facade, not the whole school, and leave the other rooms out. Above that, build the front or the whole building.",
+  "In a classroom, put lesson props in view: a board, desks or benches, and the tools of the class.",
+  "Say school with one big sign: a clock, lettering, a flag or a bus, enlarged on the front. On a large school keep the sign modest and let the clock or bell tower say it.",
+  "Except on a large school, add three to five figures, mid-lesson, at the door or at desks.",
+  "For a classroom set, give the back wall the most detail and leave the front open.",
+  "Only for a named story school take its world's colours and props. An ordinary school stays plain and recognisable: two storeys, large windows, SCHOOL sign, clock, flag, yellow bus, basketball hoop, bicycle.",
+  "For a large school or university over 1,000 parts, build a whole closed building: a symmetrical long front, a central clock or bell tower over the entrance, brick and stone colours, a street base with trees and many figures outside."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Below 500 parts, do not build corridors and many rooms inside. Show one room or a facade with a few fronts."
+  },
+  {
+   "id": "x2",
+   "text": "Do not close the room on all sides. Leave the front open for figures.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave figures out. A school set always has teachers or pupils."
+  }
+ ],
+ "also": [
+  "Civic buildings in sets show a facade or a cutaway, not a full interior.",
+  "Signs, clocks and lettering are enlarged so the building type reads at a glance.",
+  "A minifigure school of more than 2,500 parts can be a long whole facade with towers on a street-strip base and about twelve figures.",
+  "A school bus is often built as a separate vehicle beside the building.",
+  "Activity schools (karate, boating) count as schools: one training room or a course, not a classroom.",
+  "Haunted or play-feature versions add moving monster parts to a whole school building."
+ ]
+}

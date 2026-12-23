@@ -1,0 +1,84 @@
+{
+ "ref": "40.30",
+ "name": "Prehistoric",
+ "children": [
+  "40.30.10"
+ ],
+ "covers": "Brick-built dinosaurs and pterosaurs: T. rex types, triceratops, ankylosaur, pteranodon and invented monster dinosaurs, as plain models, baby characters, large models beside minifigures, and fossil skeletons on stands.",
+ "shared": [
+  {
+   "text": "A real dinosaur is known by its whole body; here one signature feature tells the species: horns and frill, tiny arms, a tail club or wings.",
+   "children": [
+    "40.30.10"
+   ]
+  },
+  {
+   "text": "Real skin has scales, wrinkles or feathers; small and mid models drop it for smooth slopes and plates.",
+   "children": [
+    "40.30.10"
+   ]
+  },
+  {
+   "text": "Real dinosaur colours are unknown and imagined earthy; small models use two to four bright colours chosen for effect.",
+   "children": [
+    "40.30.10"
+   ]
+  },
+  {
+   "text": "Real legs have joints and separate toes; small models build thick block legs with flat feet, toes dropped or stubs.",
+   "children": [
+    "40.30.10"
+   ]
+  },
+  {
+   "text": "Real large meat-eaters held the body level, mouth mostly shut; models stand them upright or lunging, mouth open with pale teeth.",
+   "children": [
+    "40.30.10"
+   ]
+  },
+  {
+   "text": "A fossil display drops flesh, skin and colour entirely: bones only, in tan or white, on a stand with a name plaque.",
+   "children": [
+    "40.30.10"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Toy animal or bones",
+   "text": "Within 40.30.10, plain, baby and big story dinosaurs are toy animals with skin dropped and bright colours; fossil displays are bones only, tan or white, on a plaque stand."
+  },
+  {
+   "axis": "Small bright or large film-true",
+   "text": "Under 500 parts the head is enlarged and colours bright; a large licensed T. rex has a near-true head, toed legs, earthy colours and stud texture."
+  }
+ ],
+ "route": [
+  {
+   "if": "Any dinosaur, pterosaur, prehistoric animal or fossil skeleton",
+   "go": "40.30.10"
+  }
+ ],
+ "kinds_common": "Five kinds in the one child: a plain dinosaur alone with no figures, the most common; a named baby character with oversize head, large eye and a prop; a big dinosaur beside minifigures and a vehicle, sized against them; a fossil skeleton display on a plaque stand; a lifelike display dinosaur from about 1,000 parts.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One chunky dinosaur of about 30 to 45 parts: large head with eye and teeth or horns, thick legs, short tail, arms stubs or missing, bright colours."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One posed dinosaur, still bright and plain: open jaw with white teeth or horns and frill, claws, raised tail, longer neck and tail, legs still chunky."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "Mainly a baby dinosaur character of about 300 to 400 parts: head nearly as big as the trunk, large round eye, short thick legs, one small prop."
+  }
+ ],
+ "direction": [
+  "Mark the species with one clear feature: horns and frill, tiny arms, a tail club or wings.",
+  "Under 500 parts, make the head large with an eye, teeth for meat-eaters, horns or frill for plant-eaters.",
+  "On a toy dinosaur, build thick legs with flat feet and a long tapering tail and leave out skin texture; a lifelike display one has jointed legs with toes and a textured back.",
+  "Pose meat-eaters upright or lunging, mouth open with pale teeth, tail lifted.",
+  "For a fossil display, build bones only in tan or white, on a stand with a name plaque."
+ ]
+}

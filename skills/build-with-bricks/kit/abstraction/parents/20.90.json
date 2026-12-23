@@ -1,0 +1,111 @@
+{
+ "ref": "20.90",
+ "name": "Landmarks and architecture",
+ "children": [
+  "20.90.10",
+  "20.90.20"
+ ],
+ "covers": "Real famous places: single buildings, towers, monuments, gates, walls, bridges, statues and fountains; city skylines as a row of landmarks on one base; skyline collages; and a freeform city of towers. From about 30 to 12,000 parts.",
+ "shared": [
+  {
+   "text": "Each real landmark is kept by its outline and its signature colour or feature: dome, spire, lattice tower, blue glass slab, golden roof.",
+   "children": [
+    "20.90.10",
+    "20.90.20"
+   ]
+  },
+  {
+   "text": "A real landmark dwarfs people; the model is far smaller than figure scale, with no minifigure beside it and no people.",
+   "children": [
+    "20.90.10",
+    "20.90.20"
+   ]
+  },
+  {
+   "text": "Real buildings hold rooms in use; the model is the outside only, the inside closed or left out.",
+   "children": [
+    "20.90.10",
+    "20.90.20"
+   ]
+  },
+  {
+   "text": "Instead of streets, neighbours, traffic and crowds, the landmark stands alone on its own base with only lawn, water, trees or rock.",
+   "children": [
+    "20.90.10",
+    "20.90.20"
+   ]
+  },
+  {
+   "text": "Hundreds of real windows and carved details become a few regular rows, bands, stripes or dots.",
+   "children": [
+    "20.90.10",
+    "20.90.20"
+   ]
+  },
+  {
+   "text": "A real place has no label; Architecture sets add a black base, often carrying the landmark or city name.",
+   "children": [
+    "20.90.10",
+    "20.90.20"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "One building or a row",
+   "text": "Famous buildings portray one landmark alone, or a few minis side by side. Skylines pack four to eight landmarks of one city shoulder to shoulder on one long thin strip."
+  },
+  {
+   "axis": "Size range",
+   "text": "Famous buildings run from 31-part souvenirs to 12,060-part showpieces. Skyline strips sit at about 200 to 800 parts; only one older freeform city is larger."
+  },
+  {
+   "axis": "Proportions against the real thing",
+   "text": "Small famous-building souvenirs go chunky with the key feature enlarged, larger ones keep true outline. Skyline towers are slim and shallow, one made clearly tallest with a thin spire."
+  },
+  {
+   "axis": "Skyline collages with backdrop",
+   "text": "Paris and New York skylines set before a backdrop panel (night sky, black apple) sit under famous buildings, not under skylines, whose strips have no backdrop."
+  }
+ ],
+ "route": [
+  {
+   "if": "One famous building, tower, monument, gate, wall, bridge, statue or fountain",
+   "go": "20.90.10"
+  },
+  {
+   "if": "A famous house or hotel with its landscape",
+   "go": "20.90.10"
+  },
+  {
+   "if": "Several city landmarks before a backdrop panel",
+   "go": "20.90.10"
+  },
+  {
+   "if": "A city skyline: its best-known landmarks lined up on one strip",
+   "go": "20.90.20"
+  },
+  {
+   "if": "A generic freeform city of towers with a statue",
+   "go": "20.90.20"
+  }
+ ],
+ "kinds_common": "The Architecture-line display model recurs in both: a real landmark or skyline shrunk to desk size on a black base, windows as rows, no figures. Famous buildings add small promotional souvenirs, large Icons or Creator showpieces and backdrop collages; skylines add one freeform play city.",
+ "size_ladder": [
+  {
+   "size_class": "150 to 499",
+   "text": "A small display on a black base, often named: one landmark with true outline and window rows, or a strip of four to six landmarks. No figures, inside closed."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A richer display: one landmark, a small group or a longer strip of five to eight, with window texture, trees, water or lawn on the base. No figures."
+  }
+ ],
+ "direction": [
+  "Keep each landmark's outline and signature colour or feature before adding any detail.",
+  "Build the outside only; no rooms, minifigures, people, streets or traffic.",
+  "Show windows and carving as a few regular rows, bands or stripes.",
+  "Stand the model alone on its own base; fill only with lawn, water, trees or rock.",
+  "For an Architecture-style model, use a black base and put the name on it."
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "ref": "40.10.60",
+ "name": "Animals (mixed or unspecified)",
+ "covers": "Built animals of many species: monkey, dog, cat, penguin, elephant, giraffe, flamingo, crocodile, parrot, owl, duck, spider, plus dragons and Dreamzzz fantasy beasts. One animal, or several small ones in one set.",
+ "stance": "A cute LEGO animal is a friendly character, not a copy (a fierce animal or dragon is its own case). The head is large, the eyes are big and round, the body is a simple block or a few shapes, and the species shows through one or two signature features such as a trunk, beak or long neck.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small animal models without figures",
+   "tell": "Creator or promotional animal sets, 10 to 300 parts, no minifigure, one to three animals, often with a small prop, in one box.",
+   "differs": "Mostly cute character animals in natural colours (a spider can be fierce in black and red); the larger ones have jointed legs and posed mouths or wings."
+  },
+  {
+   "id": "k2",
+   "kind": "Dragon and mythical creature",
+   "tell": "Named dragon, mythical or fantasy creature in a Creator set, about 200 parts, no figure. A dragon alone: see also 40.20.20.",
+   "differs": "Not a real animal: wings, claws and flames are exaggerated, in one strong colour."
+  },
+  {
+   "id": "k3",
+   "kind": "Dreamzzz creature for figures",
+   "tell": "Dreamzzz theme, minifigures included, 140 to 470 parts, a named dream creature.",
+   "differs": "A real animal rebuilt as a bright fantasy beast, with plants or spikes added, playing with figures."
+  },
+  {
+   "id": "k4",
+   "kind": "Large multi-animal set",
+   "tell": "More than 1,000 parts, many animals in one box, educational or exclusive display line.",
+   "differs": "Many simple boxy animals, or seven display animals, instead of one character."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On cute animals, large round eyes and a clear nose or beak on the front of the head.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "One or two signature features carry the species: trunk, long neck, beak, ears, open jaws.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A few colours (two to six) close to the real animal, in big blocks.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Jointed legs, arms or wings give a lively stance.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Often a small prop sits beside the animal: food, hat, cake, leaves or a baby animal.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "The creature stands taller and broader than the figure that plays with it.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "The head is small against the body.",
+   "lego": "On cute animals the head is about as large as the body or larger; fierce beasts, dragons, giraffe and flamingo keep a smaller head.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Fur, feathers and scales cover the body.",
+   "lego": "Smooth coloured blocks and slopes; texture is left out.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "The body has shoulders, ribs, hips and a tail.",
+   "lego": "The body is a plain box with legs and head attached.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "Animals stand still or walk.",
+   "lego": "Mouths open, wings spread and arms raised. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "The eyes are small against the head.",
+   "lego": "On cute animals the eyes are big white discs with a pupil; a fierce animal has small bright eyes.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "A real animal has no armour, plants or glowing parts.",
+   "lego": "Spikes, flowers, glowing parts and bright colours are added to the animal.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole animal, alone or as a small group of two or three. At most a tiny base or party prop. Dreamzzz creatures stand in a scene with figures; the large sets are a crowd of animals.",
+ "surface_colour": "Studs show on the back and head of most small animals, but are smoothed on the face and legs with slopes. Mostly three to six colours, close to the real animal; fantasy beasts use bright colours. Eyes are mostly printed or stuck.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A duck about the size of a hand, a block body with a red beak and one big eye."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A simple character animal or a pair of them.",
+   "proportions": "Big head, short blocky body; one real feature (trunk, neck, ears) is pushed large.",
+   "scale": "Hand-size.",
+   "appears": "Face with big eyes, the signature feature, small props like hats.",
+   "absent": "Fur, small ears, toes and tails are mostly left out.",
+   "direction": "Build the head and eyes first, one species feature large, and a plain block body.",
+   "usual": "no figure, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A larger lively animal, often with a second small animal.",
+   "proportions": "Head still large on cute animals; legs and arms thinner and longer than in smaller sets.",
+   "scale": "Larger than a hand.",
+   "appears": "Jointed legs and arms; some have an open mouth, spread wings or extra animals.",
+   "absent": "Fur and feather texture are still left out; the body stays simple.",
+   "direction": "Pose the animal: open the mouth or spread the wings, or raise the legs, and add one small animal or prop if you like.",
+   "usual": "no figure, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A red dragon with wings, claws and horns, about 200 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A Dreamzzz rabbit creature beside a figure, with long ears and a fantasy body."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A red panda beast with a curved neck; a spiky dark beast; each beside figures."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Seven display animals in one set; a farm crowd with a barn, tractor and figures."
+  }
+ ],
+ "direction": [
+  "Give every cute animal large round eyes and a clear nose or beak on the front of the head; give a fierce animal, dragon or beast small bright eyes, open jaws and claws.",
+  "Cute animal: head about as large as the body, but a small head where the neck is the sign (giraffe, flamingo). Fierce animal, dragon or beast: a smaller head.",
+  "Show the species with one or two signature features pushed large, such as a trunk, neck, beak or ears.",
+  "Keep the body a simple coloured block or a few plain shapes; leave out fur, feather and scale texture.",
+  "Use two to six colours close to the real animal in big blocks.",
+  "From about 150 parts, pose the animal: open the mouth, spread the wings and give the legs joints.",
+  "You can add one small prop beside the animal, such as food, a hat or a baby animal."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build separate fur, feathers or scales over the body.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the face blank, and do not give a cute animal tiny realistic eyes.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not put the animal in a large scene or habitat; keep it alone with small props.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "A cute LEGO animal is a character first: large head, big friendly eyes.",
+  "Real colours are kept but simplified to big blocks.",
+  "Creator 3-in-1 creatures can be fierce real animals (spider) in black and red, not cute.",
+  "Educational sets give each small animal a square base, sticker eyes, beside large mission mechanisms.",
+  "Small promotional animals come with loose spare parts for rebuilding, under 16 parts.",
+  "Animal playsets (Friends) use moulded one-part animals in a built habitat, not built animals.",
+  "Large dragons (about 600 parts) add chains, flames and toothed open jaws."
+ ]
+}

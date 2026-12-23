@@ -1,0 +1,273 @@
+{
+ "ref": "20.60.10",
+ "name": "Stations, track and railway infrastructure",
+ "covers": "Railway stations and level crossings at minifigure scale, small station display models, large stations and engine sheds, track packs and track-led sets, and a trestle carrying a train.",
+ "stance": "Under about 1,000 parts the LEGO station is a short, low stage for minifigures: one platform a carriage or two long, one short track, one small building, and a clock or sign enlarged so it reads. Small display models keep only the facade, roof and one tower.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Minifigure station and crossing playsets",
+   "tell": "Order mentions minifigures, a platform, a crossing, or a City or Town set of about 140 to 900 parts; larger: k4.",
+   "differs": "Built for figures to stand and play on, with a studded deck, vehicles and people; the small display models have none of these."
+  },
+  {
+   "id": "k2",
+   "kind": "Small station display models",
+   "tell": "Order says small model, no minifigures, a named real station, or a facade on a thin base.",
+   "differs": "No figures. One building on a thin base with a plant or lamp; no platform deck, no vehicles."
+  },
+  {
+   "id": "k3",
+   "kind": "Track-led sets: rails, mine track, trestle",
+   "tell": "Order is mainly track, a rail layout or a bridge carrying a train, not a station building.",
+   "differs": "The track is the subject; no platform, station building or crossing gear is in view."
+  },
+  {
+   "id": "k4",
+   "kind": "Large station or engine shed",
+   "tell": "A large station or engine shed, about 2,000 parts and more, still figure scale.",
+   "differs": "A whole closed building with full facades, one or two tracks running inside, an arched glass or pitched roof, clock, lamps, a rail vehicle and figures."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Grey rails with sleepers run through, beside or across the model."
+  },
+  {
+   "id": "c2",
+   "cue": "A roof, tower or clock carries a station sign or clock face.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A flat studded platform deck, wide enough for several minifigures, with a canopy, benches or kiosk.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Everyday people props, often a road vehicle or a rail trolley, stand beside the model.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "One building front on a thin flat base, with a plant or lamp for life.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A platform runs the length of a whole train, 100 metres or more.",
+   "lego": "The platform is about a carriage or two long; a real train would overhang it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "shrunk",
+   "reality": "Stations have several tracks, points and long straight runs.",
+   "lego": "One or two short straight tracks, cut off at the edge of the base.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "Stations have overhead wires, several platforms and a ticket hall.",
+   "lego": "One platform, no overhead wires, no ticket hall inside.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Station signs, clocks and crossing barriers are small against the building.",
+   "lego": "Sign, clock or barrier is made large so it reads at figure scale.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "Ticket office, cafe, waiting room and offices are separate buildings or halls.",
+   "lego": "They are merged into one small building or one kiosk and shelter.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "shrunk",
+   "reality": "A station hall has many windows, arches and columns.",
+   "lego": "Keeps roof shape, entrance and one tower or clock gable; windows become a few dark squares.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d7",
+   "aspect": "added",
+   "reality": "A station stands in a street with paving, cars and crowds.",
+   "lego": "A tree, flowers or a lamp are added on the base for life.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Most are the whole station on a studded base, with track running past and side builds such as a taxi, bus or kiosk. Display models are one building on a thin base. Crossings are road-and-track scenes.",
+ "surface_colour": "Studs are in view on platforms, track bases and roads; covered on small display models, which use smooth tops. Four to seven colours, more on large ones: grey track, one bold building colour (red, yellow, tan) and accents. Prints carry signs and clocks.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A level crossing with two grey tracks, barriers, signals and an excavator; no platform."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A station or crossing playset: a studded platform or road deck, a short track, a roof or tower, three to five minifigures and a vehicle.",
+   "proportions": "Platform a carriage or two long, a few figures wide; the real one is a whole train long. Signs and clocks oversized.",
+   "scale": "Built for minifigures to stand on.",
+   "appears": "Footbridge or stairs, kiosk or cafe, benches, a clock, a taxi or truck.",
+   "absent": "Overhead wires, extra platforms, ticket hall interior, a long train.",
+   "direction": "Build one studded platform with a roof, a clock or sign, a short track and one road vehicle. Leave wires and extra platforms out.",
+   "usual": "4 figures, side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A station with cafe building, crossing, road, bus and truck, six figures on a long deck; a clock-tower station with cafe, glass arch, one track and a rail maintenance vehicle."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Platform 9 3/4 as a brick arch with sign, lamp and trolley on a block base."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A gabled station hall with three short rails; a clock-tower station facade; both on thin black bases with plants."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "Loose grey rail lengths, straight and curved, or switch points with levers, with no scenery."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A closed loop of track with a minecart in a Minecraft lava scene."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A long curved wooden trestle carrying a steam train, wagons and three figures."
+  }
+ ],
+ "direction": [
+  "Lay grey rails with sleepers through or beside the model. At a small station keep them one or two short lengths, cut off at the base edge; a track set builds its whole run; a large station takes its tracks inside.",
+  "For a figure-scale station, build a low studded platform a carriage or two long, with a canopy, benches or kiosk.",
+  "Mark a small station with one oversized sign or clock on the roof or tower; a large station carries its clock at true size.",
+  "Under 1,000 parts, put ticket office, cafe and waiting room into one small building beside a single platform. A large station is a whole hall with the tracks inside.",
+  "At a small station or crossing, place a road vehicle and a few figures at the platform edge; at a large station, a rail vehicle on the track and figures.",
+  "For a small display model without figures, build one building front on a thin base: roof, entrance, one tower, clock gable or sign, a plant or lamp."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not stretch the platform to a full train length at 150 to 499 parts; keep it a carriage or two.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not add overhead wires or a second platform.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Signs and clocks are made larger than real so a minifigure-sized model still reads.",
+  "A large station or engine shed (2,300 to 4,000 parts) is built at minifigure scale with two tracks and trains.",
+  "An engine shed or depot is a railway building too.",
+  "A glass vaulted train-shed roof marks a large station.",
+  "Track packs show switch points with levers, not only straight and curved lengths.",
+  "Rail service vehicles (track trolleys, maintenance cars) can replace road vehicles beside the platform."
+ ]
+}

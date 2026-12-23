@@ -1,0 +1,140 @@
+{
+ "ref": "30.20",
+ "name": "Character figures",
+ "children": [
+  "30.20.10",
+  "30.20.20",
+  "30.20.30"
+ ],
+ "covers": "Built characters larger than a minifigure: BrickHeadz caricatures of licensed and own-world characters, Mixels monsters, jointed hero and Chima figures, Minecraft BigFigs, store associate figures, and head-and-chest busts of film and comic characters.",
+ "shared": [
+  {
+   "text": "A real character is a whole moving body; the model names it by colour and one signature shape, hair, helmet, mask, ears or emblem, not by realistic anatomy.",
+   "children": [
+    "30.20.10",
+    "30.20.20",
+    "30.20.30"
+   ]
+  },
+  {
+   "text": "Real hair, cloth, fur and skin become a few smooth slabs, slopes or panels; large heroes and helmet busts keep some rounded or stepped volume.",
+   "children": [
+    "30.20.10",
+    "30.20.20",
+    "30.20.30"
+   ]
+  },
+  {
+   "text": "A costume's many tones shrink to about two to six flat colour blocks matched to the character, with print for emblems, eyes or nameplates.",
+   "children": [
+    "30.20.10",
+    "30.20.20",
+    "30.20.30"
+   ]
+  },
+  {
+   "text": "Fingers, fabric folds and fine texture of the real character are left out; caricatures have clip hands or none, jointed heroes and up-scaled minifigures keep simple built hands.",
+   "children": [
+    "30.20.10",
+    "30.20.20",
+    "30.20.30"
+   ]
+  },
+  {
+   "text": "Where the real character stands alone, the model adds one signature prop, cape, wings, vehicle or companion when the parts allow.",
+   "children": [
+    "30.20.10",
+    "30.20.20",
+    "30.20.30"
+   ]
+  },
+  {
+   "text": "In caricature kinds the head grows to about torso size, against a real seventh of height, and the face drops to two eyes or a blank block.",
+   "children": [
+    "30.20.10",
+    "30.20.20"
+   ]
+  },
+  {
+   "text": "A living character turns and gestures; the model stands straight or faces the viewer symmetrically, frozen in one pose.",
+   "children": [
+    "30.20.10",
+    "30.20.30"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "How much body is built",
+   "text": "30.20.10 and 30.20.20 build the whole figure; 30.20.30 cuts everything below the upper chest and most of the arms."
+  },
+  {
+   "axis": "Head size and limbs",
+   "text": "30.20.10 and Mixels or BigFigs in 30.20.20 enlarge the head; 30.20.20 heroes keep natural proportions, head about one sixth to one seventh of the height; an up-scaled minifigure keeps the minifigure's big head."
+  },
+  {
+   "axis": "Where the face detail goes",
+   "text": "30.20.10 and 30.20.20 reduce the face to eyes, fangs or a blank block, but an up-scaled minifigure keeps the face of the small one; 30.20.30 makes the face or mask the most detailed part."
+  },
+  {
+   "axis": "What more parts buy",
+   "text": "30.20.10 adds more figures at single-figure detail; 30.20.20 a bigger jointed figure plus prop, vehicle or minifigures; 30.20.30 a larger sculpted bust with a prop."
+  },
+  {
+   "axis": "Pose and support",
+   "text": "30.20.10 stands stiff on its own black stud base; 30.20.20 mostly stands free, large heroes may crouch or fly; 30.20.30 sits on a stand or its flared chest."
+  }
+ ],
+ "route": [
+  {
+   "if": "A cute square-headed caricature of any character, or a cast on separate bases",
+   "go": "30.20.10"
+  },
+  {
+   "if": "A figure of a real person or fan, Go Brick Me style",
+   "go": "30.20.10"
+  },
+  {
+   "if": "A jointed action figure of a named hero, villain or beast",
+   "go": "30.20.20"
+  },
+  {
+   "if": "An invented small monster, an enlarged minifigure, or a Minecraft or other block-style figure",
+   "go": "30.20.20"
+  },
+  {
+   "if": "Only head and shoulders, made for display",
+   "go": "30.20.30"
+  },
+  {
+   "if": "A whole display character true to the film or cartoon, not jointed",
+   "go": "30.10.20"
+  }
+ ],
+ "kinds_common": "Single character figure: one named character takes every part, often with one prop (all three children). Group or cast: several figures, each at single-figure detail (30.20.10). Display model for adults: a stylised figure or bust on a base or stand, sometimes with a nameplate and a matching minifigure (30.20.20, 30.20.30).",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A small blocky head-heavy character: big head, face in a few shapes, one add-on or chest logo, on wedge feet or a wedge base."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One figure with one signature add-on or prop. A caricature or creature has a head about as big as its body, short or thin limbs and clip hands at most; a jointed hero keeps natural proportions."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "Children part here: two to four BrickHeadz, one jointed hero with prop or minifigures, or one display bust. All larger than a minifigure, read by costume colours and a prop."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Extra parts go to more figures, a vehicle, companions or a themed base beside the character, not finer detail on the character."
+  }
+ ],
+ "direction": [
+  "Name the character first by its colours and one signature shape: hair, helmet, mask, ears or emblem.",
+  "Choose the body cut before building: square caricature, jointed full figure, or head and upper chest only.",
+  "Merge hair, cloth and skin into a few smooth slabs or panels in two to six colours; keep the emblem.",
+  "Leave out fingers, fabric folds and fine texture; they do not name the character. Give a caricature clip hands or none; a jointed hero and an up-scaled minifigure keep their hands.",
+  "Add one prop, cape, vehicle or companion that names the character when the part count allows."
+ ]
+}

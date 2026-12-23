@@ -1,0 +1,130 @@
+{
+ "ref": "80",
+ "name": "Art and mosaics",
+ "children": [
+  "80.10",
+  "80.20",
+  "80.30",
+  "80.40",
+  "80.50"
+ ],
+ "covers": "Logos, letter signs and printed tiles; life-size craft items such as tile bracelets, pencil pots and frames; pixel and dot mosaics, character portraits and framed painting copies; small display sculptures of animals and monuments.",
+ "shared": [
+  {
+   "text": "Where the real thing has gradients, fur, scales, carving or fine linework, the model has flat single-colour areas; texture and shading are dropped.",
+   "children": [
+    "80.10",
+    "80.20",
+    "80.30",
+    "80.40"
+   ]
+  },
+  {
+   "text": "Small models keep few colours, about two to six, where the real thing has many shades.",
+   "children": [
+    "80.10",
+    "80.20",
+    "80.30",
+    "80.40"
+   ]
+  },
+  {
+   "text": "Built to be read from one front view, the subject filling the frame, where the real object can be seen all round.",
+   "children": [
+    "80.10",
+    "80.30",
+    "80.40"
+   ]
+  },
+  {
+   "text": "Shown alone, with no street, scene or minifigures around it, where the real mark or object sits in a setting.",
+   "children": [
+    "80.10",
+    "80.20",
+    "80.30"
+   ]
+  },
+  {
+   "text": "Key shapes are thicker or bigger than in reality: letter strokes about two studs, oversized ears, jaw or bill, decorative tiles as wide as the strap.",
+   "children": [
+    "80.10",
+    "80.20",
+    "80.30",
+    "80.40"
+   ]
+  },
+  {
+   "text": "A flat original, a logo or a painting, gains raised depth in the larger models: relief several studs thick or layered parts.",
+   "children": [
+    "80.10",
+    "80.30"
+   ]
+  },
+  {
+   "text": "Small text, names and dates are printed on a tile, sticker or name plate, not built.",
+   "children": [
+    "80.10",
+    "80.40"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Picture to look at, or object to use",
+   "text": "80.10, 80.30 and 80.40 make display things seen from the front. 80.20 makes a life-size object that is worn, opened or holds things, shown whole."
+  },
+  {
+   "axis": "Colours copied or chosen",
+   "text": "80.10 and 80.30 follow the colours of the real logo or original. 80.20 picks bright or pastel themed sets, not copied. 80.40 uses one body colour and one accent."
+  },
+  {
+   "axis": "How detail grows with size",
+   "text": "80.30 adds a fine grid of dots for shading from about 1,000 parts, or layers relief for paintings. 80.10 adds depth, and a sculpted extra only when the order names one or the brand's own story gives it. 80.20 adds more objects."
+  },
+  {
+   "axis": "Flat or round",
+   "text": "80.10, 80.20 frames and 80.30 are flat panels or reliefs. 80.20 boxes and pots and 80.40 sculptures are full round bodies."
+  }
+ ],
+ "route": [
+  {
+   "if": "A logo, emblem, word, name sign, number figures or a printed promo tile",
+   "go": "80.10"
+  },
+  {
+   "if": "A bracelet, pencil pot, frame, patch, drawer box or tile craft kit",
+   "go": "80.20"
+  },
+  {
+   "if": "A portrait, photo or pixel mosaic, character head, or framed painting copy",
+   "go": "80.30"
+  },
+  {
+   "if": "A free-standing statue, obelisk, monument, artwork copy or park souvenir (any other animal: 40.10, a dragon: 40.20)",
+   "go": "80.40"
+  }
+ ],
+ "kinds_common": "Display panel to hang or stand: a logo relief or a picture, front facing, often framed or on a stand. Printed tile: one part carrying a mark and text. Life-size craft object covered in flat tiles. Small display sculpture or souvenir: one chunky subject alone. Character portrait: a head as a shelf picture.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A flat small thing: one printed tile with a mark and text, a short word on a plate, or a strap patterned with flat tiles. Nothing built in depth."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One plate filled with one simple picture or border: bold shapes in about three to six flat colours, details as single large tiles, no shading or background."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "A front-facing panel, flat or in relief, on a plate or stand: solid colour areas following the subject, bold outline, no fine detail or scenery."
+  }
+ ],
+ "direction": [
+  "Replace texture, gradients and shading with flat single-colour areas.",
+  "In small models keep to about two to six colours.",
+  "Build display models to be read from the front, the subject filling the frame.",
+  "Show the subject alone; build no street, scene or minifigures around it.",
+  "Make key shapes thick and big: strokes about two studs. On a small or souvenir model oversize the identifying feature; a statue, monument or artwork copy keeps it true.",
+  "Print small text, names and dates on a tile, sticker or plate."
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "ref": "20.100",
+ "name": "Religious and ancient",
+ "children": [
+  "20.100.10",
+  "20.100.20",
+  "20.100.30"
+ ],
+ "covers": "East Asian temples, gates and pagodas, jungle and stone ruin temples, fantasy sanctuaries, Egyptian tombs, sphinxes and pyramids, and a few small plain parish churches. A cathedral or mosque follows the church card's last direction lines.",
+ "shared": [
+  {
+   "text": "A real site has many halls, courts, passages or volumes; the model keeps one main building, gate or section and lets it stand for the whole.",
+   "children": [
+    "20.100.10",
+    "20.100.20",
+    "20.100.30"
+   ]
+  },
+  {
+   "text": "Real temples and tombs are closed and dark inside; playsets leave one side, the back or the roof open so figures reach the inside.",
+   "children": [
+    "20.100.10",
+    "20.100.20"
+   ]
+  },
+  {
+   "text": "Real gates and chambers are many times a person's height; playset gates, halls and chambers are only a few figures tall.",
+   "children": [
+    "20.100.10",
+    "20.100.20"
+   ]
+  },
+  {
+   "text": "No real temple or tomb holds traps or creatures; playsets add snakes, dragons, scorpions, mechs, traps, flames or weapons for play.",
+   "children": [
+    "20.100.10",
+    "20.100.20"
+   ]
+  },
+  {
+   "text": "Small models without figures show the whole building from outside as one closed outline on a base: a gate, pagoda, sphinx or tower and nave.",
+   "children": [
+    "20.100.10",
+    "20.100.20",
+    "20.100.30"
+   ]
+  },
+  {
+   "text": "Instead of weathered or muted real stone, a few bold colours, with carved signs, faces and symbols carried by print or stickers.",
+   "children": [
+    "20.100.10",
+    "20.100.20"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Figure playset or figureless display",
+   "text": "Temples and tombs are mostly figure playsets, opened up and filled with play; the churches, and the small temple and sphinx models, have no figures and stay closed."
+  },
+  {
+   "axis": "Which real style sets the colours",
+   "text": "Temples: curved upturned roofs over red or pale walls, or grey and tan stone with vines. Tombs: sand and cream with blue and gold. Churches: one pale wall colour under a contrasting roof."
+  }
+ ],
+ "route": [
+  {
+   "if": "East Asian temple, pagoda, monastery, shrine gate or pavilion",
+   "go": "20.100.10"
+  },
+  {
+   "if": "Jungle, stone ruin, Minecraft or fantasy temple",
+   "go": "20.100.10"
+  },
+  {
+   "if": "Egyptian tomb, pyramid, sphinx or film-set crypt",
+   "go": "20.100.20"
+  },
+  {
+   "if": "Church, chapel, mosque or cathedral",
+   "go": "20.100.30"
+  }
+ ],
+ "kinds_common": "Two kinds recur. The minifigure playset: one gate, hall or chamber opened up, with figures, a guardian or creature and traps beside or inside. The small figureless model: one known shape, a gate, pagoda, sphinx or church, built whole and closed on a small base, with no rooms or props.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A single figureless shape on a small base: a gate, small pagoda, sphinx or church outline, whole and closed, in a few colours, with no rooms or props."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "A small gate, shrine or altar with one creature, idol or coffin and one to four figures; or a figureless pavilion or church built whole."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "One open gate, shrine or chamber on a base, a few figures tall, with three or more figures, a guardian, coffin or creature and play items around it. A church of this size is the whole closed building, no traps."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A bigger opened section: a two-level hall, a small pyramid or a sphinx front, with stairs, a hidden space, about four to eight figures and one large creature or guardian. A church is the whole building, closed."
+  }
+ ],
+ "direction": [
+  "Build one main building, gate or section, not the whole site; leave out courtyards, many halls and side volumes; a church above about 150 parts keeps its aisles and porch.",
+  "On a figure playset, leave one side, the back or the roof open, and size gates a few figures tall.",
+  "On a temple or tomb playset from 150 parts, add a creature, guardian, trap or coffin as the play focus. A church gets none.",
+  "On a small figureless model, build the one known outline whole and closed on a base, with no interior.",
+  "On a playset or small model, use a few bold colours from the subject's style, and carry carved signs and faces on print or stickers."
+ ]
+}

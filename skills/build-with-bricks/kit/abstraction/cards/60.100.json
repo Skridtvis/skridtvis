@@ -1,0 +1,157 @@
+{
+ "ref": "60.100",
+ "name": "Musical instruments and music players",
+ "covers": "Guitars, a ukulele, a grand piano, a drum, record players, a boombox, a cassette player, a DJ deck and a jukebox. Each is one object, mostly alone, a few in a stage or music playset.",
+ "stance": "The LEGO version is the one recognisable face of the instrument or player: its outline, the playing surface and a few controls, in the real instrument's colour when a real one is named or meant, else bold colour. Inner workings, back and fine trim are dropped.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small single object, no figure",
+   "tell": "Asked for as one instrument or player on its own, under about 500 parts, no minifigure.",
+   "differs": "Alone, with its own gear, or with flowers or a cat; no figure scale; shown as a decor object."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset for minifigures",
+   "tell": "Asked for with figures, stage or play use, often as a boombox, jukebox or DJ desk.",
+   "differs": "Sized for figures to stand beside it; the object is an enlarged stage or a stand-alone prop."
+  },
+  {
+   "id": "k3",
+   "kind": "Large display model",
+   "tell": "Asked for as a display model, over 1,000 parts, of a named instrument.",
+   "differs": "Full set of strings or keys, one or two tiny figures at most, whole object with accessories."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The outline of the instrument: waisted guitar body, wing lid of a piano, arch of a jukebox, round speakers."
+  },
+  {
+   "id": "c2",
+   "cue": "The playing surface is large on the main face: strings, keys, record, drum face or speaker grilles."
+  },
+  {
+   "id": "c3",
+   "cue": "A few small controls or accessories: tonearm, tuning pegs, knobs, antennas, mic stand, pedals."
+  },
+  {
+   "id": "c4",
+   "cue": "Blocks of colour carry the look: the real instrument's colour when a real one is named or meant, else bold colour.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Knobs, buttons and tuning pegs are small.",
+   "lego": "They are chunky round discs, antennas or coloured dots, larger than real."
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "The instrument is shown on its own.",
+   "lego": "Flowers, a cat, notes, a stage, a mic, figures or its own gear stand beside it."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Wood grain, upholstery, chrome and trim are fine and varied.",
+   "lego": "They become smooth plain-coloured areas with a few lines."
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "A lid is shut and an arm rests when not playing.",
+   "lego": "The lid is raised and the arm sits over the record, ready to play.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole object, alone or with its own gear (an amp, a tape, headphones). A few sit on a stage or base with figures, or with flowers or a cat. Only the boombox playset opens at the back.",
+ "surface_colour": "Studs are mostly covered by tiles and slopes on the large faces; a few small and playset models leave studs in view. Three to eight colours. About half use unreal colours (mint, purple, teal) where the real object is black or wood. Prints may carry speaker grilles and panels.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A guitar with a small stage; a boombox with two speakers and antennas."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A red rattle drum with handle and two beads on chains."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A decor object: a ukulele, a piano or a record player, each with flowers, a cat or a lid open; or a cassette player with a tape and headphones.",
+   "proportions": "Close to real in outline; knobs, pegs, tonearm and decor are larger than real; a slim player comes out thicker.",
+   "scale": "No figure; far larger than a minifigure.",
+   "appears": "Playing surface with record, keys, strings or tape window; by instrument a tonearm, a lid, extra decor or headphones.",
+   "absent": "Motor and inner parts, most trim, full key counts, back.",
+   "direction": "Build the outline and the playing surface first, add the arm or lid in the open state if it has one, then one decor item or its own gear beside it.",
+   "usual": "no figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A jukebox taller than the figure beside it, with a small jukebox next to it."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A boombox built as a stage with open back, speakers and four figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A two-tone electric guitar with six strings, pegs and two tiny figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A black grand piano with raised lid, full keyboard, stool and sheet."
+  }
+ ],
+ "direction": [
+  "Make the instrument's outline read first: waisted body, wing lid, arch or round speakers.",
+  "Put the playing surface large on the main face: strings, keys, record or grilles.",
+  "Add a few controls or accessories: tonearm, pegs, knobs, antennas; chunky and bigger than real on a small or toy instrument, in proportion on a large display model.",
+  "Smooth the surfaces into plain coloured areas; keep trim to a few lines.",
+  "Set a record player or piano ready to play, lid raised, arm over the record.",
+  "Keep the real instrument's colour when a real one is named or meant. A pastel or mixed colour is a choice for a decor gift.",
+  "Add one companion item (its own amp, tape or headphones, or flowers, a cat, a mic, a stage) if the model is a decor object."
+ ],
+ "do_not": [
+  {
+   "id": "x2",
+   "text": "Do not make the instrument a plain closed box without keys, strings, record or grilles."
+  }
+ ],
+ "also": [
+  "Portable audio is a subject too: a cassette player, a DJ deck.",
+  "Small models can come with their own gear as separate builds: an amp, a tape, headphones with a cable.",
+  "Small instruments can keep realistic colours (black, tan, red) as well as bold ones.",
+  "A tiny playset can sit inside a pod case with a figure and a pet."
+ ]
+}

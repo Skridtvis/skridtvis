@@ -1,0 +1,104 @@
+{
+ "ref": "90",
+ "name": "Nature and plants",
+ "children": [
+  "90.10",
+  "90.20"
+ ],
+ "covers": "Cut flowers, single gift blooms, bouquets and potted flowering plants; potted plants, succulents, bonsai and other trees on a base, mushrooms, brick pumpkins and shamrocks, cartoon plant characters, and themed flower displays.",
+ "shared": [
+  {
+   "text": "Where the real plant stands in a garden or room, the model is a display object built whole and alone on its own pot, plate or base, without figures.",
+   "children": [
+    "90.10",
+    "90.20"
+   ]
+  },
+  {
+   "text": "Real blooms, fruit and caps are small against the plant; the model enlarges them against a slim stem so they lead.",
+   "children": [
+    "90.10",
+    "90.20"
+   ]
+  },
+  {
+   "text": "Thousands of real leaves and petals become a handful to a few hundred smooth separate shapes in layers; veins, thorns, roots and soil are left out.",
+   "children": [
+    "90.10",
+    "90.20"
+   ]
+  },
+  {
+   "text": "Colours follow the real plant: green and brown, red rose, yellow sunflower, pink blossom, with two or more greens or tones on larger models.",
+   "children": [
+    "90.10",
+    "90.20"
+   ]
+  },
+  {
+   "text": "Studs show on small models and on bases; on larger models smooth petal, leaf and pot shapes cover them.",
+   "children": [
+    "90.10",
+    "90.20"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Flower head versus whole plant",
+   "text": "90.10 is about the bloom: cut flowers, gift roses, bouquets. 90.20 is about the whole growing thing: crowns on trunks, rosettes, bonsai, mushrooms. Both hold some potted plants and single roses."
+  },
+  {
+   "axis": "What the largest models become",
+   "text": "In 90.10 the top sizes stay display bouquets or potted plants. In 90.20 the largest trees, over about 500 parts, stand in scenes with side builds and figures."
+  },
+  {
+   "axis": "Novelty kinds",
+   "text": "90.10 puts stylised flowers in an added object or theme joke. 90.20 gives plants faces and arms, or stacks bricks into boxy pumpkins and shamrocks."
+  }
+ ],
+ "route": [
+  {
+   "if": "A cut flower, a gift rose or tulip, a bouquet or flower arrangement",
+   "go": "90.10"
+  },
+  {
+   "if": "A potted flowering plant, or a flower set in a themed object",
+   "go": "90.10"
+  },
+  {
+   "if": "A tree, bonsai, palm, succulent or foliage houseplant",
+   "go": "90.20"
+  },
+  {
+   "if": "A mushroom, pumpkin, shamrock, or a plant given a face",
+   "go": "90.20"
+  }
+ ],
+ "kinds_common": "Two kinds recur. The realistic display plant or flower, often a Botanicals line, built to look real with many separate petals and leaves and no figures. The themed or novelty plant, tied to a theme, game or season, where the plant is stylised, put in an object, or turned into a character.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One small object on a small plate, pot or base: a single chunky bloom on a short stem, or a small tree with a few leaf shapes. Studs show."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One flower or a pair: a layered bloom of separate petals on a stem, in a plain short pot or as a long cut stem, with only a few leaves."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "One potted plant or two or three long stems: large layered heads or a crown wider than the pot, few big smooth leaves, studs covered."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A dense display: a bouquet of many blooms or a group of plants, packed tighter than nature, buds and fillers between, several tones per colour, studs covered."
+  }
+ ],
+ "direction": [
+  "Build the plant whole and alone on its own pot, plate or base, with no figures or scene.",
+  "On a small gift flower or toy plant, make blooms, fruit and caps larger than real against a slim stem; a lifelike display plant keeps them near the real size.",
+  "Build leaves and petals from separate smooth shapes in layers, never a solid mass; leave out veins, thorns, roots and soil.",
+  "Use the real plant's colours; add tones of each colour as the part count rises.",
+  "Let studs show on small models; cover them with smooth leaf and petal shapes on larger ones."
+ ]
+}

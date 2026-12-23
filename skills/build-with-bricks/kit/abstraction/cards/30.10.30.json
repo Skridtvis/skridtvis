@@ -1,0 +1,290 @@
+{
+ "ref": "30.10.30",
+ "name": "Minifigure packs, teams and battle packs",
+ "covers": "Sets sold for their group of minifigures: character packs, battle packs, team packs, crowd packs, level packs, display sets of figures, and playsets where figures and one big build share the box.",
+ "stance": "The figures are the product. The LEGO set is a cast of standard figures, each told apart by headgear, hair, torso print and one held item, plus at most a small build at figure scale. Larger sets lead with one big build.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Figures with props only",
+   "tell": "Order asks for a small pack of characters with weapons or tools, about 8 to 60 parts, no vehicle named.",
+   "differs": "Only figures and loose props or a small desk or shield build; no vehicle."
+  },
+  {
+   "id": "k2",
+   "kind": "Crowd pack of everyday figures",
+   "tell": "Order asks for a bulk pack of ten or more figures of one world, such as workers or park visitors.",
+   "differs": "Many figures with bikes, pets and tools, no main build."
+  },
+  {
+   "id": "k3",
+   "kind": "Figures with a small vehicle or gadget",
+   "tell": "Order asks for a battle, level or fun pack: figures plus one or two small vehicles or turrets, about 46 to 260 parts.",
+   "differs": "Adds a vehicle or gadget at figure scale to the figures."
+  },
+  {
+   "id": "k4",
+   "kind": "Display or collectible character set",
+   "tell": "Order asks for figures to show or collect: a case, a frame, or small characters on bases.",
+   "differs": "The figures are held by a case, frame or base; the set is for the shelf."
+  },
+  {
+   "id": "k5",
+   "kind": "Playset with one big build",
+   "tell": "Order names a place or craft with a team of figures, or a big mech with a single one, about 380 parts and up.",
+   "differs": "A large vehicle or building leads; the figures are a smaller part of the set."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Each figure's role shows in headgear or hair and, in most, one held item.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A vehicle, turret or lair is built at figure scale beside the figures.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Packs of 50 parts and up usually hold four or more figures.",
+   "scope": {
+    "sizes": [
+     "50 to 149",
+     "150 to 499",
+     "500 to 999",
+     "1,000 to 2,499"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Figures stand upright and apart, so each can be counted.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Loose props lie beside the figures: weapons, tools, a camera, spare ammunition.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "Droids, beasts, robots and pets come in all sizes.",
+   "lego": "Humanoid droids, robots and pets are about figure size, from stock parts; walkers, spider droids and riding beasts are a small brick build, two to three figures tall or wide."
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "A work site or lair has many places and machines.",
+   "lego": "One compact build, a truck, cannon, desk or lair block, stands for the whole setting.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "proportions",
+   "reality": "A craft or vehicle is many times larger than its crew.",
+   "lego": "Vehicles (not walkers or spider droids, which are two to three figures tall or wide) are about one to two figures long, short and chunky, with a seat sized for a figure.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "Fighters and workers crouch, lunge and move.",
+   "lego": "Figures mostly stand straight, arms out, facing the viewer; in a battle pack they may run or aim; action comes from the held item.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "People differ in height, build and face.",
+   "lego": "Every standard figure has the same body and height; only head, hair and torso print change. Battle droids have their own moulded bodies."
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "Characters and players stand free in the world.",
+   "lego": "A single collectible figure is often held on a disc, plate, frame or case that the real thing lacks.",
+   "scope": {
+    "kinds": [
+     "k3",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole set. Small packs are figures and props laid out loose, with no base. Larger packs add a plate or lair; the biggest playsets are one large craft or house with figures standing in front or at its foot.",
+ "surface_colour": "Studs are in view on small builds and baseplates, mostly covered on vehicle tops. Each figure has two to five colours from the character's costume. Colour follows the real or screen costume. Print on torsos and faces carries logos, badges and details.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "Two to four figures, each with a held item or loose weapons; the larger ones add a desk with two panels.",
+   "proportions": "Standard figure shape; props at figure scale.",
+   "scale": "Figures are minifigures.",
+   "appears": "Held weapons, tools, a camera; a desk at 44 parts.",
+   "absent": "Vehicles, ground, buildings.",
+   "direction": "Build two to four distinct figures with one held item each; add at most a small desk or a loose weapon.",
+   "usual": "3 figures, sometimes side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "Four or five figures with their weapons and one small build: a trap, a shield or a cannon.",
+   "proportions": "Props larger than the real ones: wings and a cannon outsized.",
+   "scale": "Figures are minifigures.",
+   "appears": "One small build beside the figures; creature head figures.",
+   "absent": "Vehicles and any setting.",
+   "direction": "Build four or five weapon-armed figures and one small prop build; no vehicle.",
+   "usual": "4 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A heap of about 30 job figures with bikes and dogs; a park crowd of 14 with bench and stroller."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A figure on a disc and a small ship of about 46 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "One to five figures and one or two small builds: a car, hoverboard, dump truck, sled, kart or turret lair.",
+   "proportions": "Vehicles one to two figures long, shorter and wider than the real ones.",
+   "scale": "Vehicle and figure are about equal in size.",
+   "appears": "A vehicle with wheels or a seat, a firing gadget, a small lair block.",
+   "absent": "Rooms, interiors, ground or scenery.",
+   "direction": "Build one or two small vehicles or gadgets at figure scale, give each figure a held item, and keep the rest as loose figures.",
+   "usual": "4 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A lair on plates with two figures and a small craft (156 parts); four troopers, five droids, a walker and a speeder (215)."
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Ten small collectible characters on bases (146 parts); a white display case with one figure (89)."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A framed team jersey with two player figures (167 parts)."
+  },
+  {
+   "kind": "k5",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A funhouse tower with a rail and a bike, five figures (381 parts)."
+  },
+  {
+   "kind": "k5",
+   "size_class": "500 to 999",
+   "what_it_is": "A large craft, garage or house with three to nine figures: a pit garage with two cars, a dark ship, a mansion with a treehouse, a helicopter and a jet.",
+   "proportions": "Craft several figures long; the house about three figures tall; cars under three figures long.",
+   "scale": "Figures stand in front, or in and around an open garage.",
+   "appears": "Open rooms or a garage, a treehouse, signs, a stage; play features.",
+   "absent": "Inside of craft; real crew size; real number of cars.",
+   "direction": "Lead with one large craft or building at about five to nine figures long; stand three to nine figures in front of it.",
+   "usual": "6 to 7 figures, mostly side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k5",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A large flying craft, two bases and eleven figures (1471 parts)."
+  }
+ ],
+ "direction": [
+  "In small and middle packs, make the figures the main thing: build a set of distinct standard figures first, each with a role shown by hair or headgear.",
+  "Give most figures one held item that says what it does, and lay spare props loose beside them.",
+  "In small and middle packs, add only one or two builds at figure scale: a vehicle, cannon or desk. One build stands for the whole setting.",
+  "Humanoid droids, robots and pets take figure size, from stock parts. Walkers, spider droids and riding beasts are a small brick build, two to three figures tall or wide.",
+  "In a figure and vehicle pack, keep vehicles (not walkers or spider droids) short and chunky, one to two figures long, with seats sized for a figure. The lead craft of a big playset is about five to nine figures long.",
+  "For 50 parts and up, plan four or more figures (a big mech may have one); under 50 parts, plan two to four.",
+  "Stand the figures upright and apart, facing the viewer, so each can be counted; a battle pack may run and aim."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a scene, building or landscape in a figure pack; keep to figures, props and one small build.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build any humanoid figure larger than a standard minifigure."
+  },
+  {
+   "id": "x3",
+   "text": "Do not make the vehicle so big that it dwarfs the figures in a small pack.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Licensed characters are matched to their screen costume in colour and torso print.",
+  "A giant brick-built mech may come with one single minifigure.",
+  "Battle packs pair two opposing sides (troopers against droids), each with its own vehicle.",
+  "Droid figures often use their own moulded bodies, taller than a standard figure.",
+  "Figures can be posed in action (running, aiming), not only standing straight."
+ ]
+}

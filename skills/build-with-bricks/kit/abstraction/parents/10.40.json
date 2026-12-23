@@ -1,0 +1,146 @@
+{
+ "ref": "10.40",
+ "name": "Machines and construction",
+ "children": [
+  "10.40.10",
+  "10.40.20",
+  "10.40.30",
+  "10.40.40",
+  "10.40.50"
+ ],
+ "covers": "Working machines: excavators, loaders, bulldozers, dump trucks, tractors, harvesters and forest machines, mobile, crawler and tower cranes, cherry pickers, drill and mining vehicles, forklifts and a container stacker, as Technic models, minifigure playsets and small brick models.",
+ "shared": [
+  {
+   "text": "On the real machine the tool is one part of a big body; the model makes the working end (bucket, tool, boom, drill, forks) its biggest, clearest part.",
+   "children": [
+    "10.40.10",
+    "10.40.20",
+    "10.40.30",
+    "10.40.40",
+    "10.40.50"
+   ]
+  },
+  {
+   "text": "Wheels or tracks are bigger and chunkier against a shorter body than on the real machine, most of all in small models.",
+   "children": [
+    "10.40.10",
+    "10.40.20",
+    "10.40.30",
+    "10.40.40",
+    "10.40.50"
+   ]
+  },
+  {
+   "text": "A real machine dwarfs its driver; the playset fits the seat or cab to one minifigure and shrinks the machine round it.",
+   "children": [
+    "10.40.10",
+    "10.40.20",
+    "10.40.40",
+    "10.40.50"
+   ]
+  },
+  {
+   "text": "Where the real machine hides frame, engine and cylinders under steel panels, Technic models leave beams, gears and axles in view and panel only parts.",
+   "children": [
+    "10.40.10",
+    "10.40.20",
+    "10.40.30",
+    "10.40.50"
+   ]
+  },
+  {
+   "text": "Small models drop what covers a real machine: hoses, mirrors, wipers, engine detail, steps, counterweight; cab, running gear and working end stay.",
+   "children": [
+    "10.40.10",
+    "10.40.20",
+    "10.40.30"
+   ]
+  },
+  {
+   "text": "Real machines rest with tools low and empty; models are shown working: arm, boom or tipper raised, a load on the hook or forks.",
+   "children": [
+    "10.40.10",
+    "10.40.30",
+    "10.40.50"
+   ]
+  },
+  {
+   "text": "Unlike a real machine waiting for its job, the model carries its tool or load fixed on, so its job reads at a glance.",
+   "children": [
+    "10.40.20",
+    "10.40.30",
+    "10.40.50"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Technic or playset",
+   "text": "Cranes are mostly Technic, as are larger diggers and forklifts. Drill and mining vehicles are mostly minifigure playsets, often fantasy. Tractors are split between farm playsets and Technic."
+  },
+  {
+   "axis": "Body colour",
+   "text": "Diggers, cranes and forklifts lean on construction yellow with black and grey when no maker is named; a maker's or company's own colour comes first on diggers. Tractors use red, green or lime. Fantasy drillers use bright colours with gold."
+  },
+  {
+   "axis": "How close to the real machine",
+   "text": "Diggers and cranes become close copies of named machines from 1,000 parts; large Technic tractors take panels and brand looks. Drill playsets grow by fantasy detail, not realism."
+  },
+  {
+   "axis": "Running gear",
+   "text": "Diggers and crawler cranes keep tracks. Drill and mining playsets swap tracks for four big wheels. Tractors and forklifts run on wheels as in reality."
+  }
+ ],
+ "route": [
+  {
+   "if": "Digging, loading, dozing, dumping, rolling: excavator, loader, bulldozer, backhoe, dump truck for a site or mine (a road tipper: 10.10.30)",
+   "go": "10.40.10"
+  },
+  {
+   "if": "Tractor, mower, combine or forage harvester, forest tractor, skidder",
+   "go": "10.40.20"
+  },
+  {
+   "if": "Crane of any kind, cherry picker, a boom lifting a load on a cable",
+   "go": "10.40.30"
+  },
+  {
+   "if": "Drill vehicle, tunnel driller, saw or cutter vehicle for mining, fantasy driller or mining mech",
+   "go": "10.40.40"
+  },
+  {
+   "if": "Forklift, container stacker, lifting loads on a mast",
+   "go": "10.40.50"
+  }
+ ],
+ "kinds_common": "Technic beam model (all five): no figure, open frame, moving arm, boom, lift or steering; the only kind that nears a replica. Minifigure playset (all five): seat or cab fitted to a figure, studs in view, figures and side builds. Small brick model without figure (diggers, tractors, cranes): block body, studs in view, no mechanism.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A short, tall machine on big wheels with one working end and a seat or bare cab frame; the playset fits one seated figure. No cab walls, hydraulics or mirrors."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "Technic: open beam frame, open cab frame, oversized front tool, big wheels. Playset: cab or roll frame for one figure, a bucket or trailer, a prop or small side builds."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "Technic: a working function (boom with cable and hook, forks on a crank) on an open, unpanelled frame. Playset: glazed cab or canopy for one figure, one dominant tool, figures beside."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "Technic machine with a long arm or boom near real reach, cylinders or cable runs in view, panels on hood and cab only; carrier still short."
+  },
+  {
+   "size_class": "1,000 to 2,499",
+   "text": "Large Technic copy of a named machine: panels over most of the body, printed maker names or logos, many axles or heavy tracks; arm or boom frame stays open."
+  }
+ ],
+ "direction": [
+  "Make the working end the biggest, clearest part, and show it working: raised, loaded or reaching.",
+  "Give the machine big chunky wheels or wide tracks under a short body.",
+  "For a minifigure playset, fit the seat or cab to one figure first, then size the machine round it.",
+  "In Technic, leave beams, gears and cylinders in view; panel only hood and cab, more as the model grows.",
+  "Under 150 parts leave out hoses, mirrors, wipers, engine and steps; keep cab, running gear and working end."
+ ]
+}

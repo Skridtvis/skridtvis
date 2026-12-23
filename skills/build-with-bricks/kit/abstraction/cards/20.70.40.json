@@ -1,0 +1,193 @@
+{
+ "ref": "20.70.40",
+ "name": "Hospitals, clinics and vets",
+ "covers": "Vet clinics and human hospitals as play buildings, mostly Friends and City sets, from one small exam table to a large glass hospital with helicopter and ambulance. Licensed themes too.",
+ "stance": "A real hospital or clinic is a big, closed, many-roomed building. The LEGO version is a few furnished rooms opened to the figures, with one big sign saying what it is, and the vehicles and patients that go with it. A licensed one may be a closed front in the style of its world.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Vet clinic with pets",
+   "tell": "The order says vet, animal clinic or pets. Pets, a small clinic and often a garden or farm animals are wanted.",
+   "differs": "Small one or two room building, mostly open to play, pastel and animal themed, often with outdoor pet and farm play beside it."
+  },
+  {
+   "id": "k2",
+   "kind": "Hospital for people",
+   "tell": "The order says hospital and often asks for floors, an ambulance or helicopter. Several figures, patients and doctors, are expected.",
+   "differs": "Several storeys of glass-walled rooms, plus emergency vehicles and patient gear, much larger than the vet clinics; a licensed one may be a single storey or ward."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One large sign (cross, heart, paw, star or HOSPITAL) on the roof or facade says what the building is."
+  },
+  {
+   "id": "c2",
+   "cue": "Furnished rooms (beds, exam tables, screens, lamps) are in view through glass or an open front, or behind a closed front from the back."
+  },
+  {
+   "id": "c3",
+   "cue": "Animal patients and pet gear sit in and around the clinic.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Mostly an ambulance, a helicopter or both stand with the hospital.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Patient gear is mostly included: wheelchair, stretcher or trolley, or a screen, medicine table and bandages.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A hospital is a very large complex of many floors and wings.",
+   "lego": "A hospital is mostly two to four storeys of one block, tall against its width.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Corridors, many wards, waiting and service areas fill a hospital.",
+   "lego": "A few furnished rooms per floor stand for the whole; corridors are hardly there.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A vet clinic is an indoor building, with pets coming and going.",
+   "lego": "At a vet, a garden, play area, horse stall or farm field is often added beside it, with animals and toys; a small one has pets and a cart by the door.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Signs on a clinic are small and fixed to the wall.",
+   "lego": "The sign or emblem is very large against the building and often sits on the roof or a tall pole. A school or castle ward needs no sign."
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "The outer walls are closed and the rooms are hidden.",
+   "lego": "A wall is left out, or glazed, so figures can reach and see the rooms."
+  }
+ ],
+ "frame": "Mostly the whole building, or the front of it with the back open, on a base with garden, ramp or road. Figures and vehicles stand around it as side builds.",
+ "surface_colour": "Studs are visible on roofs and base plates, covered on the walls. Friends sets use pastel teal, pink and lilac; City sets use white with red or blue trim; licensed ones take the colours of their world. Signs and screens are print or stickers.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "An exam station: table, big lamp, cabinet and a cat on a small base. No building."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A mobile vet van with an open back, one exam screen station and a dog. No clinic building."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A one or two room clinic, open at the back or front, with pets, a garden or play area, and one or two figures.",
+   "proportions": "Low and wide, one to two storeys; sign or pet head far bigger than real.",
+   "scale": "Rooms fit one or two Friends figures.",
+   "appears": "Cross, paw or logo sign, exam table, scan screen, cages, outdoor pet or farm area.",
+   "absent": "Waiting room, kennels, several rooms, any real layout.",
+   "direction": "Build one open room with its sign and exam table, then add outdoor pet play beside it. Skip a second room.",
+   "usual": "2 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A two storey glass hospital with an ambulance; an older tall tower with a ramp and helipad."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A three storey hospital with glass rooms on each floor, a roof sign, ambulance, often a helicopter, and many figures; or a castle ward front with a clock tower and no vehicles.",
+   "proportions": "Three floors in a compact block, taller than wide, with the sign towering over the roof line; a castle ward is one storey, wider than tall.",
+   "scale": "Each room holds one or two figures with a bed or desk.",
+   "appears": "Helipad, wheelchair, stretcher, reception, rooms on every floor, an entrance ramp; in a castle ward a clock, a screen, a medicine table and beds.",
+   "absent": "Corridors, a real ward layout, operating theatre, lifts.",
+   "direction": "Stack three floors of two or three furnished rooms behind glass. Put the sign on top and park an ambulance and a helicopter beside. A licensed ward is one themed front instead.",
+   "usual": "12 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "One curved two floor glass hospital, with a big heart emblem and helicopter on the roof, wheelchair, and figures."
+  }
+ ],
+ "direction": [
+  "Put one large sign, cross, heart, paw or star, on the roof or front. It is the first thing that says what the building is.",
+  "Leave a wall open or glazed so the furnished rooms and figures can be seen and reached.",
+  "For a vet clinic, build one or two rooms with pets and, if there is room, add an outdoor pet or farm play area beside them.",
+  "For a hospital, stack two to four floors of a few rooms each; a small or licensed one can be one wide storey. Skip corridors and wards.",
+  "Give a hospital its ambulance (a ward in a school or castle has none) and, from about 400 parts, a helicopter. Add a wheelchair or stretcher."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not close all outer walls so the rooms are hidden."
+  },
+  {
+   "id": "x2",
+   "text": "Do not add many floors, long corridors and wards to a hospital.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave pets out of a vet clinic.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Play buildings are opened to the figures and filled with a few furnished rooms.",
+  "A big emblem tells the function of a civic building at a glance.",
+  "Licensed hospitals follow their source world's look; the hospital reading comes from props, figures and a word sign, not the building.",
+  "A small vet (50 to 149 parts) can already be a two-level glazed building, not only a van or table.",
+  "Patients are shown by props on figures: bandages, crutch, medicine bottles, a screen.",
+  "Small hospitals can be one wide storey with the ambulance a separate small build."
+ ]
+}

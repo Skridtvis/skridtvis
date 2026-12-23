@@ -1,0 +1,277 @@
+{
+ "ref": "20.50.10",
+ "name": "Farms, barns and stables",
+ "covers": "Playsets of farms, barns, stables, riding places, coops, a bee farm and a windmill farm, mostly sized for minifigures or dolls; a few small figureless models; and windmills as closed towers.",
+ "stance": "LEGO makes a farm place, not a farm. The farm building is small and open at the front so figures and animals reach in; a windmill is a closed tower. Around the farm building sits a clean green base with fence, crops, flowers and a tree, which stands for the whole farmland.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Figure-scale farm or stable playset",
+   "tell": "Sold for minifigures or Friends dolls; has horses or farm animals, a barn or stable, from about 50 to 900 parts.",
+   "differs": "Brightly coloured, decorated, with a wide open building and several small side builds."
+  },
+  {
+   "id": "k2",
+   "kind": "Blocky Minecraft farm",
+   "tell": "Minecraft theme; the farm is built from cubes, often with a giant animal or crop as the building.",
+   "differs": "Cube shapes and stepped roofs; fewer realistic walls, more crops, water and animals."
+  },
+  {
+   "id": "k3",
+   "kind": "Small figureless or seasonal model",
+   "tell": "About 30 to 200 parts, seasonal, promotional or Friends mini sets with no minifigure, one structure on a small base.",
+   "differs": "One decorated structure on a small base; no play set up around it."
+  },
+  {
+   "id": "k4",
+   "kind": "Windmill",
+   "tell": "The order says windmill.",
+   "differs": "A closed tapering tower on a small base or rock; four or more sails, about as wide as the tower is high, lead the model; only cap, door and windows kept; no animals needed."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A barn or stable shape: pitched or gabled roof and a big open arch or front.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Animals as moulded or small built figures, placed in or by the building.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "On a farm, a green base with fence, flowers or crops and sometimes a tree around the building.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Everything cut into cubes: building, trees, animals and roofs in stepped blocks.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Small farm props: hay, buckets, brushes, tools, a wheelbarrow, a cart or a tractor.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A stable block holds many stalls in a row.",
+   "lego": "One to four stalls or one open bay.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "enlarged",
+   "reality": "Doors and arches fit a person and a horse, but are not much wider than that.",
+   "lego": "Arches and doors are wide and tall, enough for a figure and an animal side by side.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "A farm is many buildings, yards and fields spread over a large area.",
+   "lego": "Building, garden, pond and tree packed on one small base, or on small plates around the building.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Working farms are muddy, with machinery, dung and large fields.",
+   "lego": "Clean, bright and tidy; a small crop patch stands for the fields. A farm gets one tractor; a horse stable needs none.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Stables are plain wood, brick or metal.",
+   "lego": "Decorated with flags, signs, flowers and horse emblems, mostly in girl-themed sets.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "A building shown from the front, usually open at the back or front, on a green base with side builds, animals and figures. Most are scenes; a windmill stands alone on a small base or rock.",
+ "surface_colour": "Studs are in view on the green base and often on roofs and fences; walls are smooth. Four to twelve colours, bright and not the real timber colours: pink, purple, teal in Friends sets, red and white in barns, cube greens in Minecraft. Prints are small, on signs and doors. A display windmill uses realistic timber browns and greys, a small one red, white and blue.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A stall or small barn with a wide arch, one animal, a fence and a garden patch, with one or two figures.",
+   "proportions": "Building about two figures tall; real stable is many times longer. One bay instead of a row.",
+   "scale": "Doorway fits a figure with an animal.",
+   "appears": "Pastel or bright trim, flags, signs, one grooming or feeding prop.",
+   "absent": "Loft, extra stalls, yard, second building.",
+   "direction": "Build one open stall or barn bay, one animal, a fence and one prop.",
+   "usual": "1 to 2 figures, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A barn or stable with pitched roof, big open front, two to six animals, fences and a small garden or jump. A horse show may be several small builds without a barn.",
+   "proportions": "One building about three figures tall; real farm has several buildings. Doors oversized to fit figures.",
+   "scale": "Doors about two figures wide.",
+   "appears": "Hay loft, ladder, tractor or jump, flowers, tree.",
+   "absent": "Many stalls, silo, fields, machines beyond one tractor.",
+   "direction": "Build one gabled building with an open front, two animals or more and props around it.",
+   "usual": "2 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A large barn or stable with loft, several stalls and many side builds: tractor, market, jumps, trees.",
+   "proportions": "Main building about four figures tall; stalls limited to a few. Arches and doors wide.",
+   "scale": "Several figures fit inside.",
+   "appears": "Loft with hay, windows, balconies, carts, garden beds, small outbuildings.",
+   "absent": "Real stall row, machinery sheds, fields, mud.",
+   "direction": "Add a loft, two or three stalls and side builds that figures use, on a green base.",
+   "usual": "3 to 4 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A melon patch with water, a pig and two figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A blocky farm place: often the building is a giant animal or crop head, with fence, crops, water and two or three figures.",
+   "proportions": "Building about three figures tall and made of cubes; animals small cubes. Real buildings are not animal-shaped.",
+   "scale": "Blocky figures fit in doors.",
+   "appears": "Crop rows, stream, tree, small animals, a chest or boat.",
+   "absent": "Real barn walls, windows, animal pens beyond a fence or two.",
+   "direction": "Cut everything into cubes and stepped roofs; make the building or crop the picture of the subject.",
+   "usual": "3 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A large blocky red barn with animals and figures."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "Three beehives with honey jars, flowers and a table on a small base."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A fairy-tale stable pavilion with one pony and prizes, no minifigure."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A dark Halloween barn with a tree and one skeleton figure."
+  }
+ ],
+ "direction": [
+  "For a farm or stable (not a windmill), build a small open barn or stable: gabled roof, wide arch, one to three stalls.",
+  "For a farm or stable, put the building on a green base and add fence, flowers or crops, and a tree.",
+  "For a farm or stable, add animals and one or two farm props beside the building.",
+  "For a Minecraft farm, cut every shape into cubes; a giant animal or crop may be the building.",
+  "Keep it clean and bright; let a crop patch stand for the fields. For a farm add one tractor, often with a trailer; a horse stable needs none.",
+  "In girl-themed sets decorate with flags, signs and flowers.",
+  "For a windmill, build a closed tapering tower on a small base or rock and let four or more sails lead, about as wide as the tower is high; keep only cap, door and windows. No animals needed."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not close the building; leave the front or back open so figures reach in.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a working farmyard of many sheds, silos and fields in a model under 500 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave animals out; a farm without animals reads as an empty shed.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Playsets for figures put the building at figure size, with doors wide enough for figures.",
+  "Models are clean and bright, not weathered.",
+  "A windmill is a tower with oversized sails dominating, alone on a small base, no animals.",
+  "A large display windmill (about 2,000 parts) can stand on a rocky outcrop, in realistic timber colours, with a house attached.",
+  "Dung parts are a usual prop in City and Friends farm sets.",
+  "A horse show can be several separate small builds with no main building at all.",
+  "Small windmills keep sails, cap and door only; sails are roughly as wide as the tower is tall."
+ ]
+}

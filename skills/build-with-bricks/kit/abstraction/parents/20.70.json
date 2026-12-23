@@ -1,0 +1,163 @@
+{
+ "ref": "20.70",
+ "name": "Civic and emergency",
+ "children": [
+  "20.70.10",
+  "20.70.20",
+  "20.70.30",
+  "20.70.40",
+  "20.70.50",
+  "20.70.60"
+ ],
+ "covers": "Public and emergency buildings: classrooms and schools, police stations, prisons and dungeons, fire stations, hospitals and vet clinics, lifeguard, coast guard and animal rescue bases, town halls, museums, libraries, a court and a community centre.",
+ "shared": [
+  {
+   "text": "A real civic building is large, with many rooms; the playset keeps one room, one front, or one tower and a few rooms, and drops the rest.",
+   "children": [
+    "20.70.10",
+    "20.70.20",
+    "20.70.30",
+    "20.70.40",
+    "20.70.50",
+    "20.70.60"
+   ]
+  },
+  {
+   "text": "A real building is closed; the playset leaves the front, back or one side open or glazed so figures can be seen and reached.",
+   "children": [
+    "20.70.10",
+    "20.70.20",
+    "20.70.30",
+    "20.70.40",
+    "20.70.50",
+    "20.70.60"
+   ]
+  },
+  {
+   "text": "The sign, clock, emblem or buoy that is small on the real building is made big on playsets and small models, so the building's use reads at a glance.",
+   "children": [
+    "20.70.10",
+    "20.70.40",
+    "20.70.50",
+    "20.70.60"
+   ]
+  },
+  {
+   "text": "Unlike the real station or building, the playset brings extra vehicles, animals and play items around it, so the set can be played.",
+   "children": [
+    "20.70.20",
+    "20.70.30",
+    "20.70.40",
+    "20.70.50",
+    "20.70.60"
+   ]
+  },
+  {
+   "text": "One raised feature, a tower, mast, lookout, clock or dome, rises above a low building and is built as the landmark.",
+   "children": [
+    "20.70.20",
+    "20.70.30",
+    "20.70.50",
+    "20.70.60"
+   ]
+  },
+  {
+   "text": "Floors and doors are sized for figures, and a cast of figures (staff, pupils, patients or crooks) always comes with the building.",
+   "children": [
+    "20.70.10",
+    "20.70.20",
+    "20.70.30",
+    "20.70.40",
+    "20.70.50"
+   ]
+  },
+  {
+   "text": "On playsets, colours follow the theme palette, brighter than the real building's plain white, grey or brick.",
+   "children": [
+    "20.70.10",
+    "20.70.40",
+    "20.70.50",
+    "20.70.60"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "Room, front or whole building",
+   "text": "Classroom sets build one room only. Civic buildings are read from the front. Police, fire and hospital playsets build a whole open-back building of floors; rescue bases spread as a scene of small structures."
+  },
+  {
+   "axis": "Emergency vehicles lead or not",
+   "text": "Police, fire, hospital and rescue sets put a helicopter, boat, truck or ambulance beside the building. Schools and civic buildings add vehicles only sometimes, as props."
+  },
+  {
+   "axis": "Animals as subject",
+   "text": "Vet clinics and rescue bases make animals part of the subject. Police stations add a dog or shark for the chase. Schools, fire stations and civic buildings rarely show them."
+  },
+  {
+   "axis": "Colour code",
+   "text": "On playsets, police use white and blue, fire red and white, City hospitals white with red or blue. Friends clinics, schools and rescue bases go pastel. Civic display models use stone grey, tan and white; a closed street building its true brick or stone."
+  },
+  {
+   "axis": "Small and closed models",
+   "text": "Civic buildings, schools and fire stations hold closed small or display models with no figures. Police and hospitals also hold a tiny vignette: one cell door or one exam table. Police, fire, town hall, museum and university also have a closed street building of about 2,000 parts and more."
+  }
+ ],
+ "route": [
+  {
+   "if": "A school, classroom, academy, driving or theatre school",
+   "go": "20.70.10"
+  },
+  {
+   "if": "A police station, headquarters or prison, or a dungeon that is a jail (a cave or monster dungeon: 20.80.20)",
+   "go": "20.70.20"
+  },
+  {
+   "if": "A fire station building with bays and a tower",
+   "go": "20.70.30"
+  },
+  {
+   "if": "A hospital, clinic, emergency room or vet",
+   "go": "20.70.40"
+  },
+  {
+   "if": "A lifeguard post, coast guard, sea, jungle or animal rescue base",
+   "go": "20.70.50"
+  },
+  {
+   "if": "A town hall, museum, library, court, post office or community centre",
+   "go": "20.70.60"
+  }
+ ],
+ "kinds_common": "The playset for figures is the main kind: an open building or room with a cast, vehicles and props. Small models without figures and large display models show a closed front with realistic colour; they occur in schools, police and fire stations and civic buildings. From about 2,000 parts a closed street building stands beside the playset. A tiny vignette, one fragment on a small base, occurs in police and hospitals.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "A fragment, one barred cell door or one exam table on a small base with one figure or animal, or a tiny closed front without figures."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One small structure, a lookout post, an arch gate, a house front or a rock corner, with a vehicle or animal and one or two figures. No full building."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "One open room, one small clinic, or one gate with a tower, with two to four figures, a few props that name the use, and often one vehicle or animal area."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A whole building front of two to four floors or linked parts, with a tower or sign on top, several vehicles or animals, and four to twelve figures."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "A closed street building in true brick or stone: symmetrical front, pillared or arched door, small sign, cornice, clock or bell tower, pavement base, rooms inside, few figures."
+  }
+ ],
+ "direction": [
+  "On a playset or small model, build one room, one front, or one tower with a few rooms; leave corridors, wards and the full site out.",
+  "On a playset, leave one side open or glazed so figures can be placed and seen inside.",
+  "Name the use with one big feature: a sign, clock, emblem, tower or lookout; a closed street building has a small sign and a clock or bell tower.",
+  "Size floors and doors for figures and include the cast that belongs to the place.",
+  "On a playset, add the vehicles, animals or play items that belong to the function beside the building.",
+  "On a playset, take colours from the theme palette, not from the real building."
+ ]
+}

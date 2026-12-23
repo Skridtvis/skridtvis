@@ -1,0 +1,203 @@
+{
+ "ref": "20.20.30",
+ "name": "Garages, gas stations and car washes",
+ "covers": "Fuel stations, car washes, repair and tuning garages, and racing pit boxes and garages. Mostly open playsets with vehicles (City sets, a few racing and licensed ones), plus one closed modular corner garage.",
+ "stance": "The LEGO playset version is not the building but the job done in it: a small open bay, a canopy or an arch, with the vehicle and the equipment that show what happens. Real sites are large, enclosed and plain. The model keeps one or two working spots and opens them to figures.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Everyday fuel, wash and repair playset",
+   "tell": "City-style order for a fuel station, car wash, garage or service centre, for minifigures, about 120 to 999 parts.",
+   "differs": "One or several ordinary services in one set, in a mostly neutral, believable setting, with figures serving customers."
+  },
+  {
+   "id": "k2",
+   "kind": "Custom or tuning workshop with show cars",
+   "tell": "Order for a custom, tuner, hot rod or police car garage; cars are the stars and the shop is a display.",
+   "differs": "Loud colours and a back wall of screens, racks and tyres; the cars are built to be admired, not just serviced."
+  },
+  {
+   "id": "k3",
+   "kind": "Racing pit stop or race garage",
+   "tell": "Order for an F1, Ferrari, Mario Kart or pit stop set, with a race car and a crew.",
+   "differs": "Built around one or two race cars and a pit box; brand colours, screens, tyres and tools in a race setting."
+  },
+  {
+   "id": "k4",
+   "kind": "Modular corner garage",
+   "tell": "The order asks for a modular garage or a street building for adults.",
+   "differs": "A closed three-storey brick corner house on a full plate with pavement; the ground floor holds one pump under a canopy and one bay, flats above, floors lift off."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A bay, canopy, arch or gantry that a vehicle sits in or under."
+  },
+  {
+   "id": "c2",
+   "cue": "Working equipment that names the job: pumps, wash brushes, lift, ramps, tyre racks, screens."
+  },
+  {
+   "id": "c3",
+   "cue": "At least one vehicle in the set, shown at work or on show."
+  },
+  {
+   "id": "c4",
+   "cue": "A bold sign or brand colours that say what the place is."
+  },
+  {
+   "id": "c5",
+   "cue": "Minifigures at work around the vehicle: a mechanic, a driver, a visitor.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "A real site has many pumps, bays, a shop and a large forecourt or pit lane.",
+   "lego": "One to three working spots on a small base; the rest is not built.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real garages and wash tunnels are enclosed with walls and a roof.",
+   "lego": "Back, side or front is open, or walls are thin frames, so figures can reach in.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "Signs, wash brushes, tyres and screens are modest next to the building.",
+   "lego": "These are mostly oversized so the place reads at once."
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Fuel, wash, repair and shop are separate buildings or zones.",
+   "lego": "One to four of them sit side by side in one set.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "Real workshops and pit lanes are plain, grey and functional.",
+   "lego": "Show features are added: bold brand colours, flags, trophies, screens, flames or a display wall.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a part of a place: an open slice, facade or cutaway, not a whole building; a modular corner garage is a whole closed building. Usually on a small base or loose plates, with one to five minifigures and vehicles beside it. About half have side builds such as a pump or a cart.",
+ "surface_colour": "Studs show on bases and roofs, often hidden by plates on walls. Four to eight main colours: white or grey structure with one bold brand colour, or many bright colours in Friends. Real brand colours are used for racing sets. Prints carry signs, screens and logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "Four compact stations or one wash tunnel, with a vehicle and two to five figures.",
+   "proportions": "Canopies and signs are tall against the vehicle; vehicles are short and chunky next to the real thing.",
+   "scale": "Sized for minifigures; the vehicle is a few figures long.",
+   "appears": "Pumps or a charging point, brushes, sometimes a lift, a small sign pylon.",
+   "absent": "Mostly the shop interior, back walls and extra bays are left out.",
+   "direction": "Build one or two working spots with their equipment, open to the figures; make the sign and brushes big; skip the rest.",
+   "usual": "4 figures, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One garage slice; one open multi-level garage; each with several vehicles and five figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A police workshop wall with screens and tyre racks, a car and four figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A showroom garage or gantry with two to four custom cars and a sign, mostly without full walls.",
+   "proportions": "Cars are chunky and bright against a slim facade or display wall; signs and tools are oversized.",
+   "scale": "Cars sized for figures or small.",
+   "appears": "Several cars, tool stands, a lift or ramp and screens appear.",
+   "absent": "Roof, side walls and workshop depth are left out.",
+   "direction": "Make the cars the loudest part; add a wall or arch with signs and tool stations; leave the building thin.",
+   "usual": "2 figures, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small pit gate with flags, a fuel tank and two car characters."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "An F1 pit box with a car on a jack and crew; a kart on ramps with a tower."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A three-wall F1 garage with two cars; a Ferrari garage with a display wall and a loop arch."
+  }
+ ],
+ "direction": [
+  "On a playset, build the job, not the building: one or two working spots with their equipment and a vehicle in or under them.",
+  "On a playset, leave the back or front open, or use thin frames, so figures can reach the vehicle.",
+  "On a playset, make the sign, brushes, tyres or screens clearly larger than real, so the place reads at a glance.",
+  "For a general service station, put two to four services side by side on one base; a car wash or a repair garage alone stays a single service.",
+  "For a custom or racing set, add brand colours, flags, screens and show features around the cars.",
+  "For a modular corner garage, build a closed three-storey brick corner house on a full plate with pavement: one pump under a canopy and one bay on the ground floor, flats above, floors that lift off."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On a playset, do not build a closed building with solid walls and a roof around the vehicle."
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a full real-size forecourt with many pumps and bays.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Open fronts or backs let figures play with the model.",
+  "Signs and brand colours are bolder than the real thing.",
+  "At 2,500 parts and more the garage is a whole multi-storey display building with one bay and one pump in its ground floor.",
+  "A small licensed set can use character cars instead of minifigures and split into loose modules: crane, tool cart, ramp.",
+  "An electric charging point can stand beside or instead of fuel pumps."
+ ]
+}

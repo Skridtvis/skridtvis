@@ -1,0 +1,203 @@
+{
+ "ref": "40.10.40",
+ "name": "Birds",
+ "covers": "Single built birds: penguins, parrots, a cockatoo, eagle, dove, pelican, flamingo, kingfisher, peacock, hummingbirds, a pair of lovebirds, one row of five small birds, a cartoon bird on a cloud and a giant rideable raven.",
+ "not_this_card": "Minifigures, vehicles and mechs with bird names, and costumes, are not this card.",
+ "stance": "A LEGO bird is a plump, upright body of a few big colour blocks. A small toy bird has an oversized head and a bright beak that you read first; a display bird from 150 parts has a natural head and the beak of its species. Plumage is simplified to smooth blocks and flat wing plates under 150 parts, and becomes layered feather shapes above it.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small stand-alone bird, under 150 parts",
+   "tell": "An order for a bird with no figure, about 20 to 140 parts, often a promotional or seasonal set.",
+   "differs": "Smooth stacked body, one big head, flat wing plates, mostly two to four colours, no setting or a tiny one."
+  },
+  {
+   "id": "k2",
+   "kind": "Larger bird on a base or branch",
+   "tell": "An order for a bird of 150 to 900 parts, a display or 3-in-1 style set, sold as a decoration.",
+   "differs": "Layered feather shapes, natural head size and species beak, spread wings or tail, a base with plants, water or snow around the bird."
+  },
+  {
+   "id": "k3",
+   "kind": "Bird made for figure play",
+   "tell": "The set has a doll or minifigure and the bird is part of the play scene.",
+   "differs": "Bird sized to the figure, or a giant one it rides, with side builds and a scene around it."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On a small toy bird the beak is large, bright and sharply different in colour from the head; a display bird keeps its species beak (thin and dark on a hummingbird or kingfisher, hooked on a parrot)."
+  },
+  {
+   "id": "c2",
+   "cue": "Wings or tail are flat separate plates or fans that stand out from the body."
+  },
+  {
+   "id": "c3",
+   "cue": "The body is a few big colour blocks that copy the real plumage, such as black back and white belly."
+  },
+  {
+   "id": "c4",
+   "cue": "Mostly the feet or legs are shown in a different colour from the body, often on a plate, peg or branch."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "The head is small, about a fifth of the body height.",
+   "lego": "The head is a third to a half of the body height, with a big beak and often big eyes.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Wings and body are covered in layered feathers.",
+   "lego": "Body is smooth stacked blocks and curved slopes; each wing is one or two flat plates.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "Feathers are thin and overlap in rows.",
+   "lego": "Wings and tails are many separate leaf-shaped parts in rows; a bird shown in flight or display spreads them wider than a real bird holds them.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "A perched bird holds its wings folded against its body.",
+   "lego": "Small models tilt one or both wings out from the body, away from the folded real pose.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "Plumage has many tones and fine patterns.",
+   "lego": "Small models mostly use two to four flat colours, a colourful parrot more; markings shrink to a patch, a stripe or one print.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "A bird is seen alone, or on a bare perch.",
+   "lego": "The bird sits on a round or flat base with flowers, leaves, water, snow or gifts around it.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole bird, one model, seen from the side or three-quarter front. Most small ones stand alone on their feet or a peg. Larger ones sit on a base or branch with plants, water or snow, or on a posable stand with a name plaque. Side builds are rare: a bench, a fence or a flower pot.",
+ "surface_colour": "Studs show on wing plates and the back in most small birds and are covered on faces and bellies by slopes. Larger models cover most studs, realistic display birds fewer. Small birds mostly use two to four colours; larger ones five to seven. Colours copy the real plumage or a bright invented pink or blue. Eyes are printed or round parts.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single standing bird of 14 to 47 parts: stacked body, big beak, flat wing plates, feet in a bright colour.",
+   "proportions": "Mostly the head merges with the body; the body is plump, about as tall as wide, plumper than the real bird.",
+   "appears": "Beak, wing plates and coloured feet; mostly a round or printed eye.",
+   "absent": "Feather texture, mostly tail detail, thin legs; often the eyes.",
+   "direction": "Stack one plump body in two to four colours (a parrot more); add a big bright beak, flat wing plates and coloured feet.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single bird of 50 to 139 parts, on a peg or feet plate: rounded body, big head, two wedge wings; or a pair of round birds on a mosaic board.",
+   "proportions": "Head about a third of the body height; wings are wedges nearly as long as the body.",
+   "appears": "Round eyes with a pupil, rounded breast of curved slopes, wings tilted out on most.",
+   "absent": "Individual feathers, mostly thin legs, tail beyond one or two plates.",
+   "direction": "Use curved slopes for breast and back, give the head a round eye, tilt the wing plates out.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "One bird, or five small ones, of 150 to 490 parts, on a base or branch with plants, snow or gifts.",
+   "proportions": "Head and body nearer real proportions; wings and tails mostly wider than the body. A cartoon bird keeps a head larger than its body and small wings.",
+   "appears": "Mostly layered feather shapes, curved neck and breast, long tail or wing sweeps, plants around the bird.",
+   "absent": "Fine feather texture and toes; markings beyond colour changes.",
+   "direction": "Build wings and tail as rows of feather shapes, spread wide, and set the bird on a base with plants. A cartoon bird keeps small close wings.",
+   "usual": "no figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A kingfisher with spread wings on a water base with reeds; a pair of lovebirds on a tree branch."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A green parrot in a small gazebo on a round base, with a flower pot, for Friends dolls."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "An eagle with long gold feather wings, larger than the doll, with a treasure gate and a small creature."
+  }
+ ],
+ "direction": [
+  "Build the bird from a few big colour blocks that copy its plumage. Small toy bird: big head, big bright beak. Display bird from 150 parts: natural head size, beak shape and colour of the species (thin and dark on a hummingbird or kingfisher, hooked on a parrot).",
+  "Under 150 parts, make the head a third to a half of the body height.",
+  "Under 150 parts, use smooth blocks and slopes; make each wing one or two flat plates tilted out from the body.",
+  "Show feet or legs in a contrasting colour and stand the bird on a plate, peg or branch.",
+  "Use two to four colours under 150 parts; more only when the real bird is colourful.",
+  "From 150 parts, build wings and tail from rows of feather shapes. In flight or on display spread them wide; a perched bird may keep them folded.",
+  "From 150 parts, set the bird on a base with flowers, leaves, water or snow."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model single feathers on a bird under 150 parts.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not give a small bird thin realistic legs; make feet plates or pegs. (A round bird on two thin black legs can work.)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Colours are fewer and brighter than the real animal.",
+  "On small models the animal's most recognisable trait is exaggerated in size.",
+  "Licensed cartoon birds keep the character's huge head and big printed eyes.",
+  "A bird can be a rideable play vehicle far larger than minifigures, carrying a building, with crystal wing tips.",
+  "Display birds stand on posable leg stands over a base with a printed name plaque.",
+  "Realistic display birds keep thin dark beaks and leave studs in view across the body.",
+  "Small birds can be a pair in a mini scene: on a fence over grass, or a relief on a mosaic board."
+ ]
+}

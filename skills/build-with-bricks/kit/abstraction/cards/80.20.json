@@ -1,0 +1,250 @@
+{
+ "ref": "80.20",
+ "name": "Crafts, jewellery and decor (DOTS, Clikits)",
+ "covers": "Life-size craft items from the DOTS and Friends lines: tile bracelets, pencil pots, frames, patches, message boards, drawer boxes, jewellery stands and themed desk kits.",
+ "stance": "The LEGO version is not a copy of a craft object at small scale. It is a life-size useful object whose surface is a pattern of big flat rounded tiles in bright colours.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Wearable bracelet or jewellery",
+   "tell": "Order says bracelet, wristband, necklace or ring, and is under 50 parts.",
+   "differs": "Worn on the body; a strap with holes; only the pattern end changes; no box, base or figures."
+  },
+  {
+   "id": "k2",
+   "kind": "Flat tile picture: frame, patch, board",
+   "tell": "Order says frame, patch, notebook, message board or mosaic panel; a flat plate carries the design.",
+   "differs": "Almost 2D; the picture or border is the whole point; nothing opens or holds things."
+  },
+  {
+   "id": "k3",
+   "kind": "Desk object that holds things",
+   "tell": "Order says pencil holder, jewellery stand, tray, drawer or storage box; about 50 to 700 parts.",
+   "differs": "A 3D body with an inside; lid, drawer or pots work; often shaped as a character, sometimes a plain block."
+  },
+  {
+   "id": "k4",
+   "kind": "Themed multi-item kit",
+   "tell": "Order says kit, pack or toolkit with several objects at once, 200 parts or more, sometimes a franchise.",
+   "differs": "Several small objects under one theme; official kits include spare tiles."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The surface is a pattern of flat tiles, mostly rounded: discs, half and quarter circles, in a few bright colours."
+  },
+  {
+   "id": "c2",
+   "cue": "The object does its job: the box opens, the drawer slides, the pot holds pencils, the stand holds jewellery.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A bracelet is a long strap with a hole row at one end and the tile pattern along the rest.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Pots, trays and drawers often carry a face or character shape: banana, rocket, panda, animal, cloud.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The picture is a simple graphic in three to six colours: one animal, a letter, a frame border.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "50 to 149",
+     "500 to 999"
+    ]
+   }
+  },
+  {
+   "id": "c6",
+   "cue": "Official kits include loose spare tiles so the user can change the pattern; they are product contents, not part of the design."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "Bracelets, pots and frames are life size objects used by a person.",
+   "lego": "The model is life size too, made for a hand or desk. Minifigures do not use it."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real jewellery has clasps, metal, stones and fine chain.",
+   "lego": "Plain moulded strap, no clasp, no metal, no stones. Only flat tiles and a charm tile or two.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "Real objects have texture: fur, wood, fabric, paper, shading and fine outlines.",
+   "lego": "Texture and shading are dropped. Surfaces are flat single colour areas or tile patterns; faces are a few big blocks."
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A real pen tray or desk set has no franchise look.",
+   "lego": "A theme is added by colours, a crest or a face tile, or ears on the form, not by detail.",
+   "scope": {
+    "kinds": [
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "Real beads, patch stitches and decorations are small and fine.",
+   "lego": "Each decorative tile is chunky, as wide as the strap or border or half of it, so the design is a handful of large shapes.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "A whole object, shown alone. Kits show several objects together. No minifigure scene, no base, no side builds; the open drawer or lid is the only cutaway.",
+ "surface_colour": "Studs are mostly covered by tiles; bare studs show on frames, plates and the animal fronts. Main colours: 3 to 6 per object, chosen as bright or pastel themed sets, not copied from the real thing. Charm tiles carry small printed pictures.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A life-size wearable: a strap or cuff with a hole row and tile pattern. Or a necklace or a ring pod.",
+   "proportions": "Flat strap about ten times longer than wide; tiles are as wide as the strap or half of it, far bigger than real beads.",
+   "scale": "Sized for a wrist, not a minifigure.",
+   "appears": "A tile pattern in about five colours, a printed charm tile.",
+   "absent": "Clasp, metal, stones, fine chain.",
+   "direction": "Build a long narrow strap, fill one end with big flat tiles in a few colours, leave the holes at the other end.",
+   "usual": "no figure, no side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A notebook or a pencil case with a small tile cluster on the cover."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A flat frame, panel or patch: a plate with big tiles forming a border or a simple picture.",
+   "proportions": "Panels are near square; the picture fills the plate; eyes and details are single tiles.",
+   "scale": "Hand-sized desk item; minifigures do not use it.",
+   "appears": "A readable picture or border in three to six colours.",
+   "absent": "Shading, outline, real fabric or photo.",
+   "direction": "Fill the plate with one simple picture or border from big flat tiles.",
+   "usual": "no figure, no side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "One large message board with big letters and lolly pictures in tiles on a purple plate."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A brick-built keepsake box with a drawer; a ring box with an opening lid."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "what_it_is": "A desk item that holds things: pencil pot, jewellery stand or lidded box, tiled outside, mostly shaped as a character.",
+   "proportions": "Character pots are narrow and tall; the lidded box is a plain square block; real pots are plain tubes.",
+   "scale": "Desk size, a hand tall, far larger than a minifigure.",
+   "appears": "Face or character shape, the inside space, a lid or stand.",
+   "absent": "Real materials, texture, fine detail.",
+   "direction": "Make a character shape with a working inside, tile the outside.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A panda tray; an animal face drawer box; both with tiled sides and a face of black and white blocks."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "One kit of a bracelet, bag tag and tile panel in Hogwarts colours."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "what_it_is": "A kit of several small objects (frame, drawer box, bag tag, panel, party items) under one theme.",
+   "proportions": "Each object is hand-sized.",
+   "scale": "Hand and desk sized.",
+   "appears": "Theme by colour, ears or crest; sometimes drawers that open; several objects at once.",
+   "absent": "Real detail of the theme; only colour and a face stand for it.",
+   "direction": "Pick three to five small objects, give them one palette and one theme mark.",
+   "usual": "no figure, no side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A kit of about seven items: frame, box, stand, bracelet, tag and panels."
+  }
+ ],
+ "direction": [
+  "Make a life-size useful object that a person wears or uses, not a minifigure display. A bracelet fits a wrist; a box opens.",
+  "Cover the main face with a pattern of flat rounded tiles in a few bright colours.",
+  "For a bracelet, build a plain strap with a row of holes at one end and the tile pattern along the rest.",
+  "For a pot, tray or drawer, give it a character: a face of a few big blocks, or a shape such as a banana; a jewellery box may be a plain block with a pattern on the lid.",
+  "Make flat pictures simple: one animal, letter or border in three to six colours, built from big tiles, not fine detail.",
+  "Show a franchise theme only by colours, a crest tile or ears on the form."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not add minifigures or build the object at minifigure scale."
+  },
+  {
+   "id": "x2",
+   "text": "Do not make the useful object a sealed solid: it must hold, open or be worn.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Official kits include spare tiles; they are not part of the design.",
+  "Square 1x1 tiles can build pixel mosaics (hearts, gift, ice cream, rainbow stripes) as well as rounded tiles.",
+  "Round letter tiles spell names and messages on bracelets, bunting and the message board.",
+  "Bracelets often carry dangling charms on clip hooks, several per strap.",
+  "Kits repeat one object many times (six cupcakes, nine bracelets) and add bunting on a cord.",
+  "Non-brick extras are possible: printed card sheets, string."
+ ]
+}

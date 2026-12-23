@@ -1,0 +1,267 @@
+{
+ "ref": "10.40.20",
+ "name": "Tractors and farm machinery",
+ "covers": "Wheeled farm and forestry machines: tractors, ride-on mowers, combine and forage harvesters, forest tractors and a skidder, as playsets, Technic models and one display tractor.",
+ "stance": "A LEGO tractor is a short, colour-coded machine on oversized chunky tyres. The work tool, such as a bucket, blade, grab or header, is shown plainly and fixed on. Fine engine detail, mirrors and hoses are dropped. Playsets size it to one seated figure; Technic shows its beams.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small tractor without a figure",
+   "tell": "Under about 50 parts, one tractor alone, from a brand store or giveaway line, no minifigure.",
+   "differs": "Compact tractor in one or two colours with big tyres and mostly no tool; no figure gives the size."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset machine for minifigures",
+   "tell": "City or Farm set with minifigures, often animals, crates or trees; the machine is sized for a seated figure.",
+   "differs": "Figure sized cab or seat, side builds and people; the tool is chosen for play."
+  },
+  {
+   "id": "k3",
+   "kind": "Technic machine",
+   "tell": "Technic theme; beams, gears and moving arms, often a real brand such as John Deere or Claas; no minifigure.",
+   "differs": "Open beam frame with moving crane, loader, rake, grab or header; larger sets add closed panels and brand look."
+  },
+  {
+   "id": "k4",
+   "kind": "Display tractor of a named old model",
+   "tell": "A named historic tractor, an exclusive release with a 10 plus box and no figure.",
+   "differs": "Grey detailed old tractor meant for show."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Large chunky tyres with deep tread, big against the body; on a tractor the rear pair is clearly larger than the front one, except on a heavy four-wheel-drive or forest tractor."
+  },
+  {
+   "id": "c2",
+   "cue": "The work tool is shown: loader bucket, blade, grab arm, header or trailer."
+  },
+  {
+   "id": "c3",
+   "cue": "The driver place is visible: open seat, roll frame or glass cab showing the seat."
+  },
+  {
+   "id": "c4",
+   "cue": "One strong body colour such as red, green, lime or orange, with black tyres and grey details."
+  },
+  {
+   "id": "c5",
+   "cue": "On a tractor, a hood block with grille and mostly lights stands ahead of the driver."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "Rear tyres of a real tractor reach about the cab floor or the middle of the hood.",
+   "lego": "Rear tyres reach the middle of the hood or higher, so the wheels dominate the side.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "Hood, fenders, steps and lights are separate parts of a real tractor.",
+   "lego": "Hood and fenders mostly join into one or two smooth coloured blocks; lights and grille are small marks on them.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A real tractor often stands alone; its tools are hitched on as needed.",
+   "lego": "A bucket, blade, grab, header or trailer is fixed on, so the model shows its job at a glance."
+  },
+  {
+   "id": "d4",
+   "aspect": "shrunk",
+   "reality": "A real tractor stands about one and a half times a person's height.",
+   "lego": "Smallest playset machines are about the height of the standing figure, or lower.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "Real tractors carry mirrors, wipers, hoses and cables.",
+   "lego": "Mirrors, wipers, hoses and cables are left out in small models.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "dropped",
+   "reality": "Real machines are covered in smooth sheet panels.",
+   "lego": "Technic models leave beams, gears and axles showing and cover only parts of the body. (mostly)",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole machine, alone, seen from a front three-quarter view. Playsets add figures and small side builds such as animals, crates, logs or a tree. Technic models are shown alone, sometimes with a trailer.",
+ "surface_colour": "Studs are mostly in view on small models and playsets, mostly covered on the larger ones. Three to five main colours: red, green, lime or blue for the body, black tyres, grey details. Real brand colours, with printed logos, appear on brand Technic sets.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A compact tractor with an upright exhaust, hood, seat and big tyres, one body colour; no figure.",
+   "proportions": "Body as long as tall or somewhat longer; real tractors are about one and a half times longer. Rear tyres reach near the hood top.",
+   "scale": "No figure.",
+   "appears": "Grille, steering wheel and exhaust stack; sometimes headlights.",
+   "absent": "Mirrors, hoses, hitch and any tool.",
+   "direction": "Build a compact one-colour tractor: big rear tyres, a hood block, a seat and an upright exhaust.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A figure-sized mower or tractor with one tool at the front, such as a blade, brushes or a roller; the figure sits on it or stands by.",
+   "proportions": "About figure height or lower; a real tractor is nearly twice a person's height.",
+   "scale": "Machine is about the size of one minifigure; the figure sits on it.",
+   "appears": "Front tool, steering wheel, a seat for a figure, big tyres.",
+   "absent": "Cab, mirrors, hood detail, hitch.",
+   "direction": "Build a small machine for one seated figure with one clear tool at the front; leave out the cab.",
+   "usual": "1 figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A farm tractor with a cab or roll frame for one figure, a bucket or trailer, and side builds such as animals and crops.",
+   "proportions": "Roughly one and a half to two figure heights tall; tyres reach the top of the hood.",
+   "scale": "Cab or seat holds one figure; one or two figures stand beside it.",
+   "appears": "Glass cab or roll frame, steps, lights, mudguards, trailer or bucket.",
+   "absent": "Mirrors, wipers, hoses and the engine.",
+   "direction": "Give one figure a cab or roll frame, add big tyres and a bucket or trailer, and add small side builds.",
+   "usual": "1 to 2 figures, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A large playset machine: a tractor, a forest tractor with a grab or a combine harvester, with full glass cab and figures.",
+   "proportions": "Two to three figure heights tall; tyres very large in the tractor, the tool wide.",
+   "scale": "Clearly bigger than a figure; one figure sits in the cab.",
+   "appears": "Full glass cab, grab arm or header, lights, ladder, chain or logs.",
+   "absent": "Engine detail, mirrors and interior controls.",
+   "direction": "Build a glazed cab for one figure and the tool in working position; add logs, crops and one to three figures.",
+   "usual": "1 figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "what_it_is": "A small Technic tractor, loader or harvester with an open beam frame, a tool in front or a rake at the rear and chunky wheels; no figure.",
+   "proportions": "Short and wide on big tyres; the cab is a small frame.",
+   "scale": "Cab too small for a minifigure.",
+   "appears": "Open cab frame, bucket or arm in front, or a rake at the rear, gears and steering.",
+   "absent": "Glass, seat, most smooth body panels.",
+   "direction": "Build an open beam frame with a tool in front or at the rear and big tyres; leave the cab a bare frame.",
+   "usual": "no figure, no side builds, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A green John Deere 4WD tractor with a yellow trailer, with closed panels and an open cab frame."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A tractor with a log loader trailer; a green forage harvester with a yellow header."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A large Technic tractor with trailer, a tractor with log crane, a skidder with a grab, or a combine harvester with a wide reel header and an unloading auger; panels, brand look and an inner cab.",
+   "proportions": "Long and wide on huge tyres; crane, grab or trailer adds length beyond the body. On a harvester the header is far wider than the body, with big front tyres and small rear ones.",
+   "scale": "Far bigger than a minifigure.",
+   "appears": "Panels in brand colours or lime, engine block, lights, ladder, cab inside, long crane or trailer.",
+   "absent": "Fine hoses and smooth bodywork; beams still show.",
+   "direction": "Cover the body with panels in brand colour, keep the cab open to show the seat, and give the crane, trailer or header full size.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A grey display tractor of an old Ferguson, with slim hood, steering wheel and big rear wheels."
+  }
+ ],
+ "direction": [
+  "On a tractor, make the rear tyres the largest part, clearly larger than the front pair, with deep tread; use four equal tyres only for a heavy four-wheel-drive or forest tractor. A combine harvester has small rear wheels.",
+  "Give the body one strong colour with black tyres and grey details.",
+  "Put the work tool on the machine: bucket, blade, grab, header or trailer. Show it plainly.",
+  "Keep the driver place visible: an open seat, a roll frame or a glass cab that shows the seat or figure.",
+  "In the smallest playsets size the machine to one seated figure, about figure height.",
+  "Join hood and fenders into smooth blocks where it has fenders; leave out mirrors, wipers and hoses under 150 parts.",
+  "In Technic, leave beams and gears showing and cover only parts of the body."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not shrink the tyres to real proportions; keep them large against the body."
+  },
+  {
+   "id": "x2",
+   "text": "Do not model hoses, cables or mirrors in models under 150 parts.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ],
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave a playset or Technic tractor bare; give it a tool, loader or trailer.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Wheels are big and chunky, and a clear work tool shows what the machine does.",
+  "Playset machines are sized to a seated minifigure, with animals or crops as side builds.",
+  "Technic tractors can carry a rotary rake or grab at the rear.",
+  "Small tractors pair big rear wheels with small narrow front wheels.",
+  "Technic farm sets use lime green on a black frame with a red tool.",
+  "A combine harvester's reel header is far wider than its body, with small rear wheels.",
+  "Blue appears as a main body colour on small tractors."
+ ]
+}

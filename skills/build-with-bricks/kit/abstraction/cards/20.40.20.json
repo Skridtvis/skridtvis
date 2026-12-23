@@ -1,0 +1,284 @@
+{
+ "ref": "20.40.20",
+ "name": "Castles",
+ "covers": "Built castles of every size: fairy-tale palaces, medieval knight castles, named landmarks (Hogwarts, Disney, Beauty and the Beast), micro castles, game fortresses, and single towers sold as a castle.",
+ "stance": "A fairy-tale or screen LEGO castle is a skyline, not a fortress (a knight's castle is its own kind, with wide walls). The real thing is wide, low and thick-walled. The model keeps the silhouette: a few tall towers of unequal height, pointed roofs, flags and a gate, on a landscape base. Colour follows the story, not the stone.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset castle sized for figures",
+   "tell": "Ordered for minifigures or mini-dolls to play with, usually from a story theme; has a gate, open rooms or an open back, and figures.",
+   "differs": "Doors and rooms fit figures. Many have open backs, furniture, animals and props; the castle is mostly built wide and open to give play space; a small one may be a single tall tower."
+  },
+  {
+   "id": "k2",
+   "kind": "Small or micro castle, shelf model",
+   "tell": "Called mini, micro or promotional, a polybag or store model; built to stand on a shelf, not to play in. Mini castle may also mean a small playset: ask whether figures should play in it.",
+   "differs": "The whole castle is squeezed into a hand-sized block: fewer towers, no rooms, seen from all sides, one or two accent colours."
+  },
+  {
+   "id": "k3",
+   "kind": "Large landmark castle for display",
+   "tell": "A named real or story landmark (Hogwarts, Disney Castle, Beauty and the Beast, Lowenstein), over 1,000 parts, for display; minifigures stand at the gate of a story castle, none fit a whole campus.",
+   "differs": "Dozens of spires and ornament. Two scales: story castles (Disney, Beauty and the Beast) keep a gate about two minifigures high; a whole campus such as Hogwarts is microscale on a rock base, no minifigure fits."
+  },
+  {
+   "id": "k4",
+   "kind": "Game fortress with a monster face",
+   "tell": "A Mario boss castle (Bowser): game expansion set with a lava-red base, spikes, fire and a monster gate; no minifigures.",
+   "differs": "Not a castle shape: a low gate wall with a monster face, spikes and traps, built as a play course."
+  },
+  {
+   "id": "k5",
+   "kind": "Knight's castle",
+   "tell": "Medieval, knights, fortress or siege, with no story named.",
+   "differs": "Wide battlemented walls, two to four flat-topped towers, a gatehouse with drawbridge or portcullis, grey stone, banners, few cones."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "On fairy-tale and screen castles, two to five towers of unequal height rise above lower walls; the tallest stands off the middle."
+  },
+  {
+   "id": "c2",
+   "cue": "On fairy-tale and screen castles, towers carry pointed cone or spire roofs, often in a colour that differs from the walls."
+  },
+  {
+   "id": "c3",
+   "cue": "Often one arched gate or door at the front of the base, large for its size."
+  },
+  {
+   "id": "c4",
+   "cue": "Flags or pennants often fly from the highest towers; else spire tips."
+  },
+  {
+   "id": "c5",
+   "cue": "The castle stands on a landscape base: grass, grey rock, snow or water."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A real castle is wide and low, with thick walls and a heavy keep.",
+   "lego": "On fairy-tale and screen castles, towers are tall and slim, much higher than the walls are long; the model is taller than a real one of its width. (mostly)"
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "A famous castle has dozens of towers and wings.",
+   "lego": "The model keeps the silhouette with a few to a dozen towers and one main block. A whole campus such as Hogwarts keeps many wings and spires.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A castle has a closed ring of walls, a courtyard and rooms.",
+   "lego": "The back, courtyard and inside are dropped; playsets open the back instead.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "A castle has no dragons, pets or extra scenery.",
+   "lego": "Playful extras are added: a dragon, animals, trees, rivers, characters or vehicles."
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "Gates and windows are small against the walls.",
+   "lego": "Except on a micro castle, doors and windows are oversized and bright against the walls, so figures or the eye can read them.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly the whole castle, seen from the front, alone on a base. Playsets often show an open back or facade with figures and props beside it. Large models stand on rock or water bases. A few are only a tower or a gate wall.",
+ "surface_colour": "Studs are covered on walls and roofs by tiles, slopes and cones, and in view on bases and battlements. Three to eight main colours. Knight castles use grey (a sci-fi one dark blue and orange); fairy-tale castles use the story's colours (pink, blue, tan, green). Print carries clocks, crests and windows.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A fairy-tale open-back castle with pets."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A castle front or a tower with open rooms for figures, themed to a story.",
+   "proportions": "Taller than wide in about half; real castles are wide and low. One tower is much taller.",
+   "scale": "Door fits a figure or mini-doll; towers a few figures tall.",
+   "appears": "Pointed roofs, a gate arch, a few furnished rooms or props; flags on some.",
+   "absent": "Walls, courtyard, a second building, mostly the moat; the back is open or plain.",
+   "direction": "Build a front with one tall tower and a figure-sized gate; open the back and add two or three props.",
+   "usual": "3 figures, mostly side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A castle with a gate, two or more towers, and figures and props at its foot, mostly on a landscape base.",
+   "proportions": "Wider than the smaller models; towers still tall and slim against real thick keeps.",
+   "scale": "Gate fits several figures; towers four or more figures high.",
+   "appears": "Walls with battlements or arcades, printed windows, flowers, character scenes; on many a bridge, trees and water.",
+   "absent": "Interior rooms are mostly hidden; courtyard and back wall are plain.",
+   "direction": "Add a gate, with a bridge if there is water, two or three towers, and a scene of props on a landscape base.",
+   "usual": "2 to 3 figures, mostly side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A big castle with several wings or towers, open for play, with six to ten figures or a monster.",
+   "proportions": "Wide or tall by story; towers far slimmer than real ones.",
+   "scale": "Figures stand beside the gate; towers many figures high.",
+   "appears": "Several wings, roofed halls, banners, ice or forest scenery, a dragon or large creature.",
+   "absent": "Full courtyards and thick walls; most of the interior.",
+   "direction": "Build several wings of different heights with a central tower, and add the story's big creature or scenery.",
+   "usual": "8 figures, sometimes side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A single turret or tower with one or two flags, or a tiny castle of two or three towers, on a small base.",
+   "proportions": "Taller than wide; real castles are wide. One tower stands for the castle.",
+   "scale": "Hand-sized; a figure would not fit.",
+   "appears": "A pointed or battlemented top; often a flag and one arched door or window.",
+   "absent": "Walls, courtyard, all interior, mostly a second tower.",
+   "direction": "Make one tall tower (or two or three unequal ones) with a pointed or battlemented top, an arched door and a flag; add one playful extra.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A small shelf model of a famous or fairy-tale castle: a keep with three to six slim towers on a base.",
+   "proportions": "Towers tall and slim; the real castle is a broad hall squeezed here into a block.",
+   "scale": "Hand-sized, far smaller than a figure.",
+   "appears": "Several cones of different height, a gate arch, coloured roofs, a green base.",
+   "absent": "Walls, courtyard, most windows, all interior.",
+   "direction": "Build one central keep with a tall tower and three to five smaller cone towers on a small base.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A grey walled micro castle with a dragon; a yellow keep among hills with a river; both stand on a landscape base."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A micro replica of a famous or knight castle with many small towers and gold or grey trims, on a display base.",
+   "proportions": "Towers taller than real in proportion; the castle is squeezed to about one block.",
+   "scale": "Much smaller than a figure.",
+   "appears": "Many small towers, gold finials, a gate with steps, trees and water.",
+   "absent": "Interior, wall detail and the full count of real towers.",
+   "direction": "Keep the famous silhouette with five or more small towers of different height on a landscape display base.",
+   "usual": "1 figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A grey Alpine landmark castle with trees and a horse; a tall ice castle of clear spires. Both show figures small."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "what_it_is": "A display model of a famous castle with dozens of towers and spires: a story castle with minifigures at the gate, or a whole campus in microscale.",
+   "proportions": "Very tall and narrow, with a main tower far above the rest; a whole campus such as Hogwarts sprawls wide on a rock base.",
+   "scale": "Story castles keep a gate about two minifigures high; a whole campus such as Hogwarts is microscale on a rock base, no minifigure fits.",
+   "appears": "Gold, coloured or, on Hogwarts, grey spires, clock, balconies, ornament, trees, water or rock.",
+   "absent": "Many real towers and wings. Story castles of this size normally open, with furnished rooms.",
+   "direction": "Make the signature tower the tallest and ring it with cone towers. On a story castle, make the gate about two minifigures high and set figures there; build a whole campus in microscale on rock, without minifigures.",
+   "usual": "6 to 7 figures, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A Mario boss castle as a play course: a gate wall with a monster face or gate, spikes, fire and a red base.",
+   "proportions": "Low and wide, with one tall gate; real castles have tall keeps.",
+   "scale": "Game figures, not minifigures.",
+   "appears": "Spikes, banners, chains, fire and traps.",
+   "absent": "Rooms, courtyard and real stone detail.",
+   "direction": "Build a low wall with one monster-face gate, spiked towers and fire on a red base.",
+   "usual": "3 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k5",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A knight gate wall with two towers, a drawbridge and a figure (137 parts)."
+  },
+  {
+   "kind": "k5",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A grey knight castle with a dragon (613 parts)."
+  },
+  {
+   "kind": "k5",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A knight castle in the forest (1,954 parts)."
+  },
+  {
+   "kind": "k5",
+   "size_class": "2,500 and more",
+   "example": true,
+   "what_it_is": "A medieval knight castle with market, bridge, trees and many figures."
+  }
+ ],
+ "direction": [
+  "On a fairy-tale or screen castle, build the skyline first: two to five towers of unequal height, the tallest off the middle of the front.",
+  "Top the towers with pointed roofs in a colour that differs from the walls; keep flat battlements for knight castles.",
+  "Put one arched gate or door at the front of the base, oversized enough to read; on a micro or landmark castle a front gate is not a must.",
+  "Set the castle on a landscape base of grass, rock, snow or water.",
+  "Fly flags or pennants from the highest towers, or end them in spire tips.",
+  "For a small or microscale model, merge the real castle into one keep with a few towers and leave out the interior.",
+  "For playsets, open the back, drop the courtyard and add a few props or animals for figures.",
+  "For a knight's castle, build wide battlemented walls with two to four flat-topped towers and a gatehouse with drawbridge or portcullis, in grey stone with banners and few cones."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On a fairy-tale or screen castle, do not copy a real fortress: a low, wide wall with few towers.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not hollow out and furnish rooms in a micro or small castle.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Colour follows the story or theme, not the real building's materials.",
+  "Models are shown from the front, with the back plainer or open.",
+  "A very large landmark castle can use microfigures and adds separate side builds (boats, hut, tree).",
+  "A knight castle can be sci-fi: dark blue and orange with vehicles and mechs.",
+  "Small playsets ship furniture or play extras (slide, dresser) as separate side builds.",
+  "Transparent or teal glass roofs can be the accent instead of cones."
+ ]
+}

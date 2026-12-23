@@ -1,0 +1,249 @@
+{
+ "ref": "20.10.50",
+ "name": "Apartments and townhouses",
+ "covers": "Row houses, detached town houses, street townhouses and small apartment blocks of two to four floors, plus two interior apartments cut open.",
+ "stance": "A LEGO apartment or townhouse is one building of two to four floors on its own base, built for figures to stand at the door. Windows, doors and props are large for the figures. Whole rows and many floors become one unit, or two or three joined fronts for a terrace.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Older garden house playset",
+   "tell": "A detached garden house with figures, in the look of sets from before 1990; an order for such a house today belongs to 20.10.10.",
+   "differs": "Detached or paired houses with stepped or smooth pitched roofs, awnings or a parasol and a green base. Open garden, bright primary colours, figures outside."
+  },
+  {
+   "id": "k2",
+   "kind": "Modern facade for figures",
+   "tell": "Order for a city, street or Friends building with floors, balconies and rooms for minifigures, from about 150 parts.",
+   "differs": "Tall front with many windows, storeys that differ, a strong roof edge, balconies and stairs, rooms reached by open back or open front, and more props. Two floors under 500 parts, three or more above."
+  },
+  {
+   "id": "k3",
+   "kind": "Interior apartment cutaway",
+   "tell": "Order for the rooms inside a flat, shown for a fan or story, not the street front.",
+   "differs": "No outside is built. Walls are cut away or folded so the furniture shows. Story props fill the rooms."
+  },
+  {
+   "id": "k4",
+   "kind": "House model without figures",
+   "tell": "Order for a display house of a detached town house, no figure sold with it.",
+   "differs": "A detached two-storey house with hip roof and garden. No people or only a car. Detail is on the facade."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The street front reads at once: a row of framed windows over a door, under a pitched roof, or a flat top with a strong roof edge; a town house front is narrow, between plain side walls.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A clear front door with a step, stair or entry, easy to find from the front.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Ground around the house: lawn, flowers, tree, fence or bench, so it sits in a place.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "A figure, car, bike or scooter at the door shows how the building is used.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "Detached houses mostly have a pitched roof, often with a chimney; town houses and modern city blocks have a flat top.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "shrunk",
+   "reality": "An apartment block has many floors and many identical units.",
+   "lego": "The model shows two to four floors and a few units, mostly with the same window types repeated.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "scale",
+   "reality": "Doors and windows are sized for adults, rooms are big and ceilings high.",
+   "lego": "Doors and windows are large and rooms deep enough for minifigures. In a terrace, storeys are tall for the width.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "dropped",
+   "reality": "A house stands among neighbours, streets and parked cars.",
+   "lego": "One building, or a terrace of two or three joined fronts, stands alone on its own base. Neighbours and most of the street are left out.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "enlarged",
+   "reality": "Trees, flowers and furniture are small against the building.",
+   "lego": "Trees, flowers, awnings and props are oversized, bright, and drawn to the eye.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "added",
+   "reality": "A home is quiet; nothing happens at the door.",
+   "lego": "Mailboxes, cafe tables, shops, bikes or a story event are added so the set can be played.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "Mostly a whole building, alone on a base, with garden and figures outside. Modern sets open the back or front so rooms can be played in. Interior sets show only the rooms, cut away.",
+ "surface_colour": "Studs mostly covered on walls, in view on lawns, base and flat roofs. Old sets use five bright primary colours. Modern sets use six to nine, close to real brick, stone and glass; Friends uses pastels. Print and stickers add number plates, posters and screens.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A one- or two-storey house, or a pair, on a green base with garden, awning, fence and one to three figures.",
+   "proportions": "Wider than tall, each house about as wide as high, roof as tall as the walls; windows and doors large.",
+   "scale": "Door fits a minifigure.",
+   "appears": "Awnings, shutters, flower beds, mailbox, chimney, sometimes a car.",
+   "absent": "Mostly upper floors, stairs, rooms behind the front, neighbours.",
+   "direction": "A detached garden house belongs to 20.10.10.",
+   "usual": "2 to 3 figures, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A tan two-storey townhouse with a roof edge and action props, open at the back."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A three-storey street townhouse with steps and railings; a modern block with open glass rooms on stilts."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A pink and green terrace with shops, stairs and a balcony, with many dolls and props."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A room folded inside a trunk, with a bed, mirror and ladder."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Two flats side by side, walls cut away, rooms full of furniture."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A small red house with blue roof and green base, no figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A stone-corner house with garage, car, fence, steps and a dormer roof."
+  }
+ ],
+ "direction": [
+  "For a town house at 150 to 499 parts, build one narrow brick front, two storeys, a flat top with a roof edge, the door at one side, window pairs with trim, a house number and an open back. For a larger town house, build a front taller than wide, flat side walls without windows, the door at one side up a few steps, a bay or balcony, railings and a strong roof edge. For a terrace, join two or three fronts, each with its own colour, height and roof line.",
+  "Make doors, windows and rooms big enough for minifigures; allow a terraced building to be tall for its width.",
+  "Show the front door with a step or stair, and put a figure, car or bike near it.",
+  "Add a garden or street edge: lawn, flowers, tree, fence. Make plants and props bigger than real.",
+  "Use a pitched roof, with a chimney, for detached houses; a flat top with a roof edge for town houses; a flat top with balconies for modern blocks.",
+  "Cut a real many-floor block to two to four floors and repeat a few window types, or give each house of a terrace its own."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not stack many identical floors into a tall tower; stay at two to four.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the building floating with no base, lawn or ground.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "LEGO houses are made for figures, so openings are larger than real.",
+  "Bright, few colours and big props are chosen so the model is easy to read.",
+  "An older style garden house can add a shop window or garage annexe beside the house.",
+  "A modern Friends terrace has ground-floor shops under the flats, each house a different colour.",
+  "An interior can be built inside a giant story prop (a trunk), not a room shell.",
+  "A display house carries brick texture, stone corner quoins and a grey street plate with kerb."
+ ]
+}

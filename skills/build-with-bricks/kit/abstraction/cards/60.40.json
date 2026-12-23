@@ -1,0 +1,254 @@
+{
+ "ref": "60.40",
+ "name": "Food, sweets and drink",
+ "covers": "Real foods and sweets built as models: fruit, cakes, cupcakes, a carrot, a burger, grills, food stalls, a pizza shop, a dinner table, a burger restaurant. Also fantasy fruit and food-shaped vehicles.",
+ "stance": "The LEGO version of food is a toy-sized, bright, simplified solid or a small stall, not a copy of the dish. Fruit and cakes become clean stacked shapes in the food's signature colour, with one oversized giveaway on top (stem, candle, bow). Stalls and rigs show food on a counter or built into the shape. A very large set can be a whole shop building or a fairground ride.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "A single food built as an object",
+   "tell": "Order names a fruit, cake, burger, carrot or a set of food items; no stall, no vehicle; usually no figure; promotional, seasonal or display.",
+   "differs": "The food itself is the model: one stacked, rounded or faceted mass in food colours, often with a giveaway on top; a few take faces or a figure."
+  },
+  {
+   "id": "k2",
+   "kind": "A food scene, stall or shop",
+   "tell": "Order names a stand, cafe, shop, food-themed ride, party or dinner with minifigures or mini-dolls; counters, tables and several small food items.",
+   "differs": "Food is a set of small items on a counter or table; the building is a booth or one room (a whole building or ride at the largest), with figures and side builds."
+  },
+  {
+   "id": "k3",
+   "kind": "A food-themed vehicle or cooking rig",
+   "tell": "Order names a grill, barbecue, pizza car or ice cream truck; it has wheels, a stand, or both.",
+   "differs": "The machine wears the food: a pizza-shaped bed, a cone on the roof, a grill with sausage and drumstick."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The food reads by its signature colour block: red apple, orange carrot, white and pink cake, brown bun. A birthday cake may take any bright colours.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "Mostly one oversized giveaway sits on top: stem and leaf, candle, bow, olive pick, curl.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "Round food is built as stacked bands or tiers of colour: cake tiers, rind bands, burger layers. A cake shaped as an animal is a blocky body instead.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Real foods are small models on a counter or table: donuts, cones, cupcakes, dishes, teapots.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c5",
+   "cue": "The rig wears its food: pizza-shaped bed, cone on the roof, sausage and drumstick on the grill.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "Real food has seeds, skin, crumbs, steam and an uneven surface.",
+   "lego": "Surfaces are smooth; one or two marks stand in, such as dark studs for seeds or round studs for sprinkles.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "Real apples, cakes and fruit are lopsided and soft-edged.",
+   "lego": "Built as clean geometric masses: octagon, wedge, cone, cube, sphere, stacked rounds.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "Food has no face.",
+   "lego": "Eyes, a smile or a tongue belong to character or children's toy orders, not to a plain food model.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "shrunk",
+   "reality": "A cafe, ice cream cart or pizzeria is a whole building or vehicle.",
+   "lego": "Shrunk to one booth, counter or cart, with a few small food items and none to a few figures; whole buildings only at the largest.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "enlarged",
+   "reality": "A stem, candle, sprinkle or leaf is thin and small.",
+   "lego": "Built chunky: leaf as a flat plate, sprinkles as round studs, candle nearly as tall as the cake.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Food objects stand alone and whole, on a plain base or none. Stalls and shops are small booths or open fronts on a small base, with figures and a few side builds such as a bike, bin or table. A dinner scene is an open-back room; from about 1,000 parts a shop can be a whole building.",
+ "surface_colour": "Studs are mostly covered on food objects, with smooth slopes and tiles; they show on cake tops as sprinkles and on larger blocky models. Two to six main colours, taken from the real food and made brighter; cakes and fantasy fruit take free colours. Print and stickers mostly carry signs and faces on stalls.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A single food as a small desk object: a fruit wedge, carrot, cake, a roast on a base, or a set of small items. No figure.",
+   "proportions": "Real food is round and lopsided; models are faceted, mostly about as tall as wide, with a toy-sized top detail.",
+   "scale": "No figure; about hand-held size.",
+   "appears": "Signature colour, one or two marks (seeds, sprinkles), mostly a stem, candle or leaf.",
+   "absent": "Texture, the cut inside, plates and setting; mostly the base too.",
+   "direction": "Build one food in its signature colour, as a smooth faceted body, with one giveaway on top, or a face on an animal-shaped one.",
+   "usual": "no figure, no side builds, studs mostly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single food or sweet built larger: apple with a worm, cupcake with a tall candle, candy box with a bow, fantasy fruit cube.",
+   "proportions": "Rounder and chunkier than the real food; the top detail is big and tall against the body.",
+   "scale": "No figure.",
+   "appears": "Curved shells, a flat leaf, a bow, and a face on one.",
+   "absent": "Texture, slices, inner structure, any base or setting.",
+   "direction": "Use curved slopes for the body, add one bold top detail, and keep to two or three colours.",
+   "usual": "no figure, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A food as a character or display model: anniversary cake with figures, tile-covered fruit on a base, burger with eyes, food friends.",
+   "proportions": "Food is about as tall as wide and big against a figure; on character foods faces, tongue and relief are oversized.",
+   "scale": "Where a minifigure stands by, the food is as big as its torso or bigger.",
+   "appears": "Some of these: faces, relief swirls, tiers, a base, and a figure standing on or beside the food.",
+   "absent": "Real food texture and the inside; no eating setting.",
+   "direction": "Build the food as a layered display model near hand size, smooth shell, true layers showing, small plate or base. Add eyes and a tongue only when the order asks for a character or a children's toy.",
+   "usual": "one figure or none, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A tea party table with Bluey; a cake and gift table with a radio; both small tables of food items."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A food stall, cafe, shop or party counter: small booths with many small food items, often with figures.",
+   "proportions": "The booth is little bigger than two figures; food items are about the size of a figure's head or hand.",
+   "scale": "Figures, where there are any, stand behind a counter near chest height.",
+   "appears": "Counter, sign and many small food items; some of these: awning, tables, wheels, a bike or bin, a pet.",
+   "absent": "Kitchen, seating room and walls; real shops have many sides, here one open front.",
+   "direction": "Build one open counter, four or five small food items and one or two figures.",
+   "usual": "1 to 2 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A hot chocolate stand built as a giant red mug with a counter, awning and two figures."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A New Year dinner room with a round table, six figures, open at the back."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A kettle barbecue on a stand; a small barbecue cart on wheels; both with food on top."
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "Two race cars, one shaped like a pizza slice with toppings and a chef driver."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "An ice cream truck with a cone on the roof, pipes and weapons, for figures."
+  }
+ ],
+ "direction": [
+  "Pick the food's one signature colour and build the whole mass in it, with a second colour for the cut or the base. Cake tiers may differ in colour.",
+  "Add one oversized giveaway on top: stem and leaf, candle, bow, olive pick or curl. An animal-shaped cake has its face instead.",
+  "Build round food as stacked bands or tiers, keep surfaces smooth, and mark texture with one or two studs.",
+  "For a stall or shop, build one counter, a few small food items and one or two figures. Only from about 1,000 parts a full building.",
+  "For a vehicle or cooking rig, give it one food-shaped feature: a cone, a pizza-slice bed, a grill with sausage.",
+  "Add eyes and a tongue only when the order asks for a character or a children's toy."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model seeds, crumbs, skin or steam as many small separate parts; use one or two marks.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a full room or shop interior around the food below about 1,000 parts; one counter or table and a few figures are enough.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Everyday objects are shown whole and simple, not cut away.",
+  "Colour follows the real thing's signature colour; extra colours are added for fun and brightness.",
+  "From about 1,000 parts a food shop can be a whole building with car, sign pole and seven figures.",
+  "Food becomes the shape of a ride: cupcake gondolas, lollipop spokes, candy cane posts on a Ferris wheel.",
+  "A cake can be shaped as an animal (duck) with a big eye and bill, on a round base.",
+  "A display cake can have loose candles and flower sprinkles around the base.",
+  "Cake tier colours are free bright colours, not the real food's colours."
+ ]
+}

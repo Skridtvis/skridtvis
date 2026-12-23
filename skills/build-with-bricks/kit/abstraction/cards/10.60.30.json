@@ -1,0 +1,114 @@
+{
+ "ref": "10.60.30",
+ "name": "Trams, monorails and cable cars",
+ "covers": "City trams and streetcars (old and modern), and one space monorail train.",
+ "stance": "A LEGO tram is a short, simple rail vehicle in a strong body colour. It keeps the window row, roof gear and a contrasting roof or skirt. Real length and wires are cut, on small ones the interior too. Big sets add track, station and figures.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small display tram, no figure",
+   "tell": "Order of about 50 to 149 parts, no minifigures, a single tram body alone.",
+   "differs": "Solid body, no base, no figures. Shows only the outer shape and colours."
+  },
+  {
+   "id": "k2",
+   "kind": "Playset with track, station and figures",
+   "tell": "Order of 500 or more parts, for minifigures, with track, a stop or scenery.",
+   "differs": "Adds track, station, scenery and figures; the vehicle may be hollow or open to seat figures."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A row of side windows runs along the body, the main sign of a tram."
+  },
+  {
+   "id": "c2",
+   "cue": "Roof gear (pantograph, pole or domes) sits on top of the body."
+  },
+  {
+   "id": "c3",
+   "cue": "Sloped or rounded cab front with windscreen and a lamp."
+  },
+  {
+   "id": "c4",
+   "cue": "Body in one main colour with a contrasting roof, skirt or trim band."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "dropped",
+   "reality": "Trams run under overhead wires and along tracks that stretch away.",
+   "lego": "No overhead wire. Track is short or absent."
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "A real tram is many times longer than wide.",
+   "lego": "The body is much shorter, roughly 2 to 5 times as long as wide, and often tall; a modern streetcar or monorail of linked sections is longer and low."
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A tram is just the vehicle on a street.",
+   "lego": "Big sets add a base, track, station, scenery and minifigures.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Underside holds bogies, motors and equipment.",
+   "lego": "Only a few small black wheels or a plain skirt show."
+  }
+ ],
+ "frame": "The small models are the whole vehicle alone. The big sets are scenes: a tram on a short track base with a stop, scenery, side builds and figures.",
+ "surface_colour": "Studs show on roofs (not on modern playset trams) and bases; sides are mostly smooth or covered. Three to four main colours, copied from a real city livery or a themed fantasy livery. Prints and stickers carry route signs and logos.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small tram, short body with window band and roof gear; no figure or base."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "what_it_is": "A tram or monorail train on a short track with a stop, scenery and several minifigures.",
+   "proportions": "An old tram is shorter and taller than the real vehicle; a modern streetcar or monorail is long and low. The base adds width.",
+   "scale": "Minifigures fit inside or beside.",
+   "appears": "Station, track, figures, interior seats, roof gear, sloped cab, side scenery.",
+   "absent": "Overhead wire, full real length, bogie detail.",
+   "direction": "Build a short vehicle (a modern streetcar in two or three linked sections) with a window row, then add a track base, a stop and figures.",
+   "usual": "5 figures, side builds, studs mostly covered, a part or a cutaway, not the whole"
+  }
+ ],
+ "direction": [
+  "Make the window row along the side first, then colour the body in one main colour.",
+  "Add roof gear on top of the body.",
+  "Give the cab a sloped or rounded front.",
+  "Shorten the body against the real tram; do not build real length. An articulated streetcar or a monorail keeps its linked sections.",
+  "Leave out wires and bogies; show only a few wheels or a skirt.",
+  "For a playset add a track base, a stop and minifigures."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build overhead wires or long track."
+  },
+  {
+   "id": "x2",
+   "text": "Do not build the real, very long length of a tram."
+  }
+ ],
+ "also": [
+  "A modern streetcar is articulated: three linked sections with doors and an access ramp at the stop.",
+  "A Hong Kong tram is a tall double-decker, two window rows stacked.",
+  "A monorail runs on a long raised track on supports, looping over the base.",
+  "Side stickers carry adverts and route boards, not only logos."
+ ]
+}

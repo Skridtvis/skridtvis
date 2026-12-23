@@ -1,0 +1,170 @@
+{
+ "ref": "80.40",
+ "name": "Sculptures and statues",
+ "covers": "Small display sculptures: park dragons and a pelican, a statue of three figures, an obelisk, a cobra column, a monolith, and two artwork copies. Mostly animals and monuments, shown alone.",
+ "stance": "A park souvenir animal is a chunky, still object read from one view; a statue keeps true proportions. On a souvenir animal a few oversized features (jaw, bill, eye, hood) carry the subject. Fine texture is dropped; bold colour blocks stand in for it.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small animal or creature sculpture",
+   "tell": "A promo or park souvenir of a dragon or bird, under about 100 parts, sold as a keepsake.",
+   "differs": "Rounded or blocky body of stacked layers, a big head and mostly stubby legs; one body colour with a red or yellow accent."
+  },
+  {
+   "id": "k2",
+   "kind": "Monument or statue on a plinth",
+   "tell": "A named obelisk, statue, column or monolith, often with a base, lettering or minifigures near it.",
+   "differs": "A tall plain mass carries one identifying feature at the top or on its face, and mostly a base or figures sit beside it."
+  },
+  {
+   "id": "k3",
+   "kind": "Artwork copy",
+   "tell": "Order names a free-standing artwork, such as a word sculpture or flat figures.",
+   "differs": "Keeps its exact outline, flat bold colour, smooth faces, small feet or a stand."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Head with open jaw or long bill is the first thing seen.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "One body colour, with a contrasting accent on the key feature (tongue, bill, eye, name plate)."
+  },
+  {
+   "id": "c3",
+   "cue": "Chunky, mostly upright body of stacked layers that sits on short feet. A long-legged bird stands on visible legs.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "Tall plain mass (plinth, obelisk, column, cube) carries the identifying feature.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Head is smaller than the body in a dragon or pelican.",
+   "lego": "On souvenir animals the head and jaw or bill are about as big as the body.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Real sculptures have fine texture: scales, feathers, stone, carving.",
+   "lego": "Surfaces are flat colour planes; texture is reduced to a few plates or slopes."
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "Legs and feet carry the weight of the animal.",
+   "lego": "Legs shrink to short stubs or merge into the body block.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "pose",
+   "reality": "Real animals and statues have a lively or varied posture.",
+   "lego": "Mostly one still pose facing the viewer."
+  }
+ ],
+ "frame": "Mostly the whole subject alone, or on a base; sometimes in a scene with figures, or only the head on a block.",
+ "surface_colour": "Studs are in view on the animals and mixed on the monuments. Mostly two to four main colours, one for the body, one accent. Name plates, lettering or a sign carry the text.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "One green dragon with open jaw and red crest."
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single creature as a souvenir: a dragon or pelican, one body colour, big head, small accent, stubby legs.",
+   "proportions": "Head and jaw about as big as the body; legs very short (a pelican's are single thin columns).",
+   "appears": "Open jaw, eyes, a crest or spines.",
+   "absent": "Scales, feathers, mostly wings, claws and tail detail.",
+   "direction": "Build the big head first, then a chunky body in one colour, with one accent colour.",
+   "usual": "no figure, no side builds, studs mostly in view, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "One statue: three minifigures on a black plinth with a name plate."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "One obelisk with letters cut into the face, a palm and a figure on a sand base."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A cobra head on a column with a snake body and figures; a black eye cube on clawed legs."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A free-standing LOVE sculpture."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Free-standing flat dancing figures."
+  }
+ ],
+ "direction": [
+  "On a small souvenir animal (other animals: see 40.10, dragons: 40.20), pick one still pose and make the head, jaw or bill about as big as the body.",
+  "Use one body colour and one contrasting accent on the key feature.",
+  "Give souvenir animals a chunky body of stacked layers on very short feet.",
+  "For a monument, build a tall plain mass and put the one identifying feature on top or on its face.",
+  "Reduce fine texture to flat colour planes.",
+  "For a statue: true proportions, one stone or bronze colour, a calm pose, a plain plinth with a name plate.",
+  "An artwork copy keeps its exact outline, flat bold colour, smooth faces and small feet or a stand."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not model individual feathers, scales or stone texture."
+  },
+  {
+   "id": "x2",
+   "text": "Do not use many shades to copy the real colours; keep two to four."
+  }
+ ],
+ "also": [
+  "Display sculptures use few colours and one accent.",
+  "A statue can simply be minifigures standing on a plinth.",
+  "A statue can be part of a playset: a cobra with a hinged snake body, vehicle and figures around it.",
+  "A monolith can be carried on many spindly curved claws, not a plain base."
+ ]
+}

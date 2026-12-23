@@ -1,0 +1,249 @@
+{
+ "ref": "20.30.10",
+ "name": "Amusement parks, rides and circuses",
+ "covers": "Fairground rides (Ferris wheels, carousels, coasters, swings, bumper cars, rocket rides), small fairground stalls and a few whole parks, in minifigure, promotional, display and game-themed form.",
+ "stance": "Below about 1,000 parts a LEGO ride is a toy-size, bright, open version of a real one (a large display ride is detailed and true in colour). It keeps the one shape that names the ride and its seats, and drops queue, crowd, steel structure and track length. Parks are a few rides and stalls on one base.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset for minifigures",
+   "tell": "Sold as a theme set with several minifigures; ride and side builds on a base; between about 70 and 1,350 parts.",
+   "differs": "Figures sit in the ride and stand beside it; stalls and signs are added; most carry a cartoon or story theme."
+  },
+  {
+   "id": "k2",
+   "kind": "Small single ride on a plinth",
+   "tell": "Promotional or seasonal set; one ride; under 500 parts, often under 250; often a black logo plinth; little or no figure.",
+   "differs": "One ride only, toy-size, mostly tall against a small base; no park and few side builds."
+  },
+  {
+   "id": "k3",
+   "kind": "Large display ride",
+   "tell": "Display or Creator Expert set; about 1,000 parts or more; one big ride that is often motorised.",
+   "differs": "Detailed and figure-sized with ornate parts and a green base: a wheel of about 1,000 parts six to eight figures tall, a larger display wheel or coaster twelve to fifteen or more; the most realistic of the four."
+  },
+  {
+   "id": "k4",
+   "kind": "Game-themed ride track",
+   "tell": "Super Mario expansion set; a short ride with game characters on a play course.",
+   "differs": "The ride is a short track or ring in a game course, with traps, animals and characters added."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One big recognisable ride shape (wheel, canopy, loop, swing arm, rocket) is the tallest and most visible part."
+  },
+  {
+   "id": "c2",
+   "cue": "Bright saturated colours with white, trim or stripes make the ride look festive."
+  },
+  {
+   "id": "c3",
+   "cue": "Open seats, cars, gondolas or animals are visible, so riders can sit in the ride."
+  },
+  {
+   "id": "c4",
+   "cue": "A base with a ticket booth, stall, steps, railing or flag frames the ride as part of a park."
+  },
+  {
+   "id": "c5",
+   "cue": "A flag or a hand-made name sign on top (UFO, FUN, COASTER, TICKET) often names the attraction.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "Rides stand tens of metres high and carry crowds.",
+   "lego": "Small playset rides stand three to six figures tall, a wheel of about 1,000 parts six to eight, a display wheel or coaster twelve to fifteen or more; a toy-size ride on a plinth is often smaller than a figure. Where figures ride, a seat fits one or two at every size."
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A coaster has a long twisting track, a long train, a station and a queue.",
+   "lego": "Below about 1,000 parts, one short loop, hill or ring, one or two cars, and at most a small station."
+  },
+  {
+   "id": "d3",
+   "aspect": "merged",
+   "reality": "A park spreads over hectares with each ride far apart.",
+   "lego": "Two to five rides and stalls sit on one base or board, or on a few small ones, within arm's reach.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Real rides carry few faces or story characters.",
+   "lego": "Faces, animals, robots or story figures are added and sometimes become the seats.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "shrunk",
+   "reality": "A ride sits in a site with loading platform, queue rails, control cabin and fences.",
+   "lego": "A ticket booth, a few steps, a railing or a flag stand in for all of it."
+  }
+ ],
+ "frame": "A whole ride, with no cutaway. Alone on a plinth in small promotional sets; on a base with a booth and stalls in larger sets; in a scene with side builds and figures in playsets.",
+ "surface_colour": "Studs mostly in view on bases, mixed on the ride; roofs and wheels often smooth. Five to nine main colours, brighter and more varied than the real thing; red and white, yellow and blue are common. Print on signs and tiles; stickers carry names. A large display coaster may be dark with few colours.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A single small ride, a coaster loop or two bumper cars, with one or two side builds and two or three figures.",
+   "proportions": "Track or car bodies are chunky; flag poles and figures are large against the ride.",
+   "scale": "Figures can stand beside it or sit in the cars.",
+   "appears": "A gate arch, flag, snack cart or pet beside the ride.",
+   "absent": "Long track, queue, crowd, any real station.",
+   "direction": "Build one ride, one short loop or two cars, plus one small stall and a flag. Make the seat fit one figure.",
+   "usual": "2 figures, mostly side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A water park with a slide tower; a carousel beside a ticket booth; both with figures."
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "what_it_is": "A small park of two or three rides and stalls on separate small bases, with three to eight figures, in cartoon or theme colours. A water park is one joined slide structure on one base.",
+   "proportions": "Ride towers are tall and narrow; stalls are tiny beside them; real rides are far larger. A slide tower is broad and chunky.",
+   "scale": "Rides are a few figures tall; seats fit one or two figures.",
+   "appears": "Several rides together, a slide or loop, signs, flags, and a theme added.",
+   "absent": "Queues, crowds, long coaster track, fences.",
+   "direction": "Build two or three rides side by side (slides joined in one tower), each a single clear shape, and add a sign and a cartoon theme.",
+   "usual": "3 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A park or single big ride with four or five side builds and five to twelve figures, often with a theme added.",
+   "proportions": "A wheel of about 1,000 parts stands six to eight figures tall; stalls and booths are figure-sized; the park is far smaller than real.",
+   "scale": "Rides are several figures tall.",
+   "appears": "A named sign, many stalls, a stage or pool, and animal or robot shapes.",
+   "absent": "Queue lanes, crowds, the real number of cabins or cars.",
+   "direction": "Make one tall hero ride and add three to four stalls and signs; give the ride a face or theme.",
+   "usual": "5 figures, side builds, studs partly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A carousel under a striped cap on a round base, with three small animals as riders."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A single ride shrunk onto a small plinth or a toy: swing ride, Ferris wheel or dragon car, with little or no figure.",
+   "proportions": "The ride fills the whole top; stalls and plants beside it are tiny; swing arms and wheel are short.",
+   "scale": "Not for minifigures; the ride is smaller than one figure tall.",
+   "appears": "Stalls, ticket booth, trees and a logo plinth around the ride.",
+   "absent": "Fence, queue, real number of seats and spokes.",
+   "direction": "Build one ride on a small base, a few seats only, with two or three tiny stalls or plants beside it.",
+   "usual": "no figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "One ride, a rocket, spaceship, carousel, swing ship or Ferris wheel, on a plinth or in an arch, often with one figure seated.",
+   "proportions": "Ride is big against its base; base and steps are low and small; canopy or wheel is the tallest part.",
+   "scale": "About half have a seated figure and are figure sized; the rest are toy-size.",
+   "appears": "Steps and a flag on the plinth, a figure in the seat, or a small gazebo.",
+   "absent": "Fence, queue, ticket booth, full seat count.",
+   "direction": "Build one ride on a plinth, tall and clear in silhouette; seat one figure if figure sized, and add steps or a flag.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A tall motorised Ferris wheel on a green base, with stalls and twelve figures or bare."
+  },
+  {
+   "kind": "k3",
+   "size_class": "2,500 and more",
+   "what_it_is": "A large detailed ride, a carousel or a roller coaster, on a green base with a kiosk or stalls and several figures.",
+   "proportions": "Canopy or track is big against the base; riders and animals are figure-sized; the ride is far smaller than real.",
+   "scale": "Rides are many figures tall; seats fit figures.",
+   "appears": "A station or entrance arch, many animals or seats, on some an ornate rim, a motor box, a flag and a ticket kiosk.",
+   "absent": "Queue maze, real track length, full ring of horses, hidden machinery covers.",
+   "direction": "Build the ride at full detail with figure-sized seats; fold the track or ring onto a small green base and add a kiosk.",
+   "usual": "10 figures, side builds, studs mostly covered, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A short curved coaster with skull cars over lava, game characters and a wall, in a game theme."
+  },
+  {
+   "kind": "k4",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A ring ride with cars around a palm tree on a level game course, with bridges and characters."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A short mine cart track with ramps, a cart, shark and cliff, and characters from the game."
+  }
+ ],
+ "direction": [
+  "Pick the one ride shape that names the subject and make it the tallest, clearest part of the model.",
+  "Make the ride open: seats, cars or gondolas that a figure could sit in, not closed boxes.",
+  "On a playset or promotional ride, colour it bright with white, trim or stripes. A display model keeps the real colours.",
+  "Frame it as a park: a small base with a ticket booth, stall, steps, railing or flag.",
+  "For a playset, keep the coaster to one short loop and add two or three rides or stalls on the same base or on small bases beside it.",
+  "Add a face, animal or story theme and, if it suits, a name sign when the set is a playset."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On a playset or promotional ride, do not paint the ride in realistic muted steel grey; use bright colours.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build the real long coaster track, long train and queue below 1,000 parts; keep one loop.",
+   "scope": {
+    "sizes": [
+     "under 50",
+     "50 to 149",
+     "150 to 499",
+     "500 to 999"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Official models show bright colours and simple shapes, not realistic dull ones.",
+  "Playsets add story characters and figures to the subject.",
+  "Water parks with slides, tubes and rafts are a ride type too.",
+  "A large display set can pair two rides (coaster and drop tower) and use dark navy, not bright colours.",
+  "Friends playsets use minidolls, not minifigures, and pink, purple, teal palettes with sea-creature themes.",
+  "A bumper car can come alone, with no plinth or base."
+ ]
+}

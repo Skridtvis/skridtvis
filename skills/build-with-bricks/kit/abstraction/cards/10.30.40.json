@@ -1,0 +1,203 @@
+{
+ "ref": "10.30.40",
+ "name": "Airships, balloons and gliders",
+ "covers": "Hang gliders and wing gliders for minifigures, creature-shaped gliders, hot air balloons, zeppelins and airships (a flying ship with a ship's hull and masts: 10.50.30). Mostly fantasy or play versions; also a real-style sailplane.",
+ "stance": "A glider or airship here is a carrier for minifigures. Wings are the main idea in gliders, the envelope over a deck or basket in airships and balloons. Real fine detail is dropped; theme colours and weapons are added, except on a real glider or a lifelike balloon.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Glider or wing, for minifigures",
+   "tell": "The order says glider or hang glider, a rider, and usually a theme. Under 150 parts mostly.",
+   "differs": "Wings and a rider carry the model. No envelope, no deck. Two sorts: a real glider has long slim wings, a small body with a canopy, a thin tail and no weapon; a fantasy glider has broad or feathered wings round the rider, a weapon and theme colours, and is often animal-shaped."
+  },
+  {
+   "id": "k2",
+   "kind": "Balloon or airship with basket or deck",
+   "tell": "The order says balloon, zeppelin or airship, usually 150 parts or more, with figures on board.",
+   "differs": "Two sorts: a hot air balloon has a round envelope over a basket and no engine; an airship has a long gasbag over a hull or gondola, with propeller and fins. A flying ship, all hull and masts with no envelope, goes to 10.50.30."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "Wide wings out to both sides of a small body make a glider read as a glider.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "A big envelope sits above the basket, gondola or hull.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A minifigure rides on, in or under the craft in a visible seat, basket or deck."
+  },
+  {
+   "id": "c4",
+   "cue": "A propeller, nose engine or tail fins show an airship moves under power; a hot air balloon has none.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "Real glider wings are very long and thin against a slim body.",
+   "lego": "On fantasy gliders, wings are shorter and broader against the body; the body is small. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "added",
+   "reality": "A real glider is unarmed and plain.",
+   "lego": "On fantasy gliders, weapons, claws, cannons or missiles are added, and the rider often holds one.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "shrunk",
+   "reality": "A real envelope is many times larger than the basket or gondola.",
+   "lego": "The envelope is about as long as the deck, or twice the basket height. A large display balloon keeps its envelope many times the basket, close to real.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d4",
+   "aspect": "added",
+   "reality": "Real airships are a gasbag with a small gondola.",
+   "lego": "A full boat hull, masts, flags or cannons are added. A balloon carries its envelope on four thin struts above a small open basket, with a clear gap between, and a flame in the gap from about 500 parts.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "Real gliders are mostly white with plain paint.",
+   "lego": "On fantasy gliders, wings and body take theme colours such as gold, purple, red and blue. (mostly)",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole craft, shown alone or in a scene. Bigger sets add side builds, such as a meadow, a trailer or a second small craft, and mostly three or more figures.",
+ "surface_colour": "Studs are in view on small wings and covered on animal-shaped bodies. Three to four main colours, set by the theme and not by the real craft, except on a real glider. Prints carry badges and emblems on the body.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A wing and a rider, sometimes worn on the back; the body is small.",
+   "proportions": "Wing span about as wide as the rider is tall; body, tail and cockpit left out.",
+   "scale": "Built around one minifigure.",
+   "appears": "A tail fin and an added weapon first appear here.",
+   "absent": "Cockpit, undercarriage and long fuselage are still left out.",
+   "direction": "Build one broad wing and a rider position. On a fantasy glider add one weapon. Skip body and tail.",
+   "usual": "1 figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A glider with wings, cockpit or seat, tail, and a second part such as a trailer or creature body.",
+   "proportions": "Wings mostly short, sometimes long against the body; the body stays small.",
+   "scale": "A minifigure fits in or on it.",
+   "appears": "Animal shapes, a trailer or a car, and extra figures appear here.",
+   "absent": "Wing detail and the undercarriage are still left out.",
+   "direction": "Give the wing the most parts. On a fantasy glider add one theme feature such as feathers or a trailer; a real glider gets long slim wings, a canopy, a thin tail and no weapon.",
+   "usual": "1 figure, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A creature-shaped glider with feathered wings and claws, with figures and a side build."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A balloon or airship with an envelope over a basket or deck, with two to three figures and often a side scene.",
+   "proportions": "Envelope about as long as the deck, or twice the basket height; real ones are far larger.",
+   "scale": "Basket or deck holds two to three minifigures.",
+   "appears": "Flags, side paddles, propellers, wings or fins, sometimes a cannon.",
+   "absent": "Burner and gondola windows are left out.",
+   "direction": "For an airship, build a long rounded gasbag over a deck or gondola; for a balloon, a round envelope on four thin struts above an open basket, with a clear gap between. Add one theme item, and one engine or fin detail on an airship only.",
+   "usual": "3 figures, side builds, studs partly covered, whole or as a part"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A cloud airship with a long gasbag, tail fins and a gondola with weapons."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A flying ship with a boat hull, masts and cannons, no envelope and no figure at figure scale. An order for one: 10.50.30."
+  }
+ ],
+ "direction": [
+  "Decide first: wings and a rider for a glider, a round envelope over a basket for a hot air balloon, or a long gasbag over a gondola for an airship.",
+  "Put a minifigure on, in or under the craft in a visible seat, basket or deck.",
+  "For a glider, make the wings the biggest part of the model and keep the body small: long and slim on a real glider, broad on a fantasy one.",
+  "For an airship, keep the envelope about the size of the deck and add a propeller and fins. A hot air balloon has no engine.",
+  "Add one weapon or theme item for fantasy gliders, none for a real one; for airships add boat hull, mast or flag only if the theme asks for it.",
+  "Except on a real glider, use the theme colours, not real white or plain fabric colours.",
+  "For a hot air balloon, carry the envelope on four thin struts above a small open basket with a clear gap between; add a flame in the gap from about 500 parts."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "On a fantasy glider, do not build the very long thin wings of a real sailplane; keep wings short and broad. A real sailplane or hang glider does get long slim wings.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build a plain streamlined gasbag with a tiny gondola; give the airship a deck or hull for figures. (A large display balloon does keep a small basket.)",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  }
+ ],
+ "also": [
+  "Air craft here carry minifigures in a visible open seat or basket.",
+  "On fantasy craft, theme colours and added weapons replace the real craft's plain finish.",
+  "Large hot air balloons keep the burner with flame and the rope frame to the basket.",
+  "A display-size balloon builds its envelope studs-out in vertical colour bands, on a cloud base with birds on rods.",
+  "A figure lifted by a bunch of toy balloons on a backpack also counts as a balloon craft.",
+  "Flying ships drop the envelope and lift on propellers mounted on the masts.",
+  "Licensed sets use brick-built or mini-doll characters, not minifigures, as riders."
+ ]
+}

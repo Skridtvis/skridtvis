@@ -1,0 +1,86 @@
+name: "A way to build"
+description: "A corner that closes, a round wall, a sideways panel."
+title: "A way to build: "
+labels:
+  - "way to build"
+body:
+  - type: "markdown"
+    attributes:
+      value: "**An issue on GitHub is public. It shows your GitHub name to everyone, also if you ask us not to name you.** Do not put anything private in it."
+  - type: "input"
+    id: "shape"
+    attributes:
+      label: "The shape, in one sentence"
+      description: "What it makes."
+    validations:
+      required: true
+  - type: "upload"
+    id: "picture"
+    attributes:
+      label: "A picture"
+      description: "A photo of real bricks is best. Only your own picture."
+    validations:
+      accept: ".png,.jpg,.jpeg,.gif,.webp"
+  - type: "textarea"
+    id: "parts"
+    attributes:
+      label: "The parts: number, colour and place"
+      description: "For example: 3024, red, on top of the left stud. A model file says the same."
+  - type: "textarea"
+    id: "model-text"
+    attributes:
+      label: "Model as text"
+      description: "Have a model file (.ldr or .mpd)? Open it in any text editor and paste all of it here. The automatic check reads this box."
+      render: "text"
+  - type: "upload"
+    id: "model-file"
+    attributes:
+      label: "Model file"
+      description: "Or add the file itself: put your .ldr or .mpd in a .zip (GitHub does not take .ldr here). A person opens it."
+    validations:
+      accept: ".zip,.txt"
+  - type: "textarea"
+    id: "worked"
+    attributes:
+      label: "Where it worked"
+      description: "Which model, which place, how it was used."
+  - type: "textarea"
+    id: "failed"
+    attributes:
+      label: "Where it failed"
+      description: "This is the most useful line."
+  - type: "textarea"
+    id: "origin"
+    attributes:
+      label: "Where it comes from"
+      description: "Your own, or whose? Where did you learn or see it?"
+    validations:
+      required: true
+  - type: "input"
+    id: "link"
+    attributes:
+      label: "Link to where it comes from"
+      description: "If there is one."
+  - type: "dropdown"
+    id: "named"
+    attributes:
+      label: "Your name in the credits"
+      description: "Only what we write. This issue shows your GitHub name either way."
+      options:
+        - "With my name"
+        - "Without my name"
+    validations:
+      required: true
+  - type: "input"
+    id: "name"
+    attributes:
+      label: "The name to print"
+      description: "Only if you chose With my name."
+  - type: "checkboxes"
+    id: "own"
+    attributes:
+      label: "Your own work"
+      description: "Text or pictures copied from somebody else, and data from a source that does not allow it, cannot be taken."
+      options:
+        - label: "What I send here is in my own words, with my own pictures. If somebody else showed me the idea, I name them. I agree that it goes out under CC BY 4.0, with my name if I wish."
+          required: true

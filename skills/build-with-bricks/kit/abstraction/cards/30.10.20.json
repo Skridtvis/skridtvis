@@ -1,0 +1,180 @@
+{
+ "ref": "30.10.20",
+ "name": "Single characters and people",
+ "covers": "Built characters: small brick-built figures (scarecrow, toy soldier, clown, Santas, a squid), large display figures (Dobby, Grievous, a Bowser head, Santa) and two giant villains set against minifigure heroes. A giant copy of a minifigure is not here: see 30.20.20.",
+ "stance": "The LEGO character is a mascot, not a person: one large head or headwear, a body in solid colour blocks, one prop, and the one trait that names it enlarged beyond real, except on a film-true display figure. Small ones are about two to three heads tall; display ones keep a slimmer build.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Small brick-built character, under 150 parts",
+   "tell": "Order says polybag, ornament, mini model or under about 75 parts; one character, no minifigure needed.",
+   "differs": "Chunky and head-led, studs often in view, on a small base or skis; props are tiny and detail is minimal."
+  },
+  {
+   "id": "k2",
+   "kind": "Large display character, 370 parts or more",
+   "tell": "Order asks for a display figure or collector model of one named character, with a stand or scene (a head-and-shoulders bust: 30.20.30).",
+   "differs": "Mostly smooth panelled surfaces; whole body or a bust; often several props and companions. A furry animal character may show rows of studs."
+  },
+  {
+   "id": "k3",
+   "kind": "Giant villain against minifigure heroes",
+   "tell": "Order is a play set where the villain, or a hero creature, is a big build beside stock minifigures; about 250 to 350 parts.",
+   "differs": "The big character is the build and the others are stock figures; a villain has raised arms, huge fists, clear orange or lava parts, a creature walks on four legs."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "The head or headwear alone says who it is: hat, ears, horns, pointed top."
+  },
+  {
+   "id": "c2",
+   "cue": "Each body area is one solid colour taken from the character's costume."
+  },
+  {
+   "id": "c3",
+   "cue": "Mostly one signature prop is held or placed beside the character; an animal character needs none."
+  },
+  {
+   "id": "c4",
+   "cue": "Eyes and mouth are big and simple and carry the expression."
+  },
+  {
+   "id": "c5",
+   "cue": "Mostly the figure stands on its own base, plate or stand; an animal stands on its own feet."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "proportions",
+   "reality": "A person is about seven heads tall.",
+   "lego": "Head and hat take about a third of the height; the body is a short block.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "A character has a whole body with legs.",
+   "lego": "Large display models may keep only head and chest, or hide the legs behind a chimney or sleigh.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "enlarged",
+   "reality": "The naming trait (ears, hat, horns, claw) is a normal size.",
+   "lego": "That one trait is enlarged well past real size, except on a film-true display figure."
+  },
+  {
+   "id": "d4",
+   "aspect": "merged",
+   "reality": "Skin, hair and cloth have texture and many tones.",
+   "lego": "They become smooth blocks of one colour each.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "pose",
+   "reality": "Characters stand still or move naturally.",
+   "lego": "Most people are posed with arms out or raised, holding a prop toward the viewer."
+  }
+ ],
+ "frame": "Whole figure in most; sometimes a bust or head. Small ones mostly stand alone on a small base. Large ones often add props and companions; the villains stand with minifigure heroes and street props.",
+ "surface_colour": "Small figures show studs on base and shoulders; large display models mostly cover them with smooth parts. Three to eight main colours, all from the character's costume. Prints and eyes carry the face.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A short chunky character on a small base: scarecrow, toy soldier, squid; 22 to 46 parts.",
+   "proportions": "Head and hat take about a third of the height, against one seventh for a person.",
+   "scale": "No minifigure beside it.",
+   "appears": "A hat or pointed head, two eyes, and one prop or companion.",
+   "absent": "Hands, fingers, clothing folds and hair; legs reduced to a block.",
+   "direction": "Build the head and hat first, add two eyes, one colour per body area, and set it on a small base.",
+   "usual": "no figure, mostly side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A clown with a balloon (59 parts); three Santas on skis and sled (72 parts)."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "Dobby, 379 parts, a standing figure with large ears and eyes, thin limbs and two props."
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A Santa bust behind a chimney, 873 parts, with a wreath."
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A display figure, mostly on a stand: Grievous standing, a Bowser head, Santa with sleigh and reindeer, a seated Simba; 1,085 to 1,445 parts.",
+   "proportions": "Grievous keeps the film's long thin limbs; Bowser is a head with no body; the reindeer dwarfs Santa.",
+   "scale": "Grievous and Bowser are several times a minifigure in height.",
+   "appears": "On most: props and companions, smooth panelled surfaces, and a stand, sometimes with a name plate. A lion shows rows of studs as fur.",
+   "absent": "Real texture and clothing detail; a bust or sleigh model lacks the body or legs.",
+   "direction": "Choose a whole standing figure or a head on a stand, keep the naming trait clear and in the source proportions, and add two or three props.",
+   "usual": "no figure, mostly side builds, studs mostly covered, whole or as a part"
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A lava monster (253 parts); a molten giant (302 parts); a built hero cat (348 parts); each with minifigures beside it."
+  }
+ ],
+ "direction": [
+  "Make the head or headwear the most readable part: big, simple and in one block of colour.",
+  "On a mascot, small character or giant villain, pick the one trait that names the character and enlarge it well past real size. A film-true display figure keeps the source proportions.",
+  "Give each body area one solid colour from the character's costume; leave out texture.",
+  "Put one signature prop, if the character has one, in the hand or beside the figure; add two or three at display size.",
+  "At small size keep the head and hat about a third of the height and the body short.",
+  "For a display model decide first between a whole standing figure and a bust on a stand, and stay with it.",
+  "Set the figure on a small base, plate or stand, unless it is an animal that stands on its own feet."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not give a small figure real body proportions.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not leave the head without its hat, ears, horns or other naming shape."
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave the face blank where the character has a face."
+  }
+ ],
+ "also": [
+  "Most characters in this wider family come as stock minifigures; a built version is the exception.",
+  "Animal characters (a lion cub, a cat creature) belong here, not only people.",
+  "A large display figure may show rows of studs on legs and chest as surface texture.",
+  "A display figure can sit or stand on its own paws with no base or stand.",
+  "The built character can be a friendly hero creature beside minifigures, with swappable printed face bricks."
+ ]
+}

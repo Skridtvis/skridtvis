@@ -1,0 +1,162 @@
+{
+ "ref": "20.50",
+ "name": "Work and industry",
+ "children": [
+  "20.50.10",
+  "20.50.20",
+  "20.50.30",
+  "20.50.40",
+  "20.50.50"
+ ],
+ "covers": "Places of work: farms, stables and coops; forges, labs, workshops, garages and real factory sites; construction and demolition sites; mines in rock; research bases and observatories; power stations, oil platforms and wind turbines. Mostly minifigure playsets, some small figureless models and large display models.",
+ "shared": [
+  {
+   "text": "On a figure playset, doors, cabs, tunnel mouths and decks are sized for a minifigure, so the whole workplace is only a few figures tall.",
+   "children": [
+    "20.50.10",
+    "20.50.20",
+    "20.50.30",
+    "20.50.40",
+    "20.50.50"
+   ]
+  },
+  {
+   "text": "A real work site spreads wide; the model packs it close: one building, rock face or set of joined modules with a few machines beside it.",
+   "children": [
+    "20.50.10",
+    "20.50.30",
+    "20.50.40",
+    "20.50.50"
+   ]
+  },
+  {
+   "text": "A real workplace holds only work; the model adds a creature, enemy, vehicle or moving play action so the figures have something to do.",
+   "children": [
+    "20.50.20",
+    "20.50.30",
+    "20.50.40",
+    "20.50.50"
+   ]
+  },
+  {
+   "text": "Real instruments, tools and finds are many and small; the model shows a few big chunky ones: flasks, a drill, a telescope, nuggets.",
+   "children": [
+    "20.50.20",
+    "20.50.40",
+    "20.50.50"
+   ]
+  },
+  {
+   "text": "Real farms, sites and mines are muddy and full of plant; the model is clean and tidy, with mud, spoil and processing plant left out. A farm keeps a short fence, a building site a few barriers.",
+   "children": [
+    "20.50.10",
+    "20.50.30",
+    "20.50.40"
+   ]
+  },
+  {
+   "text": "Colour is bolder than the real place: theme or setting colours and bright machines or loot, not real timber, rock or grey metal; moon and space bases stay white.",
+   "children": [
+    "20.50.10",
+    "20.50.20",
+    "20.50.40",
+    "20.50.50"
+   ]
+  },
+  {
+   "text": "Where the real building is closed, the playset leaves the front or back open so figures reach the work.",
+   "children": [
+    "20.50.10",
+    "20.50.20",
+    "20.50.40"
+   ]
+  }
+ ],
+ "splits": [
+  {
+   "axis": "What leads the model",
+   "text": "Farms and workshops lead with a building or open corner; construction sites with yellow machines and workers; mines with a rock face and tunnel mouth; research stations with a dome, dish or telescope."
+  },
+  {
+   "axis": "Open slice or whole object",
+   "text": "Farms, workshops and mines are open on one side; a windmill is a closed tower. Construction playsets are loose models on open ground, mostly no base. Research stations are always the whole object, a truck trailer or joined modules."
+  },
+  {
+   "axis": "Blocky Minecraft kind",
+   "text": "Farms and mines each hold a Minecraft kind cut into cubes, where a giant animal, crop or creature can be the building. Workshops, construction sites and research stations have none."
+  },
+  {
+   "axis": "Real named sites below figure scale",
+   "text": "Only workshops hold real named factories as small corporate models with no figures, far below figure scale. No other child has such a kind."
+  },
+  {
+   "axis": "Large display models",
+   "text": "Workshops, construction sites, mines and research stations each hold a display model shown from outside: a forge house, a tower crane building, a mine town, an observatory. For a farm the display model is a windmill."
+  }
+ ],
+ "route": [
+  {
+   "if": "Farm, barn, stable, riding place, coop, bee farm or windmill farm",
+   "go": "20.50.10"
+  },
+  {
+   "if": "Lab, forge, workshop or toy workshop (a car garage: 20.20.30)",
+   "go": "20.50.20"
+  },
+  {
+   "if": "A named real factory or plant as a corporate model",
+   "go": "20.50.20"
+  },
+  {
+   "if": "Building site, demolition, road works, cranes, diggers and workers",
+   "go": "20.50.30"
+  },
+  {
+   "if": "Mine entrance, cave mine, gold mine or a quarry",
+   "go": "20.50.40"
+  },
+  {
+   "if": "Arctic, volcano, sea or moon research base, space lab, observatory or telescope",
+   "go": "20.50.50"
+  },
+  {
+   "if": "Windmill",
+   "go": "20.50.10"
+  },
+  {
+   "if": "Power station, oil platform, wind turbine or other energy plant",
+   "go": "20.50.20"
+  }
+ ],
+ "kinds_common": "The minifigure playset leads every child: a workplace for a few figures with props and a story element. Farms and mines add a blocky Minecraft kind. Small figureless models are one desk, stall, vignette or tiny work spot. Display models for adults show a whole building or site from outside.",
+ "size_ladder": [
+  {
+   "size_class": "under 50",
+   "text": "One tiny work spot: a desk, shelf, telescope vignette, beehives or a worker with a barrier, with one figure or none, no building around it."
+  },
+  {
+   "size_class": "50 to 149",
+   "text": "One open station, stall or small hut with one trade sign, one to three figures, an animal or machine and a few loose props."
+  },
+  {
+   "size_class": "150 to 499",
+   "text": "One main building, wall or tower, or two or three stations, with a tall centrepiece and a few figures; animals, machines or a vehicle stand beside it."
+  },
+  {
+   "size_class": "500 to 999",
+   "text": "A big main build with loft, levels or a crane, many side builds and vehicles, four to seven figures, and an enemy, find or big machine."
+  },
+  {
+   "size_class": "2,500 and more",
+   "text": "A display model: a whole building or site on one base, a tower crane, headframe or dome, landscape and several figures."
+  }
+ ],
+ "direction": [
+  "On a figure playset, size doors, cabs, tunnels and decks for a minifigure, not for the real place. A factory model, windmill, turbine or observatory is far smaller than figure scale.",
+  "Pack the place close on one base: one building, rock face or module set with a few machines, never the real spread.",
+  "Name the work with a few large props; do not crowd it with small instruments.",
+  "On a figure playset, add a creature, vehicle, find or play action so the figures have something to do.",
+  "Keep it clean and bright: drop mud, spoil and processing plant. A farm keeps a short fence, a building site a few barriers; neither gets a full fenced yard.",
+  "For a farm, workshop or mine playset, leave the front or back open so figures reach inside."
+ ]
+}

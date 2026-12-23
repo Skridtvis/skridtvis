@@ -1,0 +1,177 @@
+{
+ "ref": "20.10.30",
+ "name": "Camps, tents and igloos",
+ "covers": "Camp scenes built around a tent, tepee, igloo, camper trailer or open cabin, with a campfire and camp props: glamping, river and beach camps, character camps, a display camper, an arctic base, a riding camp of buildings.",
+ "stance": "A LEGO camp is a small, open play scene, not a copy of a site. A tent or cabin is the one big shape, open on one side, with a campfire, a tree and a few props packed close on a base, mostly green.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Camp playset for figures, own world",
+   "tell": "A camp, glamping or cabin set for minidolls or minifigures, in the Friends or City range; from 80 parts up, mostly under 500.",
+   "differs": "Cheerful invented camps with bright tents, bikes, boats and many animals, built for play, with no source design to follow."
+  },
+  {
+   "id": "k2",
+   "kind": "Character-themed camp",
+   "tell": "The order names a film, game or franchise: a tepee, igloo, tent or circus tent with that world's figures and creatures.",
+   "differs": "Shelter mostly follows the source design, with printed decoration or block style from it, and a creature that belongs to the franchise."
+  },
+  {
+   "id": "k3",
+   "kind": "No figures: display or tiny model",
+   "tell": "No figures asked for: a tiny camp model under 50 parts, or a 500 plus part display camper on a landscaped base.",
+   "differs": "Built to be looked at: the shelter is more detailed, set on a base with a tree, with little play value. A tiny one is simple, without a tree."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "One shelter shape (tent, tepee, cabin, igloo, camper) is the biggest mass and reads first."
+  },
+  {
+   "id": "c2",
+   "cue": "Often a campfire with orange flame and logs or stones beside the shelter."
+  },
+  {
+   "id": "c3",
+   "cue": "Except on snow, trees, rocks or plants around the shelter put it in a landscape."
+  },
+  {
+   "id": "c4",
+   "cue": "Camp gear fills the scene: marshmallow sticks, lanterns, bikes, boats, seats, pots."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "A real tent is walk-in and sleeps people; a tepee is bigger than a house room.",
+   "lego": "Tent is open on one side with a bed or props inside; figures stand outside it.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "merged",
+   "reality": "A real camp spreads over open ground with space between tent, fire and cars.",
+   "lego": "Tent, fire and props sit within a figure's reach on one base or a few small bases. A large camp is several builds laid apart."
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "Real camps have few wild animals close by and little decoration.",
+   "lego": "Animals, butterflies, flowers or creatures from the franchise are added to make the scene lively."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "A tent is fabric on poles, with ropes, pegs and a zip door.",
+   "lego": "A tent is a thin printed sheet over a small frame or, without a sheet, two sloping brick panels; open in front, few poles, no pegs.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  }
+ ],
+ "frame": "A scene, not one object: the shelter, a fire and props on a green base or two to three small bases, with figures and an animal. Most show the shelter whole and open at the front. Large ones are several separate builds.",
+ "surface_colour": "Studs show on the ground plates (green, sand, blue water) and are covered on tent roofs, which are a printed or cloth sheet or smooth slopes. About 8 to 12 colours; Friends tents use pink, teal and orange, not canvas colours. Print carries tent patterns and signs.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A camper trailer with a small car, a campfire and two figures (87 parts)."
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A tent, cabin or glamping spot with props and often a fire for figures, spread over one to three small bases.",
+   "proportions": "Tent or cabin one to two figures tall and mostly open on one side; the real one is walk-in. Props are full figure size.",
+   "scale": "Figures stand beside the shelter.",
+   "appears": "Furnished inside (bed, shelves), often a campfire with flame, a tree, an animal, a bike or a boat.",
+   "absent": "Ropes, pegs, groundsheet and most poles.",
+   "direction": "Build one open-fronted tent or cabin with a bed inside, a campfire, a tree and two or three props, on a green base (white on snow, sand on a beach).",
+   "usual": "2 figures, side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k1",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A rescue camp of tree platforms, a truck and many animals (503 parts)."
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small ice-crystal tent with a campfire and one figure (58 parts)."
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A themed camp: a tepee, igloo or tent with the franchise's figures and creatures beside it.",
+   "proportions": "Tepee about three figures tall, igloo about two, Toad's tent about one; the real ones are larger.",
+   "scale": "Figures stand outside.",
+   "appears": "Decoration from the source (cave paintings, snow blocks), a campfire or a creature.",
+   "absent": "Inside space: figures mostly cannot go in.",
+   "direction": "Take the shelter shape from the source design (a cabin, tepee or igloo solid, a tent as a thin sheet or two steep slopes), and add one creature and a campfire or tool.",
+   "usual": "2 figures, mostly side builds, studs mostly in view, a part or a cutaway, not the whole"
+  },
+  {
+   "kind": "k2",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A circus tent as a stage front with a clown face, seats and five figures (572 parts)."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A tiny shelter on a tree trunk with a fire and a bird (46 parts)."
+  },
+  {
+   "kind": "k3",
+   "size_class": "500 to 999",
+   "example": true,
+   "what_it_is": "A display camper trailer by a tree and a fire on a landscaped base, two figures (667 parts)."
+  }
+ ],
+ "direction": [
+  "Make one shelter the biggest shape: tent, cabin, camper or igloo, open on one side. A cabin, camper or igloo is built solid; a tent is a thin sheet on a small frame.",
+  "Put a campfire with orange flame next to the shelter, with logs or stones; not a must on snow or at a camping vehicle.",
+  "Keep tent, fire and props together on one base or a few small bases, within a figure's reach. From about 700 parts a camp can be several separate builds.",
+  "Add a tree, rocks or plants (none on snow) and two or three camp props such as a lantern, bike or boat.",
+  "Add one animal or a creature from the franchise to make the scene lively.",
+  "For a licensed camp, take the shelter's decoration and colours from the source design, and its shape if it has one of its own.",
+  "If no tent sheet can be ordered, build two steep smooth slopes meeting at a ridge, open in front, with a bed inside."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not build a sealed tent with no opening and no interior.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not spread the camp out over a wide empty ground, unless it is a large camp of several buildings."
+  }
+ ],
+ "also": [
+  "Most themed sets add a small animal or creature to a human scene.",
+  "Ground is a flat plate with studs left in view, in a simple landscape colour.",
+  "Winter camps: igloo glamping or arctic base with sled dogs, sled and snow base.",
+  "A camping vehicle with a fabric rooftop tent and ladder stands in for the tent.",
+  "Large camps (from about 700 parts) are a main building with outbuildings, vehicles and corrals, not a tent.",
+  "A micro igloo with penguins has no fire, tree or props."
+ ]
+}

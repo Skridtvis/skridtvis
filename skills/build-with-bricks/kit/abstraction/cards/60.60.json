@@ -1,0 +1,263 @@
+{
+ "ref": "60.60",
+ "name": "Furniture and household objects",
+ "covers": "Chairs, desks, couches and dressing tables; picture frames; pencil pots and organisers; fish tanks; candles; bookends and wall art. Mostly desk gifts and seasonal items, few real furniture items.",
+ "stance": "The model is a small themed item, not furniture at room size. It keeps the one shape that names the object (frame window, pot hollow, chair back) and dresses it with a theme: flowers, an animal, a place, a character. Real material is dropped for flat bold colour.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Photo frame for a desk",
+   "tell": "The order says picture frame or photo frame, or a name like Florida, Mirabel or Father's Day frame.",
+   "differs": "Built around a window and a thick border, with towers, flowers or a figure at the side. The photo space is a printed card, a bare stud plate or open."
+  },
+  {
+   "id": "k2",
+   "kind": "Holder, organiser or bookend",
+   "tell": "The order says pencil holder, pot, organiser, jewelry stand or bookends.",
+   "differs": "Often the holder is the character itself (elephant, tree, giant brick, book with dog). Sits on a desk or shelf, sized for pencils or books."
+  },
+  {
+   "id": "k3",
+   "kind": "Furniture or home item, small",
+   "tell": "The order names a chair, desk, table, couch, hammock, fireplace or fish tank.",
+   "differs": "Real furniture shrunk to hand size, with a few small props. Under 50 parts it is one item, no room."
+  },
+  {
+   "id": "k4",
+   "kind": "Seasonal or display decor",
+   "tell": "The order names a candle, basket, wall art, message board, or a licensed object at over 1,000 parts.",
+   "differs": "Made to look at, not to use. Small ones are seasonal gifts; the largest hold a scene or a message."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "A frame keeps a big clear window with a decorated border around it.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "cue": "The plain object is dressed with one theme: flowers, an animal, a place, a season or a brand."
+  },
+  {
+   "id": "c3",
+   "cue": "Small props say what it is for: fish in a tank, a comb on a table, stockings.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ]
+   }
+  },
+  {
+   "id": "c4",
+   "cue": "The defining shape of the real object is mostly built whole and simple: seat and back, open box, book spine."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "scale",
+   "reality": "Real furniture is person-sized.",
+   "lego": "Hand-sized, a few studs up to about a minifigure's height; one main item with props.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "proportions",
+   "reality": "A real frame has a thin plain border around the photo.",
+   "lego": "The border is wide, and mostly towers, flowers or side scenes rise as tall as or taller than the window; else a low scene runs along the base.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "aspect": "added",
+   "reality": "A plain real object carries no figure or creature.",
+   "lego": "A minifigure, animal or character is added, or the object itself becomes one (elephant, dog, dragon)."
+  },
+  {
+   "id": "d4",
+   "aspect": "dropped",
+   "reality": "Real wood, glass, metal and cloth have grain, sheen and fine texture.",
+   "lego": "Flat bold colours, studs and stripes in about 3 to 8 colours; surface texture is gone."
+  },
+  {
+   "id": "d5",
+   "aspect": "dropped",
+   "reality": "A real frame holds a photo behind glass and a back.",
+   "lego": "The photo space is a printed card, a bare stud plate or an open window. No glass.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  }
+ ],
+ "frame": "Almost always the whole object, alone and finished on all sides. Frames and small items stand on a small base; a few sit in a corner room or a themed scene with side builds and one or two minifigures. The largest are display items.",
+ "surface_colour": "Studs are mostly in view; frame walls and large items may be covered by tiles. Colours run from 3 to 8 and follow the theme, not the real material: stripes on pots, pastel on Friends, brand red and yellow. Windows carry a printed card or stud plate.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "under 50",
+   "what_it_is": "A desk frame of 30 to 40 parts: a border around a window or stud plate, shaped as one ornament.",
+   "proportions": "Real border is thin. Here it is about a quarter of the width, so the window is small.",
+   "scale": "Sometimes a minifigure stands beside it.",
+   "appears": "One ornament shape: corner knobs, a hanging loop, a shield outline or a printed emblem.",
+   "absent": "Glass, a scene, any side tower.",
+   "direction": "Build one flat ornamental border with a plain window; add one shape cue such as a loop or knobs; no scene.",
+   "usual": "no figure, sometimes side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A desk frame of 53 to 122 parts: mostly a tower or creature on each side of the window and a base strip; or a low street scene along the base.",
+   "proportions": "Real border is thin. Here the side builds are mostly as tall as the window or taller; the border is wide at the sides.",
+   "scale": "Often a minifigure sits in a tower or stands on the base strip; the frame is several minifigures tall.",
+   "appears": "A coloured base strip and a printed card drawn in the same theme; often towers, flags or a creature.",
+   "absent": "Glass and any room detail; the border stays flat.",
+   "direction": "Put a themed pair of tall side builds on a base strip, or one low scene along it; keep the window one flat printed card or stud plate.",
+   "usual": "1 figure, side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A themed frame of 170 to 334 parts with a scene along one or both sides: flowers, a shop front, a pirate coast, a flower arch with a box.",
+   "proportions": "Real frame is only a thin edge. Here the scene beside or below is about as large as the window itself.",
+   "scale": "Often a minifigure stands in front; the window is several times its height.",
+   "appears": "Flowers, shop shelves, a shore with water, a second object such as a jewelry box.",
+   "absent": "Frame back, stand and glass; the scene is built to face the front only.",
+   "direction": "Keep the window clear and large; build one themed scene along the lower edge and one side.",
+   "usual": "1 figure, side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "what_it_is": "A desk holder of 134 to 143 parts: a striped box with animals, an elephant, or a tree-shaped jewelry stand.",
+   "proportions": "A real pot is a plain cylinder. Here it is a stripe-built box, or the animal or tree is the holder.",
+   "scale": "No minifigure; small animal figures at most.",
+   "appears": "An animal or plant shape as the holder; hearts; a front sign.",
+   "absent": "Lids, drawers; sides stay smooth with limbs and ears as the only detail.",
+   "direction": "Make the holder itself the character, or a striped box with small animals; keep the opening on top.",
+   "usual": "no figure, sometimes side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "150 to 499",
+   "what_it_is": "A desk holder of 157 to 307 parts: a banded square pot, a butterfly box that opens, a giant brick pot with a phone stand, a pencil pot built as a house with an open roof.",
+   "proportions": "Real pots are plain and narrow. Here walls are thick, studs and logo oversized, wings wider than the base. A house pot is at minifigure scale.",
+   "scale": "Mostly no minifigure; where there is one it is a quarter to a third of the pot's height.",
+   "appears": "Some of these: a second function (phone stand, compartments), wings that open, oversized studs.",
+   "absent": "Mostly fine surface detail (a house pot keeps door, windows and lamp); pens are real pencils.",
+   "direction": "Pick the one brand idea (giant brick, colour bands, butterfly) and build the holder as that, with one extra function.",
+   "usual": "no figure, mostly side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "A bookend pair of about 1,300 parts: huge books with characters or a scene."
+  },
+  {
+   "kind": "k3",
+   "size_class": "under 50",
+   "what_it_is": "A small home item of 26 to 48 parts: chair, desk set, dressing table, fireplace, hammock or fish tank.",
+   "proportions": "Each keeps the main planes only: seat and back, table top, a box with an opening.",
+   "scale": "Hand-sized, or at minifigure scale with a figure using it.",
+   "appears": "One or two props, up to five or more at a desk (parasol, owl, lipstick, flower, fish); a small base in some.",
+   "absent": "Drawers, doors, cushions and any room around it.",
+   "direction": "Build the one main item with its two recognisable planes, then add two or more small props; no room.",
+   "usual": "no figure, mostly side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k3",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A two-wall corner room with fireplace, stockings, tree and Santa, 148 parts."
+  },
+  {
+   "kind": "k3",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A bunk couch with figures (198 parts); a fish tank in a black frame with five fish (352 parts)."
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "An Easter basket with a hinged handle and eggs, 86 parts."
+  },
+  {
+   "kind": "k4",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A tall red numbered countdown candle (165 parts); a skull-head candle holder with a spider (204 parts)."
+  },
+  {
+   "kind": "k4",
+   "size_class": "1,000 to 2,499",
+   "what_it_is": "A display item of 1,195 to 1,743 parts: a cube diorama, a framed wall panel, a lettered message board.",
+   "proportions": "A real crafting table is a block; here it opens into a landscape. The board is a square of letters; the panel a deep relief.",
+   "scale": "Often figures, tiny against the item.",
+   "appears": "An inner world, a city or a message; title plaques; many figures.",
+   "absent": "The real use: the cube crafts nothing, the board holds no notes.",
+   "direction": "Treat the object as a frame for a scene or a message, not as a working item.",
+   "usual": "5 figures, sometimes side builds, studs mostly in view, whole or as a part"
+  }
+ ],
+ "direction": [
+  "Build the one shape that names the object, whole and simple: the frame window, the pot hollow, the seat and back. A pot can also be dressed as a small house with an open roof.",
+  "Dress it with one theme: flowers, an animal, a place, a season or a brand. Make the theme bigger than the real object would carry.",
+  "For a frame: wide decorated border, big clear window, printed card or stud plate. From 50 parts up add tall side builds or a low scene along the base.",
+  "For furniture under 50 parts: hand-sized, one main item, two or more small props, no room around it.",
+  "Use flat bold colours, stripes and studs; do not copy wood, glass or cloth.",
+  "Above 1,000 parts treat the object as a display frame around a scene or a message."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not give a frame a glass front or a thin plain border.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "x2",
+   "text": "Do not build room-size furniture or a whole room at under 50 parts.",
+   "scope": {
+    "kinds": [
+     "k3"
+    ],
+    "sizes": [
+     "under 50"
+    ]
+   }
+  },
+  {
+   "id": "x3",
+   "text": "Do not leave the object bare: add a theme, an animal or a prop."
+  }
+ ],
+ "also": [
+  "Promotional and seasonal gifts stay under about 150 parts and are made to stand on a desk or shelf.",
+  "A holder may take the form of a small minifigure-scale house (a pencil pot) with figures and a base plate.",
+  "These items can be minifigure-scale and come with figures, not only hand-sized gifts.",
+  "A seasonal basket can have a hinged handle and separate built items inside (eggs, a chick).",
+  "A frame border can be a smooth tiled wall in the theme, with a printed card and graffiti print."
+ ]
+}

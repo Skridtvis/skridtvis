@@ -1,0 +1,231 @@
+{
+ "ref": "10.70.10",
+ "name": "Speeders and hover craft",
+ "covers": "Hover craft and speeders of film and toy worlds: landspeeders, snowspeeders, flash speeders, speeder bikes, podracers, hover jousters. Mostly Star Wars, a few Ninjago and Nexo Knights.",
+ "stance": "A speeder is a low craft with no wheels, a see-through or open seat and visible engines. The LEGO version keeps that and turns the real hull into a short, wide, smooth body sized for the figure or the hand. Colour blocks and engine pods carry the identity. Two are exceptions: a podracer has two long engines in front and a small pod trailing on cables, and a speeder bike stays long and thin with the rider astride.",
+ "kinds": [
+  {
+   "id": "k1",
+   "kind": "Playset for minifigures",
+   "tell": "The order names a minifigure, a pilot or a crew, or gives 50 to 500 parts and a named film or toy craft.",
+   "differs": "Seat or cockpit is sized for one to three figures, and the set adds guns, extra figures or a scene item."
+  },
+  {
+   "id": "k2",
+   "kind": "Small model, no figure",
+   "tell": "The order says a small model or a promo bag, about 30 to 150 parts, with no figure.",
+   "differs": "Too small for a figure; the body is a slab with engine cones and often one see-through window."
+  },
+  {
+   "id": "k3",
+   "kind": "Display model on a stand",
+   "tell": "The order says collector or display model, over 1,000 parts, with a nameplate.",
+   "differs": "Long hull with fine panel lines and large engines, shown on a stand."
+  },
+  {
+   "id": "k4",
+   "kind": "Podracer",
+   "tell": "The order says podracer.",
+   "differs": "Two long engines in front and a small one-seat pod trailing on cables or rods, lifted on clear posts."
+  },
+  {
+   "id": "k5",
+   "kind": "Speeder bike",
+   "tell": "The order says speeder bike or hover bike.",
+   "differs": "A long thin body the rider sits astride, with a handlebar, a nose boom or steering vanes far ahead and the engine under or behind the seat. No wheels."
+  }
+ ],
+ "cues": [
+  {
+   "id": "c1",
+   "cue": "No wheels: the craft sits low on a flat hull or on thin skids, or is lifted on clear posts or a stand."
+  },
+  {
+   "id": "c2",
+   "cue": "Engines show as pods, cones or cylinders at the rear or sides; on a podracer they lead in front.",
+   "scope": {
+    "kinds": [
+     "k1",
+     "k2",
+     "k4",
+     "k5"
+    ]
+   }
+  },
+  {
+   "id": "c3",
+   "cue": "A clear windscreen or open seat sits near the middle of the hull; a podracer's seat trails at the back, and a speeder bike has an open saddle."
+  },
+  {
+   "id": "c4",
+   "cue": "Large smooth panels in one or two main colours, with a contrasting accent on nose or engines."
+  }
+ ],
+ "distortions": [
+  {
+   "id": "d1",
+   "aspect": "enlarged",
+   "reality": "The cockpit holds one pilot, rarely more.",
+   "lego": "The seat and hull are made wide and long enough for one to three minifigures, so the body looks bulky. A podracer's pod is slim, for one figure.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "aspect": "dropped",
+   "reality": "Hull has panel lines, vents, controls, seats and fittings.",
+   "lego": "Interior is a seat or empty floor; the hull is smooth panels with a few vents or prints. Larger sets add mechanical detail and a fitted cockpit."
+  },
+  {
+   "id": "d3",
+   "aspect": "pose",
+   "reality": "The craft floats above the ground.",
+   "lego": "The model rests on its hull or a flat base, or is lifted a little on clear posts or a stand when floating matters."
+  },
+  {
+   "id": "d4",
+   "aspect": "scale",
+   "reality": "A craft that carries people.",
+   "lego": "Hand-sized, too small for a minifigure to sit in; the cockpit is only a clear window or an open seat.",
+   "scope": {
+    "kinds": [
+     "k2",
+     "k4"
+    ]
+   }
+  },
+  {
+   "id": "d5",
+   "aspect": "merged",
+   "reality": "Engines, cockpit, hull and guns are separate units.",
+   "lego": "One slab body, with two engine cones and a gun stuck on. A podracer is two engines and a pod joined by rods.",
+   "scope": {
+    "kinds": [
+     "k2"
+    ]
+   }
+  },
+  {
+   "id": "d6",
+   "aspect": "added",
+   "reality": "Most real speeders carry few weapons.",
+   "lego": "Guns, turrets or lances are added on top or at the nose.",
+   "scope": {
+    "kinds": [
+     "k1"
+    ],
+    "sizes": [
+     "150 to 499"
+    ]
+   }
+  }
+ ],
+ "frame": "Whole craft, shown alone or with its figures beside it. Some figure sets add one scene item: a base, a turret, a hut or a second small vehicle. Display models stand on a plinth with a plate. A stand or clear post can lift a playset or a small one too.",
+ "surface_colour": "Studs are in view on top decks and mixed on the sides; sleek hulls cover them with slopes and tiles. Two or three main colours follow the film design, with one accent. Prints and stickers carry emblems and panel marks.",
+ "rows": [
+  {
+   "kind": "k1",
+   "size_class": "50 to 149",
+   "what_it_is": "A craft for one to three figures with a seat, one or two engine pods, a canopy and often one gun.",
+   "proportions": "Short and wide against the real craft; cockpit and deck enlarged for the figure; engines and guns small.",
+   "scale": "Hull about two to three minifigures long.",
+   "appears": "A see-through canopy, two engines, one accent stripe, one base or gun.",
+   "absent": "Interior controls, landing detail, fine hull lines, most undersides.",
+   "direction": "Build a short, wide hull around the figure seat. Add two engine pods, a clear canopy and one accent colour.",
+   "usual": "1 to 2 figures, mostly side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k1",
+   "size_class": "150 to 499",
+   "what_it_is": "A fuller craft with an open or canopy cockpit for one to three figures, side pods or engines, and guns, often with a scene item.",
+   "proportions": "Wider and taller than the real craft; length about four to five figures; engines and guns often oversized.",
+   "scale": "Hull three to five minifigures long.",
+   "appears": "Seats with a little interior, panel steps, side pods, sometimes turrets or lances, and a second item beside the craft.",
+   "absent": "Instruments, full interior, fine hull breaks and the underside.",
+   "direction": "Build a long hull with a seat for one or two figures. Add visible engines and one gun. Split colour into panels with an accent.",
+   "usual": "3 figures, no side builds, studs partly covered, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "under 50",
+   "what_it_is": "A tiny craft of 28 to 49 parts: a slab body, two engine cones and a clear window, a canopy or open seat blocks.",
+   "proportions": "Short and blunt against a long real craft; engines and nose about as long as the body.",
+   "scale": "Hand-sized, too small for a figure.",
+   "appears": "Two engine shapes, often a clear windscreen and one accent colour and one or two long guns on snowspeeders.",
+   "absent": "Interior beyond a seat block, guns on landspeeders, panel lines and tail detail.",
+   "direction": "Stack flat plates into one slab. Add two engine cones and one clear window or an open seat. Use one body colour and one accent.",
+   "usual": "no figure, no side builds, studs mostly in view, the whole subject"
+  },
+  {
+   "kind": "k2",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A snowspeeder or a landspeeder of 55 to 66 parts, no figure. The hull has more layers than under 50 parts, the landspeeder's is longer with a rounded prow, and the engines stay clear."
+  },
+  {
+   "kind": "k3",
+   "size_class": "1,000 to 2,499",
+   "example": true,
+   "what_it_is": "Luke's landspeeder on a stand with a plate and two figures."
+  },
+  {
+   "kind": "k4",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A tiny podracer: two long engines, shortened and thick, and a small pod; no figure."
+  },
+  {
+   "kind": "k4",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A small podracer: two big engines, a tether and a small pod; no figure."
+  },
+  {
+   "kind": "k5",
+   "size_class": "under 50",
+   "example": true,
+   "what_it_is": "A pilot on a hoverbike with a scene item; an open seat and thruster pods."
+  },
+  {
+   "kind": "k5",
+   "size_class": "50 to 149",
+   "example": true,
+   "what_it_is": "A speeder bike with two figures: a long body, a seat, two stalks ahead and no wheels."
+  },
+  {
+   "kind": "k5",
+   "size_class": "150 to 499",
+   "example": true,
+   "what_it_is": "A military speeder with a long narrow hull, a seat and a rear engine, with four figures; a speeder bike with a larger buildable trooper."
+  }
+ ],
+ "direction": [
+  "Build it wheel-free with a closed underside. Rest it on its hull, or lift it a little on clear posts or a stand when floating matters.",
+  "Show the engines as visible pods, cones or cylinders at the rear or sides (in front on a podracer). Make them a main feature, not a hidden detail.",
+  "Except on a podracer, put a clear windscreen or an open seat near the middle of the hull so the pilot place reads at once.",
+  "For figure sets, widen the hull and the seat so the figures fit, and accept a bulky body; not on a speeder bike or podracer.",
+  "Use one or two main colours in large smooth panels and add one contrasting accent on nose or engines.",
+  "For a small model with no figure other than a podracer, build one slab body with two engine shapes and one clear window.",
+  "On a figure playset of 150 parts and more, add one gun or turret and one item beside the craft; a podracer gets no gun.",
+  "For a podracer, build two long engines side by side in front, join them with a thin bright rod, and hang a small one-seat pod well behind on two cables or rods; lift all on clear posts.",
+  "For a speeder bike or hover bike, build a long thin body the rider sits astride, with a handlebar, a nose boom or steering vanes far ahead and the engine under or behind the seat; no wheels."
+ ],
+ "do_not": [
+  {
+   "id": "x1",
+   "text": "Do not give the craft wheels or turn it into a car."
+  }
+ ],
+ "also": [
+  "Craft from film and toy worlds copy the screen colour scheme and the top shape of the source design.",
+  "Figure sets size the seat for minifigures before copying the real proportions.",
+  "A podracer is two engines in front pulling a small pod on cables or rods.",
+  "Stands or clear posts lift craft to show hovering in playsets and small promo models too.",
+  "Small promo models can sit on a printed nameplate base with a bit of terrain.",
+  "A small speeder may roll on wheels for play despite the real craft having none.",
+  "A display model shows a fitted cockpit interior and dense mechanical detail, not smooth panels."
+ ]
+}
