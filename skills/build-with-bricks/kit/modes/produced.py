@@ -7,10 +7,10 @@ Rebrickable be acknowledged as the data source. This script keeps to both: it re
 again within 24 hours of the last download, and every verdict built on the index names the source
 and the snapshot date.
 
-    python produced.py build            download (if the last one is older than a day) and build
-    python produced.py build --offline  build from the newest download already in the cache
-    python produced.py status           what is in the cache, and its date
-    python produced.py check            run the validation pairs against the built index
+    ~/.build-with-bricks/python produced.py build            download (if the last one is older than a day) and build
+    ~/.build-with-bricks/python produced.py build --offline  build from the newest download already in the cache
+    ~/.build-with-bricks/python produced.py status           what is in the cache, and its date
+    ~/.build-with-bricks/python produced.py check            run the validation pairs against the built index
 
 Rules (what counts as "produced"):
 - Pairs come from the part lists of set inventories only. Parts sold only outside sets (Pick a
@@ -436,7 +436,7 @@ def load_index(cache: str | None = None, path: str | None = None) -> dict | None
         d = json.load(g)
     if d["meta"].get("builder_version", 0) < BUILDER_VERSION or any(k not in d for k in ("own", "print_only", "last_year")):
         print("the produced index in the cache was built by an older kit, with other rules: "
-              "run 'python kit/modes/produced.py build --offline' (no download)", file=sys.stderr)
+              "run '~/.build-with-bricks/python kit/modes/produced.py build --offline' (no download)", file=sys.stderr)
         return None
     d["_pairs"] = {k: set(v) for k, v in d["pairs"].items()}
     d["_own"] = {k: set(v) for k, v in d["own"].items()}
@@ -573,7 +573,7 @@ def main(argv=None) -> int:
     if a.cmd == "check":
         idx = load_index(a.cache)
         if not idx:
-            print("no index: run 'produced.py build' first")
+            print("no index: run '~/.build-with-bricks/python kit/modes/produced.py build' first")
             return 2
         ld = common.ldraw_dir(a.ldraw)
         res = check_index(idx, common.Library(ld) if ld else None)

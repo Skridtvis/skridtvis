@@ -45,7 +45,7 @@ Strength and tipping are not checked, and colours are not either: a model that p
 ## Ops that place a part on the grid
 They place the part exactly there and look at nothing; the check that follows reports overlaps and loose parts.
 
-put: upright. `at` is the corner with the smallest x and y of the grid cells its studs stand in, and the underside; a wider part reaches past it. `rot` is quarter turns.
+put: upright. `at` is the corner with the smallest x and y of the grid cells its studs stand in, and the underside; a wider part reaches past it. A part whose shape hangs lower than its studs and stud holes, as 32803 does, goes below h, and the answer says how far. `rot` is quarter turns.
 {"op": "put", "part": "3001", "colour": "red", "at": [0, 0, 0], "rot": 0, "name": "core"}
 
 turn: on its side or upside down. `up` and `front` say where the part's own top and front point: up, down, front, back, left, right, or a direction. `at` is the smallest x, y and h of its body, studs not counted.

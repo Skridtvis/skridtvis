@@ -111,8 +111,11 @@ int main(int argc,char**argv){
   // screen-space sun shadow (light from upper left, in front) and a little ambient occlusion
   { float *sh=malloc((size_t)W*H*4); double step=2.0; int NS=(int)((cam?20.0:70.0)*s/step); // march up to 110 LDU on screen
     double lx=-0.55, ly=-0.80, lz=-0.95; // per unit screen step toward the light: nearer by lz (LDU per LDU)
+    const double near=fmax(1.0,0.9*s); // pixels: the point 0.9 LDU toward the light, where a stud 4 LDU high still stands more than 3 LDU nearer than its wall
     for(int y=0;y<H;y++) for(int x=0;x<W;x++){ size_t o=(size_t)y*W+x; float f=1; if(ib[o]!=-1){ double z0=zb[o];
-        int hit=0; for(int k=2;k<NS;k++){ int sx=(int)(x+lx*step*k), sy=(int)(y+ly*step*k); if(sx<0||sy<0||sx>=W||sy>=H) break; double rz=z0+lz*step*k/s; if(zb[(size_t)sy*W+sx]<rz-3.0){hit=1;break;} }
+        int hit=0; if(near<3.5){ int sx=(int)floor(x+lx*near+0.5), sy=(int)floor(y+ly*near+0.5); /* drawn small, the first step below is longer than the shadow of a stud: look closer too, or a white stud on white has no edge */
+          if(sx>=0&&sy>=0&&sx<W&&sy<H&&zb[(size_t)sy*W+sx]<z0+lz*near/s-3.0) hit=1; }
+        for(int k=2;!hit&&k<NS;k++){ int sx=(int)(x+lx*step*k), sy=(int)(y+ly*step*k); if(sx<0||sy<0||sx>=W||sy>=H) break; double rz=z0+lz*step*k/s; if(zb[(size_t)sy*W+sx]<rz-3.0){hit=1;break;} }
         if(hit) f*=0.74f;
         double occ=0; int n=0; int r=(int)(7*s); if(r<2)r=2; for(int a2=-1;a2<=1;a2++) for(int b2=-1;b2<=1;b2++){ if(!a2&&!b2) continue; int sx=x+a2*r, sy=y+b2*r; if(sx<0||sy<0||sx>=W||sy>=H) continue; double dz=z0-zb[(size_t)sy*W+sx]; n++; if(dz>2){ occ+= dz>24?1.0:dz/24.0; } }
         if(n) f*= (float)(1.0-0.30*occ/n); }

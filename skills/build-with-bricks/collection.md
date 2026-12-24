@@ -13,10 +13,10 @@ From the general to the exact. Go down only as far as your question needs.
 | Layer | What it answers | Where |
 |---|---|---|
 | **1. How to decide** | what to build, what to ask, what to give up | the pages in this folder |
-| **2. What official sets do** | how a subject is usually shortened at this size: what is kept, dropped, made bigger. 136 kinds of subject | `python kit/abstraction/acard.py find dog`, then `python kit/abstraction/acard.py 40.10.20 --parts 2500` |
-| **3. Techniques** | how others turn studs, close corners, hit an angle. 307 of them, 166 with a layout that places itself, with pictures | `python kit/techniques/tech.py find "a smooth side flush with the edge"`, then `python kit/techniques/tech.py show NAME` |
+| **2. What official sets do** | how a subject is usually shortened at this size: what is kept, dropped, made bigger. 136 kinds of subject | `python3 kit/abstraction/acard.py find dog`, then `python3 kit/abstraction/acard.py 40.10.20 --parts 2500` |
+| **3. Techniques** | how others turn studs, close corners, hit an angle. 307 of them, 166 with a layout that places itself, with pictures | `python3 kit/techniques/tech.py find "a smooth side flush with the edge"`, then `python3 kit/techniques/tech.py show NAME` |
 | **4. Recipes** | one narrow shape, exact, with where it fails | `recipes/hair-lock.md`; `library/knowledge/`: `gable-large`, `gable-row`, `cornice-small`, `dial`, `round-wall`, `basin`, `lines` (ropes and chains), `bent-hoses`, `trees`, `box-skin` |
-| **5. Part facts** | where a part grips, how big it is, in which colours it was made | `python kit/tools/part.py WORD or NUMBER`, `python kit/modes/partcolours.py NUMBER --in COLOUR`, `geometry.md` |
+| **5. Part facts** | where a part grips, how big it is, in which colours it was made | `~/.build-with-bricks/python kit/tools/part.py WORD or NUMBER`, `~/.build-with-bricks/python kit/modes/partcolours.py NUMBER --in COLOUR`, `geometry.md` |
 | **6. The kit itself** | how to write a model with it, save it and look at it | `kit/START.md`; for a very large build `library/large-builds.md` |
 
 By subject there are longer notes: `library/techniques-creatures-figures-cloth.md`, `library/techniques-architecture-and-details.md`, `library/knowledge/subjects/vehicles.md`, `machines.md`, `library/large-builds.md`.

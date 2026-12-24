@@ -44,7 +44,7 @@ def lines(path):
     return [l.strip() for l in open(path, encoding="utf-8", errors="replace") if l.startswith("1 ")]
 
 
-if __name__ == "__main__":      # python ldr_ops.py IN.ldr STEPS.json [PREFIX]: a group laid out or turned elsewhere, as steps for the hands
+if __name__ == "__main__":      # ~/.build-with-bricks/python ldr_ops.py IN.ldr STEPS.json [PREFIX]: a group laid out or turned elsewhere, as steps for the hands
     import json
     steps = ops(sys.argv[1]); pre = sys.argv[3] if len(sys.argv) > 3 else "n"
     for s in steps:

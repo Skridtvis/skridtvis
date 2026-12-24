@@ -232,6 +232,7 @@ def _data(v) -> dict:
     return out
 
 
+BELOW = re.compile(r": (?:put|base) at \(.*; it reaches .* below that, down to h ")
 OFF = re.compile(r"off target by (\d+(?:\.\d+)?)")
 
 
@@ -260,6 +261,9 @@ def _build_text(s, draft, ops, r, text) -> str:
     off = [l for l in r["log"] if (m := OFF.search(l)) and float(m.group(1)) > 0.5]
     if off:
         out += ["Placed away from where they were asked to be:", *(f"- {l[:300]}" for l in off[:20])]
+    low = [l for l in r["log"] if BELOW.search(l)]
+    if low:
+        out += ["Reaching below the h that was given:", *(f"- {l[:300]}" for l in low[:20])]
     moved = [l for l in r["log"] if "; moved, because" in l and l not in off]
     if moved:
         out += ["Not in the first place tried, where the parts would run into each other:", *(f"- {l[:300]}" for l in moved[:20])]

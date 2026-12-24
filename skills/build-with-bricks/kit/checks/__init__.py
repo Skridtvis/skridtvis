@@ -1243,14 +1243,33 @@ def run(target, only=None, skip=None, waivers=None, brought=False, **opt):
     return rows, info
 
 
+def failing(rows):
+    """The findings that fail a model: open (not waived), P0 or P1."""
+    return [r for r in rows if r["severity"] in ("P0", "P1") and "waived" not in r]
+
+
+def verdict(rows, info, some=False):
+    """(whether the model passes, that in one line). some: not every rule was run."""
+    if not info["parts"]:
+        return False, "FAIL: no part was read. Nothing was checked."
+    bad = failing(rows); notes = sum("waived" not in r for r in rows) - len(bad); let = sum("waived" in r and r["severity"] in ("P0", "P1") for r in rows)
+    more = "" if not notes else "%d more to look at" % notes if bad else "%d to look at, which fail%s nothing" % (notes, "s" if notes == 1 else "")
+    if bad:
+        said = "FAIL: %d to put right: %s%s." % (len(bad), ", ".join(r["id"] for r in bad[:12]), " and %d more" % (len(bad) - 12) if len(bad) > 12 else "")
+    else:
+        said = "PASS: nothing to put right."
+    return not bad, " ".join([said] + ([more + "."] if more else []) + (["Waived: %d that would fail." % let] if let else [])
+                             + (["This run took only some of the rules."] if some else []))
+
+
 def report(rows, info, full=False):
     """The rows as text. Round 1x1 parts that can turn without its being seen (K-TURN, P3) are one line with their count; full=True
     lists each. So are four or more turning groups of the same parts (K-TURN, P2). Nothing else is left out, and `rows` always holds them all."""
     open_ = [r for r in rows if "waived" not in r]
-    head = "checks: %d parts, %d connected group%s, %d collisions, %d interlocks; weakest cut %s; %d findings open, %d waived" % (
+    head = "checks: %d parts, %d connected group%s, %d collisions, %d interlocks; weakest cut %s; %d to put right, %d to look at, %d waived" % (
         info["parts"], info["pieces"], "" if info["pieces"] == 1 else "s", info["collisions"], info["interlocks"],
         ("%s joints under %s parts" % (info["weakest_cut"], info["weakest_cut_parts"]) if info["weakest_cut_parts"] else "%s joints" % info["weakest_cut"]) if info["weakest_cut"] is not None else "not measured (K-WEAK not run, or no foot)",
-        len(open_), len(rows) - len(open_))
+        len(failing(rows)), len(open_) - len(failing(rows)), len(rows) - len(open_))
     out = ([kit_read.said(info["not_read"], "the model")] if info.get("not_read") else []) + [head]
     if info.get("brought"):
         from known_joints import brought, loose

@@ -329,7 +329,7 @@ def check_produced(ctx: Context, line: dict, hard: bool = False) -> dict:
     idx = ctx.index
     if idx is None:
         out.update(ok=False, reasons=["no_produced_data"],
-                   notes=["no up-to-date produced index in the cache: run 'python kit/modes/produced.py build' once"])
+                   notes=["no up-to-date produced index in the cache: run '~/.build-with-bricks/python kit/modes/produced.py build' once"])
         return out
     out["snapshot"] = idx["meta"]["snapshot_date"]
     pid, code = line["part"], line.get("colour")
@@ -538,7 +538,7 @@ def report(result: dict, ctx: Context | None = None) -> str:
         old = os.path.isfile(os.path.join(ctx.cache or common.cache_dir(), "produced-index.json.gz"))
         return "\n".join([head, "NOT CHECKED: %d lines, %d parts. The kit has no list%s of the colours that parts were made in. This says nothing about the model." % (
             len(result["lines"]), sum(r["qty"] for r in result["lines"]), " of this version" if old else ""),
-            "Do this once, then run the check again: python %s build%s" % (os.path.join(os.path.dirname(os.path.abspath(__file__)), "produced.py"), " --offline   (no download)" if old else "   (downloads public lists from rebrickable.com, at most once a day)"),
+            "Do this once, then run the check again: ~/.build-with-bricks/python %s build%s" % (os.path.join(os.path.dirname(os.path.abspath(__file__)), "produced.py"), " --offline   (no download)" if old else "   (downloads public lists from rebrickable.com, at most once a day)"),
             "No network: say in the note that the colours were not checked, or run --mode free, which asks for a normal colour only."])
     for r in result["lines"]:
         if not r["reasons"]:

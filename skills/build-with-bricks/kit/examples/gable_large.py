@@ -1,4 +1,4 @@
-"""Pediment of two bars on plain studs, in a piece of wall.  python gable_large.py [width] [point] [flush] -> gable-large-<width>-<point>.ldr (with -flush),
+"""Pediment of two bars on plain studs, in a piece of wall.  ~/.build-with-bricks/python gable_large.py [width] [point] [flush] -> gable-large-<width>-<point>.ldr (with -flush),
 in the folder you stand in, or the one OUT names; it says where. Page: library/knowledge/gable-large.md.
 width = level moulding in studs: 12, 13, 16 or 17. point = plug, cut, lap (or flat: both cut ends in one layer: collides).
 flush = nothing of the fixing shows: moulding row, foot and point bricks in the wall's colour, the point on 3700 + pin 4274 + 6141; even widths only."""

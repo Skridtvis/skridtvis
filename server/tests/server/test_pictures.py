@@ -274,3 +274,14 @@ def test_the_number_of_different_parts_is_a_setting(start, image_cache):
     text, bad, images = s.call("picture", model=model)
     assert not bad and len(images) == 1, text
     assert "of 400 different kinds in a picture" in s.call("about")[0]
+
+
+@pytest.mark.parametrize("reach, size", [(800, 1024), (1300, 1024), (300, 512)])
+def test_a_white_stud_on_white_is_seen_in_a_large_model(reach, size):
+    """Studs that point at the viewer have the same white as the wall they stand on: only their shadow shows them, however small the model is drawn."""
+    wall = "1 15 0 0 0 1 0 0 0 0 -1 0 1 0 3001.dat\n"           # its studs to the front
+    far = "".join(f"1 15 {x} {y} 60 1 0 0 0 1 0 0 0 1 3001.dat\n" for x in (-reach // 2, reach // 2) for y in (-reach // 2, reach // 2))
+    im = image(draw(wall + far, "front", size)).min(axis=2)
+    c, s = size // 2, im.shape[0] / (reach * 1.04 + 160)
+    inside = im[int(c - 12 * s):int(c + 14 * s), int(c - 34 * s):int(c + 34 * s)]       # within the wall's own edges
+    assert inside.max() > 235 and (inside < 215).sum() >= 8 * s, (s, inside.min(), (inside < 215).sum())

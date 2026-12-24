@@ -1,4 +1,4 @@
-"""An eight-sided basin: foot, wall, water, rim.  python basin.py [14|12|16] -> basin.ldr, or basin-12.ldr, basin-16.ldr,
+"""An eight-sided basin: foot, wall, water, rim.  ~/.build-with-bricks/python basin.py [14|12|16] -> basin.ldr, or basin-12.ldr, basin-16.ldr,
 in the folder you stand in, or the one OUT names; it says where. Page: library/knowledge/basin.md. Corner at (0, 0), n studs across. Corners cost the same at every size; only the straights between them change."""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))

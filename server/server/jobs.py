@@ -83,13 +83,13 @@ EVERY = 100_000      # all parts that fit the words: which come first is decided
 FILLER = {"a", "an", "the", "with", "and", "of", "for", "in", "on", "to", "part", "parts", "lego", "x"}
 
 
-def _by_words(words, limit):
+def _by_words(words, limit, own=()):
     """(parts, whether they have all the words). When none has them all, those that have most: one word is left out, then
-    two; sizes stay."""
+    two; sizes stay. `own`: words in the library's own spelling, which keep their plural."""
     import bricklayer as bl
     words = [w for w in words if w.lower() not in FILLER]
     many = lambda w: len(bl.search_parts(w, limit=300))  # noqa: E731
-    words = [w[:-1] if len(w) > 3 and w[-1] in "sS" and w[-2] not in "sS" and many(w[:-1]) >= many(w) else w for w in words]
+    words = [w[:-1] if w not in own and len(w) > 3 and w[-1] in "sS" and w[-2] not in "sS" and many(w[:-1]) >= many(w) else w for w in words]
     if not words:
         return [], True
     if found := bl.search_parts(*words, limit=limit):
@@ -120,7 +120,7 @@ def printed(pid, name):
 def _search(words):
     """(parts, whether they have all the words, the other words that found some of them). Equal words are searched too; both take turns, so that neither hides the other. Plain parts come first."""
     ways = [words, *equal_words.equals(words)]
-    got = [_by_words(w, EVERY) for w in ways]
+    got = [_by_words(w, EVERY, set(w) - set(words)) for w in ways]
     all_words = any(f and a for f, a in got)
     if all_words:
         got = [(f if a else [], a) for f, a in got]

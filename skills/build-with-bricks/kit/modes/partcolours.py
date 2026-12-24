@@ -1,7 +1,7 @@
 """In which colours was this part in official LEGO sets? Ask BEFORE designing with a part.
 
-    python kit/modes/partcolours.py 85984                         every colour it was in a set in
-    python kit/modes/partcolours.py 85984 87747 --in white,coral  only these colours, one line per part
+    ~/.build-with-bricks/python kit/modes/partcolours.py 85984                         every colour it was in a set in
+    ~/.build-with-bricks/python kit/modes/partcolours.py 85984 87747 --in white,coral  only these colours, one line per part
 
 A colour is an LDraw name (any case; quote a name with spaces) or an LDraw number. The number after a name is the LDraw
 number, the one a script uses. Reads the produced index (Rebrickable's downloads, kit/modes/produced.py); no network.
@@ -137,7 +137,7 @@ def main(argv=None) -> int:
         codes = list(dict.fromkeys(c for c in codes if c is not None))
     ctx = check.Context(a.ldraw, a.cache)
     if ctx.index is None:
-        print("no up-to-date produced index in the cache: run 'python kit/modes/produced.py build' once")
+        print("no up-to-date produced index in the cache: run '~/.build-with-bricks/python kit/modes/produced.py build' once")
         return 2
     res = [ask(ctx, p, codes) for p in a.parts]
     if a.json:

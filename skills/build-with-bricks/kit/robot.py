@@ -217,20 +217,37 @@ class Robot:
         return name
 
     def stack(self, part, col, on, dx=0, dy=0, dh=0, rot=0, name=None, center=False):
-        """Grid stack on top of `on` (studs up). dx, dy in studs from on's front-left corner (smallest x and y), dh extra plates."""
+        """Grid stack on top of `on` (studs up). dx, dy in studs from on's front-left corner (smallest x and y), dh extra plates.
+        center=True: from its middle, the new part's middle on it. Where that lies half a stud off the studs, as a 1 x 1 on a 2 x 2 plate does, the part goes
+        half a stud towards that corner; where it fits as it is, as on the one stud of a cone or a jumper, it stays in the middle."""
         e = el(part, col)
         name = self._name(name, e)
         a = bl.Anchor.CENTER if center else bl.Anchor.FRONT_RIGHT
         if isinstance(on, str):
             self._placed(on)
         n0 = self._ncoll(); c0 = len(self.m.connected_components)
-        self.m.stack(e, on, (dx, dy, dh / 3), bl.Rotation(rot % 4), a, a, name=name)
-        bad = "collides" if self._ncoll() > n0 else ("touches no connector" if len(self.m.connected_components) > max(c0, 1) and not self._holds_known(self.m.named(name)) else None)
+        p = self.m.stack(e, on, (dx, dy, dh / 3), bl.Rotation(rot % 4), a, a, name=name)
+        fault = lambda: "collides" if self._ncoll() > n0 else ("touches no connector" if len(self.m.connected_components) > max(c0, 1) and not self._holds_known(self.m.named(name)) else None)
+        off = self._half_off_middle(p, on, dx, dy) if center else (0, 0)
+        if any(off):  # BrickWright rounds the middle of an even footprint to a whole stud: first the true one
+            t = p.pose.translation; self.m.remove(name)
+            self.m.add_raw(e, bl.Pose(rotation=p.pose.rotation, translation=bl.Position(float(t.x) + off[0], float(t.y) + off[1], t.z)), name=name)
+            if fault() is None:
+                off = (0, 0)
+            else:
+                self.m.remove(name); self.m.add_raw(e, p.pose, name=name)
+        bad = fault()
         if bad:
             self.m.remove(name)
             raise ValueError(f"stack {name}: {bad}")
         self.log.append(f"{name}: stacked on {on}")
         return name
+
+    def _half_off_middle(self, p, on, dx, dy):
+        """(x, y) from the middle of the just stacked p to the middle of `on` moved by dx, dy: 0 or half a stud each."""
+        host = self._placed(on) if isinstance(on, str) else on
+        mid = lambda q: [(float(getattr(a, k)) + float(getattr(b, k))) / 2 for k in "xy" for a, b in [[q.pose.apply(v) for v in q.content.alignment_box]]]
+        return tuple(round(2 * (h + d - m)) / 2 for h, d, m in zip(mid(host), (dx, dy), mid(p)))
 
     def _placed(self, name):
         """The placed part of this name. ValueError when there is none, as for every other refusal: a wrapper round attach() that

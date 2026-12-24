@@ -10,19 +10,19 @@ Three questions, three different tools. None answers for another.
 
 ## The check
 
-    python kit/tools/checks.py MODEL.ldr                   any LDraw file, ours or not
-    python kit/tools/checks.py MODEL.ldr --brought         a model the person brings, never one you built
-    python kit/modes/cli.py MODEL.ldr --hard               were these parts ever made in these colours?
-    python kit/modes/partcolours.py 85984 --in white,tan   the same, for one part
-    python kit/tools/part.py NUMBER --full                 where a part really grips
-    python kit/tools/doctor.py --quick                     what is missing on this machine
-    python kit/tools/opens.py MODEL.ldr --open WITHOUT-LID.ldr --lift up     does a lid come off without touching?
-    python kit/tools/opens.py MODEL.ldr --parts 272-382 --turn 360           the same for a wing, a door, a wheel
-    python kit/tools/seams.py MODEL.ldr --box x0,x1,y0,y1,h0,h1              one long beam: how many parts pass over each line
+    ~/.build-with-bricks/python kit/tools/checks.py MODEL.ldr                                  any LDraw file, ours or not
+    ~/.build-with-bricks/python kit/tools/checks.py MODEL.ldr --brought                        a model the person brings, never one you built
+    ~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr --hard                              were these parts ever made in these colours?
+    ~/.build-with-bricks/python kit/modes/partcolours.py 85984 --in white,tan                  the same, for one part
+    ~/.build-with-bricks/python kit/tools/part.py NUMBER --full                                where a part really grips
+    ~/.build-with-bricks/python kit/tools/doctor.py --quick                                    what is missing on this machine
+    ~/.build-with-bricks/python kit/tools/opens.py MODEL.ldr --open WITHOUT-LID.ldr --lift up  does a lid come off without touching?
+    ~/.build-with-bricks/python kit/tools/opens.py MODEL.ldr --parts 272-382 --turn 360        the same for a wing, a door, a wheel
+    ~/.build-with-bricks/python kit/tools/seams.py MODEL.ldr --box x0,x1,y0,y1,h0,h1           one long beam: how many parts pass over each line
 
-**Before the first use:** `kit/INSTALL.md` says what the machine needs. Two things are easy to miss: the colour data is fetched once with `python kit/modes/produced.py build` (needs the internet), and `KIT_CACHE` should name a folder outside this one, or pictures and caches are written into the skill.
+**Before the first use:** `kit/INSTALL.md` says what the machine needs. Two things are easy to miss: the colour data is fetched once with `~/.build-with-bricks/python kit/modes/produced.py build` (needs the internet), and `KIT_CACHE` should name a folder outside this one, or pictures and caches are written into the skill.
 
-**Read the last line and the exit code.** 1: something is open, or the file holds no parts. 2: the file could not be opened, and nothing was checked.
+**Read the last line and the exit code.** The last line says PASS or FAIL. Exit code 1: something is to put right, or the file holds no parts. 2: the file could not be opened, and nothing was checked.
 
 **Take `--hard` for the colours** (produced mode, the usual one; free and sourceable: `choose.md`, three modes). Without it a colour that was never made is only mentioned, and the last line still says PASS.
 
@@ -52,7 +52,7 @@ Three questions, three different tools. None answers for another.
 - Look at least every third change. Name the worst thing before you touch anything.
 - **Give the direction's test a number where you can, from the first draft on.** On a shaggy dog, count the studs still in sight, and where they sit: half of them may be on the paws. What never gets a number, such as straight seams, easily stays.
 
-    python kit/render/render.py MODEL.ldr out.png --pps 40 --az 30 --el 15
+    ~/.build-with-bricks/python kit/render/render.py MODEL.ldr out.png --pps 40 --az 30 --el 15
 
 The picture tool needs the LDraw parts library; `LDRAW_DIR` says where it is.
 
@@ -91,10 +91,10 @@ Write the keep-list first: what the person and the strangers liked. Mend the cau
 
 A service that places parts by their real joints and checks the whole model after every call. It nearly always agrees with the check above, and both read the same list of joints; a bar that stands a little off in its clip is where the two can differ. Use it when nothing can be installed, for a doubtful joint or an odd angle, or as a last independent look at the finished file. If your app shows the tools, use them there: `connect.md` has their names, the order and what to do when they do not answer. From the command line the way is an address in `HANDS_URL`, or a connection that whoever started you has set up (`hands.sock`). Neither: use the kit, and say so in one line.
 
-    python kit/hands/hands.py build/NAME about                 connected? how is a step written?
-    python kit/hands/ldr_ops.py MODEL.ldr STEPS.json p_        turns a finished file into steps
-    python kit/hands/hands.py build/NAME build STEPS.json      at most 200 steps a call
-    python kit/hands/hands.py build/NAME text OUT.ldr          save it: a draft lives 24 hours at most
+    python3 kit/hands/hands.py build/NAME about                               connected? how is a step written?
+    ~/.build-with-bricks/python kit/hands/ldr_ops.py MODEL.ldr STEPS.json p_  turns a finished file into steps
+    python3 kit/hands/hands.py build/NAME build STEPS.json                    at most 200 steps a call
+    python3 kit/hands/hands.py build/NAME text OUT.ldr                        save it: a draft lives 24 hours at most
 
 - Run `hands.py` from your own build folder, with the full path to the script: it keeps its draft where you stand, and without `HANDS_URL` it looks for `hands.sock` there.
 - A refused step was not placed, the others were. Mend that one and send only that one.

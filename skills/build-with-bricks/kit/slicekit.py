@@ -160,7 +160,7 @@ def _asker():
 
 
 @functools.cache
-def _unchecked(): print("  SIZES not checked: no produced index (or it cannot be read); parts may be laid in colours they were never made in. Once: python kit/modes/produced.py build")
+def _unchecked(): print("  SIZES not checked: no produced index (or it cannot be read); parts may be laid in colours they were never made in. Once: ~/.build-with-bricks/python kit/modes/produced.py build")
 
 
 @functools.cache

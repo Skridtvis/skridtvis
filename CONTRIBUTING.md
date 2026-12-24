@@ -32,7 +32,7 @@ Send a pull request. For anything large, open an issue first, so that you do not
 - Run the tests that belong to what you changed:
 
       python3 release/test_pack.py        # the pages and the files for the apps; needs only Python
-      python skills/build-with-bricks/kit/modes/test_modes.py
+      ~/.build-with-bricks/python skills/build-with-bricks/kit/modes/test_modes.py
 
   The tests of the server: [`server/README.md`](server/README.md), "Tests".
 - Plain words on the pages, and nothing claimed that was not tried.

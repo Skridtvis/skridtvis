@@ -1,6 +1,6 @@
 """Tests of the building modes and the number translator, on invented fixtures only.
 
-    python kit/modes/test_modes.py          (standard library only; no network, no real data)
+    ~/.build-with-bricks/python kit/modes/test_modes.py          (standard library only; no network, no real data)
 """
 from __future__ import annotations
 

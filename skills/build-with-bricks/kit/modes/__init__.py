@@ -6,5 +6,5 @@
     result = check.run(lines, "produced")
     print(check.report(result))
 
-The command: python kit/modes/cli.py --help
+The command: ~/.build-with-bricks/python kit/modes/cli.py --help
 """

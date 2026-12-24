@@ -2,7 +2,7 @@
 
 Read once before you plan. One line per technique with a ready layout (166): name, what it does, size of the sample as width x depth x height (studs, studs, plates), main parts. No mark: ordinary legal joints. [care]: legal within a limit. [disputed], [unclear if allowed]: take another if you can.
 
-`python tech.py show <name>` before you use one; `tech.place(r, "<name>", at=(x, y, h), turn=0)` sets it. Ideas: no ready layout, `show` tells how they go. What is not here at all: the list in START.md. Whose idea, and which few stand under CC BY-SA 4.0: SOURCES.md. 5 plates on edge = 2 studs; 2.5 plates = 1 stud; 1 plate = 8 LDU, 1 stud = 20.
+`python3 tech.py show <name>` before you use one; `tech.place(r, "<name>", at=(x, y, h), turn=0)` sets it. Ideas: no ready layout, `show` tells how they go. What is not here at all: the list in START.md. Whose idea, and which few stand under CC BY-SA 4.0: SOURCES.md. 5 plates on edge = 2 studs; 2.5 plates = 1 stud; 1 plate = 8 LDU, 1 stud = 20.
 
 ## One stud, or a few, pointing sideways
 - side-stud-1x1: One brick, one side stud, the basic move. 1x1.4x8. 87087, 3024

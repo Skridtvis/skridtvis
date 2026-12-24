@@ -1,5 +1,5 @@
 """Small classic cornice with console brackets, round both front corners of a house.
-python cornice_small.py [FRONT] [SIDE] [WALL COLOUR] [CORNICE COLOUR] [--wall-height PLATES] [--open-top] -> cornice-<front>x<side>.ldr,
+~/.build-with-bricks/python cornice_small.py [FRONT] [SIDE] [WALL COLOUR] [CORNICE COLOUR] [--wall-height PLATES] [--open-top] -> cornice-<front>x<side>.ldr,
 in the folder you stand in, or the one OUT names; it says where. Page: library/knowledge/cornice-small.md.
 FRONT, SIDE: studs, even; FRONT 12 or more (24), SIDE 6 or more (8). Multiples of 6 give an even row on the front. Colours: tan, white.
 --wall-height: plain wall under the cornice, in plates (12). --open-top: studs on the slab from 1 stud behind the wall's face inwards, for a

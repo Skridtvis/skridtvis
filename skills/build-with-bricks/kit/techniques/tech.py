@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Find a sideways, upside-down, offset, angled or round building technique and place it with the kit. Read CATALOGUE.md first.
 
-    python tech.py show <name> [--at X Y H] [--turn Q] [--up W --front W] [--mirror] [--all]   limits, where it holds, its parts, in your own coordinates
-    python tech.py show <part number>                   the techniques that use this part
-    python tech.py code <name> [the same options]       the helper call, and the same as plain kit calls
-    python tech.py find "a door that stands open at an angle"   [--part 4070] [--ldu 4] [--intent X] [--scale micro] [--placeable] [-n 5]
-    python tech.py intents                              the words --intent takes
+    python3 tech.py show <name> [--at X Y H] [--turn Q] [--up W --front W] [--mirror] [--all]   limits, where it holds, its parts, in your own coordinates
+    python3 tech.py show <part number>                   the techniques that use this part
+    ~/.build-with-bricks/python tech.py code <name> [the same options]       the helper call, and the same as plain kit calls (needs the kit's install)
+    python3 tech.py find "a door that stands open at an angle"   [--part 4070] [--ldu 4] [--intent X] [--scale micro] [--placeable] [-n 5]
+    python3 tech.py intents                              the words --intent takes
 
 In a build script:  import sys; sys.path.insert(0, "<...>/techniques"); import tech
                     names = tech.place(r, "bracket-plate-tile-one-stud", at=(4, 2, 3), turn=1)
@@ -138,7 +138,7 @@ def find(query="", n=5, **kw):
     """Printable lines. Each says which words it met; weak matches are marked; nothing close is said plainly."""
     S = _data("search"); D = S["docs"]; filters = any(v for v in kw.values())
     if not _words(query) and not re.search(r"\d", query or "") and not filters:
-        return ['Say what you need: python tech.py find "a door that stands open at an angle". Or read CATALOGUE.md.']
+        return ['Say what you need: python3 tech.py find "a door that stands open at an angle". Or read CATALOGUE.md.']
     hits = _rank(query, **kw); away = elsewhere(query or "")
     if kw.get("part") and not hits: return uses(kw["part"])
     words = list(dict.fromkeys(_words(query or ""))); known = {w for w in words if S["df"].get(w) or any(S["df"].get(v) for v in S["synonyms"].get(w, ()))}
@@ -288,9 +288,27 @@ def _turn(turn):
     return int(turn) % 4
 
 
+def _rot_from(up, front):
+    """slicekit.rot_from, word for word the same answer, so that show needs no kit (tests/hands/test_small_faults.py holds them together)."""
+    def vec(d):
+        d = DIRS[d] if isinstance(d, str) else d
+        n = math.sqrt(sum(c * c for c in d))
+        if not n: raise ValueError(f"the direction {d} has no length: it points nowhere")
+        return tuple(c / n for c in d)
+    u, f = vec(up), vec(front)
+    d = sum(a * b for a, b in zip(u, f))
+    if abs(d) > 1 - 1e-12:
+        raise ValueError(f"up={up} and front={front} lie on one line, so they do not say how the part is turned: its front must point across its up. "
+                         'A part that faces the viewer: up="front", front="up" (or "left", "right", "down")')
+    f = vec(tuple(a - d * b for a, b in zip(f, u)))
+    b = tuple(-c for c in f)
+    l = (b[1] * u[2] - b[2] * u[1], b[2] * u[0] - b[0] * u[2], b[0] * u[1] - b[1] * u[0])
+    return [[l[i], b[i], u[i]] for i in range(3)]
+
+
 def _facing(turn, up, front):
     if up != "up" or front is not None:  # up given alone on a side means front="up"
-        return _kit().rot_from(up, front or ("up" if up not in ("up", "down") else "front"))
+        return _rot_from(up, front or ("up" if up not in ("up", "down") else "front"))
     c, s = ((1, 0), (0, 1), (-1, 0), (0, -1))[_turn(turn)]
     return [[c, -s, 0], [s, c, 0], [0, 0, 1]]
 
@@ -574,7 +592,7 @@ def main(a):
             except (IndexError, ValueError): raise ValueError(f"{w} needs {'three numbers: --at X Y H' if k == 'at' else 'a value'}") from None
         else: rest.append(w)
     D = _data("search")["docs"]
-    if opt.get("intent") and not any(opt["intent"] in d["solves"] for d in D.values()): raise ValueError(f"no intent {opt['intent']!r}; python tech.py intents lists them")
+    if opt.get("intent") and not any(opt["intent"] in d["solves"] for d in D.values()): raise ValueError(f"no intent {opt['intent']!r}; python3 tech.py intents lists them")
     if cmd in ("show", "code") and not rest: raise ValueError(f"{cmd} needs a name; CATALOGUE.md lists them")
     if "all" in opt: opt["full"] = opt.pop("all")
     if cmd == "find": lines = find(" ".join(rest), **opt)

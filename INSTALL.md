@@ -68,4 +68,4 @@ Look at the picture: one red brick, 2 x 4. Show it.
 
 Then tell the person, each on its own line: is the skill in place (and where), does the service answer, and does a new session have to be started before the tools show up. Say only what you saw. If one of them failed, say which, with the message.
 
-**Later, if you want everything:** the kit, for work without the service, needs more: `skills/build-with-bricks/kit/INSTALL.md`. Do not install it unasked.
+**Later, if you want everything:** the kit, for work without the service, needs more: `skills/build-with-bricks/kit/INSTALL.md`. Do not install it unasked. Someone who asks for colours they can buy has asked for it: only the kit can check colours.

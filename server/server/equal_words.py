@@ -6,6 +6,8 @@ EQUAL_WORDS = [
     ({"slope", "30"}, {"30"}, ["31"]),                      # the 30 degree slopes 54200 and 85984 are "Slope Brick 31" in the library
     ({"slope", "31"}, {"31"}, ["30"]),
     ({"wedge", "plate"}, {"wedge", "plate"}, ["wing"]),     # 41769, 43722a, 50304 ...: "Wing 2 x 4 Right"
+    ({"railing"}, {"railing"}, ["fence"]),                  # 3633, 3185, 30055 ...: "Fence Lattice 1 x 4 x 1"
+    ({"railing"}, {"railing"}, ["4", "vertical", "bars"]),  # 98284, 65738: "Plate 2 x 2 Round with Hole and 4 Vertical Bars"
     ({"macaroni"}, {"macaroni"}, ["corner", "round"]),      # 27925, 85080 ...: "Tile 2 x 2 Corner Round"
 ]
 

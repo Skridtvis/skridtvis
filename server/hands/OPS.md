@@ -70,7 +70,7 @@ colour number (`4` red, `40` trans black). Default: `light_bluish_gray` (`stando
 { "op": "put", "part": "3001", "at": [x, y, h], ["colour": "red"], ["rot": 0], ["name": "b"] }
 ```
 
-`at` is the corner with the smallest x and y of the grid cells its studs stand in, and the underside; a wider part reaches past it. `rot` is quarter turns.
+`at` is the corner with the smallest x and y of the grid cells its studs stand in, and the underside; a wider part reaches past it. A part whose shape hangs lower than its studs and stud holes, as 32803 does, goes below h, and the answer says how far. `rot` is quarter turns.
 Half studs are allowed (over jumpers).
 
 ### `turn`: a part on its side or upside down

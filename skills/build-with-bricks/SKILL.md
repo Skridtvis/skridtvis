@@ -77,9 +77,9 @@ Under every direction, unless the person decides otherwise: one connected model,
 
 You may place parts in any way you like: with our kit (`kit/START.md` has a first model in a few lines), with your own program, line by line. What we ask for is one check that is not your own, on the final file:
 
-    python kit/tools/checks.py MODEL.ldr
+    ~/.build-with-bricks/python kit/tools/checks.py MODEL.ldr
 
-Run every `python kit/...` command from this skill's folder, and keep your models in a folder of your own, outside it.
+Run every `kit/...` command from this skill's folder, and keep your models in a folder of your own, outside it. `~/.build-with-bricks/python` is the Python that `kit/INSTALL.md` makes (installed by hand: the `python` of your environment). A command that starts with `python3` needs no kit install.
 
 `check.md` has the commands, what each check cannot see, and the questions for a stranger. For a doubtful joint, an odd angle, an edge case or a last second opinion, take the hands: next chapter.
 

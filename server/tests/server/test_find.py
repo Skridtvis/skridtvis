@@ -269,3 +269,23 @@ def test_the_approved_sentences():
     t = next(t for t in tools.listed(Settings()) if t.name == "find_parts")
     assert set(t.input_schema["properties"]) == {"query", "queries", "limit", "plain"} and t.input_schema["properties"]["queries"]["maxItems"] == 10
     assert "20,40,60" in (ROOT / "README.md").read_text()
+
+
+# ---------------------------------------------------------------- railings
+def test_a_railing_is_a_fence_or_a_plate_with_posts():
+    r = found("railing", 50)
+    got = [p["id"] for p in r["found"]]
+    assert {"47993", "3633", "3185", "33303", "98284"} <= set(got) and "98284" in got[:5] and got[0] == "47993"
+    assert len(got) < 40 and r["all_words"] and r["also"]                       # the fences, not a flood
+    assert {p["id"] for p in found("railings", 50)["found"]} == set(got)
+    assert {p["id"] for p in found("railing 1 x 4", 50)["found"]} <= {p["id"] for p in found("fence 1 x 4", 50)["found"]}
+    assert found("fence", 50)["also"] == [] and found("rail", 50)["also"] == []
+
+
+# ---------------------------------------------------------------- a part that reaches below the height given
+def test_build_says_that_a_part_reaches_below(server):
+    text, bad, _ = server.call("build", ops=[{"op": "put", "part": "3001", "at": [0, 0, 0], "name": "core"}, {"op": "put", "part": "32803", "at": [0, 0, 3], "name": "curve"}])
+    assert not bad and "curve: put at (0, 0, 3); it reaches 1 plate below that, down to h 2" in text
+    assert "core: put" not in text
+    about = server.call("about")[0]
+    assert "goes below h" in about

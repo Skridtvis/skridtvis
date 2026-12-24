@@ -18,7 +18,7 @@ r.save("out")                                         # a FOLDER: out/first.ldr 
 
 Then, with the same path:
 
-    python /path/to/build-with-bricks/kit/tools/checks.py out/first.ldr
+    ~/.build-with-bricks/python /path/to/build-with-bricks/kit/tools/checks.py out/first.ldr
 
 Look at `out/first-sheet.png`. (Pictures called `first-light-...` are the same views in light colours, drawn when a model is mostly dark.) One connected group and no collision says that it holds together, not that it looks right.
 

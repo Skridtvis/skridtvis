@@ -20,9 +20,9 @@ The levels (boxes, then body and surface: `../SKILL.md`, the rundown) run throug
 Run the toy first: `kit/examples/two-slices/` (two slices, 34 parts, every tool once). In a copy of that folder:
 
     export BUILD_WORKSPACE=$PWD PYTHONPATH=/path/to/build-with-bricks/kit
-    python make_grid.py
-    (cd slices/wall && python build.py) && (cd slices/post && python build.py)
-    python /path/to/build-with-bricks/kit/tools/fullcheck.py      # placed 34 parts, collisions: 0, pieces: 1
+    ~/.build-with-bricks/python make_grid.py
+    (cd slices/wall && ~/.build-with-bricks/python build.py) && (cd slices/post && ~/.build-with-bricks/python build.py)
+    ~/.build-with-bricks/python /path/to/build-with-bricks/kit/tools/fullcheck.py      # placed 34 parts, collisions: 0, pieces: 1
 
 ## Contents
 
@@ -142,10 +142,10 @@ Check EVERY neighbour, not the handy one. What you miss here, the check of the w
 
 | Step | Tool | Reads |
 |---|---|---|
-| Put the model together | `python kit/tools/assemble.py` | published slices, boxes for the rest |
-| Check the whole as ONE model | `python kit/tools/fullcheck.py` | collisions by pair of slices, loose parts |
-| A picture of the whole | `python kit/tools/picture.py state/now.png` | front and three-quarter |
-| Close-ups | `python kit/render/render.py state/picture.ldr X.png --pps 18 --el -12 --crop ...` | one region |
+| Put the model together | `~/.build-with-bricks/python kit/tools/assemble.py` | published slices, boxes for the rest |
+| Check the whole as ONE model | `~/.build-with-bricks/python kit/tools/fullcheck.py` | collisions by pair of slices, loose parts |
+| A picture of the whole | `~/.build-with-bricks/python kit/tools/picture.py state/now.png` | front and three-quarter |
+| Close-ups | `~/.build-with-bricks/python kit/render/render.py state/picture.ldr X.png --pps 18 --el -12 --crop ...` | one region |
 
 - **Check the whole early and often.** Slices that are clean alone still collide with their neighbours, often in many
   places at the first check of the whole. Late changes, such as new mouldings, bring collisions back.

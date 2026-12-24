@@ -1,8 +1,8 @@
 """part.py WORD ... | NUMBER ... [--limit N] [--full]
 Looks parts up from the shell: number, name, box (studs, height in plates, top studs counted) and studs, one line a part.
-    python kit/tools/part.py 3062b 85861        by number (LDraw numbers)
-    python kit/tools/part.py corner round       by the catalogue's words, as find("corner round")
-    python kit/tools/part.py plate "5 x 5"      with a size: that size first
+    ~/.build-with-bricks/python kit/tools/part.py 3062b 85861        by number (LDraw numbers)
+    ~/.build-with-bricks/python kit/tools/part.py corner round       by the catalogue's words, as find("corner round")
+    ~/.build-with-bricks/python kit/tools/part.py plate "5 x 5"      with a size: that size first
 --limit N: lines for words (12). --full: for numbers, everything part("id") prints: connectors, corners, side studs.
 A number that stops at its p (98138p) lists the prints of that part.
 Exit code 1 when a number is not in the catalogue (numbers that begin with the same digits are then named) or no part holds the words."""

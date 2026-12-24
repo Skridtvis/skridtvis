@@ -120,6 +120,6 @@ else:
         ok("selftest", last)
     else:
         fails = [l for l in r.stderr.splitlines() if l.startswith(("FAIL:", "ERROR:"))]
-        missing("selftest", "%s; %s" % (last, "; ".join(fails)[:300] or (r.stderr.strip()[-200:])), "run python kit/modes/test_modes.py and read the FAIL lines")
+        missing("selftest", "%s; %s" % (last, "; ".join(fails)[:300] or (r.stderr.strip()[-200:])), "run ~/.build-with-bricks/python kit/modes/test_modes.py and read the FAIL lines")
 print("READY" if not bad else "NOT READY: " + ", ".join(bad))
 sys.exit(0 if not bad else 1)

@@ -1,10 +1,10 @@
 """The number translator: part and colour numbers between BrickLink, LEGO, LDraw and Rebrickable.
 
-    python translate.py colour 86 --from bricklink
-    python translate.py colour 71                      (LDraw is the default system)
-    python translate.py part 3001
-    python translate.py part 4211388 --from element    (a LEGO element number: part and colour)
-    python translate.py part 3001 --from lego          (a LEGO design number)
+    ~/.build-with-bricks/python translate.py colour 86 --from bricklink
+    ~/.build-with-bricks/python translate.py colour 71                      (LDraw is the default system)
+    ~/.build-with-bricks/python translate.py part 3001
+    ~/.build-with-bricks/python translate.py part 4211388 --from element    (a LEGO element number: part and colour)
+    ~/.build-with-bricks/python translate.py part 3001 --from lego          (a LEGO design number)
 
 Where the numbers come from:
 - Colours: our own table colours-free.json (LDraw code, LEGO number for every LDraw

@@ -1,17 +1,17 @@
 """Check a model or a parts list in a building mode.
 
-    python kit/modes/cli.py MODEL.ldr                         produced mode (the default), soft
-    python kit/modes/cli.py MODEL.ldr --mode free             free mode, hard
-    python kit/modes/cli.py MODEL.ldr --mode produced --hard  produced mode, a flagged line fails
-    python kit/modes/cli.py MODEL.ldr --mode sourceable       can a supplier deliver it? Needs a supplier; none is built in
-    python kit/modes/cli.py LIST.csv --ids bricklink          a parts list in BrickLink numbers
-    python kit/modes/cli.py MODEL.ldr --json                  the full result as JSON
+    ~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr                         produced mode (the default), soft
+    ~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr --mode free             free mode, hard
+    ~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr --mode produced --hard  produced mode, a flagged line fails
+    ~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr --mode sourceable       can a supplier deliver it? Needs a supplier; none is built in
+    ~/.build-with-bricks/python kit/modes/cli.py LIST.csv --ids bricklink          a parts list in BrickLink numbers
+    ~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr --json                  the full result as JSON
 
 A soft pass with flagged lines ends in "PASS (soft), N flagged".
 A model with lines the kit leaves out (malformed, mirrored, stretched, a part it does not know) never passes: "NOT READ" says how many and which.
 Nor does a file without any part.
 Exit code 0 when the check passes (a soft pass too), 1 when it fails, 2 when it cannot run.
-Before the first produced check: python kit/modes/produced.py build (downloads once, at most daily).
+Before the first produced check: ~/.build-with-bricks/python kit/modes/produced.py build (downloads once, at most daily).
 """
 from __future__ import annotations
 

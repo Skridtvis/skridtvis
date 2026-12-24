@@ -14,10 +14,10 @@ takes it; when the same corner has failed three times. Not needed for studs-up w
 
 ## Commands
 
-    python tech.py show <name> --at X Y H --turn Q      limits, where it holds, what must be smooth, parts, in your model's numbers
-    python tech.py show 4070                            techniques that use this part
-    python tech.py find "a door that stands open"       the first door
-    python tech.py code <name> --at X Y H --turn Q      the same as plain put, turn and pose calls
+    python3 tech.py show <name> --at X Y H --turn Q      limits, where it holds, what must be smooth, parts, in your model's numbers
+    python3 tech.py show 4070                            techniques that use this part
+    python3 tech.py find "a door that stands open"       the first door
+    ~/.build-with-bricks/python tech.py code <name> --at X Y H --turn Q      the same as plain put, turn and pose calls (needs the kit's install)
 
 `show` and `code` also take `--up W --front W --mirror`. `find` prints after `<-` which of your words it met.
 

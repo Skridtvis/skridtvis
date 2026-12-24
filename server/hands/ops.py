@@ -226,10 +226,12 @@ def run_op(r: Hands, op) -> list[str]:
     if name is not None and any(n in r.m.names for n in ((name + "_L", name + "_R") if kind == "attach_pair" else (name,))):
         raise ValueError(f"a part named {name!r} already exists")
     if kind == "base":
-        return [r.base(a["part"], col, at=a.get("at", (0, 0, 0)), rot=a.get("rot", 0), name=name)]
+        n = r.base(a["part"], col, at=a.get("at", (0, 0, 0)), rot=a.get("rot", 0), name=name)
+        r.log[-1] += below(r, n, a.get("at", (0, 0, 0))[2])
+        return [n]
     if kind == "put":
         n = r.put(a["part"], col, *a["at"], rot=a.get("rot", 0), name=name)
-        r.log.append(f"{n}: put at {a['at']}")
+        r.log.append(f"{n}: put at {a['at']}{below(r, n, a['at'][2])}")
         return [n]
     if kind in ("turn", "pose"):
         _square(a["up"], a["front"])
@@ -256,6 +258,14 @@ def run_op(r: Hands, op) -> list[str]:
     if kind == "chain":
         return r.chain(a.pop("parts"), name=name, **a)
     raise AssertionError(kind)
+
+
+def below(r, name, h):
+    """What put and base add to their line when a part reaches lower than the h given: that is the underside of its grid cell, so of its studs and
+    stud holes. An upside-down slope without stud holes (32803), a baseplate or a ball at the side reaches below it."""
+    low = float(r.m.named(name).bounding_box[0].z) * 3
+    n = round(h - low, 1)
+    return f"; it reaches {n:g} plate{'' if n == 1 else 's'} below that, down to h {round(low, 1) + 0.:g}" if h - low > .3 else ""
 
 
 def _square(up, front):

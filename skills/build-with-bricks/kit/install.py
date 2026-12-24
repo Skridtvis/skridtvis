@@ -96,5 +96,5 @@ if not a.no_colours and not os.path.exists(os.path.join(to, "colours", "produced
     run([start, os.path.join(KIT, "modes", "produced.py"), "build"])
 say("look at everything once (kit/tools/doctor.py)")
 r = subprocess.run([start, os.path.join(KIT, "tools", "doctor.py"), "--quick"]).returncode
-say("done. Wherever the texts say python, write: %s" % shlex.quote(start) if r == 0 else "not ready: see the lines with MISSING above")
+say("done. Start the commands of the kit with: %s" % shlex.quote(start) if r == 0 else "not ready: see the lines with MISSING above")
 sys.exit(r)

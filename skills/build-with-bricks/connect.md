@@ -1,9 +1,9 @@
 # Where you are, and the building tools
 
-| Where you are | These pages | The building tools | The kit (`python kit/...`) |
+| Where you are | These pages | The building tools | The kit (`kit/`) |
 |---|---|---|---|
 | **on a computer**, as Claude Code or Codex | yes | once connected | yes, after `kit/INSTALL.md` |
-| **a chat app with the tools connected** | yes, if the skill is added | yes: they place, check and draw | seldom: often no compiler, no parts library, no internet. If you can run code, `python kit/tools/doctor.py --quick` says what is missing |
+| **a chat app with the tools connected** | yes, if the skill is added | yes: they place, check and draw | seldom: often no compiler, no parts library, no internet. If you can run code, `python3 kit/tools/doctor.py --quick` says what is missing |
 | **a chat app without them** | yes | no | the same |
 
 With pages only you can talk, choose, plan and explain. You may write a model file by hand; then say "not checked, and no picture was made".
@@ -35,7 +35,7 @@ They are a service on the internet, at one address, free, without a password, a 
 
 No hoses, no chains.
 
-**Not looked at:** strength, balance, likeness, and colours. Whether a part was ever made in its colour, only the kit can say (`choose.md`, three modes). Without the kit, write "colours not checked".
+**Not looked at:** strength, balance, likeness, and colours. Whether a part was ever made in its colour, only the kit can say (`choose.md`, three modes). Someone who asks for colours they can buy is asking for the kit. Without it, write "colours not checked".
 
 ## When the tools do not answer
 
@@ -80,7 +80,7 @@ The address stands in one file, `kit/hands/ADDRESS`. Ask it first: `about`, from
 
 In a chat app the person does it: a custom connector (an MCP server), name Skridtvis, that address, no sign-in. New tools often show only in a new chat or session.
 
-From scripts, or while your app does not show the tools yet: `export HANDS_URL=ADDRESS`, then `python kit/hands/hands.py` as in `check.md`. It needs no install, only Python.
+From scripts, or while your app does not show the tools yet: `export HANDS_URL=ADDRESS`, then `python3 kit/hands/hands.py` as in `check.md`. It needs no install, only Python.
 
 ## Run the hands yourself
 

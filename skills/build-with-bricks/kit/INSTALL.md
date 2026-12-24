@@ -8,11 +8,11 @@ The pages need nothing. The building tools need only the connection (`../connect
 
 (from the folder of this skill). It puts everything into one folder, `~/.build-with-bricks` (another with `--to FOLDER`): a Python environment, the parts library, the lists of made colours and a cache. About 160 MB of download and 850 MB on the disk; about a minute, longer on a slow line. It changes nothing else: to take it all away, delete that folder. If you have the LDraw library already, `--ldraw /path/to/ldraw` saves most of it.
 
-Then, wherever the texts say `python`, write
+The texts start the commands of the kit with
 
     ~/.build-with-bricks/python
 
-That starts Python with every setting in place, also in a new terminal.
+That starts Python with every setting in place, also in a new terminal. With another folder, or installed by hand, write your own `python` there.
 
 It needs **Python 3.11 to 3.14** and **a C compiler** (macOS: `xcode-select --install`; Linux: `gcc`). Look first: `python3 --version`. The Python that comes with macOS is too old (3.9). 3.15 is too new: the SDK does not install there. If a good one is on the path beside it, the script finds it.
 

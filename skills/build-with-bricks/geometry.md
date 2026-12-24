@@ -82,4 +82,4 @@ Seen from below, the thick end is a step. Without plates under it, it holds noth
 | 61678 (4x1), 93606 (4x2) | 0, 0, 1, 2 |
 | 80177, 80178 (3x2, one corner cut) | 0, 1, 2 on the full side; the thick row needs 2 on both |
 
-Ask for any other part before you use it forty times: `python kit/tools/part.py NUMBER --full`.
+Ask for any other part before you use it forty times: `~/.build-with-bricks/python kit/tools/part.py NUMBER --full`.

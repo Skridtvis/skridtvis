@@ -19,7 +19,7 @@ Going the other way round, body first and surface later, is the most common way 
 3. **What must the eye get: a line, a surface, a mass, a rhythm?**
 4. **On the grid, at a fixed lean, or at a free angle?** Fixed: two studs. Free: a hinge, or a bar in a clip.
 5. **What hangs on it?** One stud is no hold and no angle.
-6. **Was it ever made in this colour?** Ask while you choose, not when it is built in. One command takes a whole list: `python kit/modes/partcolours.py 3006 22888 85984 --in white,orange`. Ask again whenever a new part or a new colour comes in, a late recolour above all. Not only for odd parts: plain bricks and plates fail too, and so do greys.
+6. **Was it ever made in this colour?** Ask while you choose, not when it is built in. One command takes a whole list: `~/.build-with-bricks/python kit/modes/partcolours.py 3006 22888 85984 --in white,orange`. Ask again whenever a new part or a new colour comes in, a late recolour above all. Not only for odd parts: plain bricks and plates fail too, and so do greys.
 
 Then place **one**, look at it, and only then the other forty. Which way a slope falls and how deep a turned part sits trips nearly every builder.
 
@@ -29,14 +29,16 @@ Not every part was made in every colour. The mode follows from where the model w
 
 | Mode | It means | The person says | For the finished model |
 |---|---|---|---|
-| **free** | it stays a picture: any part, in any normal LEGO colour | "Use free mode." | `python kit/modes/cli.py MODEL.ldr --mode free` |
-| **produced** | it could be real: each part was in an official set in its colour, at least once | nothing | `python kit/modes/cli.py MODEL.ldr --hard` |
-| **sourceable** | someone wants to order it: a supplier says that the parts can be delivered | "Use sourceable mode." | `python kit/modes/cli.py MODEL.ldr --mode sourceable` |
+| **free** | it stays a picture: any part, in any normal LEGO colour | "Use free mode." | `~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr --mode free` |
+| **produced** | it could be real: each part was in an official set in its colour, at least once | nothing | `~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr --hard` |
+| **sourceable** | someone wants to order it: a supplier says that the parts can be delivered | "Use sourceable mode." | `~/.build-with-bricks/python kit/modes/cli.py MODEL.ldr --mode sourceable` |
 
 **Sourceable needs a supplier connected to the kit, and none comes with this skill.** Without one the command fails every line with `no_supply_check`. Then build and check as produced. Now there are two honest answers:
 
 - **You have a quote.** A shop that priced this very list is a real answer to "can it be delivered?". Ask the person before you send anything to a shop. Say whose answer it is, for which day, and which lines were left out: "On 3 May the shop offered to deliver all parts but two." Carts on BrickLink that hold the whole list are an answer too. The command above knows of neither and still fails.
 - **You have none.** Say it plainly: "Supply was not checked. Each part was made in its colour once; whether it can be bought today, I do not know." Never say or hint that the parts can be bought.
+
+**"Colours I can buy"** counts as asking for the kit: install it (`kit/INSTALL.md`), check as produced, and end the note with: "Each part was made in its colour at least once. That is not the same as in stock today."
 
 ## By hand or by program
 

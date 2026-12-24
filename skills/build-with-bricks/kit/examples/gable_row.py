@@ -1,4 +1,4 @@
-"""Small gable of wedges on edge, in a strip of wall.  python gable_row.py [width] [quiet|flat] -> gable-row-<width>.ldr (with -quiet or -flat),
+"""Small gable of wedges on edge, in a strip of wall.  ~/.build-with-bricks/python gable_row.py [width] [quiet|flat] -> gable-row-<width>.ldr (with -quiet or -flat),
 in the folder you stand in, or the one OUT names; it says where. Page: library/knowledge/gable-row.md.
 width = 4, 6, 8 (wedge plates) or 10 (wedges 3505 and 3504). quiet = 4, 6, 8 only: one wedge layer at the wall, fewer notches in view, flatter gable.
 flat = 4, 6, 8 only: wedge y -0.4, plate -0.8, tile -1.2."""
