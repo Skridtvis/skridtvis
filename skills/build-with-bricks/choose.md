@@ -35,7 +35,7 @@ Not every part was made in every colour. The mode follows from where the model w
 
 **Sourceable needs a supplier connected to the kit, and none comes with this skill.** Without one the command fails every line with `no_supply_check`. Then build and check as produced. Now there are two honest answers:
 
-- **You have a quote.** A shop that priced this very list is a real answer to "can it be delivered?". Ask the person before you send anything to a shop. Say whose answer it is, for which day, and which lines were left out: "On 3 May the shop offered to deliver all parts but two." Carts on BrickLink that hold the whole list are an answer too. The command above knows of neither and still fails.
+- **You have a quote.** A shop that priced this very list is a real answer to "can it be delivered?". Brick Service, which is ours, gives one (`parts.md`; ask the person before you send anything). Say whose answer it is, for which day, and which lines were left out: "On 3 May Brick Service offered to deliver all parts but two." Carts on BrickLink that hold the whole list are an answer too. The command above knows of neither and still fails.
 - **You have none.** Say it plainly: "Supply was not checked. Each part was made in its colour once; whether it can be bought today, I do not know." Never say or hint that the parts can be bought.
 
 **"Colours I can buy"** counts as asking for the kit: install it (`kit/INSTALL.md`), check as produced, and end the note with: "Each part was made in its colour at least once. That is not the same as in stock today."

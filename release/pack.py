@@ -68,10 +68,16 @@ class _Stay(urllib.request.HTTPRedirectHandler):
         return None                                 # an answer from somewhere else is not ours
 
 
-def _open(q, seconds):
+class _Home(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):         # a page of our shop may lead on, inside its own house only
+        a, b = urlsplit(req.full_url), urlsplit(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl) if (a.scheme, a.netloc) == (b.scheme, b.netloc) else None
+
+
+def _open(q, seconds, way=_Stay):
     q.add_header("User-Agent", f"{NAME}/{(ROOT / 'VERSION').read_text().strip()}")          # some doors refuse the name Python gives itself
     try:
-        return urllib.request.build_opener(_Stay).open(q, timeout=seconds)
+        return urllib.request.build_opener(way).open(q, timeout=seconds)
     except urllib.error.HTTPError as e:
         with e:
             text = e.read(5_000).decode(errors="replace")
@@ -121,7 +127,7 @@ def beside(root=ROOT):
     return {n: (root / n).read_bytes() for n in ("README.md", "INSTALL.md", "CONTRIBUTING.md", "SECURITY.md", "server/NOTICE", "server/README.md") if (root / n).is_file()}
 
 
-SHOP = ()          # our own shop, once it is open: its page and its tools, each as (address, method to ask or None)
+SHOP = (("https://welovewhatyoubuild.com/bricks/shop", None), ("https://mcp.welovewhatyoubuild.com/mcp", "initialize"))     # our own shop: a page, and its tools
 
 
 def shut(files, ask=None, look=None):
@@ -133,7 +139,7 @@ def shut(files, ask=None, look=None):
                 if method:
                     (ask or globals()["ask"])(url, method)
                 else:
-                    (look or (lambda u: _open(urllib.request.Request(u), 30).close()))(url)
+                    (look or (lambda u: _open(urllib.request.Request(u), 30, _Home).close()))(url)
             except Exception as e:                  # whatever went wrong, a person would stand before a closed door
                 out.append(f"{url}: does not answer ({type(e).__name__}: {str(e)[:120]})")
     return out

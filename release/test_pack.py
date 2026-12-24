@@ -242,6 +242,40 @@ class Files(unittest.TestCase):
         self.assertEqual(pack.closed(at + "/mcp"), "")
         self.assertIn("does not answer", pack.closed(at + "/page")); self.assertIn("does not answer", pack.closed(at + "/moved"))
 
+    def test_the_shop_may_lead_on_inside_its_own_house_only(self):
+        """The shop's page may answer with a redirect, but only to the same scheme, host and port, at every step; its tools may not at all."""
+        import http.server, json, threading, urllib.request
+        seen = []
+        class House(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                port = self.server.server_address[1]; seen.append((self.headers["Host"].split(":")[0], self.path))
+                to = {"/shop": "/service", "/whole": f"http://127.0.0.1:{port}/service", "/twice": "/shop", "/away": f"http://localhost:{port}/service", "/chain": "/away"}.get(self.path)
+                self.send_response(302 if to else 200 if self.path == "/service" else 404)
+                if to: self.send_header("Location", to)
+                self.send_header("Content-Length", "0"); self.end_headers()
+            def do_POST(self):
+                q = json.loads(self.rfile.read(int(self.headers["Content-Length"]))); seen.append((self.headers["Host"].split(":")[0], self.path))
+                body = json.dumps({"jsonrpc": "2.0", "id": 1, "result": Files.ours(q["method"])}).encode() if self.path == "/mcp" else b""
+                self.send_response(200 if body else 307 if self.path == "/tools307" else 302); self.send_header("Location", "/mcp"); self.send_header("Content-Type", "application/json"); self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
+            def log_message(self, *a): pass
+        s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), House); threading.Thread(target=s.serve_forever, daemon=True).start()
+        self.addCleanup(s.server_close); self.addCleanup(s.shutdown); at = "http://127.0.0.1:%d" % s.server_address[1]
+        self.addCleanup(setattr, pack, "SHOP", pack.SHOP)
+        def shut(path, method=None):
+            seen.clear(); pack.SHOP = ((at + path, method),); return pack.shut({"a.md": (at + path).encode()})
+        for path, way in (("/service", ["/service"]), ("/shop", ["/shop", "/service"]), ("/whole", ["/whole", "/service"]), ("/twice", ["/twice", "/shop", "/service"])):
+            self.assertEqual(shut(path), [], path); self.assertEqual(seen, [("127.0.0.1", p) for p in way])
+        for path, way in (("/away", ["/away"]), ("/chain", ["/chain", "/away"])):               # the other host is never asked
+            no = shut(path); self.assertEqual(len(no), 1, path); self.assertIn("HTTP Error 302", no[0]); self.assertEqual(seen, [("127.0.0.1", p) for p in way])
+        self.assertEqual(len(shut("/gone")), 1)
+        self.assertEqual(shut("/mcp", "initialize"), [])
+        for path in ("/tools302", "/tools307"):                                                 # the tools lead on to a door that would answer
+            no = shut(path, "initialize"); self.assertEqual(len(no), 1, path); self.assertIn("HTTP Error 30", no[0]); self.assertEqual(seen, [("127.0.0.1", path)])
+        q = urllib.request.Request("https://shop.example.org/a"); lead = lambda to: pack._Home().redirect_request(q, None, 302, "Found", {}, to)
+        self.assertEqual(lead("https://shop.example.org/b").full_url, "https://shop.example.org/b")
+        for to in ("http://shop.example.org/b", "https://other.example.org/b", "https://shop.example.org:8443/b", "https://shop.example.org.example.net/b"):
+            self.assertIsNone(lead(to), to)
+
     def test_it_says_its_name_and_a_guard_in_front_is_told_apart(self):
         """A stand-in that refuses the name Python gives itself, as Cloudflare does: 403 in plain text."""
         import http.server, json, threading, urllib.error, urllib.request

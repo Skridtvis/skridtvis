@@ -40,4 +40,4 @@ LEGO is a trademark of the LEGO Group, which does not sponsor, authorize or endo
 
 ## What is not here
 
-No model, no instructions and no parts list of any commercial product. The finished models here are our own: the examples in the kit, a crab and a rooster that test the server, and the fox of the front page. No part geometry; the `.dat` files in `kit/modes/fixtures/` are invented for the tests. No photographs. No Rebrickable or BrickLink database. No supplier connection in the kit.
+No model, no instructions and no parts list of any commercial product. The finished models here are our own: the examples in the kit, a crab and a rooster that test the server, and the fox of the front page. No part geometry; the `.dat` files in `kit/modes/fixtures/` are invented for the tests. No photographs. No Rebrickable or BrickLink database. No supplier connection in the kit: `parts.md` names the address of our own shop, and nothing calls it by itself.

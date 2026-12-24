@@ -77,6 +77,6 @@ To credit us, name Skridtvis, David Kokai, link https://github.com/Skridtvis/skr
 
 ## Who we are
 
-Skridtvis is made by WE LOVE WHAT YOU BUILD, a small studio in Budapest. We make custom kits and sell parts; our shop for single parts, Brick Service, opens soon.
+Skridtvis is made by WE LOVE WHAT YOU BUILD, a small studio in Budapest. We make custom kits and sell parts; the shop Brick Service, which the skill names beside BrickLink, is ours.
 
 LEGO is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this project.

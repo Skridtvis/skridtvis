@@ -91,14 +91,14 @@ Run every `kit/...` command from this skill's folder, and keep your models in a 
 
 **Or run them yourself.** The server lies in the same repository, and anyone may run it, on a laptop too. The limits on calls, steps and parts are then yours to set: `connect.md`.
 
-**Real bricks.** Your model is a file, and the file can become a box of parts. One way we know well, and one that is on its way:
+**Real bricks.** Your model is a file, and the file can become a box of parts. Two ways we know well:
 
 - **BrickLink,** the LEGO Group's marketplace of independent shops. The widest choice, new and used, and the person picks the shops and the prices. It takes an account, some patience, and often several parcels.
-- **Brick Service,** our own shop, opens soon. It takes no orders yet; until then the shopping list goes to any shop.
+- **Brick Service,** our own shop. New parts, one price for the whole list, one parcel, sent within four weeks of payment. No used or printed parts, not every country, and a fee on small orders.
 
-`parts.md` has the way to buy, step by step.
+`parts.md` has both, step by step, and when which is the better one.
 
-**Speak of buying** when the person asks, or once at the hand-in if the model is meant to be built: one line. Not while you design, not twice, never as a condition. If you name Brick Service, say in the same breath that it belongs to the makers of this skill. No order, no payment, and no model sent to a shop without the person's clear yes.
+**Speak of buying** when the person asks, or once at the hand-in if the model is meant to be built: one line, both ways. Not while you design, not twice, never as a condition. If you name Brick Service, say in the same breath that it belongs to the makers of this skill. No order, no payment, and no model sent to a shop without the person's clear yes.
 
 **Who we are.** WE LOVE WHAT YOU BUILD, a small studio in Budapest. We have built with LEGO bricks since 2011, make custom kits for companies, and sell parts. This skill is what we learned on the way. Take what helps you, and buy your bricks wherever suits you best.
 
