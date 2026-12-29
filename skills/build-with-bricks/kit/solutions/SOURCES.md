@@ -102,7 +102,7 @@ Whoever hands one on names the author, the source, the licence and what was chan
 | IB-133 | 3-4-5 angle on one turntable | LEGO set 21033-1 Chicago (2017) | Damien Roux [Darats] | CC BY 2.0 | https://library.ldraw.org/omr/sets/466 |  |
 | IB-134 | Disc turned 22.6 degrees, no hinge | LEGO set 10281-1 Bonsai Tree (2021) | Orion Pobursky [OrionP] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1383 |  |
 | IB-137 | Clock hands from two wrenches | LEGO set 75948-1 Hogwarts Clock Tower (2019) | Stefan Frenz [smf] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1217 | Colours or part numbers changed by us on 2026-12-29: 44375bp04 to 44375bp01 and from dark bluish gray to trans clear. |
-| IB-138 | Jellyfish from an upturned crown | LEGO set 40783-1 Coral Reef Diorama (2025) | Rene Rechthaler [Blechtaler] | CC BY 4.0 | https://library.ldraw.org/omr/sets/1470 |  |
+| IB-138 | Jellyfish from an upturned crown | LEGO set 40783-1 Coral Reef Diorama (2025) | Philippe Hurbain [Philo] and Rene Rechthaler [Blechtaler] | CC BY 4.0 | https://library.ldraw.org/omr/sets/1470 |  |
 | IB-140 | Fangs in open studs | LEGO set 31161-1 Medieval Dragon (2025) | Philippe Hurbain [Philo] | CC BY 4.0 | https://library.ldraw.org/omr/sets/5814 |  |
 | IB-142 | Cat nose, quarter tile at 45 | LEGO set 40441-1 Shorthair Cat and Kitten (2021) | Vincent Messenet [Cheenzo] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1251 |  |
 | IB-143 | Chameleon's cone-shaped eye | LEGO set 31031-1 Rainforest Animals (2015) | Marc Giraudet [Mad_Marc] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1137 |  |
@@ -343,7 +343,7 @@ Whoever hands one on names the author, the source, the licence and what was chan
 | IB-500 | Four-barrel rotary gun | LEGO set 76161-1 1989 Batwing (2020) | Orion Pobursky [OrionP] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1226 |  |
 | IB-502 | Double barrel on a T-bar | LEGO set 7657-1 AT-ST (2007) | Evert Jan Boer [ejboer] | CC BY 2.0 | https://library.ldraw.org/omr/sets/762 |  |
 | IB-506 | Globe on leaning struts | LEGO set 10030-1 Imperial Star Destroyer (2002) | Roland Dahl [rolandd] | CC BY 2.0 | https://library.ldraw.org/omr/sets/308 | Colours or part numbers changed by us on 2026-12-29: 6143 to 3941. |
-| IB-508 | Hydraulic cylinder with hinged ends | LEGO set 6544-1 Shuttle Transcon 2 (1995) | Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/681 |  |
+| IB-508 | Hydraulic cylinder with hinged ends | LEGO set 6544-1 Shuttle Transcon 2 (1995) | EdmanZA and Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/681 |  |
 | IB-509 | Ship's bollard from two parts | LEGO set 10294-1 Titanic (2021) | Jens Brühl [jb70] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1444 |  |
 | IB-511 | Technic panel fixed onto studs | LEGO set 42083-1 Bugatti Chiron (2018) | Philippe Hurbain [Philo] | CC BY 2.0 | https://library.ldraw.org/omr/sets/551 |  |
 | IB-512 | Pantograph knuckle in thin liftarm | LEGO set 10277-1 Crocodile Locomotive (2020) | Ulrich Röder {UR} | CC BY 2.0 | https://library.ldraw.org/omr/sets/1379 |  |
@@ -377,7 +377,7 @@ Whoever hands one on names the author, the source, the licence and what was chan
 | IB-549 | Rocket nozzle from dome and rim | LEGO set 10283-1 NASA Space Shuttle Discovery (2021) | Orion Pobursky [OrionP] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1443 |  |
 | IB-550 | Megaphone as truck exhaust stack | LEGO set 4549-1 Container Double Stack (1993) | TotalyWicked [TotalyWicked], the library page names Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1343 | Parts moved by us on 2026-12-29: all 3 parts shifted by at most 0.3 mm, so that the joints line up. |
 | IB-553 | Twin thrusters from loudhailers | LEGO set 7121-1 Naboo Swamp (1999) | Daniel Goerner [TK-949] | CC BY 2.0 | https://library.ldraw.org/omr/sets/111 |  |
-| IB-554 | Water cannon from a torch | LEGO set 6690-1 Snorkel Pumper (1980) | Victor Di Rienzo [tatubias] | CC BY 2.0 | https://library.ldraw.org/omr/sets/968 |  |
+| IB-554 | Water cannon from a torch | LEGO set 6690-1 Snorkel Pumper (1980) | Takeshi Takahashi [RainbowDolphin] and Victor Di Rienzo [tatubias] | CC BY 2.0 | https://library.ldraw.org/omr/sets/968 |  |
 | IB-555 | Jet engine as exhaust silencer | LEGO set 10269-1 Harley-Davidson Fat Boy (2019) | Orion Pobursky [OrionP] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1373 |  |
 | IB-556 | Flared exhaust from palm trunk | LEGO set 8880-1 Super Car (1994) | Orion Pobursky [OrionP] | CC BY 2.0 | https://library.ldraw.org/omr/sets/908 |  |
 | IB-557 | Ring of air scoops from palm top | LEGO set 4485-1 Sebulba's Podracer & Anakin's Podracer (2003) | Merlijn Wissink [legolijntje] | CC BY 2.0 | https://library.ldraw.org/omr/sets/58 |  |
@@ -390,7 +390,7 @@ Whoever hands one on names the author, the source, the licence and what was chan
 | IB-565 | Cannon from telescope and hilt | LEGO set 75010-1 B-wing Starfighter & Planet Endor (2013) | Merlijn Wissink [Legolijntje] | CC BY 2.0 | https://library.ldraw.org/omr/sets/343 |  |
 | IB-566 | Laser gun from a minifigure camera | LEGO set 6980-1 Galaxy Commander (1983) | Willy Tschager [Holly-Wood] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1005 | Parts moved by us on 2026-12-29: all 9 parts shifted by at most 0.1 mm, so that the joints line up. |
 | IB-567 | Radar dish with camera emitter | LEGO set 6950-1 Mobile Rocket Transport (1982) | Willy Tschager [Holly Wood] | CC BY 2.0 | https://library.ldraw.org/omr/sets/986 |  |
-| IB-568 | Torch lying flat as nozzle | LEGO set 6685-1 Fire Copter 1 (1982) | Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/688 |  |
+| IB-568 | Torch lying flat as nozzle | LEGO set 6685-1 Fire Copter 1 (1982) | juraj3579 and Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/688 |  |
 | IB-569 | Tapered nose gun, cone and torch | LEGO set 6861-1 X1 Patrol Craft (1980) | Willy Tschager [Holly-Wood] | CC BY 2.0 | https://library.ldraw.org/omr/sets/250 |  |
 | IB-570 | Machine gun on a cone post | LEGO set 7327-1 Scorpion Pyramid (2011) | Christian Neumann [Wesley] | CC BY 2.0 | https://library.ldraw.org/omr/sets/369 | Parts moved by us on 2026-12-29: all 4 parts shifted by at most 0.15 mm, so that the joints line up. |
 | IB-571 | Gun breech from roller skates | LEGO set 75144-1 Snowspeeder (2017) | Roland Dahl [RolandD] | CC BY 2.0 | https://library.ldraw.org/omr/sets/482 |  |
@@ -411,7 +411,7 @@ Whoever hands one on names the author, the source, the licence and what was chan
 | IB-587 | Round filter from rim and disc | LEGO set 75276-1 Stormtrooper (2020) | Jaco van der Molen [Jaco] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1212 |  |
 | IB-588 | Twin gun turret with dish cheeks | LEGO set 10019-1 Rebel Blockade Runner (2001) | Orion Pobursky [OrionP] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1109 |  |
 | IB-590 | Tiny turret with twin barrels | LEGO set 77904-1 Nebulon-B Frigate (2020) | Orion Pobursky [OrionP] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1214 |  |
-| IB-591 | Exhaust stack between two goblets | LEGO set 6346-1 Shuttle Launching Crew (1992) | Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/674 |  |
+| IB-591 | Exhaust stack between two goblets | LEGO set 6346-1 Shuttle Launching Crew (1992) | EdmanZA and Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/674 |  |
 | IB-594 | Small engine with air filter | LEGO set 1991-1 Racing Pickup (1993) | TotalyWicked [TotalyWicked], the library page names Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1353 |  |
 | IB-597 | Round intake from two mudguards | LEGO set 75102-1 Poe's X-Wing Fighter (2015) | Evert Jan Boer [ejboer] | CC BY 2.0 | https://library.ldraw.org/omr/sets/898 |  |
 | IB-598 | Trailer drawbar's prop leg | LEGO set 3184-1 Adventure Camper (2012) | Philippe Hurbain [Philo] | CC BY 2.0 | https://library.ldraw.org/omr/sets/313 |  |
@@ -485,7 +485,7 @@ Whoever hands one on names the author, the source, the licence and what was chan
 | IB-705 | Rolling pin on a bar | LEGO set 10243-1 Parisian Restaurant (2014) | Willy Tschager [Holly Wood] | CC BY 2.0 | https://library.ldraw.org/omr/sets/487 |  |
 | IB-706 | Half pin as tool holder | LEGO set 42068-1 Airport Rescue Vehicle (2017) | Philippe Hurbain [Philo] | CC BY 2.0 | https://library.ldraw.org/omr/sets/513 |  |
 | IB-707 | Bass drum lying on its side | LEGO set 3939-1 Mia's Bedroom (2012) | Takeshi Takahashi [RainbowDolphin] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1326 |  |
-| IB-708 | Lattice fence as tool shelf | LEGO set 361-2 Garage (1979) | Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/667 | Colours or part numbers changed by us on 2026-12-29: 3837 from light gray to dark gray. |
+| IB-708 | Lattice fence as tool shelf | LEGO set 361-2 Garage (1979) | juraj3579 and Robert Paciorek [bercik] | CC BY 2.0 | https://library.ldraw.org/omr/sets/667 | Colours or part numbers changed by us on 2026-12-29: 3837 from light gray to dark gray. |
 | IB-710 | Pot hung over the campfire | LEGO set 21318-1 Tree House (2019) | Orion Pobursky [OrionP] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1286 | Colours or part numbers changed by us on 2026-12-29: 98374 from pearl black to pearl dark gray. |
 | IB-711 | Telescope with a sextant mount | LEGO set 21302-1 The Big Bang Theory (2015) | Vincent Messenet [Cheenzo] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1285 |  |
 | IB-712 | Sewing machine on a cone | LEGO set 3936-1 Emma's Fashion Design Studio (2012) | Takeshi Takahashi [RainbowDolphin] | CC BY 2.0 | https://library.ldraw.org/omr/sets/1323 |  |
