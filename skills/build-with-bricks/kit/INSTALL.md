@@ -36,4 +36,4 @@ Stand in a folder of your own, not in the skill: what you make here stays there.
 
 Then `python /path/to/build-with-bricks/kit/tools/doctor.py --quick` says what is missing, all but the lists of colours. Without `--quick` it also runs the tests of the colour check, some seconds. The first picture takes a moment longer: the renderer is compiled then.
 
-Needs none of this: `kit/abstraction/acard.py`, and `find` and `show` of `kit/techniques/tech.py` (any Python 3.11 or later). `kit/hands/hands.py` needs plain Python and a connection: an address in `HANDS_URL`, or a `hands.sock` that whoever starts the builder sets up.
+Needs none of this: `find`, `show` and `ldr` of `kit/solutions/sol.py` (any Python 3.9 or later), `kit/abstraction/acard.py`, and `find` and `show` of `kit/techniques/tech.py` (any Python 3.11 or later). `kit/hands/hands.py` needs plain Python and a connection: an address in `HANDS_URL`, or a `hands.sock` that whoever starts the builder sets up.

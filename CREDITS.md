@@ -9,9 +9,9 @@ This package stands on the work of many people. Thank you. The terms of each sou
 - **BrickWright**, by the BrickWright Authors: the engine that knows how parts join. https://github.com/AvaLovelace1/brickwright
 - **BrickNet**, by Peter Kulits: the connectors of the parts, inside BrickWright. https://github.com/kulits/BrickNet
 - **The LDraw.org Parts Library**, by its part authors: every part shape, number and title. LDraw was begun by James Jessiman. https://library.ldraw.org/
-- **The LDraw Official Model Repository**, by its model authors: models of official sets that we measured. https://library.ldraw.org/omr
+- **The LDraw Official Model Repository**, by its model authors: models of official sets that we measured, and from which 661 of our Solutions are cut. https://library.ldraw.org/omr
 - **Rebrickable**: part counts of sets, the lists of colours in which parts were made, and in how many sets a part appears (the order of search results). https://rebrickable.com
-- **brick.camp**, by Tobias Buckdahn and those he names: two layouts of the technique catalogue equal models there. https://brick.camp
+- **brick.camp**, by Tobias Buckdahn and those he names: two layouts of the technique catalogue equal models there, and 100 of our Solutions are cut from its models. https://brick.camp
 
 ## The authors of the LDraw assemblies we read places from
 
@@ -43,6 +43,14 @@ For `kit/known_joints/library_joints.json`, with the files of each:
 - Tore Eriksson [Tore_Eriksson]: 4719c01
 - Vincent Messenet [Cheenzo]: 16925
 - Willy Tschager [Holly-Wood]: 30114c01, 76409c01
+
+## The builders whose models the Solutions are cut from
+
+`kit/solutions/SOURCES.md` names title, author, licence and link for each of the 984.
+
+From the LDraw Official Model Repository, with how many each: [EdmanZA] (2); [juraj3579] (1); Adrien Pennamen [AdrienPennamen] (2); Alexey [albor] (1); Bert Van Raemdonck [BEAVeR] (5); Chris Böhnke [KnightOfTarenta] (4); Christian Maglekær (4); Christian Neumann [Wesley] (4); Christophe Mitillo [Christophe_Mitillo] (4); Damien Roux [Darats] (18); Daniel Goerner [TK-949] (3); Evert Jan Boer [ejboer] (5); Evert-Jan Boer [ejboer] (2); folkoluck (1); Ignacio Fernandez Galvan [jellby] (1); Jaco van der Molen [Jaco van der Molen] (11); Jaco van der Molen [Jaco] (5); Javier Orquera [Kuramapika1] (1); Jens Brühl [jb70] (11); Jude Parrill (2); Ken Drew [Ken] (3); Magnus Forsberg (2); Magnus Forsberg [MagFors] (16); Marc Belanger [MonsieurPoulet] (9); Marc Giraudet [Mad_Marc] (56); Massimo Maso (4); Massimo Maso [Sirio] (13); Max Martin Richter [MMR1988] (19); Merlijn Wissink [Legolijntje] (24); Merlijn Wissink [legolijntje] (6); MMR1988 [MMR1988] (1); Oliver Dammann [Nautilus] (1); Orion Pobursky [OrionP] (136); Philippe Hurbain [Philo] (124); Rene Rechthaler [Blechtaler] (7); Robert Paciorek [bercik] (17); Roland Dahl [Papacharly] (2); Roland Dahl [RolandD] (13); Roland Dahl [rolandd] (4); Stan Isachenko [angmarec] (2); Stefan Frenz (smf) (3); Stefan Frenz [smf] (24); Takeshi Takahashi [RainbowDolphin] (15); Tim Singer [tsinger] (3); Tomas Kralicek [RabbiT_CZ] (1); TotalyWicked [TotalyWicked] (4); Ulrich Röder [UR] (13); Ulrich Röder {UR} (6); Victor Di Rienzo [tatubias] (2); Vincent Messenet [Cheenzo] (37); Willy Tschager [Holly Wood] (10); Willy Tschager [Holly-Wood] (15); Zoltán Kéri [Zoltank82] (1).
+
+From brick.camp: Tobias Buckdahn (100); two of the techniques were also shown by RexExLiberi and thebrickccentric. From models given free: Felipe Corrêa da Silva Sanches; Luca Crippa (JanLahmann/Quantego); SHIN KUBOAKI. 219 are cut from our own models and drawings.
 
 ## The builders and writers behind the techniques
 

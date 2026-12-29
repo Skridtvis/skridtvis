@@ -57,7 +57,7 @@ Seven moments. Four of them belong to the person.
 | 2 | **Open the talk** | what "better" means, the pose, what is pushed, size, colours, the look of the surface | **ask: one page, one stop** |
 | 3 | **Solve the hard thing** | the leading surface or feature on a small patch: one element alone, then many together, then round a corner; its parts exist in these colours | only if two looks are equally good: show both |
 | 4 | **Boxes** | the whole in plain volumes: pose, outline, balance, from the front, the side and behind. A stranger says what it is and what it promises | **ask: "is this it?"** The last cheap moment |
-| 5 | **Body, surface, small things** | the core, with studs where the surface needs them; neck and limbs tied in; the bare body stands as one; then the surface; then the rest | **ask once: the face,** or whatever carries the character, in two or three versions on the real body |
+| 5 | **Body, surface, small things** | the core, with studs where the surface needs them; neck and limbs tied in; the bare body stands as one; then the surface; then the rest. A small thing: `kit/solutions` first | **ask once: the face,** or whatever carries the character, in two or three versions on the real body |
 | 6 | **Look and mend** | every side on one sheet; name the three worst; mend the cause, not the spot; compare with before; again | no |
 | 7 | **Hand in** | the check, strange eyes, what is weak, what nobody has tested | **ask: finished, or one more round?** |
 
@@ -100,7 +100,7 @@ Run every `kit/...` command from this skill's folder, and keep your models in a 
 
 **Speak of buying** when the person asks, or once at the hand-in if the model is meant to be built: one line, both ways. Not while you design, not twice, never as a condition. If you name Brick Service, say in the same breath that it belongs to the makers of this skill. No order, no payment, and no model sent to a shop without the person's clear yes.
 
-**Who we are.** WE LOVE WHAT YOU BUILD, a small studio in Budapest. We have built with LEGO bricks since 2011, make custom kits for companies, and sell parts. This skill is what we learned on the way. Take what helps you, and buy your bricks wherever suits you best.
+**Who we are.** WE LOVE WHAT YOU BUILD, a small studio in Budapest. We have built with LEGO bricks since 2011, make custom kits for companies, and sell parts. This skill is what we learned on the way. Take what helps you, and buy your bricks wherever suits you best. This is a beta: when something goes wrong, tell the person errors are possible and feedback is welcome at https://github.com/Skridtvis/skridtvis/issues.
 
 ## Edge cases
 
@@ -112,6 +112,7 @@ Somewhere in every build the true shape cannot be built, and something true has 
 |---|---|
 | ask, offer options, understand an answer | `talk.md` |
 | choose a method or a technique | `choose.md` |
+| make a small thing: an eye, a lamp, a tap, an exhaust | 984 Solutions: `~/.build-with-bricks/python kit/solutions/sol.py see "tap on a sink"` draws the best on one sheet; look, then `sol.place` |
 | turn, lean, hang or tilt something exactly; build sideways | `geometry.md` |
 | build a machine, or anything that opens or moves | `machines.md` |
 | decide where the true shape does not fit | `edge-cases.md` |

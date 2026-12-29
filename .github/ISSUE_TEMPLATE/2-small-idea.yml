@@ -1,5 +1,5 @@
 name: "A small idea"
-description: "One part used as something else."
+description: "One part used as something else, or a few parts that make a small thing, as in our Solutions."
 title: "A small idea: "
 labels:
   - "small idea"
@@ -11,7 +11,7 @@ body:
     id: "shape"
     attributes:
       label: "The idea, in one sentence"
-      description: "Which part, used as what."
+      description: "Which part or parts, used as what."
     validations:
       required: true
   - type: "upload"

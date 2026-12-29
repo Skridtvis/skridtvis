@@ -52,7 +52,7 @@ By itself the server listens to this computer only. For others:
 - Something in front that speaks HTTPS; the server itself does not. The longest call takes 140 s, so let it wait longer than that.
 - Whoever has the id of a draft can read and change it. Ids cannot be guessed.
 - One gate counts all callers together: 300 requests a second, 40 at once. It does not tell one from another, so somebody who means
-  harm can keep others out. Only let in people you trust, or put something in front that counts each one.
+  harm can keep others out. Only let in people you trust, or put something in front that counts each one: `door/` is what stands before ours.
 - Where you pay by use, `MCP_STOP_USD` and `MCP_STOP_DAY_USD` end the work, by the server's own estimate. They do not end the bill:
   set a limit with your provider too. By itself nothing is counted. `MCP_ALERT_USD`, for example `20,40,60`, writes a line with `"alert": true` to
   the log at these sums of the month; it needs one of the two stops.
@@ -94,6 +94,7 @@ on the built container without the terms of all that is in it (`NOTICE`, `PACKAG
 | `check/` | overlaps, groups, unknown parts |
 | `pictures/` | draws, with the kit's own renderer |
 | `server/` | the MCP server: tools, workers, limits |
+| `door/` | for a server open to strangers: counts each caller and says no. Not needed by the server; runs at Cloudflare. `door/README.md` |
 | `kit_path.py` | finds the kit |
 | `tests/` | one folder for each |
 
@@ -104,7 +105,7 @@ on the built container without the terms of all that is in it (`NOTICE`, `PACKAG
     LDRAW_DIR=/path/to/ldraw KIT_CACHE=/path/to/a/cache venv/bin/python -m pytest tests/hands
     LDRAW_DIR=/path/to/ldraw KIT_CACHE=/path/to/a/cache venv/bin/python -m pytest tests/server
 
-Those of the server start real servers on this computer. Some have time limits and fail on a busy one: run them again alone.
+The tests of the door need Node and are skipped without it; its own: `node --test`, in `door/`. Those of the server start real servers on this computer. Some have time limits and fail on a busy one: run them again alone.
 
 ## Licences
 

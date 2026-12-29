@@ -14,7 +14,7 @@ Going the other way round, body first and surface later, is the most common way 
 
 ## Six questions before you pick a technique
 
-1. **Is there one part that already has this shape?** Search by what it looks like, not by what it is for ("corner round", "bottle", "vine", not "baluster", "volute").
+1. **Is there one part that already has this shape?** Search by what it looks like, not by what it is for ("corner round", "bottle", "vine", not "baluster", "volute"). No single part, but a small thing (a tap, a lamp, a beak)? Then a few parts may do it: `~/.build-with-bricks/python kit/solutions/sol.py see "tap on a sink"` draws the best of 984 Solutions on one sheet.
 2. **Is it one thing or many equal ones?** One: by hand. Many: design one, then let a program place them.
 3. **What must the eye get: a line, a surface, a mass, a rhythm?**
 4. **On the grid, at a fixed lean, or at a free angle?** Fixed: two studs. Free: a hinge, or a bar in a clip.

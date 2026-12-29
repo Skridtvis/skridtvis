@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NAME = "build-with-bricks"
 SERVER = "skridtvis"                                # the connection's name, as in connect.md and INSTALL.md
 SITE = "https://github.com/Skridtvis/skridtvis"
-LICENCES = "Apache-2.0 AND CC-BY-4.0 AND CC-BY-SA-4.0"                  # programs; texts, data, models, pictures; a few techniques (NOTICE.md)
+LICENCES = "Apache-2.0 AND CC-BY-4.0 AND CC-BY-2.0 AND CC-BY-SA-4.0 AND MIT"          # programs; texts, data, models, pictures; parts of the Solutions; a few techniques; one Solution (NOTICE.md)
 ABOUT = "Design, build and check LEGO models with an AI: how to go about a build, and the tools that place parts, check and draw them."
 BESIDE = ("CREDITS.md", "LICENSE", "LICENSE-DATA", "NOTICE.md", "VERSION")                   # these stand beside skills/ and travel inside the skill: its licences and its sources
 
@@ -245,7 +245,8 @@ after its last change, and is deleted after that, at the latest some days later.
 of it, with who works for us: `skills/{NAME}/connect.md`, "What is sent, and what is kept". The tools do not test strength or balance.
 
 Licences: Apache 2.0 for the programs (`LICENSE`), CC BY 4.0 for our texts, data and pictures (`LICENSE-DATA`), CC BY-SA 4.0 for a few building
-techniques, marked in `skills/{NAME}/kit/techniques/SOURCES.md`. Where things come from: `skills/{NAME}/NOTICE.md` and
+techniques, marked in `skills/{NAME}/kit/techniques/SOURCES.md`. The parts of each Solution stay under the licence of the model they were cut from:
+`skills/{NAME}/kit/solutions/SOURCES.md`. Where things come from: `skills/{NAME}/NOTICE.md` and
 `CREDITS.md` beside it. LEGO is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this plugin.
 """
     def js(x):

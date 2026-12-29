@@ -9,7 +9,7 @@ Open "Issues", "New issue", and take one of the five forms:
 | Form | For |
 |---|---|
 | A way to build | a corner that closes, a round wall, a sideways panel |
-| A small idea | one part used in a way worth keeping |
+| A small idea | one part used in a way worth keeping, or a few parts that make a small thing, as in our Solutions |
 | A nickname | what builders call a part |
 | A correction | something here does not hold, or is wrong |
 | A build by hand | one of our models in real bricks: what held, and what broke |

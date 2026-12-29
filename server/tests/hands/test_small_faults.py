@@ -192,8 +192,8 @@ def test_a_name_without_an_ending_gets_the_one_that_fits_and_another_ending_is_r
 
 # ---------------------------------------------------------------- one form for every command
 def test_every_command_in_the_kit_names_a_python_that_is_there():
-    """A Mac may have no `python`. What needs the install is started with ~/.build-with-bricks/python, the three that need none with python3; of tech.py,
-    `code` needs it. INSTALL.md says what holds before the install and by hand. In the package the skill's own pages are read too."""
+    """A Mac may have no `python`. What needs the install is started with ~/.build-with-bricks/python, the three that need none with python3; of tech.py
+    `code` needs it, of sol.py `see`. INSTALL.md says what holds before the install and by hand. In the package the skill's own pages are read too."""
     import re
     plain, told = [], []
     pages = [p for p in KIT.parent.rglob("*.md") if KIT not in p.parents] if (KIT.parent / "SKILL.md").is_file() else []
@@ -204,9 +204,9 @@ def test_every_command_in_the_kit_names_a_python_that_is_there():
             plain += [f"{f.relative_to(KIT.parent)}:{n}" for _ in re.finditer(r"(?<![\w./-])python (?=\S*(?:\.py|%s))", l)]
             told += [(m[1], m[2], m[3], f.name) for m in re.finditer(r"(\S*python3?) (?:\S*/)?(\w+\.py)\b(?: (\w+))?", l) if m[1].lstrip("'`(\"") in ("python3", "~/.build-with-bricks/python")]
     assert plain == [] and len(told) > 50
-    free = {"hands.py", "acard.py", "tech.py", "install.py"}
+    free = {"hands.py", "acard.py", "tech.py", "sol.py", "install.py"}
     before = {("doctor.py", "connect.md")}                          # a chat app without the install asks what is missing
-    wrong = [t for t in told if ("python3" in t[0]) != (t[1] in free and t[1:3] != ("tech.py", "code")) and t[1:4:2] not in before]
+    wrong = [t for t in told if ("python3" in t[0]) != (t[1] in free and t[1:3] not in (("tech.py", "code"), ("sol.py", "see"))) and t[1:4:2] not in before]
     assert wrong == [] and {t[0] for t in told if t[1:3] == ("tech.py", "code")} == {"~/.build-with-bricks/python"}
 
 
@@ -232,6 +232,12 @@ NAME = "bracket-leaf-half-plate"
 def test_what_needs_no_install_runs_in_a_bare_python(tmp_path, script, args, says):
     r = bare(tmp_path, script, *args)
     assert says in r.stdout + r.stderr and "Traceback" not in r.stderr, r.stderr[-300:]
+
+
+def test_code_in_a_python_without_the_kit_says_which_python_to_take(tmp_path):
+    r = bare(tmp_path, "techniques/tech.py", "code", NAME)
+    said = (r.stdout + r.stderr).strip()
+    assert r.returncode == 1 and "Traceback" not in said and len(said.splitlines()) == 1 and "~/.build-with-bricks/python tech.py code" in said and "numpy" in said
 
 
 def test_show_turns_a_layout_as_the_kit_does():

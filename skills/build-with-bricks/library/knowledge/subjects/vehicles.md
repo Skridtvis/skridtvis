@@ -7,6 +7,8 @@ A boat or a crane with a stay, rope, chain or hung load: `../lines.md`, before y
 
 A body rounded at its corners seen from above, or a post or arm that thins upward or flares at its foot: `../../../geometry.md`. A body with smooth, flush walls, no studs showing: `../box-skin.md`.
 
+Exhausts, lamps, mirrors, grilles, engine parts made of a few parts: `~/.build-with-bricks/python kit/solutions/sol.py see "exhaust pipe"`, from the skill's folder.
+
 ## 1. The order
 
 - **Name the standard** ("an official 8-wide sports-car set", "a 6-wide town car") and attach one picture of that

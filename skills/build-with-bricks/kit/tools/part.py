@@ -9,14 +9,24 @@ Exit code 1 when a number is not in the catalogue (numbers that begin with the s
 import argparse, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import robot
+import bricklayer as bl
+import checks  # noqa: F401  it brings the kit's own joints
 from bricklayer.ldraw import partdata
+from known_joints import known
+
+line = robot.line_of
+robot.line_of = lambda pid, with_studs=False: line(pid, with_studs) + ("" if list(bl.Element(pid, bl.Color.WHITE).connectors) or known.holds(pid) else "; the kit knows no joint for it")          # find prints its lines through it too
 
 ap = argparse.ArgumentParser(usage=__doc__)
+# words people say and the names do not have: the parts, shown first
+ALSO = {"wagon wheel": "4489a 2470", "cart wheel": "4489a 2470", "spoked wheel": "4489a 2470"}
 ap.add_argument("what", nargs="+"); ap.add_argument("--limit", type=int, default=12); ap.add_argument("--full", action="store_true")
 a = ap.parse_args()
 ids = partdata.part_ids()
 asked = [w.lower().removesuffix(".dat") for w in a.what]
 if not all(w in ids or re.fullmatch(r"\d{3,}[a-z]?\w*", w) for w in asked):  # words, perhaps with a size
+    also = [p for p in ALSO.get(re.sub(r"s$", "", " ".join(asked)), "").split() if p in ids]
+    for p in also: print("  " + robot.line_of(p, True))
     sys.exit(0 if robot.find(*a.what, limit=a.limit, with_studs=True) else 1)
 missing = False
 for w in asked:

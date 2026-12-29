@@ -12,6 +12,8 @@ takes it; when the same corner has failed three times. Not needed for studs-up w
 
 **The kit's check sees hits and joints, not shape: a curve turned the wrong way passes. Look at your picture.**
 
+What a small thing can be made of (a lamp, a beak, a tap) is another list: `../solutions/START.md`.
+
 ## Commands
 
     python3 tech.py show <name> --at X Y H --turn Q      limits, where it holds, what must be smooth, parts, in your model's numbers

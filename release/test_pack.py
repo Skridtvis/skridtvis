@@ -57,7 +57,7 @@ class Files(unittest.TestCase):
         for f in ("LICENSE", "LICENSE-DATA"):
             self.assertEqual(whole[f"{NAME}/{f}"], (ROOT / f).read_bytes())
         for f in (".claude-plugin/plugin.json", "plugin.json"):
-            self.assertEqual(json.loads(whole[f"{NAME}/{f}"])["license"], "Apache-2.0 AND CC-BY-4.0 AND CC-BY-SA-4.0")
+            self.assertEqual(json.loads(whole[f"{NAME}/{f}"])["license"], "Apache-2.0 AND CC-BY-4.0 AND CC-BY-2.0 AND CC-BY-SA-4.0 AND MIT")
 
     def test_small_one_is_fine(self):
         self.small(); self.assertEqual(len(pack.read(self.tmp)), 2 + len(pack.BESIDE))

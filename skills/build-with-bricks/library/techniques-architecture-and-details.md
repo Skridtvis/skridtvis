@@ -6,6 +6,8 @@ strong, nor that a part was made in your colour: look at both yourself.
 All sizes in this file are at one scale: the lower diameter of a facade column is 8 studs, so 1 stud
 is about 21 cm of building and a person is about 8 studs tall. A technique carries its scale with it.
 
+Lamps, railings, finials, signs, pots made of a few parts: `~/.build-with-bricks/python kit/solutions/sol.py see "street lamp"`, from the skill's folder.
+
 14 sections, `grep '^## '`. More: exact numbers for sideways parts and curves in `../geometry.md`, single recipes and the vehicle guide in `knowledge/`.
 
 ## 1. Ready-shaped parts: search before you build
@@ -254,7 +256,8 @@ Offsets in `../geometry.md`.
   1 plate high; jamb tiles 1 plate thick stood sideways on bricks with a side stud (87087, or 47905 where two
   windows share a column). Glaze with window frames (60593 1x2x3, 60592 1x2x2) in the frame colour with dark glass:
   two frames side by side give the mullion, two stacked give the transom. A window 1 stud wide has room for sill and
-  lintel only. A black block flush with the wall reads as a hole in a box; this reads as a window.
+  lintel only. Which pane fits (`r.attach("60601", "trans_clear", on=frame)`): 1x2x2 60592 takes the glass 60601 or the lattice 38320;
+  1x2x3 60593 the glass 60602; 1x3x3 51239 the glass 51266; 1x4x6 60596 the glass 57895 or the lattice 92589. A black block flush with the wall reads as a hole in a box; this reads as a window.
 - **Banded stone (rustication) as tiles on headlight bricks**: leave the face row empty for each whole
   course; fill it with headlight bricks (4070) side by side and lay tiles flat on their front studs (3069b 1x2;
   1x1, 1x3, 1x4 where the width needs it; start every other course with a 1x1 for a stone bond). The half-plate

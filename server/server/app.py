@@ -80,8 +80,8 @@ def make_app(s: Settings, *, pool=None, store=None, meter=None, spend=None):
         """For the start check of whatever runs the container: 503 until a worker is ready."""
         return JSONResponse({"ok": pool.ready > 0, "workers_ready": pool.ready, "version": words.VERSION}, 200 if pool.ready else 503)
 
-    server = Server(words.NAME, version=words.VERSION, title=words.TITLE, instructions=words.INSTRUCTIONS,
-                    lifespan=life, on_list_tools=list_tools, on_call_tool=call_tool)
+    server = Server(words.NAME, version=words.VERSION, title=words.TITLE,
+                    instructions=words.INSTRUCTIONS % {"ops_per_call": s.ops_per_call}, lifespan=life, on_list_tools=list_tools, on_call_tool=call_tool)
     local = ["127.0.0.1:*", "localhost:*", "[::1]:*"]
     hosts = [h.strip() for h in s.allowed_hosts.split(",") if h.strip()] or local
     guard = TransportSecuritySettings(

@@ -9,6 +9,7 @@ tests
 # only when a kit lies beside the server: what the server does not read of it
 kit/abstraction
 kit/techniques
+kit/solutions
 kit/modes
 kit/examples
 kit/tools

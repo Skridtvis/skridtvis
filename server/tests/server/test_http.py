@@ -95,16 +95,45 @@ def test_about_and_its_examples(server):
     assert not bad and "Refused" not in text and "Placed away" not in text and "Check: passed" in text, text
 
 
-def test_about_and_build_advise_grouping(server):
-    """Callers are told to send a known run of steps in one build call and to split only where an answer is needed."""
+def listing(server):
+    """Everything a client is told before it calls a tool: the introduction, and each tool's texts, by where they stand."""
+    def ask(method, params):
+        body = {"jsonrpc": "2.0", "id": 1, "method": method, "params": params}
+        return json.loads(server.raw(json.dumps(body).encode())[1])["result"]
+    hello = ask("initialize", {"protocolVersion": "2025-11-25", "capabilities": {}, "clientInfo": {"name": "test", "version": "1"}})
+    out = {"introduction": hello["instructions"], "server title": hello["serverInfo"]["title"]}
+
+    def walk(at, x):
+        for k, v in x.items() if isinstance(x, dict) else enumerate(x) if isinstance(x, list) else ():
+            if k in ("description", "title") and isinstance(v, str):
+                out[f"{at} {k}"] = v
+            walk(f"{at} {k}", v)
+    for t in ask("tools/list", {})["tools"]:
+        walk(t["name"], t)
+    return out
+
+
+def test_the_listing_describes_and_does_not_instruct(server):
+    """The directory's rule: describe what the tool does, and don't tell the assistant how to behave."""
+    texts = listing(server)
+    assert {"build description", "check_model inputSchema properties brought description"} <= set(texts) and len(texts) > 25
+    telling = re.compile(r"\b(you|your|never|always|must|should|do not|don't|please|only where)\b|\b(send|split|ask|use|try|call the)\b", re.I)
+    assert {k: v for k, v in texts.items() if telling.search(v)} == {}
+    assert all("LEGO" not in re.sub("LEGO® parts", "", v) for v in texts.values())
+    assert "One call takes up to 200 steps." in texts["introduction"] and "LEGO® parts" in texts["introduction"]
+    assert "Takes up to 200 steps in one call." in texts["build description"] and "LEGO® parts" in texts["find_parts description"]
+
+
+def test_the_listing_names_the_limit_that_is_set(start):
+    texts = listing(start(MCP_OPS_PER_CALL=50))
+    assert "One call takes up to 50 steps." in texts["introduction"] and "Takes up to 50 steps in one call." in texts["build description"]
+
+
+def test_the_advice_stands_in_about(server):
+    """How to group the steps, and that "brought" is not for a model of one's own, is said here and not in the listing."""
     text, bad, _ = server.call("about")
     assert not bad and "together in one `build` call" in text and "Split only where the next step depends on an answer" in text
-    from server import words
-    assert "in one call; split only where the next step needs an answer" in words.INSTRUCTIONS
-    from server.tools import listed
-    from server.settings import Settings
-    build = next(t for t in listed(Settings()) if t.name == "build")
-    assert "together in one call; split only where the next step needs an answer" in build.description
+    assert "Never for a model you built." in text
 
 
 def test_find_parts(server):

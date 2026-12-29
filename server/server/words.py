@@ -4,9 +4,9 @@ NAME = "building-and-check"
 TITLE = "Building and checking with bricks"
 VERSION = "0.1.0"
 
-INSTRUCTIONS = """Builds models from LEGO parts step by step, checks whether the parts fit and hold together, and draws pictures of them.
+INSTRUCTIONS = """Builds models from LEGO® parts step by step, checks whether the parts fit and hold together, and draws pictures of them.
 
-`build` places parts and keeps the model as a draft, so each call sends only what is new. Send a known run of parts together in one call; split only where the next step needs an answer. `check_model` checks any model written as LDraw text. `picture` draws a model. `find_parts` searches the parts. `about` explains the coordinates and every building step with examples.
+`build` places parts and keeps the model as a draft, so each call sends only what is new. One call takes up to %(ops_per_call)d steps. `check_model` checks any model written as LDraw text. `picture` draws a model. `find_parts` searches the parts. `about` explains the coordinates and every building step with examples.
 
 The check looks at overlaps and connections only. Strength and tipping are not checked."""
 

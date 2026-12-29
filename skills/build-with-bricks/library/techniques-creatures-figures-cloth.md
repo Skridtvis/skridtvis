@@ -5,6 +5,8 @@ strong, nor that a part was made in your colour: look at both yourself.
 
 Units as in the kit: x, y in studs, h in plates, -y is the front.
 
+Eyes, beaks, ears, paws, tails made of a few parts: `~/.build-with-bricks/python kit/solutions/sol.py see "floppy ears"`, from the skill's folder.
+
 ## Contents
 
 1. Lines that bend at a free angle

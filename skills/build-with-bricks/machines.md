@@ -16,6 +16,7 @@ An animal is judged on its surface, a machine on its ends.
 - **List everything that must be recognised by itself:** each room, the nose, the engines, the lettering. Give each its own naming test (`check.md`) before it goes into the whole. Later, a room that fails has to be made again.
 - **One large object names a room,** then two or three small things tell what just happened: a guitar on a made bed, a half-built robot beside its second arm. Many small things spread evenly read as "a heap".
 - **Show it from where people look in.** A black microscope seen from the front was a dark counter. White, in profile, before a blue wall, it made a laboratory.
+- **How a small object can be made:** `~/.build-with-bricks/python kit/solutions/sol.py see "coffee machine"`.
 - An object that fails twice may be the wrong object.
 
 ## Ends, edges, flat faces

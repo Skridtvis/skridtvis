@@ -270,7 +270,11 @@ def _kit():
     tries = [os.environ.get("KIT", ""), str(HERE.parent)]
     for k in tries:
         if k and (Path(k) / "slicekit.py").is_file():
-            sys.path.insert(0, k); import slicekit; return slicekit
+            sys.path.insert(0, k)
+            try: import slicekit
+            except (ImportError, SyntaxError) as e:
+                raise RuntimeError(f"this Python cannot run the kit ({e}). code and place need the kit's own: ~/.build-with-bricks/python tech.py code NAME. Not there? kit/INSTALL.md makes it. find and show run in any Python") from None
+            return slicekit
     raise RuntimeError("the kit is not found: set KIT to the folder that holds slicekit.py")
 
 

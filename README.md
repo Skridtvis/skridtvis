@@ -2,13 +2,15 @@
 
 A skill that helps an AI design, build and check LEGO models. You say what you want in your own words, or show a photograph. The AI asks what matters, chooses how to build it, places the parts and gives you a model file and pictures.
 
+**This is a beta.** Errors and bugs are possible: in the programs, in the cards, and in what an AI makes of them. Any feedback is appreciated, large or small: [open an issue](https://github.com/Skridtvis/skridtvis/issues). A weak point in the security goes a private way: [`SECURITY.md`](SECURITY.md).
+
 ![A sitting red fox made of LEGO bricks](pictures/fox.png)
 
 *Our own model, drawn by the kit: 2,862 parts. An AI designed and built it through the hands alone, without reading the skill's pages. Our check finds no overlap and nothing loose. It has not been built in real bricks, and one part would be hard to get: the brick 1 x 8, 331 times, was in no set in this orange that we know of. The file is [`pictures/fox.ldr`](pictures/fox.ldr).*
 
 ## What is in it
 
-- **The skill,** in [`skills/build-with-bricks`](skills/build-with-bricks): pages an AI reads when it needs them. How to decide, what to ask you, which technique fits, how to look at its own model with fresh eyes. With them come 307 building techniques and notes on how official sets treat 136 kinds of subject.
+- **The skill,** in [`skills/build-with-bricks`](skills/build-with-bricks): pages an AI reads when it needs them. How to decide, what to ask you, which technique fits, how to look at its own model with fresh eyes. With them come 307 building techniques, 984 Solutions (small things made of a few parts: a tap, an owl's eyes, a turbofan) and notes on how official sets treat 136 kinds of subject.
 - **The kit,** inside the skill: programs that place parts, check a model and draw it on your own computer.
 - **The hands,** in [`server`](server): the same work as a service, so that an AI in a chat app can build too. We run one for everybody; you can also run your own.
 
@@ -70,6 +72,7 @@ A way to build, a small idea, a nickname for a part, a correction, or a model yo
 
 - The programs: Apache License 2.0 ([`LICENSE`](LICENSE)).
 - The texts, data, models and pictures: CC BY 4.0 ([`LICENSE-DATA`](LICENSE-DATA)).
+- The Solutions: our words CC BY 4.0; the parts of each stay under the licence of the model they were cut from, CC BY 2.0, CC BY 4.0, MIT or public domain. [The list](skills/build-with-bricks/kit/solutions/SOURCES.md) names author, source and licence of all 984.
 - 60 of the building techniques: CC BY-SA 4.0, because their sources are. [The list of sources](skills/build-with-bricks/kit/techniques/SOURCES.md) marks them.
 - Some of it rests on the work of others and stays under their terms: [`NOTICE.md`](NOTICE.md). The people we learned from: [`CREDITS.md`](CREDITS.md).
 
