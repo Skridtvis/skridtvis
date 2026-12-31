@@ -24,7 +24,7 @@ ABOUT = "Design, build and check LEGO models with an AI: how to go about a build
 BESIDE = ("CREDITS.md", "LICENSE", "LICENSE-DATA", "NOTICE.md", "VERSION")                   # these stand beside skills/ and travel inside the skill: its licences and its sources
 
 # The makers' limits, read on 2026-12-23; of several the smallest counts.
-MOST_FILES = 500                    # OpenAI, developers.openai.com/api/docs/guides/tools-skills: files in one skill
+MOST_FILES = 200                    # Claude's "Upload a skill" refuses more: "Zip contains too many files (maximum 200)", as people reported in 2026. OpenAI allows 500
 MOST_FILE = 25 * 10**6              # the same page: one file, unpacked
 MOST_ZIP = 50 * 10**6               # the same page: the ZIP
 MOST_SKILL = 30 * 10**6             # Anthropic, platform.claude.com/docs/en/build-with-claude/skills-guide: all files, unpacked

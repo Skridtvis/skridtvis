@@ -11,8 +11,8 @@ In a build script:  import sys; sys.path.insert(0, "<...>/techniques"); import t
                     names = tech.place(r, "bracket-plate-tile-one-stud", at=(4, 2, 3), turn=1)
                     names, call = tech.place_on(r, "bracket-plate-tile-one-stud", stud=(4.5, 2.5, 10), facing="up")   (onto your own stud)
                     rows = tech.parts("bracket-plate-tile-one-stud", at=(4, 2, 3), turn=1)                       (rows for your own put/turn)
-find, show and intents need nothing but this folder; code and place need the kit (slicekit)."""
-import contextlib, functools, io, json, math, os, re, sys
+find, show and intents need nothing but this folder; show writes the technique's picture into a file and says where; code and place need the kit (slicekit)."""
+import base64, contextlib, functools, io, json, math, os, re, sys, tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -25,6 +25,22 @@ WORD = {v: k for k, v in DIRS.items()}
 @functools.cache
 def _data(name):
     return json.loads((HERE / "data" / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def picture(slug):
+    """The technique's picture as a file to look at, or None. All of them lie in data/pictures.json; the file is written into the kit's cache or the temporary folder."""
+    data = _data("pictures").get(slug)
+    if data is None: return None
+    base = os.environ.get("KIT_CACHE"); to = (Path(base).expanduser() if base else Path(tempfile.gettempdir()) / "build-with-bricks") / "technique-pictures" / f"{slug}.png"; data = base64.b64decode(data)
+    if not (to.is_file() and to.read_bytes() == data): to.parent.mkdir(parents=True, exist_ok=True); to.write_bytes(data)
+    return to
+
+
+def _pictured(slug, lines):
+    """The card's lines with the place of its picture in the line PICTURE."""
+    try: to = picture(slug)
+    except OSError as e: to = f"(could not be written: {e.strerror}; set KIT_CACHE to a folder you can write)"
+    return [x.replace(f"pictures/{slug}.png", str(to)) if x.startswith("PICTURE: ") else x for x in lines]
 
 
 def _slug(s):
@@ -261,7 +277,7 @@ def show(slug, at=(0, 0, 0), turn=0, full=False, up="up", front=None, mirror=Fal
         for i, lo, hi, k, off, nm in rows:
             b = box(lo, hi); role = m["parts"][i][4]
             L.append(f"    {i} {m['parts'][i][0] if not mirror else _data('modules')['mirror'][m['parts'][i][0]][0]} {nm}, " + " / ".join(f"{n2(p)}..{n2(q)}" for p, q in b) + f", {way(k) if k in DIRS else k}" + (f", {off if not laid else 'off the grid'}" if off else "") + {"o": "", "m": " (mount: skip it where your wall does this)", "s": " (sample: swap, recolour or skip)", "d": " (stands for YOUR model: not placed)"}[role])
-    return "\n".join(c["top"] + L + c["place"] + c["end"])
+    return "\n".join(c["top"] + L + _pictured(slug, c["place"]) + c["end"])
 
 
 # ------------------------------------------------------------------------------------------------ placement

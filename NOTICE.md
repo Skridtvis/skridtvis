@@ -32,7 +32,7 @@ Copyright 2026 David Kokai. To credit us, name Skridtvis, David Kokai, link http
 
 ## Pictures
 
-No photograph is included. The pictures in `pictures/`, `kit/techniques/pictures/` and `library/knowledge/gallery/` are our own renders of our own models, drawn from LDraw part shapes with plain studs.
+No photograph is included. The pictures in `pictures/`, `kit/techniques/data/pictures.json` and `library/knowledge/gallery/` are our own renders of our own models, drawn from LDraw part shapes with plain studs.
 
 When you build from a photograph, you need the right to use it. A model of a protected work (a recent building, a sculpture, a character) may itself need permission; that is yours to check.
 

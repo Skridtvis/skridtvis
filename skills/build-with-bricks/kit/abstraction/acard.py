@@ -8,7 +8,7 @@
     python3 acard.py help
 
 Standard library only: any python3, from any folder, offline. Answers are plain text, by default about 45 lines (--more lifts the cap; --full shows
-everything). Reads only the files beside it: cards/ and parents/, tree.csv, extents.csv (sizes in studs), derived.json (examples: sets by number and name),
+everything). Reads only the files beside it: cards.json and parents.json (all cards, by number), tree.csv, extents.csv (sizes in studs), derived.json (examples: sets by number and name),
 rebrickable-part-counts.json (part counts of those sets, by Rebrickable) and aliases.json. How its answer is used: collection.md. Direction for a builder, not part engineering.
 """
 import csv, json, os, re, sys, collections
@@ -65,9 +65,7 @@ def data(name):
     return _DATA[name]
 
 class Ctx:
-    def __init__(self, parents_dir=None):
-        self.parents_dir = parents_dir or os.environ.get("ACARD_PARENTS") or os.path.join(HERE, "parents")
-        self.cards_dir = os.environ.get("ACARD_CARDS") or os.path.join(HERE, "cards")
+    def __init__(self):
         self.tree = []
         try:
             with open(TREE_CSV, newline="", encoding="utf-8") as f:
@@ -80,13 +78,13 @@ class Ctx:
 
     def card(self, ref):
         if ref not in self._cards:
-            c = read_json(os.path.join(self.cards_dir, ref + ".json"))
+            c = data("cards").get(ref)
             self._cards[ref] = c if isinstance(c, dict) else None
         return self._cards[ref]
 
     def parent_card(self, ref):
         if ref not in self._parents:
-            c = read_json(os.path.join(self.parents_dir, ref + ".json"))
+            c = data("parents").get(ref)
             self._parents[ref] = c if isinstance(c, dict) else None
         return self._parents[ref]
 
@@ -129,13 +127,7 @@ class Ctx:
 
     def all_refs(self):
         s = {r["ref"] for r in self.tree}
-        try:
-            for fn in os.listdir(self.cards_dir):
-                if fn.endswith(".json"):
-                    s.add(fn[:-5])
-        except OSError:
-            pass
-        return sorted(s, key=refkey)
+        return sorted(s | set(data("cards")), key=refkey)
 
 def refkey(ref):
     return [int(p) if p.isdigit() else 0 for p in ref.split(".")]
@@ -522,8 +514,8 @@ def main(argv):
             del a[i:i + 2]
             return v
         return None
-    size_arg = take("--size"); parts_arg = take("--parts"); kind = take("--kind"); parents = take("--parents")
-    ctx = Ctx(parents)
+    size_arg = take("--size"); parts_arg = take("--parts"); kind = take("--kind")
+    ctx = Ctx()
     if not a or a[0] in ("help", "-h", "--help"):
         emit([FIRST] + HELP.split("\n"), flags, {"command": "help"}); return 0
     cmd = a[0]

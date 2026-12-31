@@ -95,7 +95,7 @@ class Files(unittest.TestCase):
                 pack.check(pack.zipped({**GOOD, p: b""}))
 
     def test_limits(self):
-        self.assertTrue(any("a skill may have 500" in b for b in pack.look({**GOOD, **{f"{NAME}/f{i}": b"" for i in range(500)}})))
+        self.assertTrue(any("a skill may have 200" in b for b in pack.look({**GOOD, **{f"{NAME}/f{i}": b"" for i in range(500)}})))
         self.assertTrue(any("one file may have" in b for b in pack.look({**GOOD, f"{NAME}/big": bytes(pack.MOST_FILE + 1)})))
         self.assertTrue(any("unpacked" in b for b in pack.look({**GOOD, **{f"{NAME}/f{i}": bytes(12 * 10**6) for i in range(3)}})))
 
