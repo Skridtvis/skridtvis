@@ -2,11 +2,11 @@
 #   bash context.sh /tmp/building && docker build -t building /tmp/building
 #   docker run --rm -p 8080:8080 -v drafts:/data building
 FROM python:3.14-slim AS parts
-# The LDraw parts library, for the pictures. The address always gives the newest release; the sum is the one tested
-# (update of 2026-11-09). When LDraw has moved on, the build stops here: look at the new one, then pass its sum.
+# The LDraw parts library, for the pictures: the release this was tested with (update 2026-11), from LDraw's address
+# for that release, which stays the same when a newer one comes out. The sum says it is the tested file.
 ARG LDRAW_SHA256=5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241
 RUN apt-get update && apt-get install -y --no-install-recommends curl unzip ca-certificates \
- && curl -fsSL -o /tmp/complete.zip https://library.ldraw.org/library/updates/complete.zip \
+ && curl -fsSL -o /tmp/complete.zip https://library.ldraw.org/library/updates/complete-2611.zip \
  && echo "$LDRAW_SHA256  /tmp/complete.zip" | sha256sum -c - \
  && unzip -q /tmp/complete.zip -d /opt \
  && rm -rf /opt/ldraw/models /opt/ldraw/parts/textures /opt/ldraw/*.zip /opt/ldraw/*.exe

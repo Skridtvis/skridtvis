@@ -69,9 +69,9 @@ If you let other people in, you are the one who answers for what they send. Tell
     bash context.sh /tmp/building && docker build -t building /tmp/building
     docker run --rm -p 8080:8080 -v drafts:/data building
 
-`context.sh` puts the server and the parts of the kit it needs into one new folder. The build downloads the LDraw library and compares
-it with the release this was tested with. LDraw brings a new release now and then, always under the same address: **then the build
-stops** at `sha256sum`. Look at the new release and pass its sum: `docker build --build-arg LDRAW_SHA256=... `. Do not hand
+`context.sh` puts the server and the parts of the kit it needs into one new folder. The build downloads the LDraw library release
+this was tested with (update 2026-11, `complete-2611.zip`) and checks its sum. A newer LDraw release does not stop the build, and is
+not taken into the container by itself: to move to one, change the address and the sum in the `Dockerfile`, and test. Do not hand
 on the built container without the terms of all that is in it (`NOTICE`, `PACKAGES.md`).
 
 ## Limits
